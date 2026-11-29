@@ -23,6 +23,44 @@ import { renderArchive } from "../scripts/render-archive.mjs";
 
 const SYNTHETIC_PROCESS_FIXTURES = "tests/fixtures/leaked-process";
 
+test("the CLI can require a configured privacy denylist", async (t) => {
+  const dir = await mkdtemp(join(tmpdir(), "wd-denylist-"));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const path = join(dir, "pack.json");
+  const sentinel = "ScoutPrivacyToken";
+  const env = { ...process.env };
+  delete env.WD_PRIVATE_NAMES;
+  delete env.WD_PRIVACY_REQUIRE_DENYLIST;
+  const scan = (...args) =>
+    execFileSync(
+      process.execPath,
+      ["scripts/privacy-check.mjs", ...args, path],
+      {
+        env,
+        stdio: "pipe",
+      },
+    );
+  const stderrMatches = (pattern) => (error) =>
+    pattern.test(error.stderr?.toString());
+
+  await writeFile(path, JSON.stringify({ title: sentinel }));
+  assert.doesNotThrow(() => scan());
+  assert.throws(
+    () => scan("--require-denylist"),
+    stderrMatches(/requires a nonempty WD_PRIVATE_NAMES/),
+  );
+  env.WD_PRIVATE_NAMES = "  , ,";
+  env.WD_PRIVACY_REQUIRE_DENYLIST = "1";
+  assert.throws(
+    () => scan(),
+    stderrMatches(/requires a nonempty WD_PRIVATE_NAMES/),
+  );
+  env.WD_PRIVATE_NAMES = sentinel;
+  assert.throws(() => scan(), stderrMatches(/pack\.json: PRIVATE_NAME/));
+  await writeFile(path, JSON.stringify({ title: "A clean morning" }));
+  assert.doesNotThrow(() => scan());
+});
+
 test("privacy guard rejects private copy, including escaped JSON, and keeps word boundaries", async () => {
   const forbidden = String.fromCharCode(76, 101, 111);
   assert.equal(

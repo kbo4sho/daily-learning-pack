@@ -535,8 +535,17 @@ const isJson = (path) => /\.json$/i.test(path);
 // public sync); there every JSON file is public pack JSON, whatever its name.
 export async function scanPrivacy(
   paths,
-  { jsonOnly = false, publicOutput = false, excludePaths = [] } = {},
+  {
+    jsonOnly = false,
+    publicOutput = false,
+    excludePaths = [],
+    requireDenylist = process.env.WD_PRIVACY_REQUIRE_DENYLIST === "1",
+  } = {},
 ) {
+  if (requireDenylist && !privateNames().length)
+    throw new Error(
+      "Privacy guard requires a nonempty WD_PRIVATE_NAMES denylist.",
+    );
   const issues = [];
   let files = 0;
   const images = [];
@@ -647,8 +656,12 @@ if (
   process.argv[1] &&
   import.meta.url === pathToFileURL(resolve(process.argv[1])).href
 ) {
-  const paths = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  const paths = args.filter((arg) => arg !== "--require-denylist");
+  const requireDenylist =
+    args.includes("--require-denylist") ||
+    process.env.WD_PRIVACY_REQUIRE_DENYLIST === "1";
   console.log(
-    `Privacy guard passed (${await scanPrivacy(paths.length ? paths : ["dist"], { publicOutput: true })} files).`,
+    `Privacy guard passed (${await scanPrivacy(paths.length ? paths : ["dist"], { publicOutput: true, requireDenylist })} files).`,
   );
 }
