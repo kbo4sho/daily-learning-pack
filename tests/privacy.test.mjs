@@ -23,6 +23,44 @@ import { renderArchive } from "../scripts/render-archive.mjs";
 
 const SYNTHETIC_PROCESS_FIXTURES = "tests/fixtures/leaked-process";
 
+test("the CLI can require a configured privacy denylist", async (t) => {
+  const dir = await mkdtemp(join(tmpdir(), "wd-denylist-"));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const path = join(dir, "pack.json");
+  const sentinel = "ScoutPrivacyToken";
+  const env = { ...process.env };
+  delete env.WD_PRIVATE_NAMES;
+  delete env.WD_PRIVACY_REQUIRE_DENYLIST;
+  const scan = (...args) =>
+    execFileSync(
+      process.execPath,
+      ["scripts/privacy-check.mjs", ...args, path],
+      {
+        env,
+        stdio: "pipe",
+      },
+    );
+  const stderrMatches = (pattern) => (error) =>
+    pattern.test(error.stderr?.toString());
+
+  await writeFile(path, JSON.stringify({ title: sentinel }));
+  assert.doesNotThrow(() => scan());
+  assert.throws(
+    () => scan("--require-denylist"),
+    stderrMatches(/requires a nonempty WD_PRIVATE_NAMES/),
+  );
+  env.WD_PRIVATE_NAMES = "  , ,";
+  env.WD_PRIVACY_REQUIRE_DENYLIST = "1";
+  assert.throws(
+    () => scan(),
+    stderrMatches(/requires a nonempty WD_PRIVATE_NAMES/),
+  );
+  env.WD_PRIVATE_NAMES = sentinel;
+  assert.throws(() => scan(), stderrMatches(/pack\.json: PRIVATE_NAME/));
+  await writeFile(path, JSON.stringify({ title: "A clean morning" }));
+  assert.doesNotThrow(() => scan());
+});
+
 test("privacy guard rejects private copy, including escaped JSON, and keeps word boundaries", async () => {
   const forbidden = String.fromCharCode(76, 101, 111);
   assert.equal(
@@ -243,7 +281,7 @@ test("the repo privacy exclusion covers only the synthetic leak fixture director
   }
 });
 
-test("archive publishing rejects private copy without changing existing dist", async () => {
+test("archive publishing preserves existing dist when validation fails", async () => {
   const root = await mkdtemp(join(tmpdir(), "archive-privacy-"));
   const output = join(root, "dist");
   async function hashes(dir) {
@@ -282,15 +320,44 @@ test("archive publishing rejects private copy without changing existing dist", a
       skills: ["reading", "counting", "drawing"],
       format: "curiosity-day",
     };
-    await writeFile(join(output, "days/sample/index.html"), "A morning.");
     await writeFile(
       join(output, "days/sample/pack.json"),
       JSON.stringify({
+        slug: "sample",
         topic: "sample",
         why: "Picture clues help a child explain an idea.",
         tags,
       }),
     );
+    await mkdir(join(output, "today/pdf"), { recursive: true });
+    await mkdir(join(output, "days/sample/pdf"));
+    await copyFile(
+      join(output, "days/sample/pack.json"),
+      join(output, "today/pack.json"),
+    );
+    const jsonType = "application/json";
+    const dayHtml = `<details class="print-menu"><summary>Print</summary>
+<a href="./pdf/kid-worksheets.pdf">Worksheets</a>
+<a href="./pdf/parent-answer-key.pdf">Answer key</a></details>
+<script type="${jsonType}" id="curiosity-content">{"slug":"sample"}</script>
+<script type="module" src="./curiosity.js"></script>`;
+    for (const path of ["days/sample", "today"])
+      await writeFile(join(output, path, "index.html"), dayHtml);
+    const permanentWorksheet = join(
+      output,
+      "days/sample/pdf/kid-worksheets.pdf",
+    );
+    const todayWorksheet = join(output, "today/pdf/kid-worksheets.pdf");
+    await copyFile(
+      new URL("../dist/today/pdf/kid-worksheets.pdf", import.meta.url),
+      permanentWorksheet,
+    );
+    await copyFile(permanentWorksheet, todayWorksheet);
+    for (const path of ["days/sample", "today"])
+      await copyFile(
+        new URL("../dist/today/pdf/parent-answer-key.pdf", import.meta.url),
+        join(output, path, "pdf/parent-answer-key.pdf"),
+      );
     await writeFile(
       join(output, "library/6-8.json"),
       JSON.stringify({
@@ -324,6 +391,21 @@ test("archive publishing rejects private copy without changing existing dist", a
       assert.deepEqual(await hashes(output), before);
       assert.deepEqual(await readdir(root), ["dist"]);
     }
+    data.days[0].teaser = "/Us" + "ers/example/image.png";
+    await writeFile(join(output, "archive.json"), JSON.stringify(data));
+    await writeFile(
+      todayWorksheet,
+      Buffer.concat([await readFile(permanentWorksheet), Buffer.from("\n")]),
+    );
+    const before = await hashes(output);
+    await assert.rejects(
+      renderArchive(output),
+      /today\/pdf\/kid-worksheets\.pdf does not match/,
+    );
+    assert.deepEqual(await hashes(output), before);
+    assert.deepEqual(await readdir(root), ["dist"]);
+
+    await copyFile(permanentWorksheet, todayWorksheet);
     data.days[0].teaser = "A small discovery.";
     await writeFile(join(output, "archive.json"), JSON.stringify(data));
     await renderArchive(output);
@@ -638,4 +720,32 @@ test("privacy guard rejects the private upstream repo name in public output", ()
   ])
     assert.match(privacyIssues(value, "zine.js").join("\n"), /PRIVATE_REPO/);
   assert.equal(privacyIssues("a super dadaist", "zine.js").length, 0);
+});
+
+test("WD_PRIVATE_NAMES splits on newlines (LF and CRLF) as well as commas and semicolons", (t) => {
+  const previous = process.env.WD_PRIVATE_NAMES;
+  t.after(() => {
+    if (previous === undefined) delete process.env.WD_PRIVATE_NAMES;
+    else process.env.WD_PRIVATE_NAMES = previous;
+  });
+  const fake = ["Zorbinax", "Quillo Fenwick", "Marbletoe", "Pindrel", "Tavvik"];
+  process.env.WD_PRIVATE_NAMES = ` ${fake[0]}\n${fake[1]}\r\n\r\n${fake[2]} , ${fake[3]};${fake[4]}\n`;
+  for (const fakeName of fake) {
+    const html = `<p>Today ${fakeName} folds a paper boat.</p>`;
+    const json = JSON.stringify({ caption: `A boat for ${fakeName}` });
+    assert.match(
+      privacyIssues(html, "page.html").join("\n"),
+      /PRIVATE_NAME/,
+      fakeName,
+    );
+    assert.match(
+      privacyIssues(json, "pack.json").join("\n"),
+      /PRIVATE_NAME/,
+      fakeName,
+    );
+  }
+  assert.doesNotMatch(
+    privacyIssues("<p>Today we fold a paper boat.</p>", "page.html").join("\n"),
+    /PRIVATE_NAME/,
+  );
 });

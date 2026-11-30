@@ -1,6 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 import {
+  copyFile,
+  cp,
   mkdir,
   mkdtemp,
   readFile,
@@ -11,15 +15,29 @@ import {
 } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { archivePage, packetImageHref } from "../src/archive-render.mjs";
+import { esc } from "../src/html.mjs";
+import { readLibrary } from "../src/library.mjs";
+import { verifyReleaseTree } from "../scripts/verify-release-tree.mjs";
 import {
   renderArchive,
   resolvePacketFace,
 } from "../scripts/render-archive.mjs";
 
 const KEY_NAMES = /OPENAI_API_KEY|ANTHROPIC_API_KEY|ASTRA_API_KEY/;
-const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const STOCK = /lorem|unsplash|placeholder\.com|picsum/i;
+const DEVELOPMENT_NOTES = /DOGFOOD|Visual &amp; asset notes/;
+const MORNING_PDFS = [
+  "math",
+  "reading",
+  "writing",
+  "kid-worksheets",
+  "parent-answer-key",
+  "explainer-onepager",
+  "explainer-onepager-a4",
+];
+const dist = fileURLToPath(new URL("../dist", import.meta.url));
 
 async function read(rel) {
   return readFile(new URL(`../${rel}`, import.meta.url), "utf8");
@@ -69,10 +87,103 @@ test("committed archive landing and the child’s /today/ are present", async ()
   assert.match(landing, /Not a Wonder Together marketing page/);
   assert.doesNotMatch(landing, /href="https?:\/\/[^"]*wonder-together/i);
   assert.doesNotMatch(landing, /quiet paper, quiet ink/i);
-  const todayPack = JSON.parse(await read("dist/today/pack.json"));
-  assert.equal(todayPack.slug, latest.slug);
-  assert.equal(latest.slug, "a-paper-boat-2026-11-26");
-  assert.equal(latest.date, "2026-11-26");
+});
+
+async function assertChildDay(root, page, pack) {
+  const childPage = page.split('<footer class="daily-footer">')[0];
+  assert.doesNotMatch(childPage, DEVELOPMENT_NOTES);
+  for (const [, caption] of childPage.matchAll(
+    /<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/gi,
+  ))
+    assert.doesNotMatch(caption, /imagined|pretend|enlarged|not to scale/i);
+  if (pack.plates?.length)
+    assert.match(page, /About the pictures and numbers\./);
+  if (pack.quiz?.questions?.length) {
+    assert.match(childPage, /data-quiz-feedback aria-live="polite"/);
+    assert.ok(!pack.answers?.some((answer) => answer.label.startsWith("Quiz")));
+    const embedded = page.match(
+      /<script\b[^>]*\bid="curiosity-content"[^>]*>([\s\S]*?)<\/script>/,
+    );
+    assert.ok(embedded, "web quiz has an embedded lesson");
+    assert.deepEqual(
+      JSON.parse(embedded[1]).quiz?.questions?.map(({ answer }) => answer),
+      pack.quiz.questions.map(({ answer }) => answer),
+      "web quiz uses its canonical answers",
+    );
+  }
+  const pdfs = await readdir(join(root, "pdf"));
+  if (
+    pdfs.includes("foldable.pdf") ||
+    /data-go="foldable"|href="\.\/pdf\/foldable\.pdf"/.test(page)
+  ) {
+    const foldable = await stat(join(root, "pdf/foldable.pdf"));
+    assert.ok(foldable.size < 1_000_000, "foldable PDF must be under 1 MB");
+  }
+}
+
+test("the current child page keeps the caption, grown-ups note, quiz and foldable contracts", async () => {
+  await assertChildDay(
+    join(dist, "today"),
+    await read("dist/today/index.html"),
+    JSON.parse(await read("dist/today/pack.json")),
+  );
+});
+
+test("child page checks follow the features of the current morning", async (t) => {
+  const root = await mkdtemp(join(tmpdir(), "wd-child-day-"));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  await mkdir(join(root, "pdf"));
+  await assertChildDay(root, "<p>A morning.</p>", {});
+
+  const illustration = { plates: [{}] };
+  const note = '<p class="grown-up-notes">About the pictures and numbers.</p>';
+  await assert.rejects(
+    assertChildDay(
+      root,
+      '<figcaption class="caption">A sketch, not to scale.</figcaption>' + note,
+      illustration,
+    ),
+    /not to scale/,
+  );
+  await assert.rejects(
+    assertChildDay(root, "<figcaption>A sketch.</figcaption>", illustration),
+    /About the pictures and numbers/,
+  );
+  await assertChildDay(
+    root,
+    "<figcaption>A sketch.</figcaption>" + note,
+    illustration,
+  );
+
+  const quiz = { questions: [{ answer: "The paper floats." }] };
+  const quizPage = '<p data-quiz-feedback aria-live="polite"></p>';
+  const quizLesson = (answer) =>
+    `${quizPage}<script id="curiosity-content">${JSON.stringify({ quiz: { questions: [{ answer }] } })}</script>`;
+  await assert.rejects(
+    assertChildDay(root, quizLesson("The paper sinks."), { quiz }),
+    /web quiz uses its canonical answers/,
+  );
+  await assertChildDay(root, quizLesson("The paper floats."), { quiz });
+
+  const foldable = '<a href="./pdf/foldable.pdf">Print the foldable</a>';
+  const pdf = join(root, "pdf/foldable.pdf");
+  await assert.rejects(
+    assertChildDay(root, foldable, {}),
+    /ENOENT.*foldable\.pdf/,
+  );
+  await writeFile(pdf, Buffer.alloc(1_000_000));
+  await assert.rejects(
+    assertChildDay(root, "<p>A morning.</p>", {}),
+    /foldable PDF must be under 1 MB/,
+  );
+  await writeFile(pdf, Buffer.alloc(999_999));
+  await assertChildDay(root, foldable, {});
+});
+
+test("archived paper boat, fingerprints and zipper retain their day contracts", async () => {
+  const json = JSON.parse(await read("dist/archive.json"));
+  const paperBoat = "dist/days/a-paper-boat-2026-11-26";
+  const boatPack = JSON.parse(await read(`${paperBoat}/pack.json`));
   const fingerprints = json.days.find((day) => day.slug === "fingerprints");
   assert.equal(fingerprints.date, "2026-10-07");
   assert.equal(fingerprints.latest, false);
@@ -87,54 +198,7 @@ test("committed archive landing and the child’s /today/ are present", async ()
     "dist/days/how-a-zipper-works/index.html",
   );
   assert.doesNotMatch(how_a_zipper_worksPage, /data-go="diorama"/);
-  assert.deepEqual(
-    json.days.map((day) => day.slug),
-    [
-      "a-paper-boat-2026-11-26",
-      "morning-dew-2026-11-24",
-      "an-ant-trail",
-      "a-hanger-balance-scale",
-      "how-do-combination-locks-work",
-      "how-solar-panels-turn-sunlight-into-electricity",
-      "cornstarch-goo",
-      "how-holograms-work",
-      "how-velcro-works",
-      "transistors",
-      "how-a-hand-works",
-      "soap-bubbles",
-      "spider-webs",
-      "fingerprints-2026-11-03",
-      "how-animals-get-ready-for-winter",
-      "how-a-zipper-works-2026-10-30",
-      "how-sidewalks-work",
-      "how-bike-derailleurs-work",
-      "a-coffee-filter-parachute",
-      "h2o",
-      "how-rhythm-is-math",
-      "how-a-bike-chain-works",
-      "how-speakers-turn-waves-into-sound",
-      "pinecones",
-      "why-electronics-use-sine-waves",
-      "fridge-magnets",
-      "how-drill-bits-work",
-      "electrons",
-      "a-kitchen-sponge",
-      "fingerprints",
-      "shadows-at-noon",
-      "tungsten-carbide",
-      "tiny-guests",
-      "a-paper-boat",
-      "how-a-zipper-works",
-      "morning-dew",
-      "how-black-lights-work",
-      "how-code-turns-into-lesson",
-      "curiosity-inchworms",
-      "how-pianos-work",
-      "diamond",
-      "curiosity-bean",
-    ],
-  );
-  const today = await read("dist/today/index.html");
+  const boat = await read(`${paperBoat}/index.html`);
   for (const surface of [
     "curiosity",
     "math",
@@ -143,34 +207,29 @@ test("committed archive landing and the child’s /today/ are present", async ()
     "foldable",
     "writing",
   ])
-    assert.ok(today.includes(`data-go="${surface}"`));
-  assert.doesNotMatch(today, /data-go="diorama"|\bdiorama\b/i);
-  assert.doesNotMatch(today, /data-surfaces="six"/);
-  // TASK 127: no dev chrome on kid pages; hedges sit in one grown-ups note.
-  const kidToday = today.split('<footer class="daily-footer">')[0];
-  assert.doesNotMatch(kidToday, /DOGFOOD|Visual &amp; asset notes/);
-  for (const [, cap] of kidToday.matchAll(/<figcaption>([^<]*)</g))
-    assert.doesNotMatch(cap, /imagined|pretend|enlarged|not to scale/i);
-  assert.match(today, /About the pictures and numbers\./);
-  assert.match(today, /data-quiz-feedback aria-live="polite"/);
+    assert.ok(boat.includes(`data-go="${surface}"`));
+  assert.doesNotMatch(boat, /data-go="diorama"|\bdiorama\b/i);
+  assert.doesNotMatch(boat, /data-surfaces="six"/);
+  const kidBoat = boat.split('<footer class="daily-footer">')[0];
+  assert.doesNotMatch(kidBoat, DEVELOPMENT_NOTES);
   assert.deepEqual(
-    (await readdir(new URL("../dist/today/", import.meta.url))).filter((name) =>
-      name.endsWith("-diorama.js"),
+    (await readdir(new URL(`../${paperBoat}/`, import.meta.url))).filter(
+      (name) => name.endsWith("-diorama.js"),
     ),
     [],
   );
-  assert.equal(todayPack.targetAge, 8);
-  assert.equal(todayPack.gradeLevel, 3);
-  assert.equal(todayPack.math.tasks.length, 12);
+  assert.equal(boatPack.targetAge, 8);
+  assert.equal(boatPack.gradeLevel, 3);
+  assert.equal(boatPack.math.tasks.length, 12);
   assert.deepEqual(
-    todayPack.math.tasks.map((t) => t.answer),
+    boatPack.math.tasks.map((t) => t.answer),
     [42, 33, 63, 36, 44, 35, 85, 34, 47, 25, 91, 38],
   );
-  assert.equal(new Set(todayPack.math.tasks.map((t) => t.answer)).size, 12);
-  assert.equal(todayPack.mathTemplate, "story-problems");
-  assert.equal(new Set(todayPack.math.tasks.map((t) => t.skill)).size, 2);
+  assert.equal(new Set(boatPack.math.tasks.map((t) => t.answer)).size, 12);
+  assert.equal(boatPack.mathTemplate, "story-problems");
+  assert.equal(new Set(boatPack.math.tasks.map((t) => t.skill)).size, 2);
   assert.deepEqual(
-    todayPack.math.tasks.map(({ skill, operands }) => [skill, ...operands]),
+    boatPack.math.tasks.map(({ skill, operands }) => [skill, ...operands]),
     [
       ["one-step-add", 24, 18],
       ["one-step-subtract", 50, 17],
@@ -186,17 +245,10 @@ test("committed archive landing and the child’s /today/ are present", async ()
       ["one-step-subtract", 100, 62],
     ],
   );
-  assert.equal(todayPack.onRequest, undefined);
-  assert.equal(todayPack.surfaces, undefined);
-  assert.equal(todayPack.plates.length, 6);
-  assert.equal(todayPack.quiz.questions.length, 4);
-  assert.ok(!todayPack.answers.some((a) => a.label.startsWith("Quiz")));
-  for (const q of todayPack.quiz.questions)
-    assert.ok(today.includes(q.answer), "web quiz uses its canonical answer");
-  const fold = await readFile(
-    new URL("../dist/today/pdf/foldable.pdf", import.meta.url),
-  );
-  assert.ok(fold.length < 1_000_000);
+  assert.equal(boatPack.onRequest, undefined);
+  assert.equal(boatPack.surfaces, undefined);
+  assert.equal(boatPack.plates.length, 6);
+  assert.equal(boatPack.quiz.questions.length, 4);
   assert.equal(
     await exists("dist/days/how-a-bike-chain-works/bike-chain-diorama.js"),
     true,
@@ -216,47 +268,229 @@ test("committed archive landing and the child’s /today/ are present", async ()
   assert.doesNotMatch(codeDay, /id="piano-pilot"/);
 });
 
-test("archive.json lists approved mornings structurally", async () => {
-  const json = JSON.parse(await read("dist/archive.json"));
-  assert.equal(json.todayEntry, "./today/");
-  assert.ok(json.days.length >= 1);
-  const slugs = json.days.map((day) => day.slug);
-  assert.ok(slugs.includes(json.latest), "latest slug exists as a day");
-  for (const day of json.days) {
-    assert.match(day.slug, SLUG);
-    assert.doesNotMatch(day.slug, /[./]/);
-    assert.match(day.date, /^\d{4}-\d{2}-\d{2}$/);
-    assert.equal(
-      await exists(`dist/days/${day.slug}/index.html`),
-      true,
-      day.slug,
+async function assertPublishedMornings(root, previouslyPublishedSlugs) {
+  await verifyReleaseTree(root);
+  const archive = JSON.parse(
+    await readFile(join(root, "archive.json"), "utf8"),
+  );
+  assert.equal(archive.todayEntry, "./today/");
+  assert.ok(archive.days.length, "archive has approved mornings");
+  const slugs = new Set(archive.days.map((day) => day.slug));
+  for (const slug of previouslyPublishedSlugs)
+    assert.ok(
+      slugs.has(slug),
+      `Previously published day ${slug} is missing from archive.json`,
     );
-  }
-});
-
-test("every archived morning retains its working print downloads", async () => {
-  const json = JSON.parse(await read("dist/archive.json"));
-  for (const day of json.days) {
-    const html = await read(`dist/days/${day.slug}/index.html`);
-    for (const name of [
-      "math",
-      "reading",
-      "writing",
-      "kid-worksheets",
-      "parent-answer-key",
-      "explainer-onepager",
-      "explainer-onepager-a4",
-    ]) {
-      const rel = `dist/days/${day.slug}/pdf/${name}.pdf`;
-      const bytes = await readFile(new URL(`../${rel}`, import.meta.url));
-      assert.equal(bytes.subarray(0, 5).toString(), "%PDF-", rel);
-      assert.ok(bytes.length > 1_000, rel);
+  await readLibrary(root);
+  for (const day of archive.days) {
+    assert.equal(day.latest, day.slug === archive.latest);
+    const permanent = join(root, "days", day.slug);
+    const html = await readFile(join(permanent, "index.html"), "utf8");
+    for (const name of MORNING_PDFS) {
+      const file = join(permanent, "pdf", `${name}.pdf`);
+      const bytes = await readFile(file);
+      assert.equal(bytes.subarray(0, 5).toString(), "%PDF-", file);
+      assert.ok(bytes.length > 1_000, file);
       assert.ok(
         html.includes(`./pdf/${name}.pdf`),
         `${day.slug} links ${name}`,
       );
     }
   }
+
+  for (const [file, prefix] of [
+    ["index.html", "./"],
+    ["archive/index.html", "../"],
+  ]) {
+    const html = await readFile(join(root, file), "utf8");
+    const latest = archive.days[0];
+    const [door, shelfMarkup] = html.split('<ol class="packet-shelf">');
+    assert.ok(
+      door.includes(`href="${prefix}today/"`),
+      `${file} links to /today/`,
+    );
+    assert.ok(
+      door.includes(`<h1 id="today-heading">${esc(latest.title)}</h1>`),
+      `${file} names the latest morning`,
+    );
+    const shelf = shelfMarkup?.split("</ol>")[0];
+    assert.ok(shelf, `${file} has a shelf`);
+    assert.deepEqual(
+      [...shelf.matchAll(/href="([^"]+)"/g)].map((match) => match[1]),
+      archive.days.map((day) => `${prefix}days/${day.slug}/`),
+      `${file} shelf links to every approved morning in archive order`,
+    );
+  }
+}
+
+// The previous release: WD_ARCHIVE_BASE_REF when set; in GitHub Actions the
+// pull request's base commit or the commit before a push to main (fetched on
+// demand, so a shallow checkout works); otherwise origin/main.
+function defaultBaselineRef(env = process.env) {
+  if (env.WD_ARCHIVE_BASE_REF !== undefined) return env.WD_ARCHIVE_BASE_REF;
+  if (!env.GITHUB_EVENT_PATH) return "origin/main";
+  const event = JSON.parse(readFileSync(env.GITHUB_EVENT_PATH, "utf8"));
+  const sha = event.pull_request?.base?.sha ?? event.before ?? "";
+  if (!/^[0-9a-f]{40}$/.test(sha) || /^0+$/.test(sha)) return "";
+  const cwd = new URL("../", import.meta.url);
+  try {
+    execFileSync("git", ["cat-file", "-e", `${sha}^{commit}`], {
+      cwd,
+      stdio: "ignore",
+    });
+  } catch {
+    execFileSync("git", ["fetch", "--no-tags", "--depth=1", "origin", sha], {
+      cwd,
+      stdio: "ignore",
+    });
+  }
+  return sha;
+}
+
+function readRetentionBaseline(ref) {
+  try {
+    if (ref === undefined) ref = defaultBaselineRef();
+    assert.ok(ref, "baseline ref is empty");
+    const source = execFileSync("git", ["show", `${ref}:dist/archive.json`], {
+      cwd: new URL("../", import.meta.url),
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+    const { days } = JSON.parse(source);
+    assert.ok(
+      Array.isArray(days) && days.length,
+      "baseline has published mornings",
+    );
+    return days.map((day) => {
+      assert.equal(typeof day.slug, "string");
+      assert.ok(day.slug.length);
+      return day.slug;
+    });
+  } catch (cause) {
+    throw new Error(
+      `Cannot read the previous release archive from ${ref}:dist/archive.json.`,
+      { cause },
+    );
+  }
+}
+
+test("committed mornings satisfy the archive, library, shelf and print contract", () =>
+  assertPublishedMornings(dist, readRetentionBaseline()));
+
+test("archive retention requires a readable previous release", () => {
+  for (const ref of ["", "refs/heads/synthetic-missing-release"])
+    assert.throws(
+      () => readRetentionBaseline(ref),
+      /Cannot read the previous release archive/,
+    );
+});
+
+function dayHtml(slug, pdfs = MORNING_PDFS) {
+  const printLinks = pdfs
+    .map((name) => `<a href="./pdf/${name}.pdf">${name}</a>`)
+    .join("\n");
+  const jsonType = "application/json";
+  return `<!doctype html><html><head></head><body>
+<details class="print-menu"><summary>Print</summary>${printLinks}</details>
+<script type="${jsonType}" id="curiosity-content">${JSON.stringify({ slug })}</script>
+<script type="module" src="./curiosity.js"></script>
+</body></html>`;
+}
+
+test("the archive renderer promotes a new morning and the contract retains earlier releases", async (t) => {
+  const root = await mkdtemp(join(tmpdir(), "wd-promotion-"));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const writeJson = (file, value) =>
+    writeFile(join(root, file), JSON.stringify(value));
+  const date = "2026-11-27";
+  const slug = "scout-new-morning";
+  const previous = {
+    slug: "scout-previous-morning",
+    date,
+    title: "Previous morning",
+    teaser: "An earlier observation.",
+  };
+  const promoted = {
+    ...previous,
+    slug,
+    title: "New morning",
+    teaser: "Another observation.",
+  };
+  const tags = {
+    band: "6-8",
+    skills: ["reading", "counting", "drawing"],
+    format: "curiosity-day",
+  };
+  const pack = {
+    topic: "observation",
+    why: "Pictures help make an observation clear.",
+    tags,
+  };
+
+  async function writeDay(day) {
+    const path = join(root, "days", day.slug);
+    await mkdir(join(path, "pdf"), { recursive: true });
+    await writeJson(`days/${day.slug}/pack.json`, { ...pack, slug: day.slug });
+    await writeFile(join(path, "index.html"), dayHtml(day.slug));
+    for (const name of MORNING_PDFS)
+      await copyFile(
+        join(dist, "today", "pdf", `${name}.pdf`),
+        join(path, "pdf", `${name}.pdf`),
+      );
+  }
+
+  async function writeManifests(days) {
+    const latest = days[0].slug;
+    await writeJson("archive.json", {
+      latest,
+      todayEntry: "./today/",
+      days: days.map((day) => ({ ...day, latest: day.slug === latest })),
+    });
+    await writeJson("library/6-8.json", {
+      schemaVersion: 1,
+      entries: days.map((day) => ({
+        id: day.slug,
+        date: day.date,
+        topic: pack.topic,
+        why: pack.why,
+        ...tags,
+        status: "published",
+        hidden: false,
+      })),
+    });
+  }
+
+  await mkdir(join(root, "library"));
+  await writeDay(previous);
+  await writeManifests([previous]);
+  await cp(join(root, "days", previous.slug), join(root, "today"), {
+    recursive: true,
+  });
+  await renderArchive(root);
+  const previousRelease = JSON.parse(
+    await readFile(join(root, "archive.json"), "utf8"),
+  );
+  const previouslyPublished = previousRelease.days.map((day) => day.slug);
+
+  // Same-date rows keep their published shelf order.
+  await writeDay(promoted);
+  await writeManifests([promoted, previous]);
+  await assert.rejects(renderArchive(root), /archive\.latest/);
+  await cp(join(root, "days", slug), join(root, "today"), { recursive: true });
+  await renderArchive(root);
+  await assertPublishedMornings(root, previouslyPublished);
+
+  await writeJson("library/6-8.json", { schemaVersion: 1, entries: [] });
+  await assert.rejects(renderArchive(root), /every published day/);
+
+  await rm(join(root, "days", previous.slug), { recursive: true });
+  await writeManifests([promoted]);
+  await renderArchive(root);
+  await assertPublishedMornings(root, []);
+  await assert.rejects(
+    assertPublishedMornings(root, previouslyPublished),
+    /Previously published day scout-previous-morning is missing/,
+  );
 });
 
 test("every curiosity day ships the direct-draw foldable runtime", async () => {
@@ -562,22 +796,30 @@ test("renderArchive uses validated library bands instead of a pack's grade", asy
     skills: ["reading", "counting", "drawing"],
     format: "curiosity-day",
   };
-  await mkdir(`${dir}/days/sample`, { recursive: true });
+  await mkdir(`${dir}/days/sample/pdf`, { recursive: true });
+  await mkdir(`${dir}/today/pdf`, { recursive: true });
   await mkdir(`${dir}/library`);
   await writeFile(
     `${dir}/archive.json`,
     JSON.stringify({ latest: day.slug, days: [day] }),
   );
-  await writeFile(`${dir}/days/sample/index.html`, "A discovery.");
-  await writeFile(
-    `${dir}/days/sample/pack.json`,
-    JSON.stringify({
-      topic: "sample",
-      why: "Picture clues help a child explain an idea.",
-      gradeLevel: 9,
-      tags,
-    }),
-  );
+  const pack = JSON.stringify({
+    slug: day.slug,
+    topic: "sample",
+    why: "Picture clues help a child explain an idea.",
+    gradeLevel: 9,
+    tags,
+  });
+  const pdfs = ["kid-worksheets", "parent-answer-key"];
+  for (const path of ["days/sample", "today"]) {
+    await writeFile(`${dir}/${path}/pack.json`, pack);
+    await writeFile(`${dir}/${path}/index.html`, dayHtml(day.slug, pdfs));
+    for (const name of pdfs)
+      await copyFile(
+        join(dist, "today/pdf", `${name}.pdf`),
+        `${dir}/${path}/pdf/${name}.pdf`,
+      );
+  }
   const row = {
     id: day.slug,
     band: tags.band,
@@ -615,39 +857,6 @@ test("renderArchive uses validated library bands instead of a pack's grade", asy
     JSON.stringify({ topic: "sample", tags: { ...tags, band: "4-5" } }),
   );
   await assert.rejects(renderArchive(dir), /disagrees/);
-});
-
-test("every published /days/<slug>/ is listed in archive.json and on both shelves", async () => {
-  const json = JSON.parse(await read("dist/archive.json"));
-  const listed = new Set(json.days.map((day) => day.slug));
-  const published = [];
-  for (const entry of await readdir(new URL("../dist/days/", import.meta.url), {
-    withFileTypes: true,
-  })) {
-    if (!entry.isDirectory()) continue;
-    if (await exists(`dist/days/${entry.name}/index.html`))
-      published.push(entry.name);
-  }
-  assert.ok(published.length >= 1);
-  assert.ok(
-    published.includes(json.latest),
-    "today's day also has its permanent /days/<slug>/ page",
-  );
-  for (const slug of published)
-    assert.ok(listed.has(slug), `dist/days/${slug}/ missing from archive.json`);
-  for (const [file, prefix] of [
-    ["dist/index.html", "./"],
-    ["dist/archive/index.html", "../"],
-  ]) {
-    const html = await read(file);
-    const shelf = html.split('<ol class="packet-shelf">')[1]?.split("</ol>")[0];
-    assert.ok(shelf, `${file} has a shelf`);
-    for (const slug of published)
-      assert.ok(
-        shelf.includes(`href="${prefix}days/${slug}/"`),
-        `${file} shelf is missing ${slug}`,
-      );
-  }
 });
 
 test("archivePage shelves today's own /days/ link beside the /today/ door", () => {
