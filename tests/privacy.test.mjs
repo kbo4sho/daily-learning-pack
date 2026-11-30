@@ -320,7 +320,6 @@ test("archive publishing preserves existing dist when validation fails", async (
       skills: ["reading", "counting", "drawing"],
       format: "curiosity-day",
     };
-    await writeFile(join(output, "days/sample/index.html"), "A morning.");
     await writeFile(
       join(output, "days/sample/pack.json"),
       JSON.stringify({
@@ -336,10 +335,14 @@ test("archive publishing preserves existing dist when validation fails", async (
       join(output, "days/sample/pack.json"),
       join(output, "today/pack.json"),
     );
-    await writeFile(
-      join(output, "today/index.html"),
-      '<details class="print-menu"><summary>Print</summary><a href="./pdf/kid-worksheets.pdf">Worksheets</a></details>',
-    );
+    const jsonType = "application/json";
+    const dayHtml = `<details class="print-menu"><summary>Print</summary>
+<a href="./pdf/kid-worksheets.pdf">Worksheets</a>
+<a href="./pdf/parent-answer-key.pdf">Answer key</a></details>
+<script type="${jsonType}" id="curiosity-content">{"slug":"sample"}</script>
+<script type="module" src="./curiosity.js"></script>`;
+    for (const path of ["days/sample", "today"])
+      await writeFile(join(output, path, "index.html"), dayHtml);
     const permanentWorksheet = join(
       output,
       "days/sample/pdf/kid-worksheets.pdf",
@@ -350,6 +353,11 @@ test("archive publishing preserves existing dist when validation fails", async (
       permanentWorksheet,
     );
     await copyFile(permanentWorksheet, todayWorksheet);
+    for (const path of ["days/sample", "today"])
+      await copyFile(
+        new URL("../dist/today/pdf/parent-answer-key.pdf", import.meta.url),
+        join(output, path, "pdf/parent-answer-key.pdf"),
+      );
     await writeFile(
       join(output, "library/6-8.json"),
       JSON.stringify({
@@ -383,7 +391,7 @@ test("archive publishing preserves existing dist when validation fails", async (
       assert.deepEqual(await hashes(output), before);
       assert.deepEqual(await readdir(root), ["dist"]);
     }
-    data.days[0].teaser = "A small discovery.";
+    data.days[0].teaser = "/Us" + "ers/example/image.png";
     await writeFile(join(output, "archive.json"), JSON.stringify(data));
     await writeFile(
       todayWorksheet,
@@ -398,6 +406,8 @@ test("archive publishing preserves existing dist when validation fails", async (
     assert.deepEqual(await readdir(root), ["dist"]);
 
     await copyFile(permanentWorksheet, todayWorksheet);
+    data.days[0].teaser = "A small discovery.";
+    await writeFile(join(output, "archive.json"), JSON.stringify(data));
     await renderArchive(output);
     assert.match(
       await readFile(join(output, "index.html"), "utf8"),

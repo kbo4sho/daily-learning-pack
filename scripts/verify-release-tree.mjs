@@ -1,13 +1,9 @@
-import { readFile } from "node:fs/promises";
-import { join, resolve } from "node:path";
-import { pathToFileURL } from "node:url";
+import { readFile, readdir } from "node:fs/promises";
+import { join } from "node:path";
+import { isDeepStrictEqual } from "node:util";
 import { html, parse } from "parse5";
 
-const todayUrl = new URL(
-  "https://kbo4sho.github.io/daily-learning-pack/today/index.html",
-);
-const worksheets = "kid-worksheets.pdf";
-const answerKey = "parent-answer-key.pdf";
+const requiredPdfs = ["kid-worksheets.pdf", "parent-answer-key.pdf"];
 
 function* descendants(node) {
   // Template contents live in a separate document fragment.
@@ -18,17 +14,8 @@ function* descendants(node) {
 }
 
 function attribute(node, name) {
-  return node?.attrs?.find((attr) => attr.name === name && !attr.namespace)
+  return node.attrs?.find((attr) => attr.name === name && !attr.namespace)
     ?.value;
-}
-
-function resolveUrl(href, base) {
-  if (href === undefined) return null;
-  try {
-    return new URL(href, base);
-  } catch {
-    return null;
-  }
 }
 
 function isInPrintMenu(anchor) {
@@ -40,7 +27,8 @@ function isInPrintMenu(anchor) {
     )
       return false;
     if (
-      node !== anchor &&
+      node.tagName === "details" &&
+      node.namespaceURI === html.NS.HTML &&
       attribute(node, "class")
         ?.split(/[\t\n\f\r ]+/)
         .includes("print-menu")
@@ -50,77 +38,75 @@ function isInPrintMenu(anchor) {
   return inPrintMenu;
 }
 
-function verifyTodayHtml(source, slug) {
-  const nodes = [...descendants(parse(source))];
-  const base = nodes.find(
-    (node) =>
-      node.tagName === "base" &&
-      node.namespaceURI === html.NS.HTML &&
-      attribute(node, "href") !== undefined,
-  );
-  const baseUrl = resolveUrl(attribute(base, "href"), todayUrl);
-  const effectiveBase =
-    baseUrl && !["data:", "javascript:"].includes(baseUrl.protocol)
-      ? baseUrl
-      : todayUrl;
-  const loadsCuriosity = nodes.some(
-    (node) =>
-      node.tagName === "script" &&
-      resolveUrl(attribute(node, "src"), effectiveBase)?.pathname.endsWith(
-        "/curiosity.js",
-      ),
+function lessonContent(nodes, file, slug) {
+  const scripts = nodes.filter(
+    (node) => node.tagName === "script" && node.namespaceURI === html.NS.HTML,
   );
   const embedded = nodes.find(
     (node) => attribute(node, "id") === "curiosity-content",
   );
-  if (loadsCuriosity && !embedded)
-    throw new Error(
-      "today/index.html must include #curiosity-content when loading curiosity.js.",
+  if (
+    !embedded ||
+    !scripts.includes(embedded) ||
+    attribute(embedded, "type") !== "application/json"
+  )
+    throw new Error(`${file} must include the #curiosity-content JSON script.`);
+  if (
+    !scripts.some(
+      (node) =>
+        attribute(node, "type") === "module" &&
+        attribute(node, "src")?.split("?")[0] === "./curiosity.js",
+    )
+  )
+    throw new Error(`${file} must load the ./curiosity.js module.`);
+
+  let content;
+  try {
+    content = JSON.parse(
+      embedded.childNodes.map((node) => node.value).join(""),
     );
-  if (embedded) {
-    const json = [...descendants(embedded)]
-      .filter((node) => node.nodeName === "#text")
-      .map((node) => node.value)
-      .join("");
-    let content;
-    try {
-      content = JSON.parse(json);
-    } catch {
-      throw new Error(
-        "today/index.html #curiosity-content must be valid JSON.",
-      );
-    }
-    if (content?.slug !== slug)
-      throw new Error(
-        "today/index.html #curiosity-content slug must agree with archive.latest.",
-      );
+  } catch {
+    throw new Error(`${file} #curiosity-content must be valid JSON.`);
   }
+  if (content?.slug !== slug)
+    throw new Error(
+      `${file} #curiosity-content slug must agree with archive.latest.`,
+    );
+  return content;
+}
+
+function verifyPrintMenu(nodes) {
+  if (
+    nodes.some(
+      (node) =>
+        node.tagName === "base" &&
+        node.namespaceURI === html.NS.HTML &&
+        attribute(node, "href") !== undefined,
+    )
+  )
+    throw new Error("today/index.html must not override its document base.");
 
   const printLinks = nodes
-    .filter((node) => node.tagName === "a" && isInPrintMenu(node))
-    .map((node) => resolveUrl(attribute(node, "href"), effectiveBase));
-  const worksheetUrl = new URL(`pdf/${worksheets}`, todayUrl);
-  const worksheetLink = printLinks.some(
-    (url) =>
-      url?.origin === worksheetUrl.origin &&
-      url.pathname === worksheetUrl.pathname,
-  );
-  if (!worksheetLink)
-    throw new Error(
-      "today/index.html must link to pdf/kid-worksheets.pdf in its print menu.",
-    );
-  return printLinks.some((url) => url?.pathname.endsWith(`/${answerKey}`));
+    .filter(
+      (node) =>
+        node.tagName === "a" &&
+        node.namespaceURI === html.NS.HTML &&
+        isInPrintMenu(node),
+    )
+    .map((node) => attribute(node, "href"));
+  for (const name of requiredPdfs) {
+    if (!printLinks.includes(`./pdf/${name}`))
+      throw new Error(
+        `today/index.html must link to ./pdf/${name} inside details.print-menu.`,
+      );
+  }
 }
 
 export async function verifyReleaseTree(root) {
-  const read = async (file, optional = false) => {
-    try {
-      return await readFile(join(root, file));
-    } catch (error) {
-      if (optional && error.code === "ENOENT") return null;
-      throw error;
-    }
-  };
+  const read = (file) => readFile(join(root, file));
+  const readHtml = async (file) => [
+    ...descendants(parse((await read(file)).toString())),
+  ];
   const archive = JSON.parse(await read("archive.json"));
   const today = JSON.parse(await read("today/pack.json"));
   const slug = archive.latest;
@@ -142,47 +128,54 @@ export async function verifyReleaseTree(root) {
   )
     throw new Error("archive.json days must be sorted newest-first by date.");
 
-  const permanentPack = JSON.parse(await read(`days/${slug}/pack.json`));
+  const permanent = `days/${slug}`;
+  const permanentPack = JSON.parse(await read(`${permanent}/pack.json`));
   if (permanentPack.slug !== slug)
     throw new Error(
-      `days/${slug}/pack.json.slug must agree with archive.latest.`,
+      `${permanent}/pack.json.slug must agree with archive.latest.`,
     );
+  if (!isDeepStrictEqual(today, permanentPack))
+    throw new Error(`today/pack.json does not match ${permanent}/pack.json.`);
 
-  const hasAnswerKeyLink = verifyTodayHtml(
-    (await read("today/index.html")).toString(),
+  const todayHtml = await readHtml("today/index.html");
+  verifyPrintMenu(todayHtml);
+  const todayLesson = lessonContent(todayHtml, "today/index.html", slug);
+  const permanentHtml = `${permanent}/index.html`;
+  const permanentLesson = lessonContent(
+    await readHtml(permanentHtml),
+    permanentHtml,
     slug,
   );
-
-  for (const name of [worksheets, answerKey]) {
-    const optional = name === answerKey;
-    const permanentPath = `days/${slug}/pdf/${name}`;
-    const todayPath = `today/pdf/${name}`;
-    const permanent = await read(permanentPath, optional);
-    const published = await read(todayPath, optional);
-    if (permanent === null && published === null) {
-      if (hasAnswerKeyLink)
-        throw new Error(
-          `today/index.html print menu links to ${answerKey}, which is missing from both ${todayPath} and ${permanentPath}.`,
-        );
-      continue;
-    }
-    if (permanent === null || published === null)
-      throw new Error(
-        `${todayPath} and ${permanentPath} must both be present or both be absent.`,
-      );
-    if (!permanent.equals(published))
-      throw new Error(`${todayPath} does not match ${permanentPath}.`);
-  }
-}
-
-if (
-  process.argv[1] &&
-  import.meta.url === pathToFileURL(resolve(process.argv[1])).href
-) {
-  const root = process.argv[2];
-  if (!root)
+  if (!isDeepStrictEqual(todayLesson, permanentLesson))
     throw new Error(
-      "Usage: node scripts/verify-release-tree.mjs <release-path>",
+      `today/index.html #curiosity-content does not match ${permanentHtml}.`,
     );
-  await verifyReleaseTree(resolve(root));
+
+  const pdfNames = async (dir) =>
+    (await readdir(join(root, dir)))
+      .filter((name) => /\.pdf$/i.test(name))
+      .sort();
+  const todayNames = await pdfNames("today/pdf");
+  const permanentNames = await pdfNames(`${permanent}/pdf`);
+  for (const [dir, names] of [
+    ["today/pdf", todayNames],
+    [`${permanent}/pdf`, permanentNames],
+  ]) {
+    for (const name of requiredPdfs) {
+      if (!names.includes(name)) throw new Error(`${dir}/${name} is required.`);
+    }
+  }
+  if (!isDeepStrictEqual(todayNames, permanentNames)) {
+    const extra = todayNames.filter((name) => !permanentNames.includes(name));
+    const missing = permanentNames.filter((name) => !todayNames.includes(name));
+    throw new Error(
+      `today/pdf filenames do not match ${permanent}/pdf (extra: ${extra.join(", ") || "none"}; missing: ${missing.join(", ") || "none"}).`,
+    );
+  }
+  for (const name of todayNames) {
+    const todayPdf = `today/pdf/${name}`;
+    const permanentPdf = `${permanent}/pdf/${name}`;
+    if (!(await read(todayPdf)).equals(await read(permanentPdf)))
+      throw new Error(`${todayPdf} does not match ${permanentPdf}.`);
+  }
 }
