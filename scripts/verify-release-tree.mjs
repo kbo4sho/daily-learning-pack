@@ -1,4 +1,4 @@
-import { readFile, stat } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -17,8 +17,17 @@ export async function verifyReleaseTree(root) {
     throw new Error(
       "archive.latest, the latest approved row and today/pack.json.slug must agree.",
     );
-  if (!(await stat(join(root, "today/index.html"))).isFile())
-    throw new Error("today/index.html must be a file.");
+  const permanentPack = JSON.parse(await read(`days/${slug}/pack.json`));
+  if (permanentPack.slug !== slug)
+    throw new Error(
+      `days/${slug}/pack.json.slug must agree with archive.latest.`,
+    );
+
+  const html = (await read("today/index.html")).toString();
+  const worksheetLink =
+    /<a(?=\s)(?:[^>"']|"[^"]*"|'[^']*')*?\shref\s*=\s*(["']?)(?:\.\/)?pdf\/kid-worksheets\.pdf\1(?=[\s>])/;
+  if (!worksheetLink.test(html.replace(/<!--[\s\S]*?-->/g, "")))
+    throw new Error("today/index.html must link to pdf/kid-worksheets.pdf.");
 
   for (const name of ["kid-worksheets.pdf", "parent-answer-key.pdf"]) {
     let permanent;
@@ -39,5 +48,10 @@ if (
   process.argv[1] &&
   import.meta.url === pathToFileURL(resolve(process.argv[1])).href
 ) {
-  await verifyReleaseTree(resolve(process.argv[2] || "dist"));
+  const root = process.argv[2];
+  if (!root)
+    throw new Error(
+      "Usage: node scripts/verify-release-tree.mjs <release-path>",
+    );
+  await verifyReleaseTree(resolve(root));
 }

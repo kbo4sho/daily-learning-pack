@@ -24,6 +24,16 @@ import {
 const KEY_NAMES = /OPENAI_API_KEY|ANTHROPIC_API_KEY|ASTRA_API_KEY/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const STOCK = /lorem|unsplash|placeholder\.com|picsum/i;
+const DEVELOPMENT_NOTES = /DOGFOOD|Visual &amp; asset notes/;
+const MORNING_PDFS = [
+  "math",
+  "reading",
+  "writing",
+  "kid-worksheets",
+  "parent-answer-key",
+  "explainer-onepager",
+  "explainer-onepager-a4",
+];
 const dist = fileURLToPath(new URL("../dist", import.meta.url));
 
 async function read(rel) {
@@ -74,6 +84,13 @@ test("committed archive landing and the child’s /today/ are present", async ()
   assert.match(landing, /Not a Wonder Together marketing page/);
   assert.doesNotMatch(landing, /href="https?:\/\/[^"]*wonder-together/i);
   assert.doesNotMatch(landing, /quiet paper, quiet ink/i);
+
+  const today = await read("dist/today/index.html");
+  const todayPack = JSON.parse(await read("dist/today/pack.json"));
+  const childPage = today.split('<footer class="daily-footer">')[0];
+  assert.doesNotMatch(childPage, DEVELOPMENT_NOTES);
+  if (todayPack.quiz?.questions?.length)
+    assert.match(childPage, /data-quiz-feedback aria-live="polite"/);
 });
 
 test("archived paper boat, fingerprints and zipper retain their day contracts", async () => {
@@ -108,7 +125,7 @@ test("archived paper boat, fingerprints and zipper retain their day contracts", 
   assert.doesNotMatch(boat, /data-surfaces="six"/);
   // TASK 127: no dev chrome on kid pages; hedges sit in one grown-ups note.
   const kidBoat = boat.split('<footer class="daily-footer">')[0];
-  assert.doesNotMatch(kidBoat, /DOGFOOD|Visual &amp; asset notes/);
+  assert.doesNotMatch(kidBoat, DEVELOPMENT_NOTES);
   for (const [, cap] of kidBoat.matchAll(/<figcaption>([^<]*)</g))
     assert.doesNotMatch(cap, /imagined|pretend|enlarged|not to scale/i);
   assert.match(boat, /About the pictures and numbers\./);
@@ -189,21 +206,13 @@ async function assertPublishedMornings(root) {
     assert.match(day.date, /^\d{4}-\d{2}-\d{2}$/);
     if (index)
       assert.ok(
-        archive.days[index - 1].date > day.date,
-        "archive dates strictly descend",
+        archive.days[index - 1].date >= day.date,
+        "archive dates are newest first",
       );
     assert.equal(day.latest, day.slug === archive.latest);
     const permanent = join(root, "days", day.slug);
     const html = await readFile(join(permanent, "index.html"), "utf8");
-    for (const name of [
-      "math",
-      "reading",
-      "writing",
-      "kid-worksheets",
-      "parent-answer-key",
-      "explainer-onepager",
-      "explainer-onepager-a4",
-    ]) {
+    for (const name of MORNING_PDFS) {
       const file = join(permanent, "pdf", `${name}.pdf`);
       const bytes = await readFile(file);
       assert.equal(bytes.subarray(0, 5).toString(), "%PDF-", file);
@@ -236,59 +245,83 @@ test("committed mornings satisfy the archive, library, shelf and print contract"
 test("a valid new morning passes the same contract and broken promotions fail", async (t) => {
   const root = await mkdtemp(join(tmpdir(), "wd-promotion-"));
   t.after(() => rm(root, { recursive: true, force: true }));
-  await cp(dist, root, { recursive: true });
-  const readJson = async (file) =>
-    JSON.parse(await readFile(join(root, file), "utf8"));
   const writeJson = (file, value) =>
     writeFile(join(root, file), JSON.stringify(value));
   const date = "2026-11-27";
   const slug = "scout-new-morning";
-  const archive = await readJson("archive.json");
-  const library = await readJson("library/6-8.json");
-
-  // Replay from the mornings available before the fixture's publication date.
-  for (const day of archive.days.filter((day) => day.date >= date))
-    await rm(join(root, "days", day.slug), { recursive: true });
-  archive.days = archive.days.filter((day) => day.date < date);
-  library.entries = library.entries.filter((row) => row.date < date);
-  const previous = archive.days[0];
+  const previous = {
+    slug: "scout-previous-morning",
+    date,
+    title: "Previous morning",
+    teaser: "An earlier observation.",
+    latest: false,
+  };
   const promoted = {
     ...previous,
     slug,
-    date,
-    href: `./days/${slug}/`,
+    title: "New morning",
+    teaser: "Another observation.",
     latest: true,
   };
-  await cp(join(root, "days", previous.slug), join(root, "days", slug), {
-    recursive: true,
-  });
-  const pack = await readJson(`days/${slug}/pack.json`);
-  await writeJson(`days/${slug}/pack.json`, { ...pack, slug });
-  const dayHtml = join(root, "days", slug, "index.html");
-  const html = (await readFile(dayHtml, "utf8"))
-    .replaceAll(`"slug":"${previous.slug}"`, `"slug":"${slug}"`)
-    .replaceAll(`download="${previous.slug}-`, `download="${slug}-`);
-  await writeFile(dayHtml, html);
-  await rm(join(root, "today"), { recursive: true });
+  // Same-date rows keep their published shelf order.
+  const archive = {
+    latest: slug,
+    todayEntry: "./today/",
+    days: [promoted, previous],
+  };
+  const tags = {
+    band: "6-8",
+    skills: ["reading", "counting", "drawing"],
+    format: "curiosity-day",
+  };
+  const pack = {
+    topic: "observation",
+    why: "Pictures help make an observation clear.",
+    tags,
+  };
+  const library = {
+    schemaVersion: 1,
+    entries: archive.days.map((day) => ({
+      id: day.slug,
+      date: day.date,
+      topic: pack.topic,
+      why: pack.why,
+      ...tags,
+      status: "published",
+      hidden: false,
+    })),
+  };
+  const html = MORNING_PDFS.map(
+    (name) => `<a href="./pdf/${name}.pdf">${name}</a>`,
+  ).join("\n");
+  for (const day of archive.days) {
+    const path = `days/${day.slug}`;
+    await mkdir(join(root, path, "pdf"), { recursive: true });
+    await writeJson(`${path}/pack.json`, { ...pack, slug: day.slug });
+    await writeFile(join(root, path, "index.html"), html);
+    for (const name of MORNING_PDFS)
+      await writeFile(
+        join(root, path, "pdf", `${name}.pdf`),
+        `%PDF- ${day.slug}/${name}\n${" ".repeat(1_000)}`,
+      );
+  }
   await cp(join(root, "days", slug), join(root, "today"), { recursive: true });
-  await writeFile(
-    join(root, "today/index.html"),
-    html.replaceAll("../../archive/", "../archive/"),
-  );
 
-  archive.latest = slug;
-  archive.days = [
-    promoted,
-    ...archive.days.map((day) => ({ ...day, latest: false })),
-  ];
-  const libraryRow = library.entries.find((row) => row.id === previous.slug);
-  library.entries.unshift({ ...libraryRow, id: slug, date });
+  await mkdir(join(root, "library"));
+  await mkdir(join(root, "archive"));
   await writeJson("archive.json", archive);
   await writeJson("library/6-8.json", library);
-  await renderArchive(root);
+  for (const [file, homePrefix] of [
+    ["index.html", "./"],
+    ["archive/index.html", "../"],
+  ])
+    await writeFile(
+      join(root, file),
+      archivePage(archive.days, { latest: promoted, homePrefix }),
+    );
   await assertPublishedMornings(root);
 
-  await writeJson("today/pack.json", pack);
+  await writeJson("today/pack.json", { ...pack, slug: previous.slug });
   await assert.rejects(assertPublishedMornings(root), /archive\.latest/);
   await writeJson("today/pack.json", { ...pack, slug });
   await writeJson("library/6-8.json", {
