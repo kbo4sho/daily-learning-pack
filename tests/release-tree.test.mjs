@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 import { verifyReleaseTree } from "../scripts/verify-release-tree.mjs";
+import { dayPage } from "./fixtures/day-page.mjs";
 
 const slug = "current-day";
 const day = `days/${slug}`;
@@ -40,7 +41,7 @@ const pack = {
   why: "Shape clues help describe an observation.",
 };
 const lesson = embeddedContent(JSON.stringify(lessonData));
-const todayHtml = menu + lesson + runtime;
+const todayHtml = dayPage(lessonData);
 const runtimeSource = "export {};\n";
 
 async function releaseFixture(t) {
@@ -121,27 +122,23 @@ test("Pages requires embedded lesson content and a runtime on both day pages", a
   const { root, put } = await releaseFixture(t);
   for (const file of ["today/index.html", `${day}/index.html`]) {
     await put(file, `<main>${menu}</main>`);
-    await assert.rejects(
-      verifyReleaseTree(root),
-      /must include the #curiosity-content JSON script/,
-    );
+    await assert.rejects(verifyReleaseTree(root), {
+      message: `${file} must include the #curiosity-content JSON script.`,
+    });
 
     await put(file, menu + runtime + `<template>${lesson}</template>`);
-    await assert.rejects(
-      verifyReleaseTree(root),
-      /must include the #curiosity-content JSON script/,
-    );
+    await assert.rejects(verifyReleaseTree(root), {
+      message: `${file} must include the #curiosity-content JSON script.`,
+    });
 
     await put(file, menu + lesson + `<template>${runtime}</template>`);
-    await assert.rejects(
-      verifyReleaseTree(root),
-      /must load the \.\/curiosity\.js module/,
-    );
+    await assert.rejects(verifyReleaseTree(root), {
+      message: `${file} must load the ./curiosity.js module.`,
+    });
     await put(file, todayHtml.replace("./curiosity.js", "./curiosity.js?v=1"));
-    await assert.rejects(
-      verifyReleaseTree(root),
-      /must load the \.\/curiosity\.js module/,
-    );
+    await assert.rejects(verifyReleaseTree(root), {
+      message: `${file} must load the ./curiosity.js module.`,
+    });
     await put(file, todayHtml);
   }
   await verifyReleaseTree(root);
@@ -151,7 +148,9 @@ test("Pages rejects missing or empty runtime files on either day page", async (t
   const { root, put } = await releaseFixture(t);
   for (const dir of ["today", day]) {
     const file = `${dir}/curiosity.js`;
-    const expected = { message: `${file} must be readable and nonempty.` };
+    const expected = {
+      message: `${file} must be readable and nonempty for ${dir}/index.html.`,
+    };
     await rm(join(root, file));
     await assert.rejects(verifyReleaseTree(root), expected);
     await put(file, "");
@@ -160,12 +159,9 @@ test("Pages rejects missing or empty runtime files on either day page", async (t
   }
 });
 
-test("Pages requires matching parsed embedded lessons even when the slug is unchanged", async (t) => {
+test("Pages compares each embedded lesson with the canonical pack", async (t) => {
   const { root, put } = await releaseFixture(t);
-  await put(
-    "today/index.html",
-    menu + runtime + embeddedContent(JSON.stringify({ slug: "previous-day" })),
-  );
+  await put("today/index.html", dayPage({ slug: "previous-day" }));
   await assert.rejects(
     verifyReleaseTree(root),
     /curiosity-content.*archive\.latest/,
@@ -177,25 +173,21 @@ test("Pages requires matching parsed embedded lessons even when the slug is unch
     /curiosity-content.*valid JSON/,
   );
 
-  await put(
-    "today/index.html",
-    menu +
-      runtime +
-      embeddedContent(
-        JSON.stringify({ ...lessonData, caption: "First caption." }),
-      ),
-  );
-  await assert.rejects(
-    verifyReleaseTree(root),
-    /curiosity-content does not match/,
-  );
+  for (const file of ["today/index.html", `${day}/index.html`]) {
+    await put(file, dayPage({ ...lessonData, caption: "First caption." }));
+    await assert.rejects(verifyReleaseTree(root), {
+      message: `${file} #curiosity-content does not match the lesson in ${day}/pack.json.`,
+    });
+    await put(file, todayHtml);
+  }
 
   const { caption, ...lessonFields } = lessonData;
   await put(
     "today/index.html",
-    menu +
-      embeddedContent(JSON.stringify({ caption, ...lessonFields }, null, 2)) +
-      runtime,
+    todayHtml.replace(
+      JSON.stringify(lessonData),
+      JSON.stringify({ caption, ...lessonFields }, null, 2),
+    ),
   );
   await verifyReleaseTree(root);
 });
@@ -205,14 +197,10 @@ test("Pages rejects matching embeds with a stale quiz answer index", async (t) =
   const staleLesson = structuredClone(lessonData);
   staleLesson.quiz.questions[0].answerIndex = 0;
   for (const dir of ["today", day])
-    await put(
-      `${dir}/index.html`,
-      menu + embeddedContent(JSON.stringify(staleLesson)) + runtime,
-    );
-  await assert.rejects(
-    verifyReleaseTree(root),
-    /#curiosity-content .* does not match the lesson in days\/current-day\/pack\.json/,
-  );
+    await put(`${dir}/index.html`, dayPage(staleLesson));
+  await assert.rejects(verifyReleaseTree(root), {
+    message: `today/index.html #curiosity-content does not match the lesson in ${day}/pack.json.`,
+  });
 });
 
 test("Pages requires worksheets and answer-key PDFs with identical bytes", async (t) => {
@@ -319,7 +307,10 @@ test("Pages requires canonical worksheet and answer-key hrefs inside the Print d
     );
   }
 
-  await put("today/index.html", '<head><base href="../"></head>' + todayHtml);
+  await put(
+    "today/index.html",
+    todayHtml.replace("<head>", '<head><base href="../">'),
+  );
   await assert.rejects(
     verifyReleaseTree(root),
     /must not override its document base/,

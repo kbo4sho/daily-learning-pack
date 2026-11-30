@@ -20,6 +20,7 @@ import {
   scanPrivacy,
 } from "../scripts/privacy-check.mjs";
 import { renderArchive } from "../scripts/render-archive.mjs";
+import { dayPage } from "./fixtures/day-page.mjs";
 
 const SYNTHETIC_PROCESS_FIXTURES = "tests/fixtures/leaked-process";
 
@@ -334,12 +335,7 @@ test("archive publishing preserves existing dist when validation fails", async (
       join(output, "days/sample/pack.json"),
       join(output, "today/pack.json"),
     );
-    const jsonType = "application/json";
-    const dayHtml = `<details class="print-menu"><summary>Print</summary>
-<a href="./pdf/kid-worksheets.pdf">Worksheets</a>
-<a href="./pdf/parent-answer-key.pdf">Answer key</a></details>
-<script type="${jsonType}" id="curiosity-content">${JSON.stringify(lesson)}</script>
-<script type="module" src="./curiosity.js"></script>`;
+    const dayHtml = dayPage(lesson);
     for (const path of ["days/sample", "today"]) {
       await writeFile(join(output, path, "index.html"), dayHtml);
       await writeFile(join(output, path, "curiosity.js"), "export {};\n");

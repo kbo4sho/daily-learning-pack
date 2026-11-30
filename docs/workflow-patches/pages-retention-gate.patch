@@ -1,5 +1,5 @@
 diff --git a/.github/workflows/pages.yml b/.github/workflows/pages.yml
-index 20a958e..b08c2cf 100644
+index 20a958e..156ef09 100644
 --- a/.github/workflows/pages.yml
 +++ b/.github/workflows/pages.yml
 @@ -3,6 +3,11 @@ on:
@@ -19,7 +19,7 @@ index 20a958e..b08c2cf 100644
            test -f src/archive.css
            test -f src/archive-render.mjs
 +      - name: Check archive retention
-+        run: node --test --test-name-pattern='^committed mornings satisfy the archive, library, shelf and print contract$' tests/view.test.mjs
++        run: node --test tests/archive-retention.test.mjs
        - uses: actions/configure-pages@v5
        - uses: actions/upload-pages-artifact@v3
          with:

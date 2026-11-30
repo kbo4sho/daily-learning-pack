@@ -4,6 +4,7 @@ import { readFile, readdir, stat } from "node:fs/promises";
 import { relative, resolve, sep } from "node:path";
 import { parse } from "parse5";
 import { validateFamily } from "../src/family-contract.mjs";
+import { liveElements } from "../src/html.mjs";
 import { privacyIssues, scanPrivacy } from "../scripts/privacy-check.mjs";
 
 const root = resolve("dist");
@@ -17,11 +18,6 @@ async function walk(path) {
     files.push(...(item.isDirectory() ? await walk(file) : [file]));
   }
   return files;
-}
-
-function* elements(node) {
-  if (node.attrs) yield node;
-  for (const child of node.childNodes ?? []) yield* elements(child);
 }
 
 async function assertReleaseLink(href, from = "") {
@@ -39,7 +35,7 @@ async function assertReleaseLink(href, from = "") {
     const id = decodeURIComponent(target.hash.slice(1));
     const html = parse(await readFile(file, "utf8"));
     assert.ok(
-      [...elements(html)].some((element) =>
+      [...liveElements(html)].some((element) =>
         element.attrs.some((attr) => attr.name === "id" && attr.value === id),
       ),
       `Missing fragment in ${href} from ${from || "family/family.json"}`,
@@ -48,7 +44,7 @@ async function assertReleaseLink(href, from = "") {
 }
 
 async function assertFamilyPageLinks(html, path) {
-  for (const node of elements(parse(html))) {
+  for (const node of liveElements(parse(html))) {
     for (const { name, value } of node.attrs) {
       if (name === "href" || name === "src")
         await assertReleaseLink(value, path);
@@ -72,21 +68,34 @@ async function assertFamilySnapshot(manifest) {
 
   // The Little door can still describe the snapshot shipped with Main.
   for (const door of [main, little]) {
-    assert.ok(!("skills" in door.today));
-    assert.ok(!("printHref" in door.today));
-    for (const href of [door.archiveHref, door.printHref, door.today.href])
-      await assertReleaseLink(href);
-    for (const pdf of door.today.pdfs) {
+    await assertReleaseLink(door.archiveHref);
+    await assertReleaseLink(door.printHref);
+    const { today } = door;
+    if (today === null) continue;
+    assert.ok(!("skills" in today));
+    assert.ok(!("printHref" in today));
+    await assertReleaseLink(today.href);
+    for (const pdf of today.pdfs) {
       await assertReleaseLink(pdf.href);
       assert.ok((await stat(resolve(root, pdf.href))).size > 0);
     }
   }
-  assert.ok(little.today.pdfs.length <= 1);
+  assert.ok((little.today?.pdfs.length ?? 0) <= 1);
 }
 
 test("family schema and links accept the last Main-published snapshot", async () => {
   const manifest = await json("family/family.json");
   await assertFamilySnapshot(manifest);
+  const fixture = structuredClone(manifest);
+  fixture.doors[1].today = {
+    href: "./little/today/",
+    topic: "Observation",
+    why: "Picture clues help describe an observation.",
+    date: "2026-11-27",
+    pdfs: [],
+  };
+  assert.doesNotThrow(() => validateFamily(fixture));
+
   for (const change of [
     (m) => {
       m.doors[0].today.href = "https://example.com/";
@@ -113,12 +122,12 @@ test("family schema and links accept the last Main-published snapshot", async ()
       });
     },
   ]) {
-    const bad = structuredClone(manifest);
+    const bad = structuredClone(fixture);
     change(bad);
     assert.throws(() => validateFamily(bad));
   }
   // Standalone screen-free sheets after the pack PDF are valid, once each.
-  const withSheets = structuredClone(manifest);
+  const withSheets = structuredClone(fixture);
   withSheets.doors[0].today.pdfs.splice(1);
   withSheets.doors[0].today.pdfs.push(
     { href: "./today/pdf/quiz-cards.pdf", label: "Quiz cards" },
@@ -134,15 +143,21 @@ test("family schema and links accept the last Main-published snapshot", async ()
 
 test("a Little-only promotion can leave the family snapshot pointing to an earlier pack", async () => {
   const manifest = await json("family/family.json");
-  const little = await json("little/archive.json");
-  const earlier = little.days.find((day) => day.slug !== little.latest);
-  const snapshot = manifest.doors[1].today;
-  snapshot.pdfs = [];
+  manifest.doors[1].today = null;
   await assertFamilySnapshot(manifest);
 
-  snapshot.topic = earlier.tags.topic;
-  snapshot.why = earlier.why;
-  snapshot.date = earlier.date;
+  const little = await json("little/archive.json");
+  const earlier = little.days.find((day) => day.slug !== little.latest);
+  const snapshot = {
+    href: "./little/today/",
+    topic: earlier.tags.topic,
+    why: earlier.why,
+    date: earlier.date,
+    pdfs: [],
+  };
+  manifest.doors[1].today = snapshot;
+  await assertFamilySnapshot(manifest);
+
   const pdf = {
     href: `./little/days/${earlier.slug}/little-pack.pdf`,
     label: "Print the pack",

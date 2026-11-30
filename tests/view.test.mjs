@@ -1,7 +1,5 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
-import { readFileSync } from "node:fs";
 import {
   copyFile,
   cp,
@@ -17,28 +15,22 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { archivePage, packetImageHref } from "../src/archive-render.mjs";
-import { esc } from "../src/html.mjs";
-import { readLibrary } from "../src/library.mjs";
-import { verifyReleaseTree } from "../scripts/verify-release-tree.mjs";
 import {
   renderArchive,
   resolvePacketFace,
 } from "../scripts/render-archive.mjs";
 
+import {
+  assertPublishedMornings,
+  assertRetainedMornings,
+  MORNING_PDFS,
+} from "./archive-assertions.mjs";
+import { dayPage } from "./fixtures/day-page.mjs";
+
 const KEY_NAMES = /OPENAI_API_KEY|ANTHROPIC_API_KEY|ASTRA_API_KEY/;
 const STOCK = /lorem|unsplash|placeholder\.com|picsum/i;
 const DEVELOPMENT_NOTES = /DOGFOOD|Visual &amp; asset notes/;
-const MORNING_PDFS = [
-  "math",
-  "reading",
-  "writing",
-  "kid-worksheets",
-  "parent-answer-key",
-  "explainer-onepager",
-  "explainer-onepager-a4",
-];
 const dist = fileURLToPath(new URL("../dist", import.meta.url));
-const repository = new URL("../", import.meta.url);
 
 async function read(rel) {
   return readFile(new URL(`../${rel}`, import.meta.url), "utf8");
@@ -230,155 +222,6 @@ test("archived paper boat, fingerprints and zipper retain their day contracts", 
   assert.doesNotMatch(codeDay, /id="piano-pilot"/);
 });
 
-async function assertPublishedMornings(root, previouslyPublishedSlugs) {
-  await verifyReleaseTree(root);
-  const archive = JSON.parse(
-    await readFile(join(root, "archive.json"), "utf8"),
-  );
-  assert.equal(archive.todayEntry, "./today/");
-  assert.ok(archive.days.length, "archive has approved mornings");
-  const slugs = new Set(archive.days.map((day) => day.slug));
-  for (const slug of previouslyPublishedSlugs)
-    assert.ok(
-      slugs.has(slug),
-      `Previously published day ${slug} is missing from archive.json`,
-    );
-  await readLibrary(root);
-  for (const day of archive.days) {
-    assert.equal(day.latest, day.slug === archive.latest);
-    const permanent = join(root, "days", day.slug);
-    const html = await readFile(join(permanent, "index.html"), "utf8");
-    for (const name of MORNING_PDFS) {
-      const file = join(permanent, "pdf", `${name}.pdf`);
-      const bytes = await readFile(file);
-      assert.equal(bytes.subarray(0, 5).toString(), "%PDF-", file);
-      assert.ok(bytes.length > 1_000, file);
-      assert.ok(
-        html.includes(`./pdf/${name}.pdf`),
-        `${day.slug} links ${name}`,
-      );
-    }
-  }
-
-  for (const [file, prefix] of [
-    ["index.html", "./"],
-    ["archive/index.html", "../"],
-  ]) {
-    const html = await readFile(join(root, file), "utf8");
-    const latest = archive.days[0];
-    const [door, shelfMarkup] = html.split('<ol class="packet-shelf">');
-    assert.ok(
-      door.includes(`href="${prefix}today/"`),
-      `${file} links to /today/`,
-    );
-    assert.ok(
-      door.includes(`<h1 id="today-heading">${esc(latest.title)}</h1>`),
-      `${file} names the latest morning`,
-    );
-    const shelf = shelfMarkup?.split("</ol>")[0];
-    assert.ok(shelf, `${file} has a shelf`);
-    assert.deepEqual(
-      [...shelf.matchAll(/href="([^"]+)"/g)].map((match) => match[1]),
-      archive.days.map((day) => `${prefix}days/${day.slug}/`),
-      `${file} shelf links to every approved morning in archive order`,
-    );
-  }
-}
-
-function git(...args) {
-  return execFileSync("git", args, {
-    cwd: repository,
-    encoding: "utf8",
-    stdio: ["ignore", "pipe", "pipe"],
-  });
-}
-
-function defaultBaselineRef(env = process.env) {
-  if (env.GITHUB_ACTIONS !== "true" && !env.GITHUB_EVENT_PATH)
-    return env.WD_ARCHIVE_BASE_REF ?? "origin/main";
-  assert.ok(
-    env.GITHUB_EVENT_PATH,
-    "Archive retention requires the GitHub event payload.",
-  );
-  const event = JSON.parse(readFileSync(env.GITHUB_EVENT_PATH, "utf8"));
-  const sha =
-    event.pull_request?.base?.sha ??
-    event.before ??
-    (env.GITHUB_EVENT_NAME === "workflow_dispatch"
-      ? event.inputs?.previous_release_sha
-      : undefined);
-  assert.ok(
-    typeof sha === "string" && /^[0-9a-f]{40}$/.test(sha) && !/^0+$/.test(sha),
-    "Archive retention requires a previous-release commit SHA from the GitHub event.",
-  );
-  try {
-    git("cat-file", "-e", `${sha}^{commit}`);
-  } catch {
-    git("fetch", "--no-tags", "--depth=1", "origin", sha);
-  }
-  return sha;
-}
-
-function readRetentionBaseline(ref = defaultBaselineRef()) {
-  try {
-    assert.ok(ref, "baseline ref is empty");
-    const baseline = git(
-      "rev-parse",
-      "--verify",
-      "--end-of-options",
-      `${ref}^{commit}`,
-    ).trim();
-    assert.notEqual(
-      baseline,
-      git("rev-parse", "HEAD").trim(),
-      `${ref} resolves to HEAD, the release under review. For local review, set WD_ARCHIVE_BASE_REF to the previous release commit.`,
-    );
-    const source = git("show", `${baseline}:dist/archive.json`);
-    const { days } = JSON.parse(source);
-    assert.ok(
-      Array.isArray(days) && days.length,
-      "baseline has published mornings",
-    );
-    return days.map((day) => {
-      assert.equal(typeof day.slug, "string");
-      assert.ok(day.slug.length);
-      return day.slug;
-    });
-  } catch (cause) {
-    throw new Error(
-      `Cannot read the previous release archive from ${ref}:dist/archive.json. ${cause.message}`,
-      { cause },
-    );
-  }
-}
-
-test("committed mornings satisfy the archive, library, shelf and print contract", () =>
-  assertPublishedMornings(dist, readRetentionBaseline()));
-
-test("archive retention requires a readable previous release", () => {
-  for (const ref of ["", "refs/heads/synthetic-missing-release"])
-    assert.throws(
-      () => readRetentionBaseline(ref),
-      /Cannot read the previous release archive/,
-    );
-  assert.throws(
-    () => readRetentionBaseline("HEAD"),
-    /HEAD resolves to HEAD.*Set WD_ARCHIVE_BASE_REF/i,
-  );
-});
-
-function dayHtml(lesson, pdfs = MORNING_PDFS) {
-  const printLinks = pdfs
-    .map((name) => `<a href="./pdf/${name}.pdf">${name}</a>`)
-    .join("\n");
-  const jsonType = "application/json";
-  return `<!doctype html><html><head></head><body>
-<details class="print-menu"><summary>Print</summary>${printLinks}</details>
-<script type="${jsonType}" id="curiosity-content">${JSON.stringify(lesson)}</script>
-<script type="module" src="./curiosity.js"></script>
-</body></html>`;
-}
-
 test("the archive renderer promotes a new morning and the contract retains earlier releases", async (t) => {
   const root = await mkdtemp(join(tmpdir(), "wd-promotion-"));
   t.after(() => rm(root, { recursive: true, force: true }));
@@ -415,7 +258,7 @@ test("the archive renderer promotes a new morning and the contract retains earli
     await writeJson(`days/${day.slug}/pack.json`, { ...pack, slug: day.slug });
     await writeFile(
       join(path, "index.html"),
-      dayHtml({ ...lesson, slug: day.slug }),
+      dayPage({ ...lesson, slug: day.slug }, MORNING_PDFS),
     );
     await writeFile(join(path, "curiosity.js"), "export {};\n");
     for (const name of MORNING_PDFS)
@@ -456,7 +299,6 @@ test("the archive renderer promotes a new morning and the contract retains earli
   const previousRelease = JSON.parse(
     await readFile(join(root, "archive.json"), "utf8"),
   );
-  const previouslyPublished = previousRelease.days.map((day) => day.slug);
 
   // Same-date rows keep their published shelf order.
   await writeDay(promoted);
@@ -464,15 +306,26 @@ test("the archive renderer promotes a new morning and the contract retains earli
   await assert.rejects(renderArchive(root), /archive\.latest/);
   await cp(join(root, "days", slug), join(root, "today"), { recursive: true });
   await renderArchive(root);
-  await assertPublishedMornings(root, previouslyPublished);
+  const release = await assertPublishedMornings(root, previousRelease.days);
 
-  await rm(join(root, "days", previous.slug), { recursive: true });
-  await writeManifests([promoted]);
-  await renderArchive(root);
-  await assertPublishedMornings(root, []);
-  await assert.rejects(
-    assertPublishedMornings(root, previouslyPublished),
-    /Previously published day scout-previous-morning is missing/,
+  const reduced = {
+    ...release,
+    days: release.days.filter((day) => day.slug !== previous.slug),
+  };
+  assert.throws(
+    () => assertRetainedMornings(reduced, previousRelease.days),
+    /Previously published day scout-previous-morning \(2026-11-27\) is missing/,
+  );
+
+  const redated = {
+    ...release,
+    days: release.days.map((day) =>
+      day.slug === previous.slug ? { ...day, date: "2026-11-28" } : day,
+    ),
+  };
+  assert.throws(
+    () => assertRetainedMornings(redated, previousRelease.days),
+    /Previously published day scout-previous-morning \(2026-11-27\) is missing/,
   );
 });
 
@@ -799,7 +652,7 @@ test("renderArchive uses validated library bands instead of a pack's grade", asy
   const pdfs = ["kid-worksheets", "parent-answer-key"];
   for (const path of ["days/sample", "today"]) {
     await writeFile(`${dir}/${path}/pack.json`, pack);
-    await writeFile(`${dir}/${path}/index.html`, dayHtml(lesson, pdfs));
+    await writeFile(`${dir}/${path}/index.html`, dayPage(lesson, pdfs));
     await writeFile(`${dir}/${path}/curiosity.js`, "export {};\n");
     for (const name of pdfs)
       await copyFile(

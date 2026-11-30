@@ -2,16 +2,9 @@ import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { isDeepStrictEqual } from "node:util";
 import { html, parse } from "parse5";
+import { liveElements } from "../src/html.mjs";
 
 const requiredPdfs = ["kid-worksheets.pdf", "parent-answer-key.pdf"];
-
-function* descendants(node) {
-  // Template contents live in a separate document fragment.
-  for (const child of node.childNodes ?? []) {
-    yield child;
-    yield* descendants(child);
-  }
-}
 
 function attribute(node, name) {
   return node.attrs?.find((attr) => attr.name === name && !attr.namespace)
@@ -104,9 +97,6 @@ function verifyPrintMenu(nodes, file) {
 
 export async function verifyReleaseTree(root) {
   const read = (file) => readFile(join(root, file));
-  const readHtml = async (file) => [
-    ...descendants(parse((await read(file)).toString())),
-  ];
   const archive = JSON.parse(await read("archive.json"));
   const today = JSON.parse(await read("today/pack.json"));
   const slug = archive.latest;
@@ -137,29 +127,23 @@ export async function verifyReleaseTree(root) {
   if (!isDeepStrictEqual(today, permanentPack))
     throw new Error(`today/pack.json does not match ${permanent}/pack.json.`);
 
-  const todayHtml = await readHtml("today/index.html");
-  verifyPrintMenu(todayHtml, "today/index.html");
-  const todayLesson = lessonContent(todayHtml, "today/index.html", slug);
-  const permanentHtml = `${permanent}/index.html`;
-  const permanentNodes = await readHtml(permanentHtml);
-  verifyPrintMenu(permanentNodes, permanentHtml);
-  const permanentLesson = lessonContent(permanentNodes, permanentHtml, slug);
-  if (!isDeepStrictEqual(todayLesson, permanentLesson))
-    throw new Error(
-      `today/index.html #curiosity-content does not match ${permanentHtml}.`,
-    );
-
   const { why: _why, ...canonicalLesson } = permanentPack;
-  if (!isDeepStrictEqual(todayLesson, canonicalLesson))
-    throw new Error(
-      `#curiosity-content in today/index.html and ${permanentHtml} does not match the lesson in ${permanent}/pack.json.`,
-    );
-
   for (const dir of ["today", permanent]) {
-    const file = `${dir}/curiosity.js`;
-    const runtime = await read(file).catch(() => null);
+    const page = `${dir}/index.html`;
+    const nodes = [...liveElements(parse((await read(page)).toString()))];
+    verifyPrintMenu(nodes, page);
+    const lesson = lessonContent(nodes, page, slug);
+    if (!isDeepStrictEqual(lesson, canonicalLesson))
+      throw new Error(
+        `${page} #curiosity-content does not match the lesson in ${permanent}/pack.json.`,
+      );
+
+    const runtimeFile = `${dir}/curiosity.js`;
+    const runtime = await read(runtimeFile).catch(() => null);
     if (!runtime?.length)
-      throw new Error(`${file} must be readable and nonempty.`);
+      throw new Error(
+        `${runtimeFile} must be readable and nonempty for ${page}.`,
+      );
   }
 
   const pdfNames = async (dir) =>
