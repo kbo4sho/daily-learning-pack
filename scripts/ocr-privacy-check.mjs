@@ -1,6 +1,6 @@
 // OCR privacy gate: reads the text inside every image (PNG, JPEG, WebP, GIF, AVIF) and PDF under the given
 // roots (default: docs dist) and fails when a private name shows up.
-// Names come from WD_PRIVATE_NAMES (comma separated). When that is unset, the
+// Names come from WD_PRIVATE_NAMES. When that is unset, the
 // gate falls back to scripts/private-name-hashes.json (salted SHA-256 of each
 // normalized name). With neither, it fails closed. Output never contains a name:
 // only "<path>: private name hit".
@@ -27,6 +27,7 @@ import {
 import { availableParallelism, homedir, tmpdir } from "node:os";
 import { join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { splitPrivateNames } from "./private-names.mjs";
 
 const here = fileURLToPath(new URL(".", import.meta.url));
 const root = resolve(here, "..");
@@ -65,8 +66,7 @@ export function loadMatcher(env = process.env, hashFile = HASH_FILE) {
   const matchers = [];
   const rawEnv = env.WD_PRIVATE_NAMES || "";
   if (rawEnv.trim()) {
-    const raw = rawEnv
-      .split(/[,;\r\n]+/)
+    const raw = splitPrivateNames(rawEnv)
       .map(normalize)
       .filter((w) => w.length);
     if (!raw.length)
@@ -258,7 +258,10 @@ export function passCache(
   }
   const scriptSourceSha256 =
     keyInputs.scriptSourceSha256 ??
-    createHash("sha256").update(readFileSync(SCRIPT_PATH)).digest("hex");
+    createHash("sha256")
+      .update(readFileSync(SCRIPT_PATH))
+      .update(readFileSync(new URL("./private-names.mjs", import.meta.url)))
+      .digest("hex");
   const extractionStack = {
     tesseractVersionConfig:
       keyInputs.tesseractVersionConfig ?? tesseractVersionConfig(),

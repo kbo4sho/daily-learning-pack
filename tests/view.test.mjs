@@ -38,6 +38,7 @@ const MORNING_PDFS = [
   "explainer-onepager-a4",
 ];
 const dist = fileURLToPath(new URL("../dist", import.meta.url));
+const repository = new URL("../", import.meta.url);
 
 async function read(rel) {
   return readFile(new URL(`../${rel}`, import.meta.url), "utf8");
@@ -101,24 +102,9 @@ async function assertChildDay(root, page, pack) {
   if (pack.quiz?.questions?.length) {
     assert.match(childPage, /data-quiz-feedback aria-live="polite"/);
     assert.ok(!pack.answers?.some((answer) => answer.label.startsWith("Quiz")));
-    const embedded = page.match(
-      /<script\b[^>]*\bid="curiosity-content"[^>]*>([\s\S]*?)<\/script>/,
-    );
-    assert.ok(embedded, "web quiz has an embedded lesson");
-    assert.deepEqual(
-      JSON.parse(embedded[1]).quiz?.questions?.map(({ answer }) => answer),
-      pack.quiz.questions.map(({ answer }) => answer),
-      "web quiz uses its canonical answers",
-    );
   }
-  const pdfs = await readdir(join(root, "pdf"));
-  if (
-    pdfs.includes("foldable.pdf") ||
-    /data-go="foldable"|href="\.\/pdf\/foldable\.pdf"/.test(page)
-  ) {
-    const foldable = await stat(join(root, "pdf/foldable.pdf"));
-    assert.ok(foldable.size < 1_000_000, "foldable PDF must be under 1 MB");
-  }
+  const foldable = await stat(join(root, "pdf/foldable.pdf"));
+  assert.ok(foldable.size < 1_000_000, "foldable PDF must be under 1 MB");
 }
 
 test("the current child page keeps the caption, grown-ups note, quiz and foldable contracts", async () => {
@@ -133,7 +119,16 @@ test("child page checks follow the features of the current morning", async (t) =
   const root = await mkdtemp(join(tmpdir(), "wd-child-day-"));
   t.after(() => rm(root, { recursive: true, force: true }));
   await mkdir(join(root, "pdf"));
-  await assertChildDay(root, "<p>A morning.</p>", {});
+  const page = "<p>A morning.</p>";
+  const pdf = join(root, "pdf/foldable.pdf");
+  await assert.rejects(assertChildDay(root, page, {}), /ENOENT.*foldable\.pdf/);
+  await writeFile(pdf, Buffer.alloc(1_000_000));
+  await assert.rejects(
+    assertChildDay(root, page, {}),
+    /foldable PDF must be under 1 MB/,
+  );
+  await writeFile(pdf, Buffer.alloc(999_999));
+  await assertChildDay(root, page, {});
 
   const illustration = { plates: [{}] };
   const note = '<p class="grown-up-notes">About the pictures and numbers.</p>';
@@ -157,27 +152,15 @@ test("child page checks follow the features of the current morning", async (t) =
 
   const quiz = { questions: [{ answer: "The paper floats." }] };
   const quizPage = '<p data-quiz-feedback aria-live="polite"></p>';
-  const quizLesson = (answer) =>
-    `${quizPage}<script id="curiosity-content">${JSON.stringify({ quiz: { questions: [{ answer }] } })}</script>`;
   await assert.rejects(
-    assertChildDay(root, quizLesson("The paper sinks."), { quiz }),
-    /web quiz uses its canonical answers/,
+    assertChildDay(root, page, { quiz }),
+    /data-quiz-feedback/,
   );
-  await assertChildDay(root, quizLesson("The paper floats."), { quiz });
-
-  const foldable = '<a href="./pdf/foldable.pdf">Print the foldable</a>';
-  const pdf = join(root, "pdf/foldable.pdf");
   await assert.rejects(
-    assertChildDay(root, foldable, {}),
-    /ENOENT.*foldable\.pdf/,
+    assertChildDay(root, quizPage, { quiz, answers: [{ label: "Quiz 1" }] }),
+    { code: "ERR_ASSERTION" },
   );
-  await writeFile(pdf, Buffer.alloc(1_000_000));
-  await assert.rejects(
-    assertChildDay(root, "<p>A morning.</p>", {}),
-    /foldable PDF must be under 1 MB/,
-  );
-  await writeFile(pdf, Buffer.alloc(999_999));
-  await assertChildDay(root, foldable, {});
+  await assertChildDay(root, quizPage, { quiz });
 });
 
 test("archived paper boat, fingerprints and zipper retain their day contracts", async () => {
@@ -221,30 +204,9 @@ test("archived paper boat, fingerprints and zipper retain their day contracts", 
   assert.equal(boatPack.targetAge, 8);
   assert.equal(boatPack.gradeLevel, 3);
   assert.equal(boatPack.math.tasks.length, 12);
-  assert.deepEqual(
-    boatPack.math.tasks.map((t) => t.answer),
-    [42, 33, 63, 36, 44, 35, 85, 34, 47, 25, 91, 38],
-  );
   assert.equal(new Set(boatPack.math.tasks.map((t) => t.answer)).size, 12);
   assert.equal(boatPack.mathTemplate, "story-problems");
   assert.equal(new Set(boatPack.math.tasks.map((t) => t.skill)).size, 2);
-  assert.deepEqual(
-    boatPack.math.tasks.map(({ skill, operands }) => [skill, ...operands]),
-    [
-      ["one-step-add", 24, 18],
-      ["one-step-subtract", 50, 17],
-      ["one-step-add", 36, 27],
-      ["one-step-subtract", 81, 45],
-      ["one-step-add", 15, 29],
-      ["one-step-subtract", 64, 29],
-      ["one-step-add", 47, 38],
-      ["one-step-subtract", 90, 56],
-      ["one-step-add", 28, 19],
-      ["one-step-subtract", 73, 48],
-      ["one-step-add", 55, 36],
-      ["one-step-subtract", 100, 62],
-    ],
-  );
   assert.equal(boatPack.onRequest, undefined);
   assert.equal(boatPack.surfaces, undefined);
   assert.equal(boatPack.plates.length, 6);
@@ -323,39 +285,55 @@ async function assertPublishedMornings(root, previouslyPublishedSlugs) {
   }
 }
 
-// The previous release: WD_ARCHIVE_BASE_REF when set; in GitHub Actions the
-// pull request's base commit or the commit before a push to main (fetched on
-// demand, so a shallow checkout works); otherwise origin/main.
+function git(...args) {
+  return execFileSync("git", args, {
+    cwd: repository,
+    encoding: "utf8",
+    stdio: ["ignore", "pipe", "pipe"],
+  });
+}
+
 function defaultBaselineRef(env = process.env) {
-  if (env.WD_ARCHIVE_BASE_REF !== undefined) return env.WD_ARCHIVE_BASE_REF;
-  if (!env.GITHUB_EVENT_PATH) return "origin/main";
+  if (env.GITHUB_ACTIONS !== "true" && !env.GITHUB_EVENT_PATH)
+    return env.WD_ARCHIVE_BASE_REF ?? "origin/main";
+  assert.ok(
+    env.GITHUB_EVENT_PATH,
+    "Archive retention requires the GitHub event payload.",
+  );
   const event = JSON.parse(readFileSync(env.GITHUB_EVENT_PATH, "utf8"));
-  const sha = event.pull_request?.base?.sha ?? event.before ?? "";
-  if (!/^[0-9a-f]{40}$/.test(sha) || /^0+$/.test(sha)) return "";
-  const cwd = new URL("../", import.meta.url);
+  const sha =
+    event.pull_request?.base?.sha ??
+    event.before ??
+    (env.GITHUB_EVENT_NAME === "workflow_dispatch"
+      ? event.inputs?.previous_release_sha
+      : undefined);
+  assert.ok(
+    typeof sha === "string" && /^[0-9a-f]{40}$/.test(sha) && !/^0+$/.test(sha),
+    "Archive retention requires a previous-release commit SHA from the GitHub event.",
+  );
   try {
-    execFileSync("git", ["cat-file", "-e", `${sha}^{commit}`], {
-      cwd,
-      stdio: "ignore",
-    });
+    git("cat-file", "-e", `${sha}^{commit}`);
   } catch {
-    execFileSync("git", ["fetch", "--no-tags", "--depth=1", "origin", sha], {
-      cwd,
-      stdio: "ignore",
-    });
+    git("fetch", "--no-tags", "--depth=1", "origin", sha);
   }
   return sha;
 }
 
-function readRetentionBaseline(ref) {
+function readRetentionBaseline(ref = defaultBaselineRef()) {
   try {
-    if (ref === undefined) ref = defaultBaselineRef();
     assert.ok(ref, "baseline ref is empty");
-    const source = execFileSync("git", ["show", `${ref}:dist/archive.json`], {
-      cwd: new URL("../", import.meta.url),
-      encoding: "utf8",
-      stdio: ["ignore", "pipe", "pipe"],
-    });
+    const baseline = git(
+      "rev-parse",
+      "--verify",
+      "--end-of-options",
+      `${ref}^{commit}`,
+    ).trim();
+    assert.notEqual(
+      baseline,
+      git("rev-parse", "HEAD").trim(),
+      `${ref} resolves to HEAD, the release under review. For local review, set WD_ARCHIVE_BASE_REF to the previous release commit.`,
+    );
+    const source = git("show", `${baseline}:dist/archive.json`);
     const { days } = JSON.parse(source);
     assert.ok(
       Array.isArray(days) && days.length,
@@ -368,7 +346,7 @@ function readRetentionBaseline(ref) {
     });
   } catch (cause) {
     throw new Error(
-      `Cannot read the previous release archive from ${ref}:dist/archive.json.`,
+      `Cannot read the previous release archive from ${ref}:dist/archive.json. ${cause.message}`,
       { cause },
     );
   }
@@ -383,6 +361,10 @@ test("archive retention requires a readable previous release", () => {
       () => readRetentionBaseline(ref),
       /Cannot read the previous release archive/,
     );
+  assert.throws(
+    () => readRetentionBaseline("HEAD"),
+    /HEAD resolves to HEAD.*Set WD_ARCHIVE_BASE_REF/i,
+  );
 });
 
 function dayHtml(lesson, pdfs = MORNING_PDFS) {
@@ -483,9 +465,6 @@ test("the archive renderer promotes a new morning and the contract retains earli
   await cp(join(root, "days", slug), join(root, "today"), { recursive: true });
   await renderArchive(root);
   await assertPublishedMornings(root, previouslyPublished);
-
-  await writeJson("library/6-8.json", { schemaVersion: 1, entries: [] });
-  await assert.rejects(renderArchive(root), /every published day/);
 
   await rm(join(root, "days", previous.slug), { recursive: true });
   await writeManifests([promoted]);

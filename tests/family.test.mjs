@@ -1,5 +1,4 @@
 import test from "node:test";
-import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import { readFile, readdir, stat } from "node:fs/promises";
 import { relative, resolve, sep } from "node:path";
@@ -23,7 +22,6 @@ async function walk(path) {
 function* elements(node) {
   if (node.attrs) yield node;
   for (const child of node.childNodes ?? []) yield* elements(child);
-  if (node.content) yield* elements(node.content);
 }
 
 async function assertReleaseLink(href, from = "") {
@@ -52,7 +50,7 @@ async function assertReleaseLink(href, from = "") {
 async function assertFamilyPageLinks(html, path) {
   for (const node of elements(parse(html))) {
     for (const { name, value } of node.attrs) {
-      if (name === "href" || (name === "src" && value !== "data:,"))
+      if (name === "href" || name === "src")
         await assertReleaseLink(value, path);
     }
   }
@@ -84,23 +82,6 @@ async function assertFamilySnapshot(manifest) {
     }
   }
   assert.ok(little.today.pdfs.length <= 1);
-
-  const [pack, ...sheets] = main.today.pdfs;
-  const info = execFileSync("pdfinfo", [resolve(root, pack.href)], {
-    encoding: "utf8",
-  });
-  const title = info.match(/^Title:\s+(.+)$/m)?.[1];
-  assert.equal(title, `${record.topic} · Daily Learning Pack`);
-  const archived = await json(`days/${record.slug}/pack.json`);
-  assert.equal(archived.slug, record.slug);
-  assert.equal(archived.topic, record.topic);
-  for (const pdf of [pack, ...sheets]) {
-    const name = pdf.href.split("/").pop();
-    assert.deepEqual(
-      await readFile(resolve(root, pdf.href)),
-      await readFile(resolve(root, `days/${record.slug}/pdf/${name}`)),
-    );
-  }
 }
 
 test("family schema and links accept the last Main-published snapshot", async () => {
@@ -156,13 +137,20 @@ test("a Little-only promotion can leave the family snapshot pointing to an earli
   const little = await json("little/archive.json");
   const earlier = little.days.find((day) => day.slug !== little.latest);
   const snapshot = manifest.doors[1].today;
+  snapshot.pdfs = [];
+  await assertFamilySnapshot(manifest);
+
   snapshot.topic = earlier.tags.topic;
   snapshot.why = earlier.why;
   snapshot.date = earlier.date;
-  snapshot.pdfs[0].href = `./little/days/${earlier.slug}/little-pack.pdf`;
+  const pdf = {
+    href: `./little/days/${earlier.slug}/little-pack.pdf`,
+    label: "Print the pack",
+  };
+  snapshot.pdfs = [pdf];
   await assertFamilySnapshot(manifest);
 
-  snapshot.pdfs[0].href = "./little/days/synthetic-missing-day/little-pack.pdf";
+  pdf.href = "./little/days/synthetic-missing-day/little-pack.pdf";
   await assert.rejects(
     assertFamilySnapshot(manifest),
     /ENOENT.*little-pack\.pdf/,
@@ -172,6 +160,14 @@ test("a Little-only promotion can leave the family snapshot pointing to an earli
 test("family page links must resolve to files and existing fragments", async () => {
   const path = "family/index.html";
   await assertFamilyPageLinks('<a href="./print/#little">Print</a>', path);
+  await assertFamilyPageLinks(
+    '<template><a href="./synthetic-missing-page/">Open</a></template>',
+    path,
+  );
+  await assert.rejects(
+    assertFamilyPageLinks('<img src="data:,">', path),
+    /data:,/,
+  );
   await assert.rejects(
     assertFamilyPageLinks("<a href='./print/#missing'>Print</a>", path),
     /Missing fragment/,

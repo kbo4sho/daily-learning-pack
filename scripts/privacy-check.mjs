@@ -2,6 +2,7 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { join, relative, resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
+import { splitPrivateNames } from "./private-names.mjs";
 
 // Keep the forbidden spelling out of files that this guard scans itself.
 const spelling = String.fromCharCode(76, 101, 111);
@@ -56,8 +57,7 @@ const LITTLE_BANS = [
 ];
 
 function privateNames() {
-  return (process.env.WD_PRIVATE_NAMES || "")
-    .split(/[,;\r\n]+/)
+  return splitPrivateNames(process.env.WD_PRIVATE_NAMES || "")
     .map((n) => n.trim())
     .filter(Boolean)
     .map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));

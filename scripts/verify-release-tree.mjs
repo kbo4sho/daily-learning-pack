@@ -55,7 +55,7 @@ function lessonContent(nodes, file, slug) {
     !scripts.some(
       (node) =>
         attribute(node, "type") === "module" &&
-        attribute(node, "src")?.split("?")[0] === "./curiosity.js",
+        attribute(node, "src") === "./curiosity.js",
     )
   )
     throw new Error(`${file} must load the ./curiosity.js module.`);

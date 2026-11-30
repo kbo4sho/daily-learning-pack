@@ -15,7 +15,7 @@ const answerKeyLink = `<a href="./pdf/${answerKey}">Answer key</a>`;
 const printMenu = (body) =>
   `<details class="print-menu"><summary>Print</summary>${body}</details>`;
 const menu = printMenu(worksheetLink + answerKeyLink);
-const runtime = '<script type="module" src="./curiosity.js?v=1"></script>';
+const runtime = '<script type="module" src="./curiosity.js"></script>';
 const jsonType = "application/json";
 const embeddedContent = (json) =>
   `<script type="${jsonType}" id="curiosity-content">${json}</script>`;
@@ -133,6 +133,11 @@ test("Pages requires embedded lesson content and a runtime on both day pages", a
     );
 
     await put(file, menu + lesson + `<template>${runtime}</template>`);
+    await assert.rejects(
+      verifyReleaseTree(root),
+      /must load the \.\/curiosity\.js module/,
+    );
+    await put(file, todayHtml.replace("./curiosity.js", "./curiosity.js?v=1"));
     await assert.rejects(
       verifyReleaseTree(root),
       /must load the \.\/curiosity\.js module/,
