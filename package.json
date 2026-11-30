@@ -32,6 +32,7 @@
     "prettier": "3.6.2"
   },
   "dependencies": {
+    "parse5": "^8.0.1",
     "sharp": "^0.35.5"
   }
 }

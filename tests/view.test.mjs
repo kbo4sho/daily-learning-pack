@@ -291,9 +291,10 @@ test("a valid new morning passes the same contract and broken promotions fail", 
       hidden: false,
     })),
   };
-  const html = MORNING_PDFS.map(
+  const printLinks = MORNING_PDFS.map(
     (name) => `<a href="./pdf/${name}.pdf">${name}</a>`,
   ).join("\n");
+  const html = `<details class="print-menu"><summary>Print</summary>${printLinks}</details>`;
   for (const day of archive.days) {
     const path = `days/${day.slug}`;
     await mkdir(join(root, path, "pdf"), { recursive: true });
