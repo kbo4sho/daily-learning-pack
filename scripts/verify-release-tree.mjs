@@ -1,7 +1,13 @@
 import { readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
-import { parse } from "parse5";
+import { html, parse } from "parse5";
+
+const todayUrl = new URL(
+  "https://kbo4sho.github.io/daily-learning-pack/today/index.html",
+);
+const worksheets = "kid-worksheets.pdf";
+const answerKey = "parent-answer-key.pdf";
 
 function* descendants(node) {
   // Template contents live in a separate document fragment.
@@ -12,8 +18,17 @@ function* descendants(node) {
 }
 
 function attribute(node, name) {
-  return node.attrs?.find((attr) => attr.name === name && !attr.namespace)
+  return node?.attrs?.find((attr) => attr.name === name && !attr.namespace)
     ?.value;
+}
+
+function resolveUrl(href, base) {
+  if (href === undefined) return null;
+  try {
+    return new URL(href, base);
+  } catch {
+    return null;
+  }
 }
 
 function isInPrintMenu(anchor) {
@@ -35,11 +50,33 @@ function isInPrintMenu(anchor) {
   return inPrintMenu;
 }
 
-function verifyTodayHtml(html, slug) {
-  const nodes = [...descendants(parse(html))];
+function verifyTodayHtml(source, slug) {
+  const nodes = [...descendants(parse(source))];
+  const base = nodes.find(
+    (node) =>
+      node.tagName === "base" &&
+      node.namespaceURI === html.NS.HTML &&
+      attribute(node, "href") !== undefined,
+  );
+  const baseUrl = resolveUrl(attribute(base, "href"), todayUrl);
+  const effectiveBase =
+    baseUrl && !["data:", "javascript:"].includes(baseUrl.protocol)
+      ? baseUrl
+      : todayUrl;
+  const loadsCuriosity = nodes.some(
+    (node) =>
+      node.tagName === "script" &&
+      resolveUrl(attribute(node, "src"), effectiveBase)?.pathname.endsWith(
+        "/curiosity.js",
+      ),
+  );
   const embedded = nodes.find(
     (node) => attribute(node, "id") === "curiosity-content",
   );
+  if (loadsCuriosity && !embedded)
+    throw new Error(
+      "today/index.html must include #curiosity-content when loading curiosity.js.",
+    );
   if (embedded) {
     const json = [...descendants(embedded)]
       .filter((node) => node.nodeName === "#text")
@@ -59,16 +96,20 @@ function verifyTodayHtml(html, slug) {
       );
   }
 
-  const worksheetLink = nodes.some(
-    (node) =>
-      node.tagName === "a" &&
-      /^(?:\.\/)?pdf\/kid-worksheets\.pdf$/.test(attribute(node, "href")) &&
-      isInPrintMenu(node),
+  const printLinks = nodes
+    .filter((node) => node.tagName === "a" && isInPrintMenu(node))
+    .map((node) => resolveUrl(attribute(node, "href"), effectiveBase));
+  const worksheetUrl = new URL(`pdf/${worksheets}`, todayUrl);
+  const worksheetLink = printLinks.some(
+    (url) =>
+      url?.origin === worksheetUrl.origin &&
+      url.pathname === worksheetUrl.pathname,
   );
   if (!worksheetLink)
     throw new Error(
       "today/index.html must link to pdf/kid-worksheets.pdf in its print menu.",
     );
+  return printLinks.some((url) => url?.pathname.endsWith(`/${answerKey}`));
 }
 
 export async function verifyReleaseTree(root) {
@@ -107,15 +148,24 @@ export async function verifyReleaseTree(root) {
       `days/${slug}/pack.json.slug must agree with archive.latest.`,
     );
 
-  verifyTodayHtml((await read("today/index.html")).toString(), slug);
+  const hasAnswerKeyLink = verifyTodayHtml(
+    (await read("today/index.html")).toString(),
+    slug,
+  );
 
-  for (const name of ["kid-worksheets.pdf", "parent-answer-key.pdf"]) {
-    const optional = name === "parent-answer-key.pdf";
+  for (const name of [worksheets, answerKey]) {
+    const optional = name === answerKey;
     const permanentPath = `days/${slug}/pdf/${name}`;
     const todayPath = `today/pdf/${name}`;
     const permanent = await read(permanentPath, optional);
     const published = await read(todayPath, optional);
-    if (permanent === null && published === null) continue;
+    if (permanent === null && published === null) {
+      if (hasAnswerKeyLink)
+        throw new Error(
+          `today/index.html print menu links to ${answerKey}, which is missing from both ${todayPath} and ${permanentPath}.`,
+        );
+      continue;
+    }
     if (permanent === null || published === null)
       throw new Error(
         `${todayPath} and ${permanentPath} must both be present or both be absent.`,

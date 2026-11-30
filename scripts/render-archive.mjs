@@ -15,6 +15,7 @@ import { dirname, join, resolve } from "node:path";
 import sharp from "sharp";
 import { archivePage, packetImageHref } from "../src/archive-render.mjs";
 import { scanPrivacy } from "./privacy-check.mjs";
+import { verifyReleaseTree } from "./verify-release-tree.mjs";
 import { readLibrary } from "../src/library.mjs";
 import { welcomePage } from "../src/welcome-render.mjs";
 import { wireAppHeads, writeAppIcons } from "../src/app-icons.mjs";
@@ -271,6 +272,7 @@ export async function renderArchive(root = resolve("dist")) {
     await cp(root, staging, { recursive: true });
     const result = await writeArchive(staging);
     await scanPrivacy([staging], { publicOutput: true });
+    await verifyReleaseTree(staging);
     await rm(root, { recursive: true, force: true });
     await rename(staging, root);
     return result;

@@ -25,6 +25,51 @@ const KEY_NAMES = /OPENAI_API_KEY|ANTHROPIC_API_KEY|ASTRA_API_KEY/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const STOCK = /lorem|unsplash|placeholder\.com|picsum/i;
 const DEVELOPMENT_NOTES = /DOGFOOD|Visual &amp; asset notes/;
+// Published in dist/archive.json at base release 51cc2eb.
+const PREVIOUSLY_PUBLISHED_SLUGS = [
+  "a-paper-boat-2026-11-26",
+  "morning-dew-2026-11-24",
+  "an-ant-trail",
+  "a-hanger-balance-scale",
+  "how-do-combination-locks-work",
+  "how-solar-panels-turn-sunlight-into-electricity",
+  "cornstarch-goo",
+  "how-holograms-work",
+  "how-velcro-works",
+  "transistors",
+  "how-a-hand-works",
+  "soap-bubbles",
+  "spider-webs",
+  "fingerprints-2026-11-03",
+  "how-animals-get-ready-for-winter",
+  "how-a-zipper-works-2026-10-30",
+  "how-sidewalks-work",
+  "how-bike-derailleurs-work",
+  "a-coffee-filter-parachute",
+  "h2o",
+  "how-rhythm-is-math",
+  "how-a-bike-chain-works",
+  "how-speakers-turn-waves-into-sound",
+  "pinecones",
+  "why-electronics-use-sine-waves",
+  "fridge-magnets",
+  "how-drill-bits-work",
+  "electrons",
+  "a-kitchen-sponge",
+  "fingerprints",
+  "shadows-at-noon",
+  "tungsten-carbide",
+  "tiny-guests",
+  "a-paper-boat",
+  "how-a-zipper-works",
+  "morning-dew",
+  "how-black-lights-work",
+  "how-code-turns-into-lesson",
+  "curiosity-inchworms",
+  "how-pianos-work",
+  "diamond",
+  "curiosity-bean",
+];
 const MORNING_PDFS = [
   "math",
   "reading",
@@ -193,13 +238,19 @@ test("archived paper boat, fingerprints and zipper retain their day contracts", 
   assert.doesNotMatch(codeDay, /id="piano-pilot"/);
 });
 
-async function assertPublishedMornings(root) {
+async function assertPublishedMornings(root, previouslyPublishedSlugs) {
   await verifyReleaseTree(root);
   const archive = JSON.parse(
     await readFile(join(root, "archive.json"), "utf8"),
   );
   assert.equal(archive.todayEntry, "./today/");
   assert.ok(archive.days.length, "archive has approved mornings");
+  const slugs = new Set(archive.days.map((day) => day.slug));
+  for (const slug of previouslyPublishedSlugs)
+    assert.ok(
+      slugs.has(slug),
+      `Previously published day ${slug} is missing from archive.json`,
+    );
   await readLibrary(root);
   for (const [index, day] of archive.days.entries()) {
     assert.match(day.slug, SLUG);
@@ -240,7 +291,7 @@ async function assertPublishedMornings(root) {
 }
 
 test("committed mornings satisfy the archive, library, shelf and print contract", () =>
-  assertPublishedMornings(dist));
+  assertPublishedMornings(dist, PREVIOUSLY_PUBLISHED_SLUGS));
 
 test("a valid new morning passes the same contract and broken promotions fail", async (t) => {
   const root = await mkdtemp(join(tmpdir(), "wd-promotion-"));
@@ -310,26 +361,49 @@ test("a valid new morning passes the same contract and broken promotions fail", 
 
   await mkdir(join(root, "library"));
   await mkdir(join(root, "archive"));
+  async function writeShelves(days) {
+    for (const [file, homePrefix] of [
+      ["index.html", "./"],
+      ["archive/index.html", "../"],
+    ])
+      await writeFile(
+        join(root, file),
+        archivePage(days, { latest: promoted, homePrefix }),
+      );
+  }
   await writeJson("archive.json", archive);
   await writeJson("library/6-8.json", library);
-  for (const [file, homePrefix] of [
-    ["index.html", "./"],
-    ["archive/index.html", "../"],
-  ])
-    await writeFile(
-      join(root, file),
-      archivePage(archive.days, { latest: promoted, homePrefix }),
-    );
-  await assertPublishedMornings(root);
+  await writeShelves(archive.days);
+  const previouslyPublished = [previous.slug];
+  await assertPublishedMornings(root, previouslyPublished);
 
   await writeJson("today/pack.json", { ...pack, slug: previous.slug });
-  await assert.rejects(assertPublishedMornings(root), /archive\.latest/);
+  await assert.rejects(
+    assertPublishedMornings(root, previouslyPublished),
+    /archive\.latest/,
+  );
   await writeJson("today/pack.json", { ...pack, slug });
   await writeJson("library/6-8.json", {
     ...library,
     entries: library.entries.slice(1),
   });
-  await assert.rejects(assertPublishedMornings(root), /every published day/);
+  await assert.rejects(
+    assertPublishedMornings(root, previouslyPublished),
+    /every published day/,
+  );
+
+  await rm(join(root, "days", previous.slug), { recursive: true });
+  await writeJson("archive.json", { ...archive, days: [promoted] });
+  await writeJson("library/6-8.json", {
+    ...library,
+    entries: library.entries.slice(0, 1),
+  });
+  await writeShelves([promoted]);
+  await assertPublishedMornings(root, []);
+  await assert.rejects(
+    assertPublishedMornings(root, previouslyPublished),
+    /Previously published day scout-previous-morning is missing/,
+  );
 });
 
 test("every curiosity day ships the direct-draw foldable runtime", async () => {
@@ -635,21 +709,29 @@ test("renderArchive uses validated library bands instead of a pack's grade", asy
     skills: ["reading", "counting", "drawing"],
     format: "curiosity-day",
   };
-  await mkdir(`${dir}/days/sample`, { recursive: true });
+  await mkdir(`${dir}/days/sample/pdf`, { recursive: true });
+  await mkdir(`${dir}/today/pdf`, { recursive: true });
   await mkdir(`${dir}/library`);
   await writeFile(
     `${dir}/archive.json`,
     JSON.stringify({ latest: day.slug, days: [day] }),
   );
   await writeFile(`${dir}/days/sample/index.html`, "A discovery.");
+  const pack = JSON.stringify({
+    slug: day.slug,
+    topic: "sample",
+    why: "Picture clues help a child explain an idea.",
+    gradeLevel: 9,
+    tags,
+  });
+  const worksheet = await readFile(join(dist, "today/pdf/kid-worksheets.pdf"));
+  for (const path of ["days/sample", "today"]) {
+    await writeFile(`${dir}/${path}/pack.json`, pack);
+    await writeFile(`${dir}/${path}/pdf/kid-worksheets.pdf`, worksheet);
+  }
   await writeFile(
-    `${dir}/days/sample/pack.json`,
-    JSON.stringify({
-      topic: "sample",
-      why: "Picture clues help a child explain an idea.",
-      gradeLevel: 9,
-      tags,
-    }),
+    `${dir}/today/index.html`,
+    '<details class="print-menu"><summary>Print</summary><a href="./pdf/kid-worksheets.pdf">Worksheets</a></details>',
   );
   const row = {
     id: day.slug,

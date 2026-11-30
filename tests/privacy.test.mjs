@@ -281,7 +281,7 @@ test("the repo privacy exclusion covers only the synthetic leak fixture director
   }
 });
 
-test("archive publishing rejects private copy without changing existing dist", async () => {
+test("archive publishing preserves existing dist when validation fails", async () => {
   const root = await mkdtemp(join(tmpdir(), "archive-privacy-"));
   const output = join(root, "dist");
   async function hashes(dir) {
@@ -324,11 +324,32 @@ test("archive publishing rejects private copy without changing existing dist", a
     await writeFile(
       join(output, "days/sample/pack.json"),
       JSON.stringify({
+        slug: "sample",
         topic: "sample",
         why: "Picture clues help a child explain an idea.",
         tags,
       }),
     );
+    await mkdir(join(output, "today/pdf"), { recursive: true });
+    await mkdir(join(output, "days/sample/pdf"));
+    await copyFile(
+      join(output, "days/sample/pack.json"),
+      join(output, "today/pack.json"),
+    );
+    await writeFile(
+      join(output, "today/index.html"),
+      '<details class="print-menu"><summary>Print</summary><a href="./pdf/kid-worksheets.pdf">Worksheets</a></details>',
+    );
+    const permanentWorksheet = join(
+      output,
+      "days/sample/pdf/kid-worksheets.pdf",
+    );
+    const todayWorksheet = join(output, "today/pdf/kid-worksheets.pdf");
+    await copyFile(
+      new URL("../dist/today/pdf/kid-worksheets.pdf", import.meta.url),
+      permanentWorksheet,
+    );
+    await copyFile(permanentWorksheet, todayWorksheet);
     await writeFile(
       join(output, "library/6-8.json"),
       JSON.stringify({
@@ -364,6 +385,19 @@ test("archive publishing rejects private copy without changing existing dist", a
     }
     data.days[0].teaser = "A small discovery.";
     await writeFile(join(output, "archive.json"), JSON.stringify(data));
+    await writeFile(
+      todayWorksheet,
+      Buffer.concat([await readFile(permanentWorksheet), Buffer.from("\n")]),
+    );
+    const before = await hashes(output);
+    await assert.rejects(
+      renderArchive(output),
+      /today\/pdf\/kid-worksheets\.pdf does not match/,
+    );
+    assert.deepEqual(await hashes(output), before);
+    assert.deepEqual(await readdir(root), ["dist"]);
+
+    await copyFile(permanentWorksheet, todayWorksheet);
     await renderArchive(output);
     assert.match(
       await readFile(join(output, "index.html"), "utf8"),
