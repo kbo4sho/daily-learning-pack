@@ -19,8 +19,29 @@ const runtime = '<script type="module" src="./curiosity.js?v=1"></script>';
 const jsonType = "application/json";
 const embeddedContent = (json) =>
   `<script type="${jsonType}" id="curiosity-content">${json}</script>`;
-const lesson = embeddedContent(JSON.stringify({ slug }));
+const lessonData = {
+  slug,
+  caption: "Corrected caption.",
+  sources: [{ title: "A source", href: "https://example.test/updated" }],
+  quiz: {
+    questions: [
+      {
+        id: "shape",
+        prompt: "Which shape has three sides?",
+        choices: ["Circle", "Triangle"],
+        answerIndex: 1,
+        answer: "Triangle",
+      },
+    ],
+  },
+};
+const pack = {
+  ...lessonData,
+  why: "Shape clues help describe an observation.",
+};
+const lesson = embeddedContent(JSON.stringify(lessonData));
 const todayHtml = menu + lesson + runtime;
+const runtimeSource = "export {};\n";
 
 async function releaseFixture(t) {
   const root = await mkdtemp(join(tmpdir(), "wd-release-tree-"));
@@ -31,8 +52,9 @@ async function releaseFixture(t) {
   await writeArchive([{ slug, date }]);
   for (const path of [day, "today"]) {
     await mkdir(join(root, path, "pdf"), { recursive: true });
-    await put(`${path}/pack.json`, JSON.stringify({ slug }));
+    await put(`${path}/pack.json`, JSON.stringify(pack));
     await put(`${path}/index.html`, todayHtml);
+    await put(`${path}/curiosity.js`, runtimeSource);
     for (const name of [worksheets, answerKey, "reading.pdf"])
       await put(`${path}/pdf/${name}`, `%PDF- ${name}`);
   }
@@ -43,14 +65,20 @@ test("Pages requires matching release identity", async (t) => {
   const { root, put } = await releaseFixture(t);
   await verifyReleaseTree(root);
 
-  await put(`${day}/pack.json`, JSON.stringify({ slug: "another-day" }));
+  await put(
+    `${day}/pack.json`,
+    JSON.stringify({ ...pack, slug: "another-day" }),
+  );
   await assert.rejects(
     verifyReleaseTree(root),
     /days\/current-day\/pack\.json\.slug must agree with archive\.latest/,
   );
-  await put(`${day}/pack.json`, JSON.stringify({ slug }));
+  await put(`${day}/pack.json`, JSON.stringify(pack));
 
-  await put("today/pack.json", JSON.stringify({ slug: "another-day" }));
+  await put(
+    "today/pack.json",
+    JSON.stringify({ ...pack, slug: "another-day" }),
+  );
   await assert.rejects(
     verifyReleaseTree(root),
     /archive\.latest.*today\/pack\.json/,
@@ -59,18 +87,15 @@ test("Pages requires matching release identity", async (t) => {
 
 test("Pages compares the parsed pack metadata even when the slug is unchanged", async (t) => {
   const { root, put } = await releaseFixture(t);
-  await put(
-    `${day}/pack.json`,
-    JSON.stringify({
-      slug,
-      sources: [{ title: "A source", href: "https://example.test/updated" }],
-    }),
-  );
+  const {
+    sources: [source],
+    ...packFields
+  } = pack;
   await put(
     "today/pack.json",
     JSON.stringify({
-      slug,
-      sources: [{ title: "A source", href: "https://example.test/old" }],
+      ...packFields,
+      sources: [{ ...source, href: "https://example.test/old" }],
     }),
   );
   await assert.rejects(
@@ -82,8 +107,8 @@ test("Pages compares the parsed pack metadata even when the slug is unchanged", 
     "today/pack.json",
     JSON.stringify(
       {
-        sources: [{ href: "https://example.test/updated", title: "A source" }],
-        slug,
+        sources: [{ href: source.href, title: source.title }],
+        ...packFields,
       },
       null,
       2,
@@ -117,6 +142,19 @@ test("Pages requires embedded lesson content and a runtime on both day pages", a
   await verifyReleaseTree(root);
 });
 
+test("Pages rejects missing or empty runtime files on either day page", async (t) => {
+  const { root, put } = await releaseFixture(t);
+  for (const dir of ["today", day]) {
+    const file = `${dir}/curiosity.js`;
+    const expected = { message: `${file} must be readable and nonempty.` };
+    await rm(join(root, file));
+    await assert.rejects(verifyReleaseTree(root), expected);
+    await put(file, "");
+    await assert.rejects(verifyReleaseTree(root), expected);
+    await put(file, runtimeSource);
+  }
+});
+
 test("Pages requires matching parsed embedded lessons even when the slug is unchanged", async (t) => {
   const { root, put } = await releaseFixture(t);
   await put(
@@ -138,28 +176,38 @@ test("Pages requires matching parsed embedded lessons even when the slug is unch
     "today/index.html",
     menu +
       runtime +
-      embeddedContent(JSON.stringify({ slug, caption: "First caption." })),
-  );
-  await put(
-    `${day}/index.html`,
-    menu +
-      runtime +
-      embeddedContent(JSON.stringify({ slug, caption: "Corrected caption." })),
+      embeddedContent(
+        JSON.stringify({ ...lessonData, caption: "First caption." }),
+      ),
   );
   await assert.rejects(
     verifyReleaseTree(root),
     /curiosity-content does not match/,
   );
 
+  const { caption, ...lessonFields } = lessonData;
   await put(
     "today/index.html",
     menu +
-      embeddedContent(
-        JSON.stringify({ caption: "Corrected caption.", slug }, null, 2),
-      ) +
+      embeddedContent(JSON.stringify({ caption, ...lessonFields }, null, 2)) +
       runtime,
   );
   await verifyReleaseTree(root);
+});
+
+test("Pages rejects matching embeds with a stale quiz answer index", async (t) => {
+  const { root, put } = await releaseFixture(t);
+  const staleLesson = structuredClone(lessonData);
+  staleLesson.quiz.questions[0].answerIndex = 0;
+  for (const dir of ["today", day])
+    await put(
+      `${dir}/index.html`,
+      menu + embeddedContent(JSON.stringify(staleLesson)) + runtime,
+    );
+  await assert.rejects(
+    verifyReleaseTree(root),
+    /#curiosity-content .* does not match the lesson in days\/current-day\/pack\.json/,
+  );
 });
 
 test("Pages requires worksheets and answer-key PDFs with identical bytes", async (t) => {
@@ -274,4 +322,17 @@ test("Pages requires canonical worksheet and answer-key hrefs inside the Print d
 
   await put("today/index.html", todayHtml);
   await verifyReleaseTree(root);
+});
+
+test("Pages requires the permanent day's answer-key link inside its Print disclosure", async (t) => {
+  const { root, put } = await releaseFixture(t);
+  for (const invalidMenu of [
+    printMenu(worksheetLink),
+    printMenu(worksheetLink) + answerKeyLink,
+  ]) {
+    await put(`${day}/index.html`, invalidMenu + lesson + runtime);
+    await assert.rejects(verifyReleaseTree(root), {
+      message: `${day}/index.html must link to ./pdf/${answerKey} inside details.print-menu.`,
+    });
+  }
 });

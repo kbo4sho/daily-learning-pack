@@ -75,7 +75,7 @@ function lessonContent(nodes, file, slug) {
   return content;
 }
 
-function verifyPrintMenu(nodes) {
+function verifyPrintMenu(nodes, file) {
   if (
     nodes.some(
       (node) =>
@@ -84,7 +84,7 @@ function verifyPrintMenu(nodes) {
         attribute(node, "href") !== undefined,
     )
   )
-    throw new Error("today/index.html must not override its document base.");
+    throw new Error(`${file} must not override its document base.`);
 
   const printLinks = nodes
     .filter(
@@ -97,7 +97,7 @@ function verifyPrintMenu(nodes) {
   for (const name of requiredPdfs) {
     if (!printLinks.includes(`./pdf/${name}`))
       throw new Error(
-        `today/index.html must link to ./pdf/${name} inside details.print-menu.`,
+        `${file} must link to ./pdf/${name} inside details.print-menu.`,
       );
   }
 }
@@ -138,18 +138,29 @@ export async function verifyReleaseTree(root) {
     throw new Error(`today/pack.json does not match ${permanent}/pack.json.`);
 
   const todayHtml = await readHtml("today/index.html");
-  verifyPrintMenu(todayHtml);
+  verifyPrintMenu(todayHtml, "today/index.html");
   const todayLesson = lessonContent(todayHtml, "today/index.html", slug);
   const permanentHtml = `${permanent}/index.html`;
-  const permanentLesson = lessonContent(
-    await readHtml(permanentHtml),
-    permanentHtml,
-    slug,
-  );
+  const permanentNodes = await readHtml(permanentHtml);
+  verifyPrintMenu(permanentNodes, permanentHtml);
+  const permanentLesson = lessonContent(permanentNodes, permanentHtml, slug);
   if (!isDeepStrictEqual(todayLesson, permanentLesson))
     throw new Error(
       `today/index.html #curiosity-content does not match ${permanentHtml}.`,
     );
+
+  const { why: _why, ...canonicalLesson } = permanentPack;
+  if (!isDeepStrictEqual(todayLesson, canonicalLesson))
+    throw new Error(
+      `#curiosity-content in today/index.html and ${permanentHtml} does not match the lesson in ${permanent}/pack.json.`,
+    );
+
+  for (const dir of ["today", permanent]) {
+    const file = `${dir}/curiosity.js`;
+    const runtime = await read(file).catch(() => null);
+    if (!runtime?.length)
+      throw new Error(`${file} must be readable and nonempty.`);
+  }
 
   const pdfNames = async (dir) =>
     (await readdir(join(root, dir)))

@@ -385,14 +385,14 @@ test("archive retention requires a readable previous release", () => {
     );
 });
 
-function dayHtml(slug, pdfs = MORNING_PDFS) {
+function dayHtml(lesson, pdfs = MORNING_PDFS) {
   const printLinks = pdfs
     .map((name) => `<a href="./pdf/${name}.pdf">${name}</a>`)
     .join("\n");
   const jsonType = "application/json";
   return `<!doctype html><html><head></head><body>
 <details class="print-menu"><summary>Print</summary>${printLinks}</details>
-<script type="${jsonType}" id="curiosity-content">${JSON.stringify({ slug })}</script>
+<script type="${jsonType}" id="curiosity-content">${JSON.stringify(lesson)}</script>
 <script type="module" src="./curiosity.js"></script>
 </body></html>`;
 }
@@ -421,17 +421,21 @@ test("the archive renderer promotes a new morning and the contract retains earli
     skills: ["reading", "counting", "drawing"],
     format: "curiosity-day",
   };
+  const lesson = { topic: "observation", tags };
   const pack = {
-    topic: "observation",
+    ...lesson,
     why: "Pictures help make an observation clear.",
-    tags,
   };
 
   async function writeDay(day) {
     const path = join(root, "days", day.slug);
     await mkdir(join(path, "pdf"), { recursive: true });
     await writeJson(`days/${day.slug}/pack.json`, { ...pack, slug: day.slug });
-    await writeFile(join(path, "index.html"), dayHtml(day.slug));
+    await writeFile(
+      join(path, "index.html"),
+      dayHtml({ ...lesson, slug: day.slug }),
+    );
+    await writeFile(join(path, "curiosity.js"), "export {};\n");
     for (const name of MORNING_PDFS)
       await copyFile(
         join(dist, "today", "pdf", `${name}.pdf`),
@@ -803,17 +807,21 @@ test("renderArchive uses validated library bands instead of a pack's grade", asy
     `${dir}/archive.json`,
     JSON.stringify({ latest: day.slug, days: [day] }),
   );
-  const pack = JSON.stringify({
+  const lesson = {
     slug: day.slug,
     topic: "sample",
-    why: "Picture clues help a child explain an idea.",
     gradeLevel: 9,
     tags,
+  };
+  const pack = JSON.stringify({
+    ...lesson,
+    why: "Picture clues help a child explain an idea.",
   });
   const pdfs = ["kid-worksheets", "parent-answer-key"];
   for (const path of ["days/sample", "today"]) {
     await writeFile(`${dir}/${path}/pack.json`, pack);
-    await writeFile(`${dir}/${path}/index.html`, dayHtml(day.slug, pdfs));
+    await writeFile(`${dir}/${path}/index.html`, dayHtml(lesson, pdfs));
+    await writeFile(`${dir}/${path}/curiosity.js`, "export {};\n");
     for (const name of pdfs)
       await copyFile(
         join(dist, "today/pdf", `${name}.pdf`),
