@@ -28,6 +28,8 @@ Authoring, overnight, archive build, Playwright PDF generation, and pack source 
 
 **Privacy gates.** `npm run archive` renders the archive chrome and runs the text-layer privacy scan (`scripts/privacy-check.mjs`: page text, PDF text and metadata, image metadata) on every build. The check workflow also runs `node scripts/privacy-check.mjs dist` as its own step.
 
+**Archive retention.** `npm test` reads the previous release’s `dist/archive.json` from Git and requires every previously published morning to remain in the release. In GitHub Actions the test reads the pull request’s base commit or the commit before a push to `main` from the event payload and fetches that one commit if the shallow checkout lacks it. Locally the test defaults to `origin/main`. Set `WD_ARCHIVE_BASE_REF` to the previous release commit when testing a release already on `main`. A missing or unreadable baseline fails the test. Pages runs `npm run archive`, whose release-tree check uses only the staged files, so its checkout needs no history.
+
 **OCR privacy sweep (weekly).** `npm run privacy:ocr` OCRs every image (PNG, JPEG, WebP, GIF, AVIF) and PDF under `docs/` and `dist/` (all four orientations, every PDF page) and fails on a private-name hit. It prints only the file path. Names come from `WD_PRIVATE_NAMES` plus the salted hash list in `scripts/private-name-hashes.json`; with neither it fails closed. The full sweep takes 20–30 minutes on CI, so it is not part of `npm run archive`, the check workflow, or the nightly. It runs weekly on Brick against `main` and writes a dated report. To run the full check by hand, use `npm run archive && npm run privacy:ocr`. The OCR unit tests, including one real-Tesseract sentinel test, stay in `npm test`. On CI the check workflow installs `tesseract-ocr` and `poppler-utils`; locally, install them yourself.
 
 Captain must store a fine-grained PAT named `PUBLIC_VIEW_PUSH_TOKEN` on the **private** repo (Contents + Pull requests on this public repo only). This view repo does not hold that secret. First-time private checkout: [`docs/private-generators.md`](docs/private-generators.md).
@@ -106,6 +108,8 @@ opening the current default pack, past days, and a stable print shelf. The
 family manifest has a strict schema in `src/family-contract.mjs`; it contains
 only public pack metadata and same-origin links. The public archive renderer
 preserves these files without adding navigation to them.
+Little-only updates leave the family snapshot from the last Main release in
+place. Every link in the snapshot still resolves in the published release.
 
 All family pages are static, `noindex,nofollow`, and work without JavaScript.
 An optional nickname editor stores text only in that browser’s localStorage;
