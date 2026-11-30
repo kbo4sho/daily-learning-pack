@@ -711,3 +711,31 @@ test("privacy guard rejects the private upstream repo name in public output", ()
     assert.match(privacyIssues(value, "zine.js").join("\n"), /PRIVATE_REPO/);
   assert.equal(privacyIssues("a super dadaist", "zine.js").length, 0);
 });
+
+test("WD_PRIVATE_NAMES splits on newlines (LF and CRLF) as well as commas and semicolons", (t) => {
+  const previous = process.env.WD_PRIVATE_NAMES;
+  t.after(() => {
+    if (previous === undefined) delete process.env.WD_PRIVATE_NAMES;
+    else process.env.WD_PRIVATE_NAMES = previous;
+  });
+  const fake = ["Zorbinax", "Quillo Fenwick", "Marbletoe", "Pindrel", "Tavvik"];
+  process.env.WD_PRIVATE_NAMES = ` ${fake[0]}\n${fake[1]}\r\n\r\n${fake[2]} , ${fake[3]};${fake[4]}\n`;
+  for (const fakeName of fake) {
+    const html = `<p>Today ${fakeName} folds a paper boat.</p>`;
+    const json = JSON.stringify({ caption: `A boat for ${fakeName}` });
+    assert.match(
+      privacyIssues(html, "page.html").join("\n"),
+      /PRIVATE_NAME/,
+      fakeName,
+    );
+    assert.match(
+      privacyIssues(json, "pack.json").join("\n"),
+      /PRIVATE_NAME/,
+      fakeName,
+    );
+  }
+  assert.doesNotMatch(
+    privacyIssues("<p>Today we fold a paper boat.</p>", "page.html").join("\n"),
+    /PRIVATE_NAME/,
+  );
+});

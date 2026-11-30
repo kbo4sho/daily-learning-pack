@@ -26,7 +26,8 @@ const privateRepo = new RegExp(
 // (reports/FM-2026-10-16-02.md update 3): no age, band, grade or birthday
 // wording, no learner-config keys (a public "band" tag may only be the opaque
 // id "little"), and no private names. Names come only from
-// the untracked WD_PRIVATE_NAMES list (comma separated), never from git.
+// the untracked WD_PRIVATE_NAMES list (comma, semicolon or newline separated,
+// matching the OCR scanner), never from git.
 const LITTLE_TREE = /(?:^|\/)little(?:\/|$)/;
 const LEARNER_KEYS =
   "knownLetters(?:Placeholder)?|letterWork|readingMode|readingGrade|foldableVariant|activitySafety|maxLinks|queueFile|rosterFile|publishPath|feedbackLog";
@@ -56,7 +57,7 @@ const LITTLE_BANS = [
 
 function privateNames() {
   return (process.env.WD_PRIVATE_NAMES || "")
-    .split(",")
+    .split(/[,;\r\n]+/)
     .map((n) => n.trim())
     .filter(Boolean)
     .map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
