@@ -2,6 +2,7 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { join, relative, resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
+import { splitPrivateNames } from "./private-names.mjs";
 
 // Keep the forbidden spelling out of files that this guard scans itself.
 const spelling = String.fromCharCode(76, 101, 111);
@@ -26,7 +27,8 @@ const privateRepo = new RegExp(
 // (reports/FM-2026-10-16-02.md update 3): no age, band, grade or birthday
 // wording, no learner-config keys (a public "band" tag may only be the opaque
 // id "little"), and no private names. Names come only from
-// the untracked WD_PRIVATE_NAMES list (comma separated), never from git.
+// the untracked WD_PRIVATE_NAMES list (comma, semicolon or newline separated,
+// matching the OCR scanner), never from git.
 const LITTLE_TREE = /(?:^|\/)little(?:\/|$)/;
 const LEARNER_KEYS =
   "knownLetters(?:Placeholder)?|letterWork|readingMode|readingGrade|foldableVariant|activitySafety|maxLinks|queueFile|rosterFile|publishPath|feedbackLog";
@@ -55,8 +57,7 @@ const LITTLE_BANS = [
 ];
 
 function privateNames() {
-  return (process.env.WD_PRIVATE_NAMES || "")
-    .split(",")
+  return splitPrivateNames(process.env.WD_PRIVATE_NAMES || "")
     .map((n) => n.trim())
     .filter(Boolean)
     .map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
@@ -537,6 +538,10 @@ export async function scanPrivacy(
   paths,
   { jsonOnly = false, publicOutput = false, excludePaths = [] } = {},
 ) {
+  if (process.env.WD_PRIVACY_REQUIRE_DENYLIST === "1" && !privateNames().length)
+    throw new Error(
+      "Privacy guard requires a nonempty WD_PRIVATE_NAMES denylist.",
+    );
   const issues = [];
   let files = 0;
   const images = [];
@@ -647,7 +652,10 @@ if (
   process.argv[1] &&
   import.meta.url === pathToFileURL(resolve(process.argv[1])).href
 ) {
-  const paths = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  if (args.includes("--require-denylist"))
+    process.env.WD_PRIVACY_REQUIRE_DENYLIST = "1";
+  const paths = args.filter((arg) => arg !== "--require-denylist");
   console.log(
     `Privacy guard passed (${await scanPrivacy(paths.length ? paths : ["dist"], { publicOutput: true })} files).`,
   );

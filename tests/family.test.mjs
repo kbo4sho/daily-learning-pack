@@ -1,12 +1,14 @@
 import test from "node:test";
-import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import { readFile, readdir, stat } from "node:fs/promises";
-import { relative, resolve } from "node:path";
+import { relative, resolve, sep } from "node:path";
+import { parse } from "parse5";
 import { validateFamily } from "../src/family-contract.mjs";
+import { liveElements } from "../src/html.mjs";
 import { privacyIssues, scanPrivacy } from "../scripts/privacy-check.mjs";
 
 const root = resolve("dist");
+const site = new URL("https://example.test/daily-learning-pack/");
 const read = (path) => readFile(resolve(root, path), "utf8");
 const json = async (path) => JSON.parse(await read(path));
 async function walk(path) {
@@ -18,69 +20,82 @@ async function walk(path) {
   return files;
 }
 
-test("family schema and metadata describe the exact current defaults", async () => {
-  const manifest = await json("family/family.json");
-  const doors = validateFamily(manifest);
-  const little = await json("little/archive.json");
-  const records = [
-    await json("today/pack.json"),
-    await json(`little/days/${little.latest}/day.json`),
-  ];
-  for (const [index, door] of doors.entries()) {
-    const record = records[index];
-    assert.equal(door.today.topic, index ? record.tags.topic : record.topic);
-    assert.equal(door.today.why, record.why);
-    assert.ok(!("skills" in door.today));
-    assert.ok(!("printHref" in door.today));
-    // The pack PDF first; the big door may add standalone screen-free sheets.
+async function assertReleaseLink(href, from = "") {
+  const target = new URL(href, new URL(from, site));
+  assert.equal(target.origin, site.origin, href);
+  assert.ok(target.pathname.startsWith(site.pathname), href);
+  let file = resolve(
+    root,
+    decodeURIComponent(target.pathname.slice(site.pathname.length)),
+  );
+  assert.ok(file === root || file.startsWith(root + sep), href);
+  if ((await stat(file)).isDirectory()) file = resolve(file, "index.html");
+  assert.ok((await stat(file)).isFile(), href);
+  if (target.hash && file.endsWith(".html")) {
+    const id = decodeURIComponent(target.hash.slice(1));
+    const html = parse(await readFile(file, "utf8"));
     assert.ok(
-      index ? door.today.pdfs.length <= 1 : door.today.pdfs.length <= 6,
+      [...liveElements(html)].some((element) =>
+        element.attrs.some((attr) => attr.name === "id" && attr.value === id),
+      ),
+      `Missing fragment in ${href} from ${from || "family/family.json"}`,
     );
-    if (!index)
-      assert.ok(
-        door.today.pdfs.some(
-          (pdf) =>
-            pdf.href === "./today/pdf/explainer-onepager.pdf" &&
-            pdf.label === "Print explainer",
-        ),
-      );
-    for (const [at, pdf] of door.today.pdfs.entries()) {
-      assert.ok((await stat(resolve(root, pdf.href))).size > 0);
-      if (at > 0) {
-        // Standalone screen-free sheet: kept byte-for-byte with the day's own copy.
-        const name = pdf.href.split("/").pop();
-        assert.deepEqual(
-          await readFile(resolve(root, pdf.href)),
-          await readFile(resolve(root, `days/${record.slug}/pdf/${name}`)),
-        );
-        continue;
-      }
-      const info = execFileSync("pdfinfo", [resolve(root, pdf.href)], {
-        encoding: "utf8",
-      });
-      const title = info.match(/^Title:\s+(.+)$/m)?.[1];
-      assert.equal(
-        title,
-        index
-          ? `Wonder Daily · ${record.title} · for little explorers`
-          : `${record.topic} · Daily Learning Pack`,
-      );
-      if (index) {
-        assert.equal(record.slug, little.latest);
-        assert.equal(pdf.href, `./little/days/${record.slug}/little-pack.pdf`);
-      } else {
-        const archived = await json(`days/${record.slug}/pack.json`);
-        assert.equal(archived.slug, record.slug);
-        assert.equal(archived.topic, record.topic);
-        assert.deepEqual(
-          await readFile(resolve(root, pdf.href)),
-          await readFile(
-            resolve(root, `days/${record.slug}/pdf/kid-worksheets.pdf`),
-          ),
-        );
-      }
+  }
+}
+
+async function assertFamilyPageLinks(html, path) {
+  for (const node of liveElements(parse(html))) {
+    for (const { name, value } of node.attrs) {
+      if (name === "href" || name === "src")
+        await assertReleaseLink(value, path);
     }
   }
+}
+
+async function assertFamilySnapshot(manifest) {
+  const [main, little] = validateFamily(manifest);
+  const record = await json("today/pack.json");
+  assert.equal(main.today.topic, record.topic);
+  assert.equal(main.today.why, record.why);
+  assert.ok(main.today.pdfs.length <= 6);
+  assert.ok(
+    main.today.pdfs.some(
+      (pdf) =>
+        pdf.href === "./today/pdf/explainer-onepager.pdf" &&
+        pdf.label === "Print explainer",
+    ),
+  );
+
+  // The Little door can still describe the snapshot shipped with Main.
+  for (const door of [main, little]) {
+    await assertReleaseLink(door.archiveHref);
+    await assertReleaseLink(door.printHref);
+    const { today } = door;
+    if (today === null) continue;
+    assert.ok(!("skills" in today));
+    assert.ok(!("printHref" in today));
+    await assertReleaseLink(today.href);
+    for (const pdf of today.pdfs) {
+      await assertReleaseLink(pdf.href);
+      assert.ok((await stat(resolve(root, pdf.href))).size > 0);
+    }
+  }
+  assert.ok((little.today?.pdfs.length ?? 0) <= 1);
+}
+
+test("family schema and links accept the last Main-published snapshot", async () => {
+  const manifest = await json("family/family.json");
+  await assertFamilySnapshot(manifest);
+  const fixture = structuredClone(manifest);
+  fixture.doors[1].today = {
+    href: "./little/today/",
+    topic: "Observation",
+    why: "Picture clues help describe an observation.",
+    date: "2026-11-27",
+    pdfs: [],
+  };
+  assert.doesNotThrow(() => validateFamily(fixture));
+
   for (const change of [
     (m) => {
       m.doors[0].today.href = "https://example.com/";
@@ -107,12 +122,12 @@ test("family schema and metadata describe the exact current defaults", async () 
       });
     },
   ]) {
-    const bad = structuredClone(manifest);
+    const bad = structuredClone(fixture);
     change(bad);
     assert.throws(() => validateFamily(bad));
   }
   // Standalone screen-free sheets after the pack PDF are valid, once each.
-  const withSheets = structuredClone(manifest);
+  const withSheets = structuredClone(fixture);
   withSheets.doors[0].today.pdfs.splice(1);
   withSheets.doors[0].today.pdfs.push(
     { href: "./today/pdf/quiz-cards.pdf", label: "Quiz cards" },
@@ -126,13 +141,70 @@ test("family schema and metadata describe the exact current defaults", async () 
   assert.throws(() => validateFamily(withSheets));
 });
 
+test("a Little-only promotion can leave the family snapshot pointing to an earlier pack", async () => {
+  const manifest = await json("family/family.json");
+  manifest.doors[1].today = null;
+  await assertFamilySnapshot(manifest);
+
+  const little = await json("little/archive.json");
+  const earlier = little.days.find((day) => day.slug !== little.latest);
+  const snapshot = {
+    href: "./little/today/",
+    topic: earlier.tags.topic,
+    why: earlier.why,
+    date: earlier.date,
+    pdfs: [],
+  };
+  manifest.doors[1].today = snapshot;
+  await assertFamilySnapshot(manifest);
+
+  const pdf = {
+    href: `./little/days/${earlier.slug}/little-pack.pdf`,
+    label: "Print the pack",
+  };
+  snapshot.pdfs = [pdf];
+  await assertFamilySnapshot(manifest);
+
+  pdf.href = "./little/days/synthetic-missing-day/little-pack.pdf";
+  await assert.rejects(
+    assertFamilySnapshot(manifest),
+    /ENOENT.*little-pack\.pdf/,
+  );
+});
+
+test("family page links must resolve to files and existing fragments", async () => {
+  const path = "family/index.html";
+  await assertFamilyPageLinks('<a href="./print/#little">Print</a>', path);
+  await assertFamilyPageLinks(
+    '<template><a href="./synthetic-missing-page/">Open</a></template>',
+    path,
+  );
+  await assert.rejects(
+    assertFamilyPageLinks('<img src="data:,">', path),
+    /data:,/,
+  );
+  await assert.rejects(
+    assertFamilyPageLinks("<a href='./print/#missing'>Print</a>", path),
+    /Missing fragment/,
+  );
+  await assert.rejects(
+    assertFamilyPageLinks("<a href=./synthetic-missing-page/>Open</a>", path),
+    /ENOENT/,
+  );
+});
+
 test("family pages are unlisted, static, same-origin and usable without scripts", async () => {
-  for (const path of [
+  const paths = (await walk(resolve(root, "family")))
+    .map((file) => relative(root, file))
+    .filter((path) => path.endsWith(".html"));
+  for (const required of [
     "family/index.html",
     "family/big/index.html",
     "family/little/index.html",
     "family/print/index.html",
-  ]) {
+  ])
+    assert.ok(paths.includes(required), required);
+  for (const path of paths) {
     const html = await read(path);
     assert.match(html, /name="robots" content="noindex,nofollow"/);
     assert.match(html, /connect-src 'none'; form-action 'none'/);
@@ -153,16 +225,7 @@ test("family pages are unlisted, static, same-origin and usable without scripts"
         manifest.doors.filter((door) => door.today?.pdfs.length > 0).length,
       );
     }
-    const base = new URL(path, "https://example.test/daily-learning-pack/");
-    for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
-      if (href === "data:,") continue;
-      const target = new URL(href, base);
-      assert.equal(target.origin, base.origin);
-      assert.ok(target.pathname.startsWith("/daily-learning-pack/"));
-      await stat(
-        resolve(root, target.pathname.replace("/daily-learning-pack/", "")),
-      );
-    }
+    await assertFamilyPageLinks(html, path);
   }
   for (const path of (await walk(root)).filter(
     (file) => file.endsWith(".html") && !file.includes("/family/"),

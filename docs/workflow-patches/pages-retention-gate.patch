@@ -1,0 +1,25 @@
+diff --git a/.github/workflows/pages.yml b/.github/workflows/pages.yml
+index 20a958e..156ef09 100644
+--- a/.github/workflows/pages.yml
++++ b/.github/workflows/pages.yml
+@@ -3,6 +3,11 @@ on:
+   push:
+     branches: [main]
+   workflow_dispatch:
++    inputs:
++      previous_release_sha:
++        description: Full commit SHA of the previous release
++        required: true
++        type: string
+ permissions:
+   contents: read
+ concurrency:
+@@ -29,6 +34,8 @@ jobs:
+           test -f dist/.nojekyll
+           test -f src/archive.css
+           test -f src/archive-render.mjs
++      - name: Check archive retention
++        run: node --test tests/archive-retention.test.mjs
+       - uses: actions/configure-pages@v5
+       - uses: actions/upload-pages-artifact@v3
+         with:
