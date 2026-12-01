@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "how-reclining-chairs-work",
+      "band": "6-8",
+      "topic": "how reclining chairs work",
+      "why": "Watching the footrest open, pinning cardboard strips and listening for clicks helps your child explain how linked bars, springs and a ratchet move a chair.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "skip-next",
+        "skip-missing"
+      ],
+      "date": "2026-12-01",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "a-paper-boat-2026-11-26",
       "band": "6-8",
       "topic": "a paper boat up close",

@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T06:12:00.431Z",
-  "latest": "a-paper-boat-2026-11-26",
+  "generatedAt": "2026-12-01T14:28:30.525Z",
+  "latest": "how-reclining-chairs-work",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "how-reclining-chairs-work",
+      "date": "2026-12-01",
+      "topic": "how reclining chairs work",
+      "title": "The Hidden Machine Inside a Recliner",
+      "teaser": "Watch from the side as a seated helper pulls the handle. Then find the steel bars and scissor arms, hear a ratchet click, build a cardboard linkage and meet the chair that copies floating astronauts.",
+      "href": "./days/how-reclining-chairs-work/",
+      "latest": true
+    },
     {
       "slug": "a-paper-boat-2026-11-26",
       "date": "2026-11-26",
@@ -11,7 +20,7 @@
       "title": "The Hidden Tricks of a Paper Boat",
       "teaser": "Float a paper boat down the curb, then tip it with a pebble, power it with soap, read a ship's load lines and meet a ship made of concrete.",
       "href": "./days/a-paper-boat-2026-11-26/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "morning-dew-2026-11-24",
