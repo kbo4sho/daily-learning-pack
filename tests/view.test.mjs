@@ -71,8 +71,8 @@ test("committed archive landing and the child’s /today/ are present", async ()
   assert.doesNotMatch(landing, /quiet paper, quiet ink/i);
   const todayPack = JSON.parse(await read("dist/today/pack.json"));
   assert.equal(todayPack.slug, latest.slug);
-  assert.equal(latest.slug, "a-paper-boat-2026-11-26");
-  assert.equal(latest.date, "2026-11-26");
+  assert.equal(latest.slug, "how-reclining-chairs-work");
+  assert.equal(latest.date, "2026-12-01");
   const fingerprints = json.days.find((day) => day.slug === "fingerprints");
   assert.equal(fingerprints.date, "2026-10-07");
   assert.equal(fingerprints.latest, false);
@@ -90,6 +90,7 @@ test("committed archive landing and the child’s /today/ are present", async ()
   assert.deepEqual(
     json.days.map((day) => day.slug),
     [
+      "how-reclining-chairs-work",
       "a-paper-boat-2026-11-26",
       "morning-dew-2026-11-24",
       "an-ant-trail",
@@ -164,26 +165,30 @@ test("committed archive landing and the child’s /today/ are present", async ()
   assert.equal(todayPack.math.tasks.length, 12);
   assert.deepEqual(
     todayPack.math.tasks.map((t) => t.answer),
-    [42, 33, 63, 36, 44, 35, 85, 34, 47, 25, 91, 38],
+    [40, 10, 30, 16, 28, 55, 60, 66, 80, 75, 95, 83],
   );
   assert.equal(new Set(todayPack.math.tasks.map((t) => t.answer)).size, 12);
-  assert.equal(todayPack.mathTemplate, "story-problems");
+  assert.equal(todayPack.mathTemplate, "pattern-detective");
   assert.equal(new Set(todayPack.math.tasks.map((t) => t.skill)).size, 2);
   assert.deepEqual(
-    todayPack.math.tasks.map(({ skill, operands }) => [skill, ...operands]),
+    todayPack.math.tasks.map(({ skill, step, blankIndex }) => [
+      skill,
+      step,
+      blankIndex,
+    ]),
     [
-      ["one-step-add", 24, 18],
-      ["one-step-subtract", 50, 17],
-      ["one-step-add", 36, 27],
-      ["one-step-subtract", 81, 45],
-      ["one-step-add", 15, 29],
-      ["one-step-subtract", 64, 29],
-      ["one-step-add", 47, 38],
-      ["one-step-subtract", 90, 56],
-      ["one-step-add", 28, 19],
-      ["one-step-subtract", 73, 48],
-      ["one-step-add", 55, 36],
-      ["one-step-subtract", 100, 62],
+      ["skip-next", 10, 3],
+      ["skip-missing", 2, 2],
+      ["skip-next", 5, 3],
+      ["skip-missing", 2, 1],
+      ["skip-next", 2, 3],
+      ["skip-missing", 10, 2],
+      ["skip-next", 5, 3],
+      ["skip-missing", 2, 2],
+      ["skip-next", 10, 3],
+      ["skip-missing", 5, 2],
+      ["skip-next", 5, 3],
+      ["skip-missing", 10, 2],
     ],
   );
   assert.equal(todayPack.onRequest, undefined);
