@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "how reclining chairs work",
-        "why": "Watching the footrest open, pinning cardboard strips and listening for clicks helps your child explain how linked bars, springs and a ratchet move a chair.",
-        "date": "2026-12-01",
+        "topic": "the shortest shadow of the day",
+        "why": "Chalking a stick's shadow tips all day, then lighting a ball of play dough, helps your child explain why shadows shrink and why clocks and sun disagree.",
+        "date": "2026-12-02",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/lab-page.pdf",
-            "label": "Table-top lab"
+            "href": "./today/pdf/quiz-cards.pdf",
+            "label": "Quiz cards"
           },
           {
-            "href": "./today/pdf/lab-page-key.pdf",
-            "label": "Grown-ups: table-top lab guide"
+            "href": "./today/pdf/quiz-cards-key.pdf",
+            "label": "Grown-ups: quiz cards answer key"
           }
         ]
       }
