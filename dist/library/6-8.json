@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "shadows-at-noon-2026-12-02",
+      "band": "6-8",
+      "topic": "the shortest shadow of the day",
+      "why": "Chalking a stick's shadow tips all day, then lighting a ball of play dough, helps your child explain why shadows shrink and why clocks and sun disagree.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "equal-groups",
+        "array"
+      ],
+      "date": "2026-12-02",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "how-reclining-chairs-work",
       "band": "6-8",
       "topic": "how reclining chairs work",

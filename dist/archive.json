@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T14:28:30.525Z",
-  "latest": "how-reclining-chairs-work",
+  "generatedAt": "2026-12-02T06:44:41.849Z",
+  "latest": "shadows-at-noon-2026-12-02",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "shadows-at-noon-2026-12-02",
+      "date": "2026-12-02",
+      "topic": "the shortest shadow of the day",
+      "title": "The Shortest Shadow of the Day",
+      "teaser": "Chalk a stick's shadow tips all day to find the shortest. Then meet round suns under a tree, a clock that disagrees with the sun, and a play-dough ball that shows how shadows measured Earth.",
+      "href": "./days/shadows-at-noon-2026-12-02/",
+      "latest": true
+    },
     {
       "slug": "how-reclining-chairs-work",
       "date": "2026-12-01",
@@ -11,7 +20,7 @@
       "title": "The Hidden Machine Inside a Recliner",
       "teaser": "Watch from the side as a seated helper pulls the handle. Then find the steel bars and scissor arms, hear a ratchet click, build a cardboard linkage and meet the chair that copies floating astronauts.",
       "href": "./days/how-reclining-chairs-work/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "a-paper-boat-2026-11-26",

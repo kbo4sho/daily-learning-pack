@@ -1,31 +1,30 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "how-reclining-chairs-work",
-  "topic": "how reclining chairs work",
-  "why": "Watching the footrest open, pinning cardboard strips and listening for clicks helps your child explain how linked bars, springs and a ratchet move a chair.",
-  "teaser": "Watch from the side as a seated helper pulls the handle. Then find the steel bars and scissor arms, hear a ratchet click, build a cardboard linkage and meet the chair that copies floating astronauts.",
+  "slug": "shadows-at-noon-2026-12-02",
+  "topic": "the shortest shadow of the day",
+  "why": "Chalking a stick's shadow tips all day, then lighting a ball of play dough, helps your child explain why shadows shrink and why clocks and sun disagree.",
+  "teaser": "Chalk a stick's shadow tips all day to find the shortest. Then meet round suns under a tree, a clock that disagrees with the sun, and a play-dough ball that shows how shadows measured Earth.",
   "aliases": [
-    "how reclining chairs work",
-    "recliner",
-    "four-bar linkage",
-    "scissor arms",
-    "ratchet and pawl",
-    "wall hugger recliner",
-    "zero-gravity chair",
-    "neutral body posture"
+    "solar noon",
+    "shortest shadow",
+    "sun compass",
+    "pinhole spots",
+    "Eratosthenes",
+    "Lahaina Noon",
+    "shadow stick"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "pattern-detective",
+  "mathTemplate": "groups-and-arrays",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "skip-next",
-      "skip-missing"
+      "equal-groups",
+      "array"
     ],
     "format": "curiosity-day"
   },
@@ -34,475 +33,403 @@
     8
   ],
   "editionLabel": "Wonder Daily",
-  "wonderLabel": "Recliner",
-  "title": "The Hidden Machine Inside a Recliner",
-  "question": "How can one pull and one lean move a whole chair?",
-  "idea": "Steel bars pinned into loops make a linkage: one bar of a four-bar loop stays still, and when a side bar swings, the other two follow and swing back with it. Scissor arms carry the footrest, springs help it pop out, a ratchet can hold each angle, and zero-gravity chairs copy the way bodies rest when they float.",
+  "wonderLabel": "Shadow",
+  "title": "The Shortest Shadow of the Day",
+  "question": "Why is the shortest shadow of the day not always at twelve o'clock?",
+  "idea": "A stick's shadow is shortest at solar noon, when the sun is highest, and in most of the United States it points about north. The clock follows a time zone while the sun follows your own spot on Earth, so the two can disagree. Gaps in leaves drop round pictures of the sun, shadow edges blur because the sun is a disk, and shadows at two places once measured the whole Earth.",
   "curiosity": {
-    "intro": "Watch someone pull a recliner handle while you stand clear of the footrest. Then peek at the hidden bars, the scissor arms, the clicking teeth and a chair that copies astronauts.",
-    "carryForward": "Next time a chair, a lamp or a folding table moves, look for the bars and pins that link its parts.",
+    "intro": "Watch a stick's shadow shrink and grow through the day. Then find the sun compass in the chalk dots, the clock that disagrees with the sun, round suns under leaves and a play-dough Earth.",
+    "carryForward": "Next time the sun is out, check whether your shadow is shorter than it was this morning.",
     "questions": [
       {
-        "id": "linkage",
+        "id": "compass",
         "plate": "reach",
-        "question": "How can one push move a whole chair?",
-        "notice": "Find the flat steel bars, the round pins that join them, and the four-sided loops they make under the seat.",
-        "say": "Four bars pinned into a loop make a four-bar linkage. When one bar stays still, the other three can only swing along one path, so moving one bar steers the rest. Three bars pinned into a triangle cannot swing at all. Recliner makers chain several four-bar loops together, so one lean can tip the back, raise the footrest and slide the seat forward at once.",
-        "try": "With a helper, cut four strips from a cereal box and punch a hole near each end. Join the corners with paper fasteners to make a loop. Hold the bottom strip still on the table and push a side strip. What do the top and the other side do?"
+        "question": "Which way does the shortest shadow point?",
+        "notice": "Find the pot with the stick, the curved row of chalk dots, and the one line that runs straight from the pot to the closest dot.",
+        "say": "At solar noon the sun is at its highest, so a shadow is at its shortest. In most of the United States, the sun then sits in the southern half of the sky, so the shortest shadow of all points about north. Two dots where the shadow was the same length, one in the morning and one in the afternoon, line up about east to west.",
+        "try": "With a helper, set a stick straight up in a pot of sand on flat ground, and leave the pot in the same spot all day. Every hour, chalk a dot at the shadow's tip. Which dot is closest to the stick? For a closer guess, add a dot every ten minutes near midday. Never look straight at the sun."
       },
       {
-        "id": "scissor",
+        "id": "clock",
         "plate": "change",
-        "question": "How does the footrest fold out of nowhere?",
-        "notice": "Find the X of the criss-cross scissor arms, point to the round rivet in its middle, and trace its bars from there out to the footrest.",
-        "say": "Scissor arms are pairs of bars crossed and pinned in the middle, like scissors. Chain a few crossed pairs together, and a small move at one end becomes a long reach at the other. Stretching a spring stores energy, so when the handle lets the lock go, the spring pulls the footrest open.",
-        "try": "With a helper, cut four more equal strips. Make two Xs, each pinned in the middle with a paper fastener. Join the two facing pairs of ends with two more fasteners. Squeeze the back ends together and watch how far the front ends travel."
+        "question": "Why isn't the shortest shadow at twelve o'clock?",
+        "notice": "Look at the clock and at the stick's shadow in the same picture. What could you mark next to find out whether the shadow is still shrinking?",
+        "say": "A clock follows its time zone, a wide stripe of land that shares one time. The sun follows your own spot on Earth, arriving about four minutes later for each degree you live farther west. Some places set clocks ahead an hour for summer, and there the shortest shadow can land near one o'clock. Earth's tilt and path also make sun noon drift a little.",
+        "try": "Check a clock each time you chalk a dot. What time was it when the shadow was closest to the stick?"
       },
       {
-        "id": "ratchet",
+        "id": "pinhole",
         "plate": "notice",
-        "question": "Why do some chairs click as they tip back?",
-        "notice": "Find the row of saw-shaped teeth, each with a gentle slope and a steep side, and the little metal tongue tucked into one notch.",
-        "say": "That is a ratchet and pawl. The pawl slides over the teeth one way, click, click, click, but it catches in a notch if pushed the other way. So the back stays at the angle you picked until a lever lifts the pawl free.",
-        "try": "Have a helper loop a zip tie around a cardboard tube, never around a finger. Slide the strap in one click, then try to pull it back out. A tiny pawl inside catches the teeth, like a clicking chair."
+        "question": "Why are the spots of light under a tree round?",
+        "notice": "Find the bright coins of light among the leaf shadows. Then look at the stick's shadow: where is its edge crisp, and where is it soft?",
+        "say": "A small gap high above the ground works like a pinhole and drops a tiny picture of the sun. The sun is round, so each picture is round, or a stretched oval when the light lands at a slant. The sun is a disk, not a dot, so shadow edges blur too. The higher the maker of a shadow is above the ground, the fuzzier its edge.",
+        "try": "Cross your fingers to make a small gap and hold it near a sheet of paper in the sun. Then lift it higher. How does the patch of light change? Then hold a pencil just above the paper and lift it higher. What happens to its shadow's edge?"
       },
       {
-        "id": "zerogravity",
-        "plate": "keep",
-        "question": "Why do zero-gravity chairs lift your knees?",
-        "notice": "Find how far the seat tilts back and how the leg rest lifts the knees a little higher than the seat.",
-        "say": "In space, with no up or down, a relaxed astronaut's body often settles into a curled shape called the neutral body posture, with knees and hips bent. Zero-gravity chairs copy part of that shape. Lifting the legs near heart height spreads your weight across your back and legs.",
-        "try": "Lie on the floor with your legs resting on a couch cushion. Then lie flat with no cushion. Which way feels more restful for your back?"
+        "id": "measure",
+        "plate": "return",
+        "question": "How did shadows help measure the whole Earth?",
+        "notice": "Find the two toothpicks in the ball. One faces the light, and one sits higher up on the curve.",
+        "say": "About 2,200 years ago, Eratosthenes heard that on the longest day of the year, noon sunlight lit the bottom of a deep well in Syene. At noon that day in Alexandria, to the north, a stick's shadow showed sunlight slanting by about one fiftieth of a circle. The sun is so far away that its light arrives nearly parallel, so the ground must curve. He multiplied the distance between the towns by fifty to estimate Earth's size.",
+        "try": "A helper pushes two toothpicks straight out of a ball of play dough, one facing a flashlight and one higher up. Dim the room, then aim the flashlight at the ball from across the table, away from faces. Which toothpick has the longer shadow? Keep the toothpick tips away from faces."
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/how-reclining-chairs-work/01-handle.jpg",
-      "original": "assets/how-reclining-chairs-work/01-handle.png",
-      "foldSrc": "assets/how-reclining-chairs-work/01-handle-fold.jpg",
-      "title": "One pull, two moves",
-      "alt": "In a sunny living room, Big Wonderer kneels on the rug beside a soft oatmeal recliner and points one mitten at a small wooden pull handle on its side, while Little Wonderer stands in front of the raised padded footrest and points at it. Steel bars and coiled springs peek out beneath the footrest.",
-      "caption": "One pull of the side handle and the footrest swings up. How can one pull move so many parts?"
+      "src": "assets/shadows-at-noon-2026-12-02/01-wake.jpg",
+      "original": "assets/shadows-at-noon-2026-12-02/01-wake.png",
+      "foldSrc": "assets/shadows-at-noon-2026-12-02/01-wake-fold.jpg",
+      "title": "A stick in the sun",
+      "alt": "A sunny backyard: Big Wonderer crouches low on grey paving beside a terracotta pot holding a wooden stick with a short shadow, while Little Wonderer stands beside it pointing across the paving. Five small round white chalk dots lie in a shallow arc on the paving beyond the stick's shadow.",
+      "caption": "Chalk dots mark the tip of a stick's shadow through the day. Which dot is closest?"
     },
     {
       "id": "reach",
-      "src": "assets/how-reclining-chairs-work/02-linkage.jpg",
-      "original": "assets/how-reclining-chairs-work/02-linkage.png",
-      "foldSrc": "assets/how-reclining-chairs-work/02-linkage-fold.jpg",
-      "title": "Bars and pins",
-      "alt": "A side view of a recliner's bare steel frame with the cushions left out: flat grey bars of different lengths joined by round rivet pivots form linked four-sided loops under the tipped-back seat back and the raised footrest, with two coiled springs stretched between bars.",
-      "caption": "Steel bars pinned at round pivots form four-bar loops. The frame stays still; one bar swings, and the rest follow."
+      "src": "assets/shadows-at-noon-2026-12-02/02-reach.jpg",
+      "original": "assets/shadows-at-noon-2026-12-02/02-reach.png",
+      "foldSrc": "assets/shadows-at-noon-2026-12-02/02-reach-fold.jpg",
+      "title": "Chalk makes a curve",
+      "alt": "Seen from above, a terracotta pot of sand with a wooden stick stands on grey paving, lit from below so the stick's own shadow runs up the page along the shortest middle chalk line to a round white dot. Six more thin white chalk lines fan out on either side, longer toward the sides, each ending in a round white dot, and the dots trace a rough curve. A piece of chalk lies beside the pot.",
+      "caption": "The chalk tips trace a rough curve. The shortest line points about north in most of the United States."
     },
     {
       "id": "change",
-      "src": "assets/how-reclining-chairs-work/03-footrest.jpg",
-      "original": "assets/how-reclining-chairs-work/03-footrest.png",
-      "foldSrc": "assets/how-reclining-chairs-work/03-footrest-fold.jpg",
-      "title": "Scissor arms",
-      "alt": "The front of an oatmeal recliner seen from low at the side: the padded footrest is held out and up on criss-cross grey steel scissor arms joined by round rivets.",
-      "caption": "The footrest rides out on criss-cross scissor arms. Each crossed pair adds reach, carrying the footrest out and up."
+      "src": "assets/shadows-at-noon-2026-12-02/03-change.jpg",
+      "original": "assets/shadows-at-noon-2026-12-02/03-change.png",
+      "foldSrc": "assets/shadows-at-noon-2026-12-02/03-change-fold.jpg",
+      "title": "Clock noon, sun noon",
+      "alt": "A garden shed wall with a round cream wall clock whose two hands point straight up at twelve, above a terracotta pot with a wooden stick that casts a short grey shadow across the paving, with one small white chalk dot just past its tip.",
+      "caption": "The clock says twelve. What would you mark next to see if the shadow is still shrinking?"
     },
     {
       "id": "notice",
-      "src": "assets/how-reclining-chairs-work/04-ratchet.jpg",
-      "original": "assets/how-reclining-chairs-work/04-ratchet.png",
-      "foldSrc": "assets/how-reclining-chairs-work/04-ratchet-fold.jpg",
-      "title": "The clicks",
-      "alt": "A close-up of two separate grey steel parts. A plate shaped like a quarter of a toothed wheel turns on a large round rivet in its corner, with saw-shaped teeth, each with a sloping side and a steep side, along its curved edge. Beside it stands a separate upright bracket on its own rivet, and a short flat pawl hinged at the top of that bracket reaches over to rest its tip in a notch against the steep side of a tooth.",
-      "caption": "Ratchet and pawl: the pawl rides up each tooth's slope, then catches a steep side and holds the back at that angle."
+      "src": "assets/shadows-at-noon-2026-12-02/04-notice.jpg",
+      "original": "assets/shadows-at-noon-2026-12-02/04-notice.png",
+      "foldSrc": "assets/shadows-at-noon-2026-12-02/04-notice-fold.jpg",
+      "title": "Round suns, soft edges",
+      "alt": "Dappled shade under a leafy tree: many round bright coins of sunlight lie on the paving among blue-grey leaf shadows, and a wooden stick in a terracotta pot casts a long shadow with a softer edge toward its tip.",
+      "caption": "Small, high leaf gaps can draw tiny pictures of the sun. A shadow's edge blurs because the sun is a disk."
     },
     {
       "id": "return",
-      "src": "assets/how-reclining-chairs-work/05-model.jpg",
-      "original": "assets/how-reclining-chairs-work/05-model.png",
-      "foldSrc": "assets/how-reclining-chairs-work/05-model-fold.jpg",
-      "title": "A cardboard chair",
-      "alt": "At a low wooden table by a sunny window, a model made of four brown cardboard strips joined at the corners by brass paper fasteners stands leaning on the tabletop, with spare strips and a small dish of fasteners beside it. Big Wonderer leans in from one side to look, and Little Wonderer sits on a grey cushion on the other side, watching closely.",
-      "caption": "Four cardboard strips pinned in a loop: hold the bottom strip, push a side, and the rest swing along like the chair's bars."
+      "src": "assets/shadows-at-noon-2026-12-02/05-return.jpg",
+      "original": "assets/shadows-at-noon-2026-12-02/05-return.png",
+      "foldSrc": "assets/shadows-at-noon-2026-12-02/05-return-fold.jpg",
+      "title": "One light, two shadows",
+      "alt": "Big Wonderer leans over a low wooden table and Little Wonderer sits on a cushion, both watching a pale ball of play dough with two toothpicks in it, lit by a small flashlight glowing from the left end of the table. One toothpick faces the flashlight and one sits higher up on the curve.",
+      "caption": "One flashlight, two toothpicks. The one facing the light has almost no shadow."
     },
     {
       "id": "keep",
-      "src": "assets/how-reclining-chairs-work/06-zerogravity.jpg",
-      "original": "assets/how-reclining-chairs-work/06-zerogravity.png",
-      "foldSrc": "assets/how-reclining-chairs-work/06-zerogravity-fold.jpg",
-      "title": "Resting like floating",
-      "alt": "An empty folding zero-gravity lounge chair with an oatmeal fabric sling and a grey tube frame sits partly reclined on a wooden porch at dusk, its sling curving from a padded headrest down to the foot end. Beyond the porch rail, faint stars and a thin crescent moon hang in a deep blue-grey sky.",
-      "caption": "Tipped all the way back, a zero-gravity chair lifts your legs, copying the curled shape bodies often take when they float."
+      "src": "assets/shadows-at-noon-2026-12-02/06-keep.jpg",
+      "original": "assets/shadows-at-noon-2026-12-02/06-keep.png",
+      "foldSrc": "assets/shadows-at-noon-2026-12-02/06-keep-fold.jpg",
+      "title": "Where shadows vanish",
+      "alt": "On a pale sandy beach at noon, a wooden stick stands in a terracotta pot with only a tiny soft shadow at its foot, with a calm blue-grey sea, small rocks and a high pale sky behind.",
+      "caption": "When the noon sun stands overhead, a stick's shadow can shrink to a tiny coin."
     }
   ],
   "reading": {
-    "title": "The chair that moves all at once",
+    "title": "The day a shadow shrinks",
     "coverPlate": "wake",
-    "coverText": "Watch one pull of a recliner handle. Then find the hidden bars, the scissor arms and the clicking teeth that move and hold the chair.",
+    "coverText": "Chalk a stick's shadow tips through the day. Then find the sun compass, a clock that disagrees with the sun, round suns under leaves and a play-dough Earth.",
     "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "One pull, two moves",
-        "passage": "In the living room stands a big, soft armchair. Little Wonderer finds a small handle on its side. Someone sits in the chair first, and the little one stands well back. Then the handle gets a pull. Pop! A padded footrest swings up from under the seat. Leaning back tips the back down, and the seat slides forward a little. How can one pull and one lean move so many parts?",
-        "prompt": "What happens after the pull and after the lean?",
+        "title": "A stick in the sun",
+        "passage": "On a sunny morning, Little Wonderer plants a stick in a pot of sand, and Big Wonderer chalks a dot at the tip of its shadow. Each hour, they add a new dot. The shadow shrinks, and the dots creep toward the stick. Around midday, the dots turn and creep away again. When is the shadow shortest?",
+        "prompt": "When is the stick's shadow shortest?",
         "foldable": {
-          "heading": "One pull, two moves",
-          "body": "One pull pops the footrest up. A lean tips the back down. How can one chair move so many parts?"
+          "heading": "A stick in the sun",
+          "body": "Chalk a dot at the tip of a stick's shadow each hour. The dots creep closer, then turn and creep away."
         }
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "Bars and pins",
-        "passage": "Here is the secret under the cloth. Flat steel bars hide beneath the seat. Round pins called pivots join them. Four bars pinned in a loop make a linkage. In a chair, the frame is the bar that stays still. When one bar swings, the rest must follow along one path. Some linkages even slide the seat forward, so the back can tip without bumping the wall.",
-        "prompt": "What happens to the other bars when one bar swings?",
+        "title": "Chalk makes a curve",
+        "passage": "Look at the chalk dots from above. They make a rough curve, with the first and last dots far from the stick on opposite sides. One dot sits closest to the stick. The line to that dot is the shortest shadow we measured, close to the day's shortest. In most of the United States, it points about north, so a stick and some chalk make a sun compass.",
+        "prompt": "Which way does the shortest shadow point?",
         "foldable": {
-          "heading": "Bars and pins",
-          "body": "Steel bars joined by pins make a linkage. The frame stays still. When one bar swings, the rest follow along one path."
+          "heading": "Chalk makes a curve",
+          "body": "The dots form a rough curve. The shortest shadow points about north in most of the United States, like a compass."
         }
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "Scissor arms",
-        "passage": "Here is a surprise. The footrest rides out on criss-cross scissor arms, like a stretchy grabber toy. When the arms open, the footrest pushes out and up. Stretched springs under the seat help it pop out when the handle lets go. A push of your legs folds the arms flat again, and the footrest tucks away.",
-        "prompt": "What helps the footrest pop out?",
+        "title": "Clock noon, sun noon",
+        "passage": "Here is a surprise. The clock says twelve, but the shadow is still shrinking. Clocks follow time zones, wide stripes of land that share one time. The sun follows your own spot on Earth. Some places set clocks ahead an hour for summer. There, the shortest shadow can land near one o'clock. A shadow keeps sun time.",
+        "prompt": "Why can the clock say twelve while the shadow keeps shrinking?",
         "foldable": {
-          "heading": "Scissor arms",
-          "body": "The footrest rides on criss-cross scissor arms. Springs help it pop out, and a push of your legs folds it away."
+          "heading": "Clock noon, sun noon",
+          "body": "The clock can say twelve while the shadow is still shrinking. Shadows follow the sun, not the clock."
         }
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "The clicks",
-        "passage": "Here is a clue you can hear. Some chairs click as they tip back, like many beach loungers. Inside is a ratchet, a metal plate with a row of teeth. A little tongue of metal called a pawl drops into each notch. It holds the back steady until a lever lifts it free. Other recliners skip the clicks and balance you with springs.",
-        "prompt": "What does the pawl drop into?",
+        "title": "Round suns, soft edges",
+        "passage": "Under a tree, the paving is covered in bright coins of light. Most coins are round, though the leaf gaps are all different shapes. Each small, high gap works like a pinhole and draws a tiny picture of the sun. Nearby, the stick's shadow has a soft edge, because the sun is a disk, not a dot. The tip, cast by the top of the stick, is the blurriest part.",
+        "prompt": "What makes the spots under the tree round?",
         "foldable": {
-          "heading": "The clicks",
-          "body": "Clicking chairs hide a ratchet. A little pawl drops into each notch and holds the back at that angle."
+          "heading": "Round suns, soft edges",
+          "body": "Gaps between leaves are pinholes that draw tiny pictures of the sun. The sun is a disk, so shadow edges blur."
         }
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "A cardboard chair",
-        "passage": "Back at the table, Big Wonderer cuts four cardboard strips. Paper fasteners pin their corners into one loop. The little one holds the bottom strip still and pushes a side strip. The top and the other side swing along with it. So the guess changes. The chair is one linked machine, where every bar answers every push.",
-        "prompt": "What did the cardboard model show about how the chair's parts move?",
+        "title": "One light, two shadows",
+        "passage": "Indoors, Big Wonderer rolls a ball of play dough and sticks two toothpicks in it. A flashlight shines from across the table. The guess changes. The little one thought one sun makes the same shadow everywhere. But the toothpick facing the light has almost no shadow, and the one higher on the curve has a long one. Eratosthenes used the same trick on Earth.",
+        "prompt": "Why do the two toothpicks have different shadows?",
         "foldable": {
-          "heading": "A cardboard chair",
-          "body": "Hold one strip still and push another, and the rest of the pinned loop swings along. A recliner is one linked machine."
+          "heading": "One light, two shadows",
+          "body": "On a play-dough ball, the toothpick facing the flashlight has almost no shadow. Higher up, it has a long one."
         }
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "Resting like floating",
-        "passage": "Here is a surprise from space. Astronauts floating with no up or down relax into a curled shape. Their knees bend, and their arms drift forward. Some reclining chairs, called zero-gravity chairs, copy part of that shape. They lift the legs up near heart height. Why might a body rest best in the shape it takes when it floats?",
-        "prompt": "What shape do floating bodies relax into?",
+        "title": "Where shadows vanish",
+        "passage": "Here is a puzzle for the porch. In Hawaii, twice a year, the noon sun stands straight overhead, and a stick's shadow shrinks to a tiny coin. People there call it Lahaina Noon. Hawaii lies in the tropics, near the equator. Most of the United States lies farther north, so a stick there always keeps a shadow. How could a shadow tell you how high the sun is?",
+        "prompt": "Why can a stick lose its shadow in Hawaii but not in most of the United States?",
         "foldable": {
-          "heading": "Resting like floating",
-          "body": "Floating astronauts relax with bent knees. Zero-gravity chairs copy that shape and lift the legs near the heart."
+          "heading": "Where shadows vanish",
+          "body": "In Hawaii, the noon sun can stand straight overhead, and a stick's shadow shrinks to a tiny coin."
         }
       }
     ],
     "words": [
       {
-        "word": "pivot",
-        "meaning": "a pin or point that something turns around"
+        "word": "solar noon",
+        "meaning": "the moment the sun is highest, when a shadow is shortest"
       },
       {
-        "word": "linkage",
-        "meaning": "bars joined by pins so that moving one moves the others"
+        "word": "time zone",
+        "meaning": "a wide stripe of land that shares one clock time"
       },
       {
-        "word": "scissor arms",
-        "meaning": "bars crossed like an X that stretch out and fold back"
+        "word": "pinhole",
+        "meaning": "a tiny gap that lets light through and draws a small picture"
       },
       {
-        "word": "ratchet",
-        "meaning": "a toothed part that lets something move one way and holds it there"
+        "word": "disk",
+        "meaning": "a flat round shape, like a coin"
       },
       {
-        "word": "pawl",
-        "meaning": "a small tongue of metal that drops into a ratchet's notches"
+        "word": "overhead",
+        "meaning": "straight up above your head"
       }
     ],
     "questions": [
-      "What happens after the pull and after the lean?",
-      "What happens to the other bars when one bar swings?",
-      "What helps the footrest pop out?",
-      "What does the pawl drop into?"
+      "When is the stick's shadow shortest?",
+      "Which way does the shortest shadow point?",
+      "Why can the clock say twelve while the shadow keeps shrinking?",
+      "What makes the spots under the tree round?"
     ],
     "yourTurn": {
       "title": "Your turn",
-      "prompt": "Write or dictate three sentences: what a linkage does, what the scissor arms carry, and what makes the clicks.",
-      "example": "Example: In the cardboard loop, one strip stays still, and the top and the other side swing along. The scissor arms carry the footrest. A pawl dropping into the teeth makes the clicks."
+      "prompt": "Write or dictate three sentences: when a stick's shadow is shortest, what shape the chalk dots make, and why the spots of light under a tree are round.",
+      "example": "Example: The shadow is shortest when the sun is highest. The chalk dots make a rough curve. The light spots are round because small, high leaf gaps can draw pictures of the round sun."
     },
-    "foldableTitle": "A little book of recliners",
-    "foldableCoverLine": "Recliner",
-    "foldableNote": "Carry six recliner clues in a small book."
+    "foldableTitle": "A little book of shadows",
+    "foldableCoverLine": "Shadow",
+    "foldableNote": "Carry six shadow clues in a small book."
   },
   "math": {
-    "title": "Find the recliner patterns",
-    "eyebrow": "TWELVE CHAIR PATTERNS",
+    "title": "Count the chalk dots",
+    "eyebrow": "TWELVE SHADOW GROUPS",
     "plate": "notice",
-    "intro": "Look for the step between numbers. Fill each missing number.",
-    "actionLabel": "Find the step, then fill the gap",
+    "intro": "Count equal groups and rows of chalk dots and light spots. Add the same number again and again.",
+    "actionLabel": "Add the equal groups",
     "tasks": [
       {
-        "skill": "skip-next",
-        "sequence": [
-          10,
-          20,
-          30,
-          40
-        ],
-        "step": 10,
-        "blankIndex": 3,
-        "prompt": "In a pretend furniture shop, recliners stand in rows of 10. Big Wonderer counts them by tens. What number comes next?",
-        "equation": "10, 20, 30, ___",
-        "hint": "Count on by 10 from the number just before the blank.",
-        "answer": 40,
-        "worked": "30 + 10 = 40. Each step adds 10.",
+        "skill": "equal-groups",
+        "rows": 3,
+        "columns": 2,
+        "prompt": "There are 3 sticks. A helper chalks 2 dots beside each stick. How many dots are there in all?",
+        "equation": "2 + 2 + 2 =",
+        "hint": "Use repeated addition: 2 + 2 + 2.",
+        "answer": 6,
+        "worked": "2 + 2 + 2 = 6. Add all the equal groups.",
         "plate": "wake",
         "label": "TASK 1"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          6,
-          8,
-          10,
-          12
-        ],
-        "step": 2,
-        "blankIndex": 2,
-        "prompt": "Every armchair has 2 arms. The little one counts arms two at a time. What number is missing?",
-        "equation": "6, 8, ___, 12",
-        "hint": "Count on by 2 from the number just before the blank.",
+        "skill": "array",
+        "rows": 2,
+        "columns": 5,
+        "prompt": "Chalk dots sit in 2 rows of 5 on the paving. How many dots are there?",
+        "equation": "5 + 5 =",
+        "hint": "Use repeated addition: 5 + 5.",
         "answer": 10,
-        "worked": "8 + 2 = 10. Each step adds 2.",
+        "worked": "5 + 5 = 10. Add all the equal groups.",
         "plate": "wake",
         "label": "TASK 2"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          15,
-          20,
-          25,
-          30
-        ],
-        "step": 5,
-        "blankIndex": 3,
-        "prompt": "Steel bars for the linkage come in bundles of 5. Counting by fives, what number comes next?",
-        "equation": "15, 20, 25, ___",
-        "hint": "Count on by 5 from the number just before the blank.",
-        "answer": 30,
-        "worked": "25 + 5 = 30. Each step adds 5.",
+        "skill": "equal-groups",
+        "rows": 4,
+        "columns": 3,
+        "prompt": "Each of 4 sticks has 3 shadow lines traced in chalk. How many lines is that?",
+        "equation": "3 + 3 + 3 + 3 =",
+        "hint": "Use repeated addition: 3 + 3 + 3 + 3.",
+        "answer": 12,
+        "worked": "3 + 3 + 3 + 3 = 12. Add all the equal groups.",
         "plate": "reach",
         "label": "TASK 3"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          14,
-          16,
-          18,
-          20
-        ],
-        "step": 2,
-        "blankIndex": 1,
-        "prompt": "Each steel bar has 2 pivot holes. Counting holes by twos, what number is missing?",
-        "equation": "14, ___, 18, 20",
-        "hint": "Count on by 2 from the number just before the blank.",
-        "answer": 16,
-        "worked": "14 + 2 = 16. Each step adds 2.",
+        "skill": "array",
+        "rows": 3,
+        "columns": 5,
+        "prompt": "A chalk grid of tip dots has 3 rows of 5 dots. How many dots are there?",
+        "equation": "5 + 5 + 5 =",
+        "hint": "Use repeated addition: 5 + 5 + 5.",
+        "answer": 15,
+        "worked": "5 + 5 + 5 = 15. Add all the equal groups.",
         "plate": "reach",
         "label": "TASK 4"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          22,
-          24,
-          26,
-          28
-        ],
-        "step": 2,
-        "blankIndex": 3,
-        "prompt": "Each X in the scissor arms is made of 2 bars. Counting bars by twos, what number comes next?",
-        "equation": "22, 24, 26, ___",
-        "hint": "Count on by 2 from the number just before the blank.",
-        "answer": 28,
-        "worked": "26 + 2 = 28. Each step adds 2.",
+        "skill": "equal-groups",
+        "rows": 5,
+        "columns": 2,
+        "prompt": "A shed has 5 wall clocks, and each clock has 2 hands. How many hands is that?",
+        "equation": "2 + 2 + 2 + 2 + 2 =",
+        "hint": "Use repeated addition: 2 + 2 + 2 + 2 + 2.",
+        "answer": 10,
+        "worked": "2 + 2 + 2 + 2 + 2 = 10. Add all the equal groups.",
         "plate": "change",
         "label": "TASK 5"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          35,
-          45,
-          55,
-          65
-        ],
-        "step": 10,
-        "blankIndex": 2,
-        "prompt": "On a pretend test stand, a helper stretches a spring 10 millimetres farther on each try. What number is missing?",
-        "equation": "35, 45, ___, 65",
-        "hint": "Count on by 10 from the number just before the blank.",
-        "answer": 55,
-        "worked": "45 + 10 = 55. Each step adds 10.",
+        "skill": "array",
+        "rows": 4,
+        "columns": 4,
+        "prompt": "Paving stones in the yard lie in 4 rows of 4. How many stones are there?",
+        "equation": "4 + 4 + 4 + 4 =",
+        "hint": "Use repeated addition: 4 + 4 + 4 + 4.",
+        "answer": 16,
+        "worked": "4 + 4 + 4 + 4 = 16. Add all the equal groups.",
         "plate": "change",
         "label": "TASK 6"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          45,
-          50,
-          55,
-          60
-        ],
-        "step": 5,
-        "blankIndex": 3,
-        "prompt": "A ratchet plate has its teeth cut in groups of 5. Counting teeth by fives, what number comes next?",
-        "equation": "45, 50, 55, ___",
-        "hint": "Count on by 5 from the number just before the blank.",
-        "answer": 60,
-        "worked": "55 + 5 = 60. Each step adds 5.",
+        "skill": "equal-groups",
+        "rows": 5,
+        "columns": 4,
+        "prompt": "Each of 5 paving stones has 4 bright spots of light. How many spots is that?",
+        "equation": "4 + 4 + 4 + 4 + 4 =",
+        "hint": "Use repeated addition: 4 + 4 + 4 + 4 + 4.",
+        "answer": 20,
+        "worked": "4 + 4 + 4 + 4 + 4 = 20. Add all the equal groups.",
         "plate": "notice",
         "label": "TASK 7"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          62,
-          64,
-          66,
-          68
-        ],
-        "step": 2,
-        "blankIndex": 2,
-        "prompt": "In a pretend count, each tip of the chair back makes 2 clicks. What number is missing?",
-        "equation": "62, 64, ___, 68",
-        "hint": "Count on by 2 from the number just before the blank.",
-        "answer": 66,
-        "worked": "64 + 2 = 66. Each step adds 2.",
+        "skill": "array",
+        "rows": 5,
+        "columns": 3,
+        "prompt": "Light coins on a path make 5 rows of 3. How many coins are there?",
+        "equation": "3 + 3 + 3 + 3 + 3 =",
+        "hint": "Use repeated addition: 3 + 3 + 3 + 3 + 3.",
+        "answer": 15,
+        "worked": "3 + 3 + 3 + 3 + 3 = 15. Add all the equal groups.",
         "plate": "notice",
         "label": "TASK 8"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          50,
-          60,
-          70,
-          80
-        ],
-        "step": 10,
-        "blankIndex": 3,
-        "prompt": "Paper fasteners come in bags of 10. Big Wonderer counts the fasteners by tens. What number comes next?",
-        "equation": "50, 60, 70, ___",
-        "hint": "Count on by 10 from the number just before the blank.",
-        "answer": 80,
-        "worked": "70 + 10 = 80. Each step adds 10.",
+        "skill": "equal-groups",
+        "rows": 2,
+        "columns": 4,
+        "prompt": "Each of 2 play-dough balls has 4 toothpicks in it. How many toothpicks is that?",
+        "equation": "4 + 4 =",
+        "hint": "Use repeated addition: 4 + 4.",
+        "answer": 8,
+        "worked": "4 + 4 = 8. Add all the equal groups.",
         "plate": "return",
         "label": "TASK 9"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          65,
-          70,
-          75,
-          80
-        ],
-        "step": 5,
-        "blankIndex": 2,
-        "prompt": "Each new cardboard strip is cut 5 millimetres longer than the last. What number is missing?",
-        "equation": "65, 70, ___, 80",
-        "hint": "Count on by 5 from the number just before the blank.",
-        "answer": 75,
-        "worked": "70 + 5 = 75. Each step adds 5.",
+        "skill": "array",
+        "rows": 2,
+        "columns": 3,
+        "prompt": "A tray holds 2 rows of 3 play-dough balls. How many balls are there?",
+        "equation": "3 + 3 =",
+        "hint": "Use repeated addition: 3 + 3.",
+        "answer": 6,
+        "worked": "3 + 3 = 6. Add all the equal groups.",
         "plate": "return",
         "label": "TASK 10"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          80,
-          85,
-          90,
-          95
-        ],
-        "step": 5,
-        "blankIndex": 3,
-        "prompt": "On the porch, the little one counts evening stars by fives. What number comes next?",
-        "equation": "80, 85, 90, ___",
-        "hint": "Count on by 5 from the number just before the blank.",
-        "answer": 95,
-        "worked": "90 + 5 = 95. Each step adds 5.",
+        "skill": "equal-groups",
+        "rows": 4,
+        "columns": 5,
+        "prompt": "A beach has 4 posts with 5 shells at the foot of each. How many shells is that?",
+        "equation": "5 + 5 + 5 + 5 =",
+        "hint": "Use repeated addition: 5 + 5 + 5 + 5.",
+        "answer": 20,
+        "worked": "5 + 5 + 5 + 5 = 20. Add all the equal groups.",
         "plate": "keep",
         "label": "TASK 11"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          63,
-          73,
-          83,
-          93
-        ],
-        "step": 10,
-        "blankIndex": 2,
-        "prompt": "A pretend shop has 63 zero-gravity chairs, and each new crate adds 10 more. What number is missing?",
-        "equation": "63, 73, ___, 93",
-        "hint": "Count on by 10 from the number just before the blank.",
-        "answer": 83,
-        "worked": "73 + 10 = 83. Each step adds 10.",
+        "skill": "array",
+        "rows": 3,
+        "columns": 3,
+        "prompt": "Pale sand tiles lie in 3 rows of 3 around a post. How many tiles are there?",
+        "equation": "3 + 3 + 3 =",
+        "hint": "Use repeated addition: 3 + 3 + 3.",
+        "answer": 9,
+        "worked": "3 + 3 + 3 = 9. Add all the equal groups.",
         "plate": "keep",
         "label": "TASK 12"
       }
     ],
-    "extension": "Make your own pattern of ratchet clicks that counts by 2, 5 or 10, and leave one blank for someone to fill.",
-    "printNote": "Use these pretend chair numbers. The pictures are not counting data.",
-    "parentNote": "Twelve skip-counting patterns by 2, 5 and 10 within 100. Numbers are pretend practice, not real chair data.",
-    "answerKeyIntro": "Math answers (pretend chair numbers):"
+    "extension": "Chalk your own array of dots: 4 rows of 3. Add 3 + 3 + 3 + 3 to count them.",
+    "printNote": "Use these pretend shadow numbers. The pictures are not counting data.",
+    "parentNote": "Twelve equal-group and array tasks, each with rows and columns from 2 to 5. Numbers are pretend practice, not real shadow data.",
+    "answerKeyIntro": "Math answers (pretend shadow numbers):"
   },
   "writing": {
-    "title": "Explain a recliner clue in your words",
+    "title": "Explain a shadow clue in your words",
     "intro": "Choose one picture. Say your idea first, then draw or write it.",
     "plateIds": [
       "reach",
       "change",
       "notice"
     ],
-    "draw": "Draw four bars pinned into a loop, then draw how the loop leans when you push one bar.",
-    "starter": "My recliner clue",
+    "draw": "Draw a stick and its shadow in the morning, at midday and in the evening.",
+    "starter": "My shadow clue",
     "frames": [
       {
         "plate": "reach",
-        "start": "When a side bar swings, the top bar follows because",
-        "hint": "what joins the bars together?"
+        "start": "In much of the United States, the shortest shadow points about north because",
+        "hint": "where is the sun at midday?"
       },
       {
         "plate": "change",
-        "start": "The footrest can reach far out because",
-        "hint": "what shape do the scissor arms make?"
+        "start": "The clock and the shadow can disagree because",
+        "hint": "what does each one follow?"
       },
       {
         "plate": "notice",
-        "start": "The chair back stays put because",
-        "hint": "what drops into the notches?"
+        "start": "The spots of light are round because",
+        "hint": "what shape is the sun?"
       }
     ],
     "words": [
-      "linkage",
-      "pivot",
-      "spring",
-      "ratchet",
+      "shadow",
+      "pinhole",
+      "solar noon",
+      "disk",
       "because",
       "maybe"
     ],
@@ -512,62 +439,62 @@
   "answers": [
     {
       "label": "Reading · 1",
-      "text": "The footrest pops up, then the back tips down and the seat slides forward."
+      "text": "Around midday, when the sun is highest."
     },
     {
       "label": "Reading · 2",
-      "text": "They are pinned together in a loop, so they follow one path."
+      "text": "About north, in most of the United States."
     },
     {
       "label": "Reading · 3",
-      "text": "Springs help it pop out."
+      "text": "A clock follows its time zone; a shadow follows the sun."
     },
     {
       "label": "Reading · 4",
-      "text": "Into each notch of the ratchet."
+      "text": "Small, high leaf gaps can draw pictures of the round sun."
     },
     {
-      "label": "Reading · 5",
-      "text": "With one strip held still, a push swung the rest, so the chair is one linked machine."
+      "label": "Talk · 5",
+      "text": "The ball curves, so light strikes the higher toothpick at a slant and its shadow is longer."
     },
     {
-      "label": "Reading · 6",
-      "text": "A curled shape with bent knees and arms drifting forward."
+      "label": "Talk · 6",
+      "text": "Hawaii is in the tropics, where the noon sun can stand overhead; most of the United States is farther north."
     },
     {
       "label": "Math · all",
-      "text": "40, 10, 30, 16, 28, 55, 60, 66, 80, 75, 95, 83."
+      "text": "6, 10, 12, 15, 10, 16, 20, 15, 8, 6, 20, 9."
     },
     {
       "label": "Screen-free",
-      "text": "The rest swing along; the front ends travel far; the pawl catches; any honest answer about resting is fine."
+      "text": "North; the sun; pictures of the sun; almost no shadow."
     }
   ],
-  "parentGuidance": "Recliner mechanisms have strong pinch points. Keep fingers, toes and pets out of the gaps, away from under the chair and clear of the footrest's path, and let a grown-up work the handle. Help with scissors and the hole punch, and keep zip ties off fingers and other body parts.",
+  "parentGuidance": "Never look straight at the sun, and keep sunglasses and hats on for long outdoor sessions. Do the chalk dots on dry ground. Toothpicks are sharp: a helper pushes them into the play dough, and the tips stay pointing away from faces. Keep the flashlight beam out of eyes.",
   "sources": [
     {
-      "label": "Wikipedia — Recliner (lever and push-back recliners, footrests)",
-      "url": "https://en.wikipedia.org/wiki/Recliner"
+      "label": "Wikipedia — Solar noon (the sun's highest point each day)",
+      "url": "https://en.wikipedia.org/wiki/Solar_noon"
     },
     {
-      "label": "Wikipedia — Four-bar linkage (four bars pinned in a loop move along one path)",
-      "url": "https://en.wikipedia.org/wiki/Four-bar_linkage"
+      "label": "Wikipedia — Equation of time (why sun noon drifts from clock noon)",
+      "url": "https://en.wikipedia.org/wiki/Equation_of_time"
     },
     {
-      "label": "Wikipedia — Linkage (mechanical) (bars and pivots joined to guide motion)",
-      "url": "https://en.wikipedia.org/wiki/Linkage_(mechanical)"
+      "label": "Wikipedia — Pinhole camera (small gaps draw upside-down pictures)",
+      "url": "https://en.wikipedia.org/wiki/Pinhole_camera"
     },
     {
-      "label": "Wikipedia — Lazy tongs (criss-cross scissor arms that extend and fold)",
-      "url": "https://en.wikipedia.org/wiki/Lazy_tongs"
+      "label": "Wikipedia — Umbra, penumbra and antumbra (soft shadow edges)",
+      "url": "https://en.wikipedia.org/wiki/Umbra,_penumbra_and_antumbra"
     },
     {
-      "label": "Wikipedia — Ratchet (device) (teeth and a pawl let motion go one way and hold it)",
-      "url": "https://en.wikipedia.org/wiki/Ratchet_(device)"
+      "label": "Wikipedia — Eratosthenes (measuring Earth from shadows)",
+      "url": "https://en.wikipedia.org/wiki/Eratosthenes"
     },
     {
-      "label": "Wikipedia — Neutral body posture (the curled resting shape bodies take in weightlessness)",
-      "url": "https://en.wikipedia.org/wiki/Neutral_body_posture"
+      "label": "Wikipedia — Lahaina Noon (the sun straight overhead)",
+      "url": "https://en.wikipedia.org/wiki/Lahaina_Noon"
     }
   ],
   "levels": {
@@ -576,47 +503,47 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A big chair has a handle. Little Wonderer finds it. Someone sits down first. The little one steps back. Then the handle gets pulled. Pop! The footrest swings up.",
-            "prompt": "What swings up?"
+            "passage": "A stick stands in the sun. Its shadow is long. A helper chalks the tip each hour. The dots creep closer. Then they creep away. Around midday, the dots are closest.",
+            "prompt": "When is the shadow shortest?"
           },
           {
             "id": "reach",
-            "passage": "Steel bars hide under the seat. Pins join the bars. This is a linkage. The frame stays still. One bar swings. Two more bars move!",
-            "prompt": "What happens when one bar swings?"
+            "passage": "Chalk dots make a curve. One dot is closest to the stick. It is near sun noon. At sun noon, shadows point north. This is true in most of America.",
+            "prompt": "Which way does it point?"
           },
           {
             "id": "change",
-            "passage": "The footrest has scissor arms. The arms cross and open wide. Springs help it pop out. Legs push it back down.",
-            "prompt": "What helps the footrest pop out?"
+            "passage": "The clock says twelve. The shadow is still shrinking! Clocks follow time zones. Shadows follow the sun. Some places set clocks ahead.",
+            "prompt": "What do shadows follow?"
           },
           {
             "id": "notice",
-            "passage": "Some chairs click. Inside is a ratchet. It has a row of teeth. A pawl drops into each notch. The back stays put.",
-            "prompt": "What drops into each notch?"
+            "passage": "Light spots lie under the tree. Most spots are round. A tiny, high gap is a pinhole. It draws the round sun. The stick's shadow has a soft edge.",
+            "prompt": "What shape are most spots?"
           },
           {
             "id": "return",
-            "passage": "The big one cuts cardboard strips. Pins join the corners. One strip stays still. The little one pushes another. The rest swing along!",
-            "prompt": "What do the other strips do?"
+            "passage": "A flashlight shines on play dough. Two toothpicks stand in it. One faces the light. It has almost no shadow. The higher one has a long shadow. The same light makes both!",
+            "prompt": "Which toothpick has the long shadow?"
           },
           {
             "id": "keep",
-            "passage": "Astronauts float in space. Their knees bend. These are zero-gravity chairs. They copy that shape. They lift your legs up high.",
-            "prompt": "What do these chairs copy?"
+            "passage": "In Hawaii, the noon sun is overhead. A stick has almost no shadow. This happens twice a year. Most of the country never sees it.",
+            "prompt": "Where does a shadow almost vanish?"
           }
         ],
         "words": [
           {
-            "word": "linkage",
-            "meaning": "bars joined so they move together"
+            "word": "shadow",
+            "meaning": "a dark shape where light is blocked"
           },
           {
-            "word": "ratchet",
-            "meaning": "teeth that hold a part in place"
+            "word": "noon",
+            "meaning": "the middle of the day"
           },
           {
-            "word": "spring",
-            "meaning": "a coil that pulls or pushes back"
+            "word": "pinhole",
+            "meaning": "a tiny hole that lets light through"
           }
         ]
       },
@@ -624,111 +551,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "The big one pulls the handle 6 times, then 5 more. How many pulls?",
+            "prompt": "A helper chalks 6 dots in the morning and 5 more at lunch. How many dots is that?",
             "expression": "6 + 5",
             "equation": "6 + 5 =",
             "answer": 11,
             "hint": "Count on from the bigger number.",
-            "worked": "6 + 5 = 11. Add both sets of pulls."
+            "worked": "6 + 5 = 11. Add both sets of dots."
           },
           {
             "plate": "wake",
-            "prompt": "A shop has 15 chairs. Then 7 are sold. How many are left?",
+            "prompt": "A box holds 15 pieces of chalk. A helper uses 7. How many are left?",
             "expression": "15 − 7",
             "equation": "15 − 7 =",
             "answer": 8,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "15 − 7 = 8. Take away the chairs that were sold."
+            "worked": "15 − 7 = 8. Take away the chalk that was used."
           },
           {
             "plate": "reach",
-            "prompt": "A linkage has 4 bars. Another has 6 bars. How many bars?",
-            "expression": "4 + 6",
-            "equation": "4 + 6 =",
-            "answer": 10,
+            "prompt": "One chalk line has 4 dots and another has 9 dots. How many dots is that?",
+            "expression": "4 + 9",
+            "equation": "4 + 9 =",
+            "answer": 13,
             "hint": "Count on from the bigger number.",
-            "worked": "4 + 6 = 10. Add both sets of bars."
+            "worked": "4 + 9 = 13. Add both lines of dots."
           },
           {
             "plate": "reach",
-            "prompt": "There are 14 pins. Then 5 roll away. How many are left?",
+            "prompt": "A fan has 14 chalk lines. Rain washes 5 away. How many lines are left?",
             "expression": "14 − 5",
             "equation": "14 − 5 =",
             "answer": 9,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 5 = 9. Take away the pins that rolled away."
+            "worked": "14 − 5 = 9. Take away the lines that washed away."
           },
           {
             "plate": "change",
-            "prompt": "Scissor arms make 3 X shapes, then 9 more. How many X shapes?",
-            "expression": "3 + 9",
-            "equation": "3 + 9 =",
-            "answer": 12,
-            "hint": "Count on from the bigger number.",
-            "worked": "3 + 9 = 12. Add both sets of X shapes."
-          },
-          {
-            "plate": "change",
-            "prompt": "A box has 17 springs. The little one takes out 4. How many are left?",
-            "expression": "17 − 4",
-            "equation": "17 − 4 =",
-            "answer": 13,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "17 − 4 = 13. Take away the springs taken out."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A ratchet has 7 teeth on top and 7 below. How many teeth?",
-            "expression": "7 + 7",
-            "equation": "7 + 7 =",
-            "answer": 14,
-            "hint": "Count on from the bigger number.",
-            "worked": "7 + 7 = 14. Add both rows of teeth."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A plate has 20 teeth. Then 5 wear down. How many are not worn?",
-            "expression": "20 − 5",
-            "equation": "20 − 5 =",
-            "answer": 15,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "20 − 5 = 15. Take away the worn teeth."
-          },
-          {
-            "plate": "return",
-            "prompt": "The big one cuts 8 strips, then 8 more. How many strips?",
+            "prompt": "A clock shop has 8 clocks on one shelf and 8 on another. How many clocks is that?",
             "expression": "8 + 8",
             "equation": "8 + 8 =",
             "answer": 16,
             "hint": "Count on from the bigger number.",
-            "worked": "8 + 8 = 16. Add both sets of strips."
+            "worked": "8 + 8 = 16. Add both shelves of clocks."
+          },
+          {
+            "plate": "change",
+            "prompt": "A shop has 18 clocks. Then 9 are sold. How many are left?",
+            "expression": "18 − 9",
+            "equation": "18 − 9 =",
+            "answer": 9,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "18 − 9 = 9. Take away the clocks that were sold."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Under a tree, 7 round spots lie on one stone and 7 on another. How many spots is that?",
+            "expression": "7 + 7",
+            "equation": "7 + 7 =",
+            "answer": 14,
+            "hint": "Count on from the bigger number.",
+            "worked": "7 + 7 = 14. Add both stones of spots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A path has 20 light spots. A cloud hides 6. How many spots are still bright?",
+            "expression": "20 − 6",
+            "equation": "20 − 6 =",
+            "answer": 14,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "20 − 6 = 14. Take away the spots the cloud hides."
           },
           {
             "plate": "return",
-            "prompt": "There are 19 paper fasteners. The little one uses 12. How many are left?",
-            "expression": "19 − 12",
-            "equation": "19 − 12 =",
-            "answer": 7,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "19 − 12 = 7. Take away the fasteners used."
-          },
-          {
-            "plate": "keep",
-            "prompt": "There are 2 stars, then 15 more. How many stars?",
-            "expression": "2 + 15",
-            "equation": "2 + 15 =",
-            "answer": 17,
+            "prompt": "A helper has 3 toothpicks and finds 12 more. How many toothpicks is that?",
+            "expression": "3 + 12",
+            "equation": "3 + 12 =",
+            "answer": 15,
             "hint": "Count on from the bigger number.",
-            "worked": "2 + 15 = 17. Add both sets of stars."
+            "worked": "3 + 12 = 15. Add both sets of toothpicks."
+          },
+          {
+            "plate": "return",
+            "prompt": "A tray holds 16 play-dough balls. A helper puts 4 away. How many are left?",
+            "expression": "16 − 4",
+            "equation": "16 − 4 =",
+            "answer": 12,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "16 − 4 = 12. Take away the balls put away."
           },
           {
             "plate": "keep",
-            "prompt": "A porch has 20 chairs. Then 2 are folded up. How many are open?",
-            "expression": "20 − 2",
-            "equation": "20 − 2 =",
+            "prompt": "A beach has 5 shells by the sea and 13 in the sand. How many shells is that?",
+            "expression": "5 + 13",
+            "equation": "5 + 13 =",
             "answer": 18,
+            "hint": "Count on from the bigger number.",
+            "worked": "5 + 13 = 18. Add both sets of shells."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 19 shells on the sand. A wave takes 11. How many are left?",
+            "expression": "19 − 11",
+            "equation": "19 − 11 =",
+            "answer": 8,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "20 − 2 = 18. Take away the folded chairs."
+            "worked": "19 − 11 = 8. Take away the shells the wave took."
           }
         ]
       }
@@ -738,51 +665,51 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A big armchair has a handle on its side. Little Wonderer finds it. Someone sits down first. The little one steps back. Then the handle gets a pull. Pop! A footrest swings up. Leaning back tips the chair back. How can one chair move so many parts?",
-            "prompt": "What swings up from under the seat?"
+            "passage": "A stick stands in a pot of sand. Its shadow stretches long across the paving. Each hour, a helper chalks a dot at the tip. The dots creep closer to the stick. Around midday, they turn and creep away.",
+            "prompt": "When is the shadow shortest?"
           },
           {
             "id": "reach",
-            "passage": "Flat steel bars hide under the seat. Round pins called pivots join them. Four bars pinned in a loop make a linkage. The frame stays still, and one bar swings. The rest must follow. That is how one pull moves many parts.",
-            "prompt": "What do four pinned bars make?"
+            "passage": "The chalk dots make a rough curve. One dot sits closest to the stick. The line to that dot is our shortest shadow. In most of the United States, it points about north. So a stick and chalk make a sun compass.",
+            "prompt": "Which way does the shortest shadow point?"
           },
           {
             "id": "change",
-            "passage": "The footrest rides on criss-cross scissor arms. The arms open like a grabber toy. Stretched springs help the footrest pop out. A push of your legs folds it away.",
-            "prompt": "What folds the footrest away?"
+            "passage": "The clock says twelve, but the shadow is still shrinking. Clocks follow wide time zones. The sun follows your spot on Earth. Some places set clocks ahead in summer. There, the shortest shadow can land near one o'clock.",
+            "prompt": "What does a clock follow?"
           },
           {
             "id": "notice",
-            "passage": "Some chairs click as they tip back. Inside is a ratchet, a plate with teeth. A little pawl drops into each notch. It holds the back at that angle. A lever lifts the pawl to let go.",
-            "prompt": "What holds the back at one angle?"
+            "passage": "Under the tree, bright coins of light cover the paving. Most coins are round. A tiny, high leaf gap is a pinhole. It draws a tiny picture of the round sun. The stick's shadow has a soft edge. The sun is a disk, not a dot.",
+            "prompt": "What does each pinhole draw?"
           },
           {
             "id": "return",
-            "passage": "The big one pins four cardboard strips into a loop. The little one holds the bottom strip still. Then a push on one side swings the rest along! So the chair is one linked machine.",
-            "prompt": "What happens when one side is pushed?"
+            "passage": "Indoors, a flashlight shines on a ball of play dough. Two toothpicks stand in it. The one facing the light has almost no shadow. The higher one has a long shadow. Eratosthenes used this trick on Earth.",
+            "prompt": "Which toothpick has the longer shadow?"
           },
           {
             "id": "keep",
-            "passage": "Astronauts float with no up or down. Their bodies relax with knees bent. Zero-gravity chairs copy part of that shape. They lift your legs near your heart. Why might that feel so restful?",
-            "prompt": "Where do these chairs lift your legs?"
+            "passage": "In Hawaii, the noon sun stands overhead twice a year. A stick's shadow shrinks to a tiny coin. People call this Lahaina Noon. Most of the United States never gets it.",
+            "prompt": "Where can the noon sun stand overhead?"
           }
         ],
         "words": [
           {
-            "word": "pivot",
-            "meaning": "a pin that something turns around"
+            "word": "solar noon",
+            "meaning": "when the sun is highest and a shadow is shortest"
           },
           {
-            "word": "linkage",
-            "meaning": "bars joined by pins that move together"
+            "word": "time zone",
+            "meaning": "a wide stripe of land that shares one time"
           },
           {
-            "word": "ratchet",
-            "meaning": "a toothed plate that holds a part in place"
+            "word": "pinhole",
+            "meaning": "a tiny gap that lets light through"
           },
           {
-            "word": "pawl",
-            "meaning": "a small metal tongue that drops into the teeth"
+            "word": "overhead",
+            "meaning": "straight up above you"
           }
         ]
       },
@@ -790,111 +717,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "The shop has 23 recliners and gets 14 more. How many recliners?",
+            "prompt": "A helper chalks 23 dots in the morning and 14 in the afternoon. How many dots is that?",
             "expression": "23 + 14",
             "equation": "23 + 14 =",
             "answer": 37,
             "hint": "Add the ones, then the tens.",
-            "worked": "23 + 14 = 37. Add both sets of recliners."
+            "worked": "23 + 14 = 37. Add both sets of dots."
           },
           {
             "plate": "wake",
-            "prompt": "A store has 40 chairs, and 16 are sold. How many are left?",
+            "prompt": "A bag has 40 pieces of chalk. A helper uses 16. How many are left?",
             "expression": "40 − 16",
             "equation": "40 − 16 =",
             "answer": 24,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "40 − 16 = 24. Take away the chairs that were sold."
+            "worked": "40 − 16 = 24. Take away the chalk that was used."
           },
           {
             "plate": "reach",
-            "prompt": "A linkage uses 18 pins, and another uses 25. How many pins?",
+            "prompt": "Two fans of shadow lines have 18 and 25 chalk dots. How many dots is that?",
             "expression": "18 + 25",
             "equation": "18 + 25 =",
             "answer": 43,
             "hint": "Add the ones, then the tens.",
-            "worked": "18 + 25 = 43. Add both sets of pins."
+            "worked": "18 + 25 = 43. Add both fans of dots."
           },
           {
             "plate": "reach",
-            "prompt": "There are 35 steel bars, and 19 go into one chair. How many are left?",
+            "prompt": "A path has 35 chalk dots. Rain washes away 19. How many dots are left?",
             "expression": "35 − 19",
             "equation": "35 − 19 =",
             "answer": 16,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "35 − 19 = 16. Take away the bars used."
+            "worked": "35 − 19 = 16. Take away the dots that washed away."
           },
           {
             "plate": "change",
-            "prompt": "The scissor arms reach out 27 centimetres, then 12 more. How far is that?",
+            "prompt": "A clock shop has 27 wall clocks and 12 table clocks. How many clocks is that?",
             "expression": "27 + 12",
             "equation": "27 + 12 =",
             "answer": 39,
             "hint": "Add the ones, then the tens.",
-            "worked": "27 + 12 = 39. Add both reaches."
+            "worked": "27 + 12 = 39. Add both kinds of clocks."
           },
           {
             "plate": "change",
-            "prompt": "A bin has 48 springs, and 21 are used. How many are left?",
+            "prompt": "A shop has 48 clocks, and 21 are already set ahead. How many are left to set?",
             "expression": "48 − 21",
             "equation": "48 − 21 =",
             "answer": 27,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "48 − 21 = 27. Take away the springs used."
+            "worked": "48 − 21 = 27. Take away the clocks already set."
           },
           {
             "plate": "notice",
-            "prompt": "One ratchet plate has 16 teeth, and another has 29. How many teeth?",
+            "prompt": "Under one tree there are 16 round light spots, and under another there are 29. How many spots is that?",
             "expression": "16 + 29",
             "equation": "16 + 29 =",
             "answer": 45,
             "hint": "Add the ones, then the tens.",
-            "worked": "16 + 29 = 45. Add both plates of teeth."
+            "worked": "16 + 29 = 45. Add both trees of spots."
           },
           {
             "plate": "notice",
-            "prompt": "A bag holds 50 pawls, and 33 go into chairs. How many are left?",
+            "prompt": "A path has 50 light coins. A cloud covers 33. How many are still bright?",
             "expression": "50 − 33",
             "equation": "50 − 33 =",
             "answer": 17,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "50 − 33 = 17. Take away the pawls used."
+            "worked": "50 − 33 = 17. Take away the coins the cloud covers."
           },
           {
             "plate": "return",
-            "prompt": "The big one cuts 22 strips, then 19 more. How many strips?",
+            "prompt": "A helper rolls 22 balls of play dough, then 19 more. How many balls is that?",
             "expression": "22 + 19",
             "equation": "22 + 19 =",
             "answer": 41,
             "hint": "Add the ones, then the tens.",
-            "worked": "22 + 19 = 41. Add both sets of strips."
+            "worked": "22 + 19 = 41. Add both sets of balls."
           },
           {
             "plate": "return",
-            "prompt": "There are 44 paper fasteners, and the little one uses 26. How many are left?",
+            "prompt": "A box has 44 toothpicks. A helper uses 26. How many are left?",
             "expression": "44 − 26",
             "equation": "44 − 26 =",
             "answer": 18,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "44 − 26 = 18. Take away the fasteners used."
+            "worked": "44 − 26 = 18. Take away the toothpicks that were used."
           },
           {
             "plate": "keep",
-            "prompt": "The little one counts 31 stars, then 15 more. How many stars?",
+            "prompt": "A beach has 31 shells in the north and 15 in the south. How many shells is that?",
             "expression": "31 + 15",
             "equation": "31 + 15 =",
             "answer": 46,
             "hint": "Add the ones, then the tens.",
-            "worked": "31 + 15 = 46. Add both sets of stars."
+            "worked": "31 + 15 = 46. Add both sets of shells."
           },
           {
             "plate": "keep",
-            "prompt": "A shop has 38 porch chairs, and 24 are zero-gravity chairs. How many are other chairs?",
+            "prompt": "A beach has 38 shells. A wave takes 24. How many are left?",
             "expression": "38 − 24",
             "equation": "38 − 24 =",
             "answer": 14,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "38 − 24 = 14. Take away the zero-gravity chairs."
+            "worked": "38 − 24 = 14. Take away the shells the wave took."
           }
         ]
       }
@@ -904,59 +831,55 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "In the living room stands a big, soft armchair with a small handle on its side. Little Wonderer finds the handle. Someone sits in the chair first, and the little one stands well back. Then a firm pull makes a padded footrest swing up from under the seat. Leaning back tips the back down, and the seat slides forward a little. How can one pull and one lean move so many parts at once?",
-            "prompt": "What two moves surprise the Wonderers?"
+            "passage": "On a sunny morning, Little Wonderer plants a straight stick in a pot of sand, and Big Wonderer chalks a dot at the very tip of its long shadow. Every hour, the two of them add another dot. As the sun climbs, the shadow shrinks across the paving. The dots creep toward the stick. Around midday, the dots stop creeping closer and begin to move away again. When is the shadow at its shortest?",
+            "prompt": "When does the stick's shadow reach its shortest length?"
           },
           {
             "id": "reach",
-            "passage": "Here is the secret hiding under the cloth: flat steel bars joined by round pins called pivots. Four bars pinned together in a loop make a linkage. In a chair, the frame is the bar that stays still. When the back tips and one bar swings, the other two have no choice but to follow along a single path. Some chairs are called wall huggers. Their linkage slides the seat forward, so the back can tip without bumping the wall.",
-            "prompt": "Why must the other bars follow?"
+            "passage": "Seen from above, the chalk dots make a rough curve. The first and last dots sit far from the stick on opposite sides. One dot sits closest, and the line from the stick to that dot is the shortest shadow measured. In most of the United States, the day's shortest shadow points about north, because the noon sun is in the southern half of the sky. A stick and some chalk have become a sun compass.",
+            "prompt": "Why does the shortest shadow point north?"
           },
           {
             "id": "change",
-            "passage": "Here is a surprise: the footrest rides out on criss-cross scissor arms, like an extending grabber toy. When the arms open, the footrest pushes out and up in one smooth swing. Each X shape adds more reach. Stretched springs under the seat store energy, so they pull the footrest open when the handle lets go. A push of your legs folds the arms flat again, and the footrest tucks away.",
-            "prompt": "How do the scissor arms carry the footrest so far?"
+            "passage": "Here is a surprise: the clock says twelve, yet the shadow is still shrinking. A clock follows its time zone, a wide stripe of land that shares one time. The sun follows your own spot on Earth. Solar noon arrives a few minutes later for each degree you live farther west. In places that set clocks ahead an hour for summer, the shortest shadow can land near one o'clock.",
+            "prompt": "Why can the clock and the shadow disagree?"
           },
           {
             "id": "notice",
-            "passage": "Here is a clue you can hear: some chairs click as they tip back, like many beach loungers and folding chairs. Inside is a ratchet, a metal plate with a row of sharp teeth. A little tongue of metal called a pawl drops into each notch with a click. It holds the back steady until a lever lifts it free. Other recliners skip the clicks and balance your weight with springs instead.",
-            "prompt": "How does the pawl hold the back steady?"
+            "passage": "Under a leafy tree, the paving is covered in bright coins of light, and most coins are round even though the leaf gaps come in all shapes. Each small, high gap works like a pinhole and drops a tiny picture of the sun on the ground. Nearby, the stick's shadow has a soft edge, because the sun is a disk, not a dot. The tip, cast by the top of the stick, is the blurriest part.",
+            "prompt": "What makes most spots of light round?"
           },
           {
             "id": "return",
-            "passage": "Back at the table, Big Wonderer cuts four cardboard strips and pins their corners into a loop with paper fasteners. The little one holds the bottom strip still and pushes a side strip, and the top and the other side swing along with it. So the guess changes. The chair is not a pile of separate parts that move on their own. It is one linked machine, where every bar answers every push.",
-            "prompt": "What did the cardboard loop prove?"
+            "passage": "Indoors, Big Wonderer rolls a ball of play dough and presses two toothpicks into it while a flashlight shines from across the table. The guess changes here. The little one had thought one sun makes the same shadow everywhere. But the toothpick facing the light has almost no shadow, and the one higher on the curve has a long one. Eratosthenes used this same trick to measure the whole Earth.",
+            "prompt": "What do the two different shadows show about the ground?"
           },
           {
             "id": "keep",
-            "passage": "Here is a surprise from space: astronauts floating with no up or down relax into a curled shape. Their knees and hips bend, and their arms drift forward. Some reclining chairs, called zero-gravity chairs, copy part of that resting shape. They tilt you back and lift your legs up near the height of your heart. Why might a body rest best in the shape it takes when it floats?",
-            "prompt": "What do zero-gravity chairs copy?"
+            "passage": "In Hawaii, twice a year, the noon sun stands straight overhead, and a stick's shadow shrinks to a tiny coin at its foot. People there call it Lahaina Noon. Hawaii lies in the tropics, the belt around the equator where the sun can pass overhead. Most of the United States lies farther north, so the noon sun never climbs that high. A shadow can hint at how high the sun stands where you live.",
+            "prompt": "Why does Hawaii get shadowless noons when most of the United States does not?"
           }
         ],
         "words": [
           {
-            "word": "pivot",
-            "meaning": "a pin or point that something turns around"
+            "word": "solar noon",
+            "meaning": "the moment the sun is highest in the sky, when shadows are shortest"
           },
           {
-            "word": "linkage",
-            "meaning": "bars joined by pins so that moving one moves the others"
+            "word": "time zone",
+            "meaning": "a wide stripe of land that shares one clock time"
           },
           {
-            "word": "scissor arms",
-            "meaning": "bars crossed like an X that stretch out and fold back"
+            "word": "pinhole",
+            "meaning": "a tiny gap that lets light through and draws a small picture of its source"
           },
           {
-            "word": "spring",
-            "meaning": "a coil of metal that stores energy when you stretch or squeeze it"
+            "word": "disk",
+            "meaning": "a flat, round shape like a coin"
           },
           {
-            "word": "ratchet",
-            "meaning": "a toothed part that lets something move one way and holds it there"
-          },
-          {
-            "word": "pawl",
-            "meaning": "a small tongue of metal that drops into a ratchet's notches"
+            "word": "overhead",
+            "meaning": "straight above your head"
           }
         ]
       },
@@ -964,111 +887,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A furniture shop sells 245 recliners in spring and 168 in summer. How many recliners in all?",
-            "expression": "245 + 168",
-            "equation": "245 + 168 =",
-            "answer": 413,
-            "hint": "Add each place, starting with the ones.",
-            "worked": "245 + 168 = 413. Add both seasons of recliners."
+            "prompt": "A park path has 346 chalk dots, and the next path has 278. How many chalk dots is that?",
+            "expression": "346 + 278",
+            "equation": "346 + 278 =",
+            "answer": 624,
+            "hint": "Add each place, starting with the ones, and carry when you need to.",
+            "worked": "346 + 278 = 624. Add both paths of dots."
           },
           {
             "plate": "wake",
-            "prompt": "Each of 7 recliners has 6 moving bars on one side. How many moving bars is that?",
-            "expression": "7 × 6",
-            "equation": "7 × 6 =",
+            "prompt": "A box of 900 chalk sticks loses 457 to sidewalk drawings. How many are left?",
+            "expression": "900 − 457",
+            "equation": "900 − 457 =",
+            "answer": 443,
+            "hint": "Regroup if you need to, then subtract each place.",
+            "worked": "900 − 457 = 443. Take away the chalk that was used."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Each of 6 shadow lines is traced with 7 chalk dots. How many dots is that?",
+            "expression": "6 × 7",
+            "equation": "6 × 7 =",
             "answer": 42,
-            "hint": "Think 7 groups of 6, or 6 groups of 7.",
-            "worked": "7 × 6 = 42. Seven chairs of 6 bars."
+            "hint": "Split the big number into parts, multiply each part, then add.",
+            "worked": "6 × 7 = 42. Six lines of 7 dots."
           },
           {
             "plate": "reach",
-            "prompt": "A factory makes 500 pivot pins and uses 237. How many are left?",
-            "expression": "500 − 237",
-            "equation": "500 − 237 =",
-            "answer": 263,
-            "hint": "Regroup across the zeros.",
-            "worked": "500 − 237 = 263. Take away the pins used."
-          },
-          {
-            "plate": "reach",
-            "prompt": "There are 56 steel bars shared equally among 8 chairs. How many bars go in each chair?",
-            "expression": "56 ÷ 8",
-            "equation": "56 ÷ 8 =",
-            "answer": 7,
-            "hint": "Think which number times 8 makes 56.",
-            "worked": "56 ÷ 8 = 7. Each chair gets the same number."
-          },
-          {
-            "plate": "change",
-            "prompt": "Each of 9 footrests uses 8 scissor bars. How many bars is that?",
-            "expression": "9 × 8",
-            "equation": "9 × 8 =",
-            "answer": 72,
-            "hint": "Think 9 × 10, then take away 9 × 2.",
-            "worked": "9 × 8 = 72. Nine footrests of 8 bars."
-          },
-          {
-            "plate": "change",
-            "prompt": "In a pretend test, a footrest pops out 318 times on Monday and 275 times on Tuesday. How many times in all?",
-            "expression": "318 + 275",
-            "equation": "318 + 275 =",
-            "answer": 593,
-            "hint": "Add each place, starting with the ones.",
-            "worked": "318 + 275 = 593. Add both days."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A ratchet test runs for 900 clicks and has done 456. How many clicks are left?",
-            "expression": "900 − 456",
-            "equation": "900 − 456 =",
-            "answer": 444,
-            "hint": "Regroup across the zeros.",
-            "worked": "900 − 456 = 444. Take away the clicks already done."
-          },
-          {
-            "plate": "notice",
-            "prompt": "There are 63 teeth spread equally over 7 ratchet plates. How many teeth are on each plate?",
-            "expression": "63 ÷ 7",
-            "equation": "63 ÷ 7 =",
+            "prompt": "A total of 72 chalk dots are shared equally among 8 shadow fans. How many dots does each fan get?",
+            "expression": "72 ÷ 8",
+            "equation": "72 ÷ 8 =",
             "answer": 9,
-            "hint": "Think which number times 7 makes 63.",
-            "worked": "63 ÷ 7 = 9. Each plate gets the same number."
+            "hint": "Think which number times the divisor makes the total.",
+            "worked": "72 ÷ 8 = 9. Each fan gets the same number."
+          },
+          {
+            "plate": "change",
+            "prompt": "A clock factory ships 487 clocks on Monday and 356 on Tuesday. How many clocks is that?",
+            "expression": "487 + 356",
+            "equation": "487 + 356 =",
+            "answer": 843,
+            "hint": "Add each place, starting with the ones, and carry when you need to.",
+            "worked": "487 + 356 = 843. Add both days of clocks."
+          },
+          {
+            "plate": "change",
+            "prompt": "A shop has 1000 clocks, and 385 are already set ahead an hour. How many are left to set?",
+            "expression": "1000 − 385",
+            "equation": "1000 − 385 =",
+            "answer": 615,
+            "hint": "Regroup if you need to, then subtract each place.",
+            "worked": "1000 − 385 = 615. Take away the clocks already set."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Each of 7 trees drops 9 round spots of light on the paving. How many spots is that?",
+            "expression": "9 × 7",
+            "equation": "9 × 7 =",
+            "answer": 63,
+            "hint": "Split the big number into parts, multiply each part, then add.",
+            "worked": "9 × 7 = 63. Seven trees of 9 spots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A total of 45 light spots fall evenly on 5 garden stones. How many spots land on each stone?",
+            "expression": "45 ÷ 5",
+            "equation": "45 ÷ 5 =",
+            "answer": 9,
+            "hint": "Think which number times the divisor makes the total.",
+            "worked": "45 ÷ 5 = 9. Each stone gets the same number."
           },
           {
             "plate": "return",
-            "prompt": "The little one pins 4 fasteners into each of 6 models. How many fasteners is that?",
-            "expression": "6 × 4",
-            "equation": "6 × 4 =",
-            "answer": 24,
-            "hint": "Think 6 groups of 4.",
-            "worked": "6 × 4 = 24. Six models of 4 fasteners."
+            "prompt": "A helper rolls 168 play-dough balls, then 275 more. How many balls is that?",
+            "expression": "168 + 275",
+            "equation": "168 + 275 =",
+            "answer": 443,
+            "hint": "Add each place, starting with the ones, and carry when you need to.",
+            "worked": "168 + 275 = 443. Add both batches of balls."
           },
           {
             "plate": "return",
-            "prompt": "In a pretend count, 720 strips are cut and 385 are used. How many are left?",
-            "expression": "720 − 385",
-            "equation": "720 − 385 =",
-            "answer": 335,
-            "hint": "Regroup, then subtract each place.",
-            "worked": "720 − 385 = 335. Take away the strips used."
+            "prompt": "A tub holds 600 toothpicks, and a class uses 238. How many are left?",
+            "expression": "600 − 238",
+            "equation": "600 − 238 =",
+            "answer": 362,
+            "hint": "Regroup if you need to, then subtract each place.",
+            "worked": "600 − 238 = 362. Take away the toothpicks that were used."
           },
           {
             "plate": "keep",
-            "prompt": "A store stacks 9 zero-gravity chairs in each of 10 rows. How many chairs is that?",
-            "expression": "9 × 10",
-            "equation": "9 × 10 =",
-            "answer": 90,
-            "hint": "Multiply by 10: think 9 tens.",
-            "worked": "9 × 10 = 90. Ten rows of 9 chairs."
+            "prompt": "Each of 8 beach sticks has 6 shells around its foot. How many shells is that?",
+            "expression": "8 × 6",
+            "equation": "8 × 6 =",
+            "answer": 48,
+            "hint": "Split the big number into parts, multiply each part, then add.",
+            "worked": "8 × 6 = 48. Eight sticks of 6 shells."
           },
           {
             "plate": "keep",
-            "prompt": "There are 80 cushions packed equally into 10 boxes. How many cushions are in each box?",
-            "expression": "80 ÷ 10",
-            "equation": "80 ÷ 10 =",
-            "answer": 8,
-            "hint": "Think which number times 10 makes 80.",
-            "worked": "80 ÷ 10 = 8. Each box gets the same number."
+            "prompt": "A total of 81 shells are shared equally into 9 baskets. How many shells go in each basket?",
+            "expression": "81 ÷ 9",
+            "equation": "81 ÷ 9 =",
+            "answer": 9,
+            "hint": "Think which number times the divisor makes the total.",
+            "worked": "81 ÷ 9 = 9. Each basket gets the same number."
           }
         ]
       }
@@ -1078,63 +1001,59 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "In the living room stands a big, soft armchair, and Little Wonderer spots a small handle tucked against its side. Someone sits in the chair first, while the little one stands well back, clear of the footrest's path. Then a firm pull on the handle makes a padded footrest swing up from under the seat with a pop. Leaning back tips the back down while the seat slides forward a little. How can one pull and one lean move so many parts at once?",
-            "prompt": "Why is it surprising that one pull and one lean do so much?"
+            "passage": "On a sunny morning, Little Wonderer pushes a straight stick into a pot of sand, and Big Wonderer chalks a small dot at the tip of its long shadow. Every hour, the two of them add another dot to the row. As the sun climbs higher, the shadow shrinks slowly across the paving, so the dots creep toward the stick. Around midday, the dots stop creeping closer and start sliding away again, which leaves a puzzle: exactly when is the shadow at its very shortest?",
+            "prompt": "At what moment does the stick's shadow reach its shortest length?"
           },
           {
             "id": "reach",
-            "passage": "Here is the secret hiding under the cloth: flat steel bars of different lengths, joined by round pins called pivots. Four bars pinned together in a loop make a linkage. In a chair, the frame is the bar that stays still. When the back tips and one bar swings, the other two must follow along a single path. Recliner makers chain several of these loops together, so one lean can move the back, the seat and the footrest. Some chairs, called wall huggers, even slide the seat forward so the back can tip without bumping the wall.",
-            "prompt": "How does chaining loops together help one lean move three parts?"
+            "passage": "Seen from above, the chalk dots trace a rough curve, with the first and last dots sitting far from the stick on opposite sides. One dot lies closest, and the line from the stick to that dot is the shortest shadow measured. In most of the United States, the day's shortest shadow points about north, because at midday the sun stands in the southern half of the sky and every shadow points away from it. With nothing but a stick and some chalk, the pair have built a sun compass.",
+            "prompt": "Why does the shortest shadow point north in most of the United States?"
           },
           {
             "id": "change",
-            "passage": "Here is a surprise: the footrest rides out on criss-cross scissor arms that work like an extending grabber toy. Each X shape adds more reach, so a small turn near the seat becomes a long swing at the far end. Stretched springs under the seat store energy, which helps them pull the footrest open the moment the handle lets the lock go. A firm push of your legs folds the arms flat again, and the footrest tucks neatly away.",
-            "prompt": "Why does adding more X shapes give more reach?"
+            "passage": "Here is a surprise: the clock says twelve, yet the shadow is still shrinking. A clock follows its time zone, a wide stripe of land that shares one agreed time, while the sun follows your own spot on Earth, so solar noon arrives about four minutes later for each degree you live farther west. In places that set clocks ahead an hour for summer, the shortest shadow comes an hour later by the clock. A shadow keeps sun time, whatever the clock may say.",
+            "prompt": "Why can the clock and the shadow disagree about noon?"
           },
           {
             "id": "notice",
-            "passage": "Here is a clue you can hear: some chairs click as they tip back, like many beach loungers and folding chairs. Inside is a ratchet, a metal plate with a row of sharp, evenly spaced teeth. A little tongue of metal called a pawl drops into each notch with a click. Going one way, the pawl rides up the sloping side of each tooth, but going back, its tip catches against the steep side. It holds the back steady until a lever lifts it free. Other recliners skip the clicks entirely and balance your weight with springs and friction instead.",
-            "prompt": "Why does a ratchet let the back move one way but hold it the other way?"
+            "passage": "Under a leafy tree, the paving is covered in bright coins of light, and most coins are round even though the gaps between the leaves come in all shapes. Each small, high gap works like a pinhole and drops a tiny picture of the sun on the ground. Nearby, the stick's shadow has a soft edge, because the sun is a disk, not a dot, and light from its edges slips around the stick. The tip, cast by the very top of the stick, is the blurriest part of all.",
+            "prompt": "How can differently shaped leaf gaps still make round spots of light?"
           },
           {
             "id": "return",
-            "passage": "Back at the table, Big Wonderer cuts four cardboard strips of different lengths and pins their corners into a loop with paper fasteners. The little one holds the bottom strip still and pushes a side strip, and the rest of the loop swings along, every corner turning at once. So the guess changes: the chair is not a pile of separate parts that each move on their own. It is one linked machine, where every bar answers every push.",
-            "prompt": "What evidence from the cardboard loop changed the guess?"
+            "passage": "Indoors, Big Wonderer rolls a ball of play dough and presses two toothpicks into it while a flashlight shines from across the table. The guess changes here. The little one had thought that a single sun makes the same shadow everywhere. But the toothpick facing the light has almost no shadow, and the one higher on the curve has a long one. Eratosthenes used this same trick, with two sticks in two distant towns, to measure the whole Earth.",
+            "prompt": "What do the different shadows on the play-dough ball show about the ground?"
           },
           {
             "id": "keep",
-            "passage": "Here is a surprise from space: astronauts floating with no up or down relax into a curled shape that scientists call the neutral body posture. Their knees and hips bend, and their arms drift up and forward. Some reclining chairs, called zero-gravity chairs, copy part of that resting shape by tilting you back and lifting your legs near the height of your heart. Why might a body rest best in the shape it takes when it floats?",
-            "prompt": "How do zero-gravity chairs borrow an idea from space?"
+            "passage": "Here is a puzzle for the porch. In Hawaii, twice a year, the noon sun stands straight overhead, and a stick's shadow shrinks to a tiny coin at its foot. People there call it Lahaina Noon. Hawaii lies in the tropics, the belt around the equator where the sun can pass straight overhead. Most of the United States lies farther north, so the noon sun never climbs that high and a stick always keeps a shadow at midday. How could the length of a shadow tell you how high the sun stands where you live?",
+            "prompt": "Why does Hawaii get shadowless noons when most of the United States does not?"
           }
         ],
         "words": [
           {
-            "word": "pivot",
-            "meaning": "a pin or point that something turns around"
+            "word": "solar noon",
+            "meaning": "the moment the sun reaches its highest point in the sky, when shadows are shortest"
           },
           {
-            "word": "linkage",
-            "meaning": "bars joined by pins so that moving one moves the others"
+            "word": "time zone",
+            "meaning": "a wide stripe of land that shares one agreed clock time"
           },
           {
-            "word": "scissor arms",
-            "meaning": "bars crossed like an X that stretch out and fold back"
+            "word": "pinhole",
+            "meaning": "a tiny gap that lets light through and draws a small picture of its source"
           },
           {
-            "word": "spring",
-            "meaning": "a coil of metal that stores energy when you stretch or squeeze it"
+            "word": "disk",
+            "meaning": "a flat, round shape like a coin"
           },
           {
-            "word": "ratchet",
-            "meaning": "a toothed part that lets something move one way and holds it there"
+            "word": "overhead",
+            "meaning": "straight above your head"
           },
           {
-            "word": "pawl",
-            "meaning": "a small tongue of metal that drops into a ratchet's notches"
-          },
-          {
-            "word": "neutral body posture",
-            "meaning": "the curled shape a relaxed body takes when it floats in space"
+            "word": "Eratosthenes",
+            "meaning": "an ancient scholar who used shadows to measure the Earth"
           }
         ]
       },
@@ -1142,207 +1061,195 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "In a pretend year, a shop sells 1250 recliners in spring and 875 in fall. How many recliners in all?",
-            "expression": "1250 + 875",
-            "equation": "1250 + 875 =",
-            "answer": 2125,
-            "hint": "Add each place, starting with the ones.",
-            "worked": "1250 + 875 = 2125. Add both seasons."
+            "prompt": "A city park has 4386 chalk dots in the east lawn and 2759 in the west lawn. How many chalk dots is that?",
+            "expression": "4386 + 2759",
+            "equation": "4386 + 2759 =",
+            "answer": 7145,
+            "hint": "Add each place from the ones up, and carry when you need to.",
+            "worked": "4386 + 2759 = 7145. Add both lawns of dots."
           },
           {
             "plate": "wake",
-            "prompt": "A factory builds 340 recliners on each of 6 days. How many recliners is that?",
-            "expression": "340 × 6",
-            "equation": "340 × 6 =",
-            "answer": 2040,
-            "hint": "Think 300 × 6 and 40 × 6, then add.",
-            "worked": "340 × 6 = 2040. Six days of 340 recliners."
+            "prompt": "A school keeps 9000 pieces of chalk and uses 4567 over a year. How many pieces are left?",
+            "expression": "9000 − 4567",
+            "equation": "9000 − 4567 =",
+            "answer": 4433,
+            "hint": "Regroup across the places, then subtract each place.",
+            "worked": "9000 − 4567 = 4433. Take away the chalk that was used."
           },
           {
             "plate": "reach",
-            "prompt": "A factory has 5000 pivot pins and uses 2375. How many are left?",
-            "expression": "5000 − 2375",
-            "equation": "5000 − 2375 =",
-            "answer": 2625,
-            "hint": "Regroup across the zeros.",
-            "worked": "5000 − 2375 = 2625. Take away the pins used."
+            "prompt": "Each of 6 shadow fans is marked with 1425 chalk dots. How many dots is that?",
+            "expression": "1425 × 6",
+            "equation": "1425 × 6 =",
+            "answer": 8550,
+            "hint": "Multiply each place by the single digit, then add the parts.",
+            "worked": "1425 × 6 = 8550. Six fans of 1425 dots."
           },
           {
             "plate": "reach",
-            "prompt": "There are 4800 steel bars shared equally among 8 crates. How many bars go in each crate?",
-            "expression": "4800 ÷ 8",
-            "equation": "4800 ÷ 8 =",
-            "answer": 600,
-            "hint": "Think 48 ÷ 8 = 6, then 4800 ÷ 8 = 600.",
-            "worked": "4800 ÷ 8 = 600. Each crate gets the same number."
+            "prompt": "A total of 7200 chalk dots are shared equally among 8 sidewalks. How many dots does each sidewalk get?",
+            "expression": "7200 ÷ 8",
+            "equation": "7200 ÷ 8 =",
+            "answer": 900,
+            "hint": "Think which number times the divisor makes the total.",
+            "worked": "7200 ÷ 8 = 900. Each sidewalk gets the same number."
           },
           {
             "plate": "change",
-            "prompt": "In a pretend test, a footrest swings out 725 times on each of 4 days. How many swings in all?",
-            "expression": "725 × 4",
-            "equation": "725 × 4 =",
-            "answer": 2900,
-            "hint": "Think 700 × 4 and 25 × 4, then add.",
-            "worked": "725 × 4 = 2900. Four days of 725 swings."
+            "prompt": "A clock factory ships 5248 clocks in spring and 3967 in summer. How many clocks is that?",
+            "expression": "5248 + 3967",
+            "equation": "5248 + 3967 =",
+            "answer": 9215,
+            "hint": "Add each place from the ones up, and carry when you need to.",
+            "worked": "5248 + 3967 = 9215. Add both seasons of clocks."
           },
           {
             "plate": "change",
-            "prompt": "One bin holds 3680 springs and another holds 2455. How many springs in all?",
-            "expression": "3680 + 2455",
-            "equation": "3680 + 2455 =",
-            "answer": 6135,
-            "hint": "Add each place, starting with the ones.",
-            "worked": "3680 + 2455 = 6135. Add both bins."
+            "prompt": "A warehouse holds 8000 clocks, and 3405 are already set an hour ahead. How many clocks are left to set?",
+            "expression": "8000 − 3405",
+            "equation": "8000 − 3405 =",
+            "answer": 4595,
+            "hint": "Regroup across the places, then subtract each place.",
+            "worked": "8000 − 3405 = 4595. Take away the clocks already set."
           },
           {
             "plate": "notice",
-            "prompt": "A ratchet test runs for 9000 clicks and has done 4560. How many clicks are left?",
-            "expression": "9000 − 4560",
-            "equation": "9000 − 4560 =",
-            "answer": 4440,
-            "hint": "Regroup across the zeros.",
-            "worked": "9000 − 4560 = 4440. Take away the clicks already done."
+            "prompt": "Each of 7 forests drops 1308 round spots of light on its ground. How many spots is that?",
+            "expression": "1308 × 7",
+            "equation": "1308 × 7 =",
+            "answer": 9156,
+            "hint": "Multiply each place by the single digit, then add the parts.",
+            "worked": "1308 × 7 = 9156. Seven forests of 1308 spots."
           },
           {
             "plate": "notice",
-            "prompt": "There are 6300 teeth cut equally into 9 ratchet plates. How many teeth are on each plate?",
-            "expression": "6300 ÷ 9",
-            "equation": "6300 ÷ 9 =",
-            "answer": 700,
-            "hint": "Think 63 ÷ 9 = 7, then 6300 ÷ 9 = 700.",
-            "worked": "6300 ÷ 9 = 700. Each plate gets the same number."
+            "prompt": "A total of 9000 light spots fall evenly on 6 clearings. How many spots land in each clearing?",
+            "expression": "9000 ÷ 6",
+            "equation": "9000 ÷ 6 =",
+            "answer": 1500,
+            "hint": "Think which number times the divisor makes the total.",
+            "worked": "9000 ÷ 6 = 1500. Each clearing gets the same number."
           },
           {
             "plate": "return",
-            "prompt": "The big one packs 1150 paper fasteners into each of 7 boxes. How many fasteners is that?",
-            "expression": "1150 × 7",
-            "equation": "1150 × 7 =",
-            "answer": 8050,
-            "hint": "Think 1000 × 7 and 150 × 7, then add.",
-            "worked": "1150 × 7 = 8050. Seven boxes of 1150 fasteners."
+            "prompt": "A museum rolls 3786 play-dough balls on Saturday and 4859 on Sunday. How many balls is that?",
+            "expression": "3786 + 4859",
+            "equation": "3786 + 4859 =",
+            "answer": 8645,
+            "hint": "Add each place from the ones up, and carry when you need to.",
+            "worked": "3786 + 4859 = 8645. Add both days of balls."
           },
           {
             "plate": "return",
-            "prompt": "In a pretend count, 7200 cardboard strips are cut and 3845 are used. How many are left?",
+            "prompt": "A warehouse holds 7200 toothpicks, and classes use 3845 of them. How many toothpicks are left?",
             "expression": "7200 − 3845",
             "equation": "7200 − 3845 =",
             "answer": 3355,
-            "hint": "Regroup, then subtract each place.",
-            "worked": "7200 − 3845 = 3355. Take away the strips used."
+            "hint": "Regroup across the places, then subtract each place.",
+            "worked": "7200 − 3845 = 3355. Take away the toothpicks that were used."
           },
           {
             "plate": "keep",
-            "prompt": "A shop orders 2500 cushions for each of 3 stores. How many cushions is that?",
-            "expression": "2500 × 3",
-            "equation": "2500 × 3 =",
-            "answer": 7500,
-            "hint": "Think 25 × 3 = 75, then 2500 × 3.",
-            "worked": "2500 × 3 = 7500. Three stores of 2500 cushions."
+            "prompt": "Each of 8 beaches has 1125 shells around its sticks. How many shells is that?",
+            "expression": "1125 × 8",
+            "equation": "1125 × 8 =",
+            "answer": 9000,
+            "hint": "Multiply each place by the single digit, then add the parts.",
+            "worked": "1125 × 8 = 9000. Eight beaches of 1125 shells."
           },
           {
             "plate": "keep",
-            "prompt": "There are 8100 chair legs packed equally into 10 crates. How many legs are in each crate?",
-            "expression": "8100 ÷ 10",
-            "equation": "8100 ÷ 10 =",
-            "answer": 810,
-            "hint": "Think which number times 10 makes 8100.",
-            "worked": "8100 ÷ 10 = 810. Each crate gets the same number."
+            "prompt": "A total of 8100 shells are packed equally into 9 crates. How many shells go in each crate?",
+            "expression": "8100 ÷ 9",
+            "equation": "8100 ÷ 9 =",
+            "answer": 900,
+            "hint": "Think which number times the divisor makes the total.",
+            "worked": "8100 ÷ 9 = 900. Each crate gets the same number."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "lab-page"
+    "quiz-cards"
   ],
-  "labPage": {
-    "materials": [
-      "an empty cereal box",
-      "an empty cardboard tube",
-      "scissors (with a grown-up)",
-      "a hole punch",
-      "eight brass paper fasteners",
-      "a ruler and a pencil",
-      "one zip tie",
-      "a couch cushion",
-      "paper for notes"
+  "quiz": {
+    "title": "Four looks at a shadow",
+    "intro": "Follow the shadow from a chalk dot to a ball of play dough.",
+    "questions": [
+      {
+        "id": "compass",
+        "prompt": "In most of the United States, which way does the shortest shadow point?",
+        "choices": [
+          "North",
+          "South",
+          "Straight up"
+        ],
+        "answerIndex": 0,
+        "answer": "About north, away from the noon sun."
+      },
+      {
+        "id": "clock",
+        "prompt": "What does a shadow follow?",
+        "choices": [
+          "The clock",
+          "The sun",
+          "The wind"
+        ],
+        "answerIndex": 1,
+        "answer": "The sun, not the clock."
+      },
+      {
+        "id": "pinhole",
+        "prompt": "What are the round spots under a tree?",
+        "choices": [
+          "Pictures of the sun",
+          "Tiny puddles",
+          "Round leaves"
+        ],
+        "answerIndex": 0,
+        "answer": "Tiny gaps draw pictures of the sun."
+      },
+      {
+        "id": "measure",
+        "prompt": "In our model, what does the toothpick facing the light have?",
+        "choices": [
+          "Almost no shadow",
+          "The longest shadow",
+          "A rainbow"
+        ],
+        "answerIndex": 0,
+        "answer": "Almost no shadow, like the stick in Syene."
+      }
     ]
   },
   "titleCard": {
     "eyebrow": "Wonder Daily",
-    "title": "The Hidden Machine Inside a Recliner",
-    "line": "One pull, a loop of bars, a row of clicking teeth.",
+    "title": "The Shortest Shadow of the Day",
+    "line": "Chalk dots, round suns and a ball of dough.",
     "plate": "wake"
   },
   "poem": {
-    "title": "Waiting for a Wobble",
+    "title": "The Westbound Pitch",
     "lines": [
-      "The chair has steel teeth. They don't nibble or gnash.",
-      "Little Wonderer says, “That's a mouthful of cash.”",
+      "Two sticks in the dirt. Two watches that match.",
+      "One time zone, two towns, one long game of catch.",
       "",
-      "Big Wonderer leans, and a small metal catch",
-      "clicks over the teeth, then drops down like a latch.",
-      "It stays in a notch, so the back cannot creep.",
-      "It holds up the big one, who's fallen asleep.",
+      "Out east, Little Wonderer kneels on the bricks",
+      "and measures the shadow with little chalk ticks.",
+      "Still shrinking past twelve ... then it grows by a hair.",
+      "“I just threw you noon! Is it there? Is it there?”",
       "",
-      "The little one fetches a pillow. Then—PLOP!",
-      "It's perched on the chair, where the fairy might stop.",
-      "“I'll give you a poke if a tooth starts to shake.",
-      "I'd hate to get paid for you, too, by mistake.”"
+      "Out west, where Big Wonderer waits for the throw,",
+      "the shadow keeps shrinking. “You pitch pretty slow.”",
+      "",
+      "“It grew! I just caught it! You want it back soon?”",
+      "“Pitch west. I’ll be ready tomorrow at noon.”"
     ],
     "drawing": {
-      "src": "assets/how-reclining-chairs-work/poem.jpg",
-      "alt": "Black-ink line drawing: Big Wonderer sits settled back in a soft recliner with its footrest raised and mitten hands folded on its middle, while Little Wonderer walks toward the chair holding up a small pillow in both mittens."
+      "src": "assets/shadows-at-noon-2026-12-02/poem.jpg",
+      "alt": "Black-ink line drawing: Big Wonderer stands beside a stick in a pot on the left with one mitten hand raised, ready to catch a small plain round ball arcing through the air, while Little Wonderer kneels beside a second stick in a pot on the right, marking the ground by its foot with a chalk stub. Each stick has a short hatched shadow. Plain white paper around."
     }
-  },
-  "quiz": {
-    "title": "Four looks at a recliner",
-    "intro": "Follow the chair from its hidden bars to a seat that copies astronauts.",
-    "questions": [
-      {
-        "id": "linkage",
-        "prompt": "In our four-strip cardboard model, hold the bottom strip still and push a side. What do the rest do?",
-        "choices": [
-          "Stay still",
-          "Swing along",
-          "Fall off"
-        ],
-        "answerIndex": 1,
-        "answer": "In a four-strip loop with the bottom strip held still, the other three swing along one path."
-      },
-      {
-        "id": "scissor",
-        "prompt": "What carries the footrest out?",
-        "choices": [
-          "A rope",
-          "A motor only",
-          "Scissor arms"
-        ],
-        "answerIndex": 2,
-        "answer": "Criss-cross scissor arms carry the footrest out and up."
-      },
-      {
-        "id": "ratchet",
-        "prompt": "What drops into the ratchet teeth?",
-        "choices": [
-          "A pawl",
-          "A cushion",
-          "A button"
-        ],
-        "answerIndex": 0,
-        "answer": "A little pawl drops into each notch and holds the back."
-      },
-      {
-        "id": "zerogravity",
-        "prompt": "What do zero-gravity chairs copy?",
-        "choices": [
-          "A sleeping cat",
-          "Floating astronauts",
-          "A rocking boat"
-        ],
-        "answerIndex": 1,
-        "answer": "They copy the curled shape bodies relax into when they float."
-      }
-    ]
   }
 }
