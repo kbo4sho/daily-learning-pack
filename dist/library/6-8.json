@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "hot-sauce-spice-rating-system",
+      "band": "6-8",
+      "topic": "hot sauce spice rating system",
+      "why": "Diluting red water cup by cup and stirring paprika into water, milk and oil helps your child explain how a heat number is made and why milk beats water.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "compare",
+        "round-ten"
+      ],
+      "date": "2026-12-02",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "shadows-at-noon-2026-12-02",
       "band": "6-8",
       "topic": "the shortest shadow of the day",
