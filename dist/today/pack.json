@@ -1,30 +1,32 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "shadows-at-noon-2026-12-02",
-  "topic": "the shortest shadow of the day",
-  "why": "Chalking a stick's shadow tips all day, then lighting a ball of play dough, helps your child explain why shadows shrink and why clocks and sun disagree.",
-  "teaser": "Chalk a stick's shadow tips all day to find the shortest. Then meet round suns under a tree, a clock that disagrees with the sun, and a play-dough ball that shows how shadows measured Earth.",
+  "slug": "hot-sauce-spice-rating-system",
+  "topic": "hot sauce spice rating system",
+  "why": "Diluting red water cup by cup and stirring paprika into water, milk and oil helps your child explain how a heat number is made and why milk beats water.",
+  "teaser": "Pour red water paler, cup by cup. In 1912, tasters followed fading heat instead. Then watch a machine count heat, see a pepper trick a nerve, and find out why milk beats water.",
   "aliases": [
-    "solar noon",
-    "shortest shadow",
-    "sun compass",
-    "pinhole spots",
-    "Eratosthenes",
-    "Lahaina Noon",
-    "shadow stick"
+    "hot sauce spice rating system",
+    "Scoville scale",
+    "Scoville heat units",
+    "capsaicin",
+    "TRPV1",
+    "Wilbur Scoville",
+    "chili heat",
+    "HPLC",
+    "milk and spicy food"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "groups-and-arrays",
+  "mathTemplate": "compare-and-round",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "equal-groups",
-      "array"
+      "compare",
+      "round-ten"
     ],
     "format": "curiosity-day"
   },
@@ -32,469 +34,489 @@
     7,
     8
   ],
-  "editionLabel": "Wonder Daily",
-  "wonderLabel": "Shadow",
-  "title": "The Shortest Shadow of the Day",
-  "question": "Why is the shortest shadow of the day not always at twelve o'clock?",
-  "idea": "A stick's shadow is shortest at solar noon, when the sun is highest, and in most of the United States it points about north. The clock follows a time zone while the sun follows your own spot on Earth, so the two can disagree. Gaps in leaves drop round pictures of the sun, shadow edges blur because the sun is a disk, and shadows at two places once measured the whole Earth.",
+  "editionLabel": "GRADE 3 · CURIOSITY",
+  "wonderLabel": "FOUR LITTLE WONDERS",
+  "title": "Putting a Number on Hot",
+  "question": "How do you put a number on hot?",
+  "idea": "In 1912 Wilbur Scoville diluted pepper extract in sugar water until tasters could only just feel the heat, and that dilution became the score. Today a machine counts capsaicin instead. Capsaicin holds open a heat gate in nerves without burning anything, and because it loves fat, milk helps more than water.",
   "curiosity": {
-    "intro": "Watch a stick's shadow shrink and grow through the day. Then find the sun compass in the chalk dots, the clock that disagrees with the sun, round suns under leaves and a play-dough Earth.",
-    "carryForward": "Next time the sun is out, check whether your shadow is shorter than it was this morning.",
+    "intro": "Start at a kitchen table with a closed bottle of hot sauce. Then go back to a 1912 taste panel, meet a machine that counts heat, zoom into a nerve and find out why milk helps.",
+    "carryForward": "Next time you see a heat rating on a bottle or a seed packet, ask how someone measured it.",
     "questions": [
       {
-        "id": "compass",
+        "id": "panel",
         "plate": "reach",
-        "question": "Which way does the shortest shadow point?",
-        "notice": "Find the pot with the stick, the curved row of chalk dots, and the one line that runs straight from the pot to the closest dot.",
-        "say": "At solar noon the sun is at its highest, so a shadow is at its shortest. In most of the United States, the sun then sits in the southern half of the sky, so the shortest shadow of all points about north. Two dots where the shadow was the same length, one in the morning and one in the afternoon, line up about east to west.",
-        "try": "With a helper, set a stick straight up in a pot of sand on flat ground, and leave the pot in the same spot all day. Every hour, chalk a dot at the shadow's tip. Which dot is closest to the stick? For a closer guess, add a dot every ten minutes near midday. Never look straight at the sun."
+        "question": "How did a taste panel put a number on hot?",
+        "notice": "Find the row of seven flasks. What happens to the colour from the first flask to the last? Then count the small cups and the tally strokes on the paper.",
+        "say": "In 1912, chemist Wilbur Scoville soaked ground pepper in alcohol to pull out its heat. He stirred a little of it into sugar water, then added more water, again and again, while adult tasters sipped each mix. The score tells how diluted the mix was when tasters could only just feel the heat. A score of 5,000 means about one part of the original pepper in 5,000 parts of the final mix.",
+        "try": "Look, don't taste. With a helper, put one drop of red food colouring in a clear cup of water. Stir, pour half into a second cup, fill it up with water, and repeat for six cups. How does the red change from cup to cup?"
       },
       {
-        "id": "clock",
+        "id": "peaks",
         "plate": "change",
-        "question": "Why isn't the shortest shadow at twelve o'clock?",
-        "notice": "Look at the clock and at the stick's shadow in the same picture. What could you mark next to find out whether the shadow is still shrinking?",
-        "say": "A clock follows its time zone, a wide stripe of land that shares one time. The sun follows your own spot on Earth, arriving about four minutes later for each degree you live farther west. Some places set clocks ahead an hour for summer, and there the shortest shadow can land near one o'clock. Earth's tilt and path also make sun noon drift a little.",
-        "try": "Check a clock each time you chalk a dot. What time was it when the shadow was closest to the stick?"
+        "question": "How can a machine count heat without a tongue?",
+        "notice": "Find the coiled tube and the vials of red-orange extract. Look at the line on the graph paper. Where does it rise into tall peaks, and where does it stay flat?",
+        "say": "Tasters can disagree, so labs now use HPLC, short for high-performance liquid chromatography. Extract is pushed through a tube of beads, and each kind of molecule slides out at its own speed. Heat molecules, called capsaicinoids, show up as peaks, and scientists compare the peak sizes to work out how much is there. Then the amounts are converted into Scoville units: one part per million of capsaicin is about 15 units.",
+        "try": "With a helper, draw a thick black marker stripe near the bottom of a coffee filter strip. Stand the strip in a little water so only the bottom edge touches. Watch the colours climb and split apart. Which colour travels farthest?"
       },
       {
-        "id": "pinhole",
+        "id": "gate",
         "plate": "notice",
-        "question": "Why are the spots of light under a tree round?",
-        "notice": "Find the bright coins of light among the leaf shadows. Then look at the stick's shadow: where is its edge crisp, and where is it soft?",
-        "say": "A small gap high above the ground works like a pinhole and drops a tiny picture of the sun. The sun is round, so each picture is round, or a stretched oval when the light lands at a slant. The sun is a disk, not a dot, so shadow edges blur too. The higher the maker of a shadow is above the ground, the fuzzier its edge.",
-        "try": "Cross your fingers to make a small gap and hold it near a sheet of paper in the sun. Then lift it higher. How does the patch of light change? Then hold a pencil just above the paper and lift it higher. What happens to its shadow's edge?"
+        "question": "How can a pepper feel hot without burning you?",
+        "notice": "Find the ring-shaped gate in the nerve ending, the red teardrops tucked beside it and the little blue dots flowing through. Does the skin above look hurt?",
+        "say": "Heat-sensing nerves have a gate called TRPV1. It opens when something is hotter than about 109 degrees Fahrenheit, which warns the brain. Capsaicin molecules fit the gate and pop it open at normal body temperature. The brain hears hot, though nothing is burned. Birds' versions of the gate mostly ignore capsaicin, so birds eat peppers and spread their seeds.",
+        "try": "With a helper, ask an adult to cut one keyhole-shaped opening in a paper card, keep the cut-out piece and make two other shapes. Lay each shape over the opening. Which one's edges line up? Only a molecule with the right shape fits the gate's pocket, just as capsaicin does."
       },
       {
-        "id": "measure",
+        "id": "milk",
         "plate": "return",
-        "question": "How did shadows help measure the whole Earth?",
-        "notice": "Find the two toothpicks in the ball. One faces the light, and one sits higher up on the curve.",
-        "say": "About 2,200 years ago, Eratosthenes heard that on the longest day of the year, noon sunlight lit the bottom of a deep well in Syene. At noon that day in Alexandria, to the north, a stick's shadow showed sunlight slanting by about one fiftieth of a circle. The sun is so far away that its light arrives nearly parallel, so the ground must curve. He multiplied the distance between the towns by fifty to estimate Earth's size.",
-        "try": "A helper pushes two toothpicks straight out of a ball of play dough, one facing a flashlight and one higher up. Dim the room, then aim the flashlight at the ball from across the table, away from faces. Which toothpick has the longer shadow? Keep the toothpick tips away from faces."
+        "question": "Why does milk help more than water?",
+        "notice": "Look at the three glasses. In which glass does the red spread through the whole glass, and which glass still looks clear?",
+        "say": "Capsaicin dissolves in fat and oil, but hardly in water. Water can help a little, and milk usually helps more, because milk has fat and a protein called casein that can grab capsaicin molecules. Sweet paprika is mild, but its red colour also loves oil, so it shows how colour mixes with oil, milk and water.",
+        "try": "With a helper, fill three clear cups with water, milk and cooking oil. Stir a pinch of sweet paprika into each. Which cup takes the colour best? Wash your hands afterwards, and never taste the cups."
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/shadows-at-noon-2026-12-02/01-wake.jpg",
-      "original": "assets/shadows-at-noon-2026-12-02/01-wake.png",
-      "foldSrc": "assets/shadows-at-noon-2026-12-02/01-wake-fold.jpg",
-      "title": "A stick in the sun",
-      "alt": "A sunny backyard: Big Wonderer crouches low on grey paving beside a terracotta pot holding a wooden stick with a short shadow, while Little Wonderer stands beside it pointing across the paving. Five small round white chalk dots lie in a shallow arc on the paving beyond the stick's shadow.",
-      "caption": "Chalk dots mark the tip of a stick's shadow through the day. Which dot is closest?"
+      "src": "assets/hot-sauce-spice-rating-system/01-wake.jpg",
+      "original": "assets/hot-sauce-spice-rating-system/01-wake.png",
+      "foldSrc": "assets/hot-sauce-spice-rating-system/01-wake-fold.jpg",
+      "title": "Hot or not?",
+      "alt": "In a bright kitchen, Big Wonderer sits on a chair at a wooden table looking at a closed, unlabeled bottle of hot sauce, while Little Wonderer stands beside the table pointing at it. A bowl of rice, a glass of milk, a glass of water and two whole red chilies on a board sit on the table.",
+      "caption": "A closed bottle of hot sauce. How could a number tell us how hot it is?"
     },
     {
       "id": "reach",
-      "src": "assets/shadows-at-noon-2026-12-02/02-reach.jpg",
-      "original": "assets/shadows-at-noon-2026-12-02/02-reach.png",
-      "foldSrc": "assets/shadows-at-noon-2026-12-02/02-reach-fold.jpg",
-      "title": "Chalk makes a curve",
-      "alt": "Seen from above, a terracotta pot of sand with a wooden stick stands on grey paving, lit from below so the stick's own shadow runs up the page along the shortest middle chalk line to a round white dot. Six more thin white chalk lines fan out on either side, longer toward the sides, each ending in a round white dot, and the dots trace a rough curve. A piece of chalk lies beside the pot.",
-      "caption": "The chalk tips trace a rough curve. The shortest line points about north in most of the United States."
+      "src": "assets/hot-sauce-spice-rating-system/02-reach.jpg",
+      "original": "assets/hot-sauce-spice-rating-system/02-reach.png",
+      "foldSrc": "assets/hot-sauce-spice-rating-system/02-reach-fold.jpg",
+      "title": "Dilute until it fades",
+      "alt": "A 1912 laboratory bench with a row of seven glass flasks of sugar water, the first deep red-orange and each one paler, with five small tasting cups and a tally sheet in front.",
+      "caption": "Each flask has more sugar water and less pepper. The heat fades until tasters can only just feel it."
     },
     {
       "id": "change",
-      "src": "assets/shadows-at-noon-2026-12-02/03-change.jpg",
-      "original": "assets/shadows-at-noon-2026-12-02/03-change.png",
-      "foldSrc": "assets/shadows-at-noon-2026-12-02/03-change-fold.jpg",
-      "title": "Clock noon, sun noon",
-      "alt": "A garden shed wall with a round cream wall clock whose two hands point straight up at twelve, above a terracotta pot with a wooden stick that casts a short grey shadow across the paving, with one small white chalk dot just past its tip.",
-      "caption": "The clock says twelve. What would you mark next to see if the shadow is still shrinking?"
+      "src": "assets/hot-sauce-spice-rating-system/03-change.jpg",
+      "original": "assets/hot-sauce-spice-rating-system/03-change.png",
+      "foldSrc": "assets/hot-sauce-spice-rating-system/03-change-fold.jpg",
+      "title": "A machine that counts",
+      "alt": "A modern tabletop instrument with a coiled steel tube, a rack of vials of red-orange pepper extract, and a paper chart with a flat line that rises into two tall peaks and three small ones.",
+      "caption": "A machine separates heat molecules. Scientists measure the peaks to work out how much is there."
     },
     {
       "id": "notice",
-      "src": "assets/shadows-at-noon-2026-12-02/04-notice.jpg",
-      "original": "assets/shadows-at-noon-2026-12-02/04-notice.png",
-      "foldSrc": "assets/shadows-at-noon-2026-12-02/04-notice-fold.jpg",
-      "title": "Round suns, soft edges",
-      "alt": "Dappled shade under a leafy tree: many round bright coins of sunlight lie on the paving among blue-grey leaf shadows, and a wooden stick in a terracotta pot casts a long shadow with a softer edge toward its tip.",
-      "caption": "Small, high leaf gaps can draw tiny pictures of the sun. A shadow's edge blurs because the sun is a disk."
+      "src": "assets/hot-sauce-spice-rating-system/04-notice.jpg",
+      "original": "assets/hot-sauce-spice-rating-system/04-notice.png",
+      "foldSrc": "assets/hot-sauce-spice-rating-system/04-notice-fold.jpg",
+      "title": "Tricking a gate",
+      "alt": "A hugely enlarged nerve ending under smooth pink skin: a ring-shaped gate with an open pore, red teardrop molecules tucked into pockets on its side, blue dots flowing in, and a plain dial thermometer beside it.",
+      "caption": "Capsaicin teardrops fit the gate and hold it open. The brain says hot, but the skin is not burned."
     },
     {
       "id": "return",
-      "src": "assets/shadows-at-noon-2026-12-02/05-return.jpg",
-      "original": "assets/shadows-at-noon-2026-12-02/05-return.png",
-      "foldSrc": "assets/shadows-at-noon-2026-12-02/05-return-fold.jpg",
-      "title": "One light, two shadows",
-      "alt": "Big Wonderer leans over a low wooden table and Little Wonderer sits on a cushion, both watching a pale ball of play dough with two toothpicks in it, lit by a small flashlight glowing from the left end of the table. One toothpick faces the flashlight and one sits higher up on the curve.",
-      "caption": "One flashlight, two toothpicks. The one facing the light has almost no shadow."
+      "src": "assets/hot-sauce-spice-rating-system/05-return.jpg",
+      "original": "assets/hot-sauce-spice-rating-system/05-return.png",
+      "foldSrc": "assets/hot-sauce-spice-rating-system/05-return-fold.jpg",
+      "title": "Milk beats water",
+      "alt": "At the kitchen table, Little Wonderer sits forward on a cushion watching three clear glasses of water, milk and oil, each stirred with sweet paprika, while Big Wonderer kneels pointing toward the glasses. The water holds red specks, the milk is tinted pink-orange and the oil glows deep amber-red.",
+      "caption": "Paprika's red slides into oil and milk but hardly into water. Capsaicin acts the same way."
     },
     {
       "id": "keep",
-      "src": "assets/shadows-at-noon-2026-12-02/06-keep.jpg",
-      "original": "assets/shadows-at-noon-2026-12-02/06-keep.png",
-      "foldSrc": "assets/shadows-at-noon-2026-12-02/06-keep-fold.jpg",
-      "title": "Where shadows vanish",
-      "alt": "On a pale sandy beach at noon, a wooden stick stands in a terracotta pot with only a tiny soft shadow at its foot, with a calm blue-grey sea, small rocks and a high pale sky behind.",
-      "caption": "When the noon sun stands overhead, a stick's shadow can shrink to a tiny coin."
+      "src": "assets/hot-sauce-spice-rating-system/06-keep.jpg",
+      "original": "assets/hot-sauce-spice-rating-system/06-keep.png",
+      "foldSrc": "assets/hot-sauce-spice-rating-system/06-keep-fold.jpg",
+      "title": "Thousands to millions",
+      "alt": "Seven whole peppers stand in a row on a wooden board, from a big green bell pepper through small and slender peppers to a wrinkled red super-hot pepper with a curled tail, with a pencil ruler beneath whose tick marks get farther apart toward the right.",
+      "caption": "These peppers have very different heat ratings."
     }
   ],
   "reading": {
-    "title": "The day a shadow shrinks",
+    "title": "How to measure hot",
     "coverPlate": "wake",
-    "coverText": "Chalk a stick's shadow tips through the day. Then find the sun compass, a clock that disagrees with the sun, round suns under leaves and a play-dough Earth.",
-    "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
+    "coverText": "Follow one bottle of hot sauce from a 1912 taste panel to a machine, a nerve gate and a glass of milk.",
+    "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing and drawing. No one needs to taste a pepper or hot sauce for this day.",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "A stick in the sun",
-        "passage": "On a sunny morning, Little Wonderer plants a stick in a pot of sand, and Big Wonderer chalks a dot at the tip of its shadow. Each hour, they add a new dot. The shadow shrinks, and the dots creep toward the stick. Around midday, the dots turn and creep away again. When is the shadow shortest?",
-        "prompt": "When is the stick's shadow shortest?",
+        "title": "Hot or not?",
+        "passage": "A closed bottle of hot sauce sits on the kitchen table. Big Wonderer studies it while Little Wonderer points at it. Some sauces barely tingle, and some are fiery enough to make eyes water. Nobody wants a surprise like that. So how could a number tell us how hot a pepper is?",
         "foldable": {
-          "heading": "A stick in the sun",
-          "body": "Chalk a dot at the tip of a stick's shadow each hour. The dots creep closer, then turn and creep away."
-        }
+          "heading": "Hot or not?",
+          "body": "A closed bottle of hot sauce sits on the table. Some sauces barely tingle and some are fiery. How could a number tell us how hot one is?"
+        },
+        "prompt": "Why would a number on the bottle help?"
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "Chalk makes a curve",
-        "passage": "Look at the chalk dots from above. They make a rough curve, with the first and last dots far from the stick on opposite sides. One dot sits closest to the stick. The line to that dot is the shortest shadow we measured, close to the day's shortest. In most of the United States, it points about north, so a stick and some chalk make a sun compass.",
-        "prompt": "Which way does the shortest shadow point?",
+        "title": "Dilute until it fades",
+        "passage": "In 1912, a chemist named Wilbur Scoville had a clever idea. He soaked ground pepper in alcohol to pull out its heat. Then he mixed measured amounts of that extract into sugar water, making weaker and weaker mixes. A panel of adult tasters sipped them. The weakest mix where heat could still just be felt gave the pepper's score.",
         "foldable": {
-          "heading": "Chalk makes a curve",
-          "body": "The dots form a rough curve. The shortest shadow points about north in most of the United States, like a compass."
-        }
+          "heading": "Dilute until it fades",
+          "body": "Wilbur Scoville mixed pepper extract into sugar water at weaker strengths. Tasters sipped until heat was just there. That dilution was the score."
+        },
+        "prompt": "What happens to the heat each time more sugar water is added?"
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "Clock noon, sun noon",
-        "passage": "Here is a surprise. The clock says twelve, but the shadow is still shrinking. Clocks follow time zones, wide stripes of land that share one time. The sun follows your own spot on Earth. Some places set clocks ahead an hour for summer. There, the shortest shadow can land near one o'clock. A shadow keeps sun time.",
-        "prompt": "Why can the clock say twelve while the shadow keeps shrinking?",
+        "title": "A machine that counts",
+        "passage": "A taste panel can disagree. One taster feels heat sooner than another, and tired tongues stop noticing. So today, labs use a machine called HPLC. Pepper extract flows through a long tube, and molecules slide out at different speeds. A bigger capsaicin peak on the chart means more capsaicin in the sample.",
         "foldable": {
-          "heading": "Clock noon, sun noon",
-          "body": "The clock can say twelve while the shadow is still shrinking. Shadows follow the sun, not the clock."
-        }
+          "heading": "A machine that counts",
+          "body": "Tasters can disagree. So labs use a machine, HPLC, that sorts an extract and draws its heat molecules as peaks on a chart."
+        },
+        "prompt": "Why might two tasters give different scores?"
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "Round suns, soft edges",
-        "passage": "Under a tree, the paving is covered in bright coins of light. Most coins are round, though the leaf gaps are all different shapes. Each small, high gap works like a pinhole and draws a tiny picture of the sun. Nearby, the stick's shadow has a soft edge, because the sun is a disk, not a dot. The tip, cast by the top of the stick, is the blurriest part.",
-        "prompt": "What makes the spots under the tree round?",
+        "title": "Tricking a gate",
+        "passage": "Here is the surprise. Capsaicin does not burn your tongue. A nerve ending has a receptor, a tiny gate called TRPV1, that opens when something is hotter than about 109 degrees Fahrenheit. Capsaicin fits the gate and pops it open at normal body temperature. The brain hears hot, even though nothing is burned.",
         "foldable": {
-          "heading": "Round suns, soft edges",
-          "body": "Gaps between leaves are pinholes that draw tiny pictures of the sun. The sun is a disk, so shadow edges blur."
-        }
+          "heading": "Tricking a gate",
+          "body": "Nerve endings have a gate that opens near 109 degrees Fahrenheit. Capsaicin pops it open at body heat, so the brain says hot, though nothing burns."
+        },
+        "prompt": "What does the brain think when the gate opens?"
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "One light, two shadows",
-        "passage": "Indoors, Big Wonderer rolls a ball of play dough and sticks two toothpicks in it. A flashlight shines from across the table. The guess changes. The little one thought one sun makes the same shadow everywhere. But the toothpick facing the light has almost no shadow, and the one higher on the curve has a long one. Eratosthenes used the same trick on Earth.",
-        "prompt": "Why do the two toothpicks have different shadows?",
+        "title": "Milk beats water",
+        "passage": "Back at the table, Big Wonderer points at three glasses of water, milk and oil, each stirred with a pinch of sweet paprika. Little Wonderer watches the colours. The red slides into the oil and the milk but hardly into the water. Capsaicin loves fat in the same way. Milk has fat and a protein called casein that can grab it. Water can help a little, but milk usually helps more.",
         "foldable": {
-          "heading": "One light, two shadows",
-          "body": "On a play-dough ball, the toothpick facing the flashlight has almost no shadow. Higher up, it has a long one."
-        }
+          "heading": "Milk beats water",
+          "body": "Paprika's red slides into oil and milk, not water. Capsaicin loves fat too. Milk's fat and casein can grab it. Water helps less."
+        },
+        "prompt": "Which glass held on to the red best?"
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "Where shadows vanish",
-        "passage": "Here is a puzzle for the porch. In Hawaii, twice a year, the noon sun stands straight overhead, and a stick's shadow shrinks to a tiny coin. People there call it Lahaina Noon. Hawaii lies in the tropics, near the equator. Most of the United States lies farther north, so a stick there always keeps a shadow. How could a shadow tell you how high the sun is?",
-        "prompt": "Why can a stick lose its shadow in Hawaii but not in most of the United States?",
+        "title": "Thousands to millions",
+        "passage": "Now look along the row of peppers. A bell pepper scores 0. A jalapeño scores a few thousand, and a habanero scores 100,000 or more. The hottest peppers pass a million, and pure capsaicin scores about 16 million. The score belongs to the sample that was tested, but how hot it feels also depends on the person. Would twice the score always feel twice as hot?",
         "foldable": {
-          "heading": "Where shadows vanish",
-          "body": "In Hawaii, the noon sun can stand straight overhead, and a stick's shadow shrinks to a tiny coin."
-        }
+          "heading": "Thousands to millions",
+          "body": "A bell pepper scores 0, a jalapeño thousands, a habanero over 100,000. The score belongs to the tested pepper, but heat also depends on the person."
+        },
+        "prompt": "Would twice the score feel twice as hot to everyone?"
       }
     ],
     "words": [
       {
-        "word": "solar noon",
-        "meaning": "the moment the sun is highest, when a shadow is shortest"
+        "word": "dilute",
+        "meaning": "to add water so something gets weaker"
       },
       {
-        "word": "time zone",
-        "meaning": "a wide stripe of land that shares one clock time"
+        "word": "extract",
+        "meaning": "the heat and flavour pulled out of a pepper"
       },
       {
-        "word": "pinhole",
-        "meaning": "a tiny gap that lets light through and draws a small picture"
+        "word": "capsaicin",
+        "meaning": "the molecule in chili peppers that feels hot"
       },
       {
-        "word": "disk",
-        "meaning": "a flat round shape, like a coin"
+        "word": "receptor",
+        "meaning": "a part of a cell that senses a signal"
       },
       {
-        "word": "overhead",
-        "meaning": "straight up above your head"
+        "word": "casein",
+        "meaning": "a milk protein that can grab capsaicin"
       }
     ],
     "questions": [
-      "When is the stick's shadow shortest?",
-      "Which way does the shortest shadow point?",
-      "Why can the clock say twelve while the shadow keeps shrinking?",
-      "What makes the spots under the tree round?"
+      "Why would a number on the bottle help?",
+      "What happens to the heat each time more sugar water is added?",
+      "Why might two tasters give different scores?",
+      "What does the brain think when the gate opens?"
     ],
     "yourTurn": {
       "title": "Your turn",
-      "prompt": "Write or dictate three sentences: when a stick's shadow is shortest, what shape the chalk dots make, and why the spots of light under a tree are round.",
-      "example": "Example: The shadow is shortest when the sun is highest. The chalk dots make a rough curve. The light spots are round because small, high leaf gaps can draw pictures of the round sun."
+      "prompt": "Write or dictate three sentences: what the tasters did, what capsaicin does to a nerve gate, and why milk helps.",
+      "example": "Example: The tasters kept adding sugar water until the heat was only just there. Capsaicin opens a heat gate, so the brain says hot though nothing burns. Milk has fat and casein that can grab capsaicin."
     },
-    "foldableTitle": "A little book of shadows",
-    "foldableCoverLine": "Shadow",
-    "foldableNote": "Carry six shadow clues in a small book."
+    "foldableTitle": "A little book of heat",
+    "foldableCoverLine": "Scoville",
+    "foldableNote": "Carry six heat clues in a small book."
   },
   "math": {
-    "title": "Count the chalk dots",
-    "eyebrow": "TWELVE SHADOW GROUPS",
+    "title": "Pepper number puzzles",
     "plate": "notice",
-    "intro": "Count equal groups and rows of chalk dots and light spots. Add the same number again and again.",
-    "actionLabel": "Add the equal groups",
+    "intro": "Use these pretend heat numbers. Solve each puzzle and show how you know.",
     "tasks": [
       {
-        "skill": "equal-groups",
-        "rows": 3,
-        "columns": 2,
-        "prompt": "There are 3 sticks. A helper chalks 2 dots beside each stick. How many dots are there in all?",
-        "equation": "2 + 2 + 2 =",
-        "hint": "Use repeated addition: 2 + 2 + 2.",
-        "answer": 6,
-        "worked": "2 + 2 + 2 = 6. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          47,
+          74
+        ],
+        "symbol": "<",
+        "prompt": "A pretend bottle says 47 on one sauce and 74 on another. Put >, <, or = in the circle. Which number is greater?",
+        "equation": "47 ○ 74",
+        "hint": "Compare tens first, then ones. When both counts match, use = and give that shared count.",
+        "answer": 74,
+        "worked": "47 < 74. 7 tens are more than 4 tens, so the greater count is 74.",
         "plate": "wake",
         "label": "TASK 1"
       },
       {
-        "skill": "array",
-        "rows": 2,
-        "columns": 5,
-        "prompt": "Chalk dots sit in 2 rows of 5 on the paving. How many dots are there?",
-        "equation": "5 + 5 =",
-        "hint": "Use repeated addition: 5 + 5.",
-        "answer": 10,
-        "worked": "5 + 5 = 10. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          85,
+          58
+        ],
+        "symbol": ">",
+        "prompt": "Pretend sauce A scores 85 and sauce B scores 58 in a small kitchen test. Put >, <, or = in the circle. Which number is greater?",
+        "equation": "85 ○ 58",
+        "hint": "Compare tens first, then ones. When both counts match, use = and give that shared count.",
+        "answer": 85,
+        "worked": "85 > 58. 8 tens are more than 5 tens, so the greater count is 85.",
         "plate": "wake",
         "label": "TASK 2"
       },
       {
-        "skill": "equal-groups",
-        "rows": 4,
-        "columns": 3,
-        "prompt": "Each of 4 sticks has 3 shadow lines traced in chalk. How many lines is that?",
-        "equation": "3 + 3 + 3 + 3 =",
-        "hint": "Use repeated addition: 3 + 3 + 3 + 3.",
-        "answer": 12,
-        "worked": "3 + 3 + 3 + 3 = 12. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          60,
+          60
+        ],
+        "symbol": "=",
+        "prompt": "In a pretend old-time test, two peppers each needed 60 cups of sugar water to fade. Put >, <, or = in the circle. What is the shared number?",
+        "equation": "60 ○ 60",
+        "hint": "Compare tens first, then ones. When both counts match, use = and give that shared count.",
+        "answer": 60,
+        "worked": "60 = 60. Both counts match, so the shared count is 60.",
         "plate": "reach",
         "label": "TASK 3"
       },
       {
-        "skill": "array",
-        "rows": 3,
-        "columns": 5,
-        "prompt": "A chalk grid of tip dots has 3 rows of 5 dots. How many dots are there?",
-        "equation": "5 + 5 + 5 =",
-        "hint": "Use repeated addition: 5 + 5 + 5.",
-        "answer": 15,
-        "worked": "5 + 5 + 5 = 15. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          47
+        ],
+        "prompt": "A pretend pepper needed 47 cups of sugar water to fade. What is 47 rounded to the nearest ten?",
+        "equation": "47 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 50,
+        "worked": "47 has 7 ones, so round up to 50.",
         "plate": "reach",
         "label": "TASK 4"
       },
       {
-        "skill": "equal-groups",
-        "rows": 5,
-        "columns": 2,
-        "prompt": "A shed has 5 wall clocks, and each clock has 2 hands. How many hands is that?",
-        "equation": "2 + 2 + 2 + 2 + 2 =",
-        "hint": "Use repeated addition: 2 + 2 + 2 + 2 + 2.",
-        "answer": 10,
-        "worked": "2 + 2 + 2 + 2 + 2 = 10. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          62
+        ],
+        "prompt": "A pretend chart peak is 62 squares tall. What is 62 rounded to the nearest ten?",
+        "equation": "62 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 60,
+        "worked": "62 has 2 ones, so round down to 60.",
         "plate": "change",
         "label": "TASK 5"
       },
       {
-        "skill": "array",
-        "rows": 4,
-        "columns": 4,
-        "prompt": "Paving stones in the yard lie in 4 rows of 4. How many stones are there?",
-        "equation": "4 + 4 + 4 + 4 =",
-        "hint": "Use repeated addition: 4 + 4 + 4 + 4.",
-        "answer": 16,
-        "worked": "4 + 4 + 4 + 4 = 16. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          95
+        ],
+        "prompt": "A pretend vial holds 95 drops of extract. What is 95 rounded to the nearest ten?",
+        "equation": "95 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 100,
+        "worked": "95 has 5 ones, so round up to 100.",
         "plate": "change",
         "label": "TASK 6"
       },
       {
-        "skill": "equal-groups",
-        "rows": 5,
-        "columns": 4,
-        "prompt": "Each of 5 paving stones has 4 bright spots of light. How many spots is that?",
-        "equation": "4 + 4 + 4 + 4 + 4 =",
-        "hint": "Use repeated addition: 4 + 4 + 4 + 4 + 4.",
-        "answer": 20,
-        "worked": "4 + 4 + 4 + 4 + 4 = 20. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          39,
+          63
+        ],
+        "symbol": "<",
+        "prompt": "A pretend nerve ending has 39 gates open, and another has 63. Put >, <, or = in the circle. Which number is greater?",
+        "equation": "39 ○ 63",
+        "hint": "Compare tens first, then ones. When both counts match, use = and give that shared count.",
+        "answer": 63,
+        "worked": "39 < 63. 6 tens are more than 3 tens, so the greater count is 63.",
         "plate": "notice",
         "label": "TASK 7"
       },
       {
-        "skill": "array",
-        "rows": 5,
-        "columns": 3,
-        "prompt": "Light coins on a path make 5 rows of 3. How many coins are there?",
-        "equation": "3 + 3 + 3 + 3 + 3 =",
-        "hint": "Use repeated addition: 3 + 3 + 3 + 3 + 3.",
-        "answer": 15,
-        "worked": "3 + 3 + 3 + 3 + 3 = 15. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          92,
+          29
+        ],
+        "symbol": ">",
+        "prompt": "Pretend red teardrops: 92 sit in one gate patch and 29 in another. Put >, <, or = in the circle. Which number is greater?",
+        "equation": "92 ○ 29",
+        "hint": "Compare tens first, then ones. When both counts match, use = and give that shared count.",
+        "answer": 92,
+        "worked": "92 > 29. 9 tens are more than 2 tens, so the greater count is 92.",
         "plate": "notice",
         "label": "TASK 8"
       },
       {
-        "skill": "equal-groups",
-        "rows": 2,
-        "columns": 4,
-        "prompt": "Each of 2 play-dough balls has 4 toothpicks in it. How many toothpicks is that?",
-        "equation": "4 + 4 =",
-        "hint": "Use repeated addition: 4 + 4.",
-        "answer": 8,
-        "worked": "4 + 4 = 8. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          48,
+          48
+        ],
+        "symbol": "=",
+        "prompt": "Two pretend glasses of milk each hold 48 red specks. Put >, <, or = in the circle. What is the shared number?",
+        "equation": "48 ○ 48",
+        "hint": "Compare tens first, then ones. When both counts match, use = and give that shared count.",
+        "answer": 48,
+        "worked": "48 = 48. Both counts match, so the shared count is 48.",
         "plate": "return",
         "label": "TASK 9"
       },
       {
-        "skill": "array",
-        "rows": 2,
-        "columns": 3,
-        "prompt": "A tray holds 2 rows of 3 play-dough balls. How many balls are there?",
-        "equation": "3 + 3 =",
-        "hint": "Use repeated addition: 3 + 3.",
-        "answer": 6,
-        "worked": "3 + 3 = 6. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          34
+        ],
+        "prompt": "A pretend glass of oil holds 34 red specks. What is 34 rounded to the nearest ten?",
+        "equation": "34 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 30,
+        "worked": "34 has 4 ones, so round down to 30.",
         "plate": "return",
         "label": "TASK 10"
       },
       {
-        "skill": "equal-groups",
-        "rows": 4,
-        "columns": 5,
-        "prompt": "A beach has 4 posts with 5 shells at the foot of each. How many shells is that?",
-        "equation": "5 + 5 + 5 + 5 =",
-        "hint": "Use repeated addition: 5 + 5 + 5 + 5.",
-        "answer": 20,
-        "worked": "5 + 5 + 5 + 5 = 20. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          76
+        ],
+        "prompt": "A pretend market stand has 76 peppers. What is 76 rounded to the nearest ten?",
+        "equation": "76 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 80,
+        "worked": "76 has 6 ones, so round up to 80.",
         "plate": "keep",
         "label": "TASK 11"
       },
       {
-        "skill": "array",
-        "rows": 3,
-        "columns": 3,
-        "prompt": "Pale sand tiles lie in 3 rows of 3 around a post. How many tiles are there?",
-        "equation": "3 + 3 + 3 =",
-        "hint": "Use repeated addition: 3 + 3 + 3.",
-        "answer": 9,
-        "worked": "3 + 3 + 3 = 9. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          81
+        ],
+        "prompt": "A pretend row has 81 peppers. What is 81 rounded to the nearest ten?",
+        "equation": "81 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 80,
+        "worked": "81 has 1 ones, so round down to 80.",
         "plate": "keep",
         "label": "TASK 12"
       }
     ],
-    "extension": "Chalk your own array of dots: 4 rows of 3. Add 3 + 3 + 3 + 3 to count them.",
-    "printNote": "Use these pretend shadow numbers. The pictures are not counting data.",
-    "parentNote": "Twelve equal-group and array tasks, each with rows and columns from 2 to 5. Numbers are pretend practice, not real shadow data.",
-    "answerKeyIntro": "Math answers (pretend shadow numbers):"
+    "extension": "Make your own pretend heat puzzle for someone else to solve.",
+    "parentNote": "Twelve puzzles with pretend numbers. The shared set compares and rounds; other levels add, subtract, multiply or divide.",
+    "eyebrow": "TWELVE PEPPER PUZZLES",
+    "actionLabel": "Solve each puzzle",
+    "printNote": "Use these pretend heat numbers. The pictures are not counting data.",
+    "answerKeyIntro": "Math answers (pretend heat numbers):"
   },
   "writing": {
-    "title": "Explain a shadow clue in your words",
+    "title": "Explain heat in your words",
     "intro": "Choose one picture. Say your idea first, then draw or write it.",
     "plateIds": [
       "reach",
-      "change",
-      "notice"
+      "notice",
+      "return"
     ],
-    "draw": "Draw a stick and its shadow in the morning, at midday and in the evening.",
-    "starter": "My shadow clue",
+    "draw": "Draw a cup of red water getting paler with each dilution, or draw a nerve gate with red teardrops in its pockets.",
+    "starter": "My heat clue",
     "frames": [
       {
         "plate": "reach",
-        "start": "In much of the United States, the shortest shadow points about north because",
-        "hint": "where is the sun at midday?"
-      },
-      {
-        "plate": "change",
-        "start": "The clock and the shadow can disagree because",
-        "hint": "what does each one follow?"
+        "start": "Scoville added more sugar water until",
+        "hint": "what did the tasters feel?"
       },
       {
         "plate": "notice",
-        "start": "The spots of light are round because",
-        "hint": "what shape is the sun?"
+        "start": "Capsaicin feels hot without burning because",
+        "hint": "what does it do to the gate?"
+      },
+      {
+        "plate": "return",
+        "start": "Milk helps more than water because",
+        "hint": "what does milk have that water does not?"
       }
     ],
     "words": [
-      "shadow",
-      "pinhole",
-      "solar noon",
-      "disk",
+      "dilute",
+      "capsaicin",
+      "receptor",
+      "casein",
       "because",
       "maybe"
     ],
-    "check": "Does your sentence tell what you noticed and use because or maybe to explain?",
-    "parentNote": "Offer dictation: let the child say a complete thought while you write it, then invite a picture or label."
+    "check": "Does your sentence tell what you noticed and use because or maybe to explain it?",
+    "parentNote": "Offer dictation: let the child say a complete thought while you write it down. One careful idea is enough."
   },
   "answers": [
     {
       "label": "Reading · 1",
-      "text": "Around midday, when the sun is highest."
+      "text": "The number helps you tell how spicy a sauce is while the bottle stays closed."
     },
     {
       "label": "Reading · 2",
-      "text": "About north, in most of the United States."
+      "text": "The heat gets weaker with each dilution, until it is only just there."
     },
     {
       "label": "Reading · 3",
-      "text": "A clock follows its time zone; a shadow follows the sun."
+      "text": "Tasters differ, and tongues get tired, so they can give different scores."
     },
     {
       "label": "Reading · 4",
-      "text": "Small, high leaf gaps can draw pictures of the round sun."
+      "text": "It thinks hot, because the gate is open, but nothing is burned."
     },
     {
-      "label": "Talk · 5",
-      "text": "The ball curves, so light strikes the higher toothpick at a slant and its shadow is longer."
+      "label": "Reading · 5",
+      "text": "The oil glass looks reddest, because paprika's red and capsaicin both love fat."
     },
     {
-      "label": "Talk · 6",
-      "text": "Hawaii is in the tropics, where the noon sun can stand overhead; most of the United States is farther north."
+      "label": "Reading · 6",
+      "text": "Accept any idea. The score measures the sample, but feeling also depends on the person."
     },
     {
       "label": "Math · all",
-      "text": "6, 10, 12, 15, 10, 16, 20, 15, 8, 6, 20, 9."
+      "text": "74, 85, 60, 50, 60, 100, 63, 92, 48, 30, 80, 80."
     },
     {
       "label": "Screen-free",
-      "text": "North; the sun; pictures of the sun; almost no shadow."
+      "text": "Each new mix is half as strong; filter paper splits marker ink; only the cut-out piece lines up; oil looks reddest, milk is tinted."
     }
   ],
-  "parentGuidance": "Never look straight at the sun, and keep sunglasses and hats on for long outdoor sessions. Do the chalk dots on dry ground. Toothpicks are sharp: a helper pushes them into the play dough, and the tips stay pointing away from faces. Keep the flashlight beam out of eyes.",
+  "parentGuidance": "Never taste hot sauce or chili peppers for this day; the cups and glasses are for looking only. Adults handle any real chilies with gloves, and no one touches their eyes or mouth afterwards. Use sweet paprika, not hot, and keep food colouring off clothes. Scissors are for a helper, and everyone washes hands at the end.",
   "sources": [
     {
-      "label": "Wikipedia — Solar noon (the sun's highest point each day)",
-      "url": "https://en.wikipedia.org/wiki/Solar_noon"
+      "label": "Wikipedia — Scoville scale (Wilbur Scoville's 1912 test, heat units, HPLC)",
+      "url": "https://en.wikipedia.org/wiki/Scoville_scale"
     },
     {
-      "label": "Wikipedia — Equation of time (why sun noon drifts from clock noon)",
-      "url": "https://en.wikipedia.org/wiki/Equation_of_time"
+      "label": "Wikipedia — Capsaicin (TRPV1, solubility in fat, casein)",
+      "url": "https://en.wikipedia.org/wiki/Capsaicin"
     },
     {
-      "label": "Wikipedia — Pinhole camera (small gaps draw upside-down pictures)",
-      "url": "https://en.wikipedia.org/wiki/Pinhole_camera"
+      "label": "Wikipedia — TRPV1 (heat-gated ion channel opened near 43 °C)",
+      "url": "https://en.wikipedia.org/wiki/TRPV1"
     },
     {
-      "label": "Wikipedia — Umbra, penumbra and antumbra (soft shadow edges)",
-      "url": "https://en.wikipedia.org/wiki/Umbra,_penumbra_and_antumbra"
+      "label": "Wikipedia — High-performance liquid chromatography",
+      "url": "https://en.wikipedia.org/wiki/High-performance_liquid_chromatography"
     },
     {
-      "label": "Wikipedia — Eratosthenes (measuring Earth from shadows)",
-      "url": "https://en.wikipedia.org/wiki/Eratosthenes"
-    },
-    {
-      "label": "Wikipedia — Lahaina Noon (the sun straight overhead)",
-      "url": "https://en.wikipedia.org/wiki/Lahaina_Noon"
+      "label": "Wikipedia — Carolina Reaper (record average heat over a million units)",
+      "url": "https://en.wikipedia.org/wiki/Carolina_Reaper"
     }
   ],
   "levels": {
@@ -503,47 +525,47 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A stick stands in the sun. Its shadow is long. A helper chalks the tip each hour. The dots creep closer. Then they creep away. Around midday, the dots are closest.",
-            "prompt": "When is the shadow shortest?"
+            "passage": "A bottle sits on the table. It holds hot sauce. Some sauces are mild. Some are very hot. A number could tell us which.",
+            "prompt": "What would a number tell us?"
           },
           {
             "id": "reach",
-            "passage": "Chalk dots make a curve. One dot is closest to the stick. It is near sun noon. At sun noon, shadows point north. This is true in most of America.",
-            "prompt": "Which way does it point?"
+            "passage": "Scoville made a pepper mix weaker. He would dilute it with sugar water. Then he added more. Tasters sipped each one. Heat got faint.",
+            "prompt": "What happens to the heat?"
           },
           {
             "id": "change",
-            "passage": "The clock says twelve. The shadow is still shrinking! Clocks follow time zones. Shadows follow the sun. Some places set clocks ahead.",
-            "prompt": "What do shadows follow?"
+            "passage": "A machine can count heat. It sorts tiny molecules. They show up as peaks. Big capsaicin peaks mean more.",
+            "prompt": "What does a tall peak mean?"
           },
           {
             "id": "notice",
-            "passage": "Light spots lie under the tree. Most spots are round. A tiny, high gap is a pinhole. It draws the round sun. The stick's shadow has a soft edge.",
-            "prompt": "What shape are most spots?"
+            "passage": "Nerves have tiny gates. Capsaicin fits a gate. The gate opens wide. The brain feels hot. Nothing is burned.",
+            "prompt": "What opens the gate?"
           },
           {
             "id": "return",
-            "passage": "A flashlight shines on play dough. Two toothpicks stand in it. One faces the light. It has almost no shadow. The higher one has a long shadow. The same light makes both!",
-            "prompt": "Which toothpick has the long shadow?"
+            "passage": "Paprika sits in water. It spreads in oil. It spreads in milk too. Milk can grab capsaicin. Water helps less.",
+            "prompt": "Which glass holds the red best?"
           },
           {
             "id": "keep",
-            "passage": "In Hawaii, the noon sun is overhead. A stick has almost no shadow. This happens twice a year. Most of the country never sees it.",
-            "prompt": "Where does a shadow almost vanish?"
+            "passage": "Peppers have scores. A bell pepper scores 0. Some peppers score millions. People feel heat differently. Is twice the score twice as hot?",
+            "prompt": "Is twice the score twice as hot?"
           }
         ],
         "words": [
           {
-            "word": "shadow",
-            "meaning": "a dark shape where light is blocked"
+            "word": "dilute",
+            "meaning": "to add water to make weaker"
           },
           {
-            "word": "noon",
-            "meaning": "the middle of the day"
+            "word": "gate",
+            "meaning": "a small door that opens and shuts"
           },
           {
-            "word": "pinhole",
-            "meaning": "a tiny hole that lets light through"
+            "word": "capsaicin",
+            "meaning": "what makes peppers feel hot"
           }
         ]
       },
@@ -551,111 +573,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A helper chalks 6 dots in the morning and 5 more at lunch. How many dots is that?",
-            "expression": "6 + 5",
-            "equation": "6 + 5 =",
-            "answer": 11,
+            "prompt": "A shelf has 8 hot sauce bottles and 7 mild bottles. How many bottles in all?",
+            "expression": "8 + 7",
+            "equation": "8 + 7 =",
+            "answer": 15,
             "hint": "Count on from the bigger number.",
-            "worked": "6 + 5 = 11. Add both sets of dots."
+            "worked": "8 + 7 = 15. Add both groups of bottles."
           },
           {
             "plate": "wake",
-            "prompt": "A box holds 15 pieces of chalk. A helper uses 7. How many are left?",
-            "expression": "15 − 7",
-            "equation": "15 − 7 =",
+            "prompt": "There are 14 bottles. Then 6 are sold. How many are left?",
+            "expression": "14 − 6",
+            "equation": "14 − 6 =",
             "answer": 8,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "15 − 7 = 8. Take away the chalk that was used."
+            "worked": "14 − 6 = 8. Take away the bottles that were sold."
           },
           {
             "plate": "reach",
-            "prompt": "One chalk line has 4 dots and another has 9 dots. How many dots is that?",
-            "expression": "4 + 9",
-            "equation": "4 + 9 =",
+            "prompt": "The chemist sets out 9 flasks and then 6 more. How many flasks in all?",
+            "expression": "9 + 6",
+            "equation": "9 + 6 =",
+            "answer": 15,
+            "hint": "Count on from 9.",
+            "worked": "9 + 6 = 15. Add both sets of flasks."
+          },
+          {
+            "plate": "reach",
+            "prompt": "There are 5 tasting cups. The chemist adds 7 cups. How many cups in all?",
+            "expression": "5 + 7",
+            "equation": "5 + 7 =",
+            "answer": 12,
+            "hint": "Count on from the bigger number.",
+            "worked": "5 + 7 = 12. Add the new cups."
+          },
+          {
+            "plate": "change",
+            "prompt": "A lab has 16 vials. Then 9 are used. How many are left?",
+            "expression": "16 − 9",
+            "equation": "16 − 9 =",
+            "answer": 7,
+            "hint": "Count back from 16.",
+            "worked": "16 − 9 = 7. Take away the vials that were used."
+          },
+          {
+            "plate": "change",
+            "prompt": "A chart has 6 tall peaks and 8 small peaks. How many peaks in all?",
+            "expression": "6 + 8",
+            "equation": "6 + 8 =",
+            "answer": 14,
+            "hint": "Count on from the bigger number.",
+            "worked": "6 + 8 = 14. Add both kinds of peaks."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A nerve has 12 gates, and 5 are open. How many gates are shut?",
+            "expression": "12 − 5",
+            "equation": "12 − 5 =",
+            "answer": 7,
+            "hint": "Count back from 12.",
+            "worked": "12 − 5 = 7. Take away the open gates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 7 red teardrops. Then 8 more come. How many teardrops in all?",
+            "expression": "7 + 8",
+            "equation": "7 + 8 =",
+            "answer": 15,
+            "hint": "Count on from the bigger number.",
+            "worked": "7 + 8 = 15. Add the new teardrops."
+          },
+          {
+            "plate": "return",
+            "prompt": "A cook pours 6 glasses of milk and 7 glasses of water. How many glasses in all?",
+            "expression": "6 + 7",
+            "equation": "6 + 7 =",
             "answer": 13,
             "hint": "Count on from the bigger number.",
-            "worked": "4 + 9 = 13. Add both lines of dots."
+            "worked": "6 + 7 = 13. Add both kinds of glasses."
           },
           {
-            "plate": "reach",
-            "prompt": "A fan has 14 chalk lines. Rain washes 5 away. How many lines are left?",
-            "expression": "14 − 5",
-            "equation": "14 − 5 =",
-            "answer": 9,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 5 = 9. Take away the lines that washed away."
-          },
-          {
-            "plate": "change",
-            "prompt": "A clock shop has 8 clocks on one shelf and 8 on another. How many clocks is that?",
-            "expression": "8 + 8",
-            "equation": "8 + 8 =",
-            "answer": 16,
-            "hint": "Count on from the bigger number.",
-            "worked": "8 + 8 = 16. Add both shelves of clocks."
-          },
-          {
-            "plate": "change",
-            "prompt": "A shop has 18 clocks. Then 9 are sold. How many are left?",
+            "plate": "return",
+            "prompt": "There are 18 paprika specks, and 9 sink. How many do not sink?",
             "expression": "18 − 9",
             "equation": "18 − 9 =",
             "answer": 9,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "18 − 9 = 9. Take away the clocks that were sold."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Under a tree, 7 round spots lie on one stone and 7 on another. How many spots is that?",
-            "expression": "7 + 7",
-            "equation": "7 + 7 =",
-            "answer": 14,
-            "hint": "Count on from the bigger number.",
-            "worked": "7 + 7 = 14. Add both stones of spots."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A path has 20 light spots. A cloud hides 6. How many spots are still bright?",
-            "expression": "20 − 6",
-            "equation": "20 − 6 =",
-            "answer": 14,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "20 − 6 = 14. Take away the spots the cloud hides."
-          },
-          {
-            "plate": "return",
-            "prompt": "A helper has 3 toothpicks and finds 12 more. How many toothpicks is that?",
-            "expression": "3 + 12",
-            "equation": "3 + 12 =",
-            "answer": 15,
-            "hint": "Count on from the bigger number.",
-            "worked": "3 + 12 = 15. Add both sets of toothpicks."
-          },
-          {
-            "plate": "return",
-            "prompt": "A tray holds 16 play-dough balls. A helper puts 4 away. How many are left?",
-            "expression": "16 − 4",
-            "equation": "16 − 4 =",
-            "answer": 12,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "16 − 4 = 12. Take away the balls put away."
+            "worked": "18 − 9 = 9. Take away the specks that sink."
           },
           {
             "plate": "keep",
-            "prompt": "A beach has 5 shells by the sea and 13 in the sand. How many shells is that?",
-            "expression": "5 + 13",
-            "equation": "5 + 13 =",
-            "answer": 18,
-            "hint": "Count on from the bigger number.",
-            "worked": "5 + 13 = 18. Add both sets of shells."
+            "prompt": "A row has 4 peppers. Then 9 more are added. How many peppers in all?",
+            "expression": "4 + 9",
+            "equation": "4 + 9 =",
+            "answer": 13,
+            "hint": "Count on from 9.",
+            "worked": "4 + 9 = 13. Add the new peppers."
           },
           {
             "plate": "keep",
-            "prompt": "There are 19 shells on the sand. A wave takes 11. How many are left?",
-            "expression": "19 − 11",
-            "equation": "19 − 11 =",
+            "prompt": "There are 20 peppers. Then 12 are picked. How many are left?",
+            "expression": "20 − 12",
+            "equation": "20 − 12 =",
             "answer": 8,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "19 − 11 = 8. Take away the shells the wave took."
+            "hint": "Count back by tens, then ones.",
+            "worked": "20 − 12 = 8. Take away the peppers that were picked."
           }
         ]
       }
@@ -665,51 +687,51 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A stick stands in a pot of sand. Its shadow stretches long across the paving. Each hour, a helper chalks a dot at the tip. The dots creep closer to the stick. Around midday, they turn and creep away.",
-            "prompt": "When is the shadow shortest?"
+            "passage": "A bottle of hot sauce sits on the table. Some sauces barely tingle, but some are very hot. Nobody wants a hot surprise. A number could tell us what to expect.",
+            "prompt": "Why would a number help?"
           },
           {
             "id": "reach",
-            "passage": "The chalk dots make a rough curve. One dot sits closest to the stick. The line to that dot is our shortest shadow. In most of the United States, it points about north. So a stick and chalk make a sun compass.",
-            "prompt": "Which way does the shortest shadow point?"
+            "passage": "In 1912, Wilbur Scoville soaked peppers in alcohol. Then he began to dilute that extract with sugar water. Tasters sipped each mix. At the faintest heat, he counted the dilution.",
+            "prompt": "What did he count?"
           },
           {
             "id": "change",
-            "passage": "The clock says twelve, but the shadow is still shrinking. Clocks follow wide time zones. The sun follows your spot on Earth. Some places set clocks ahead in summer. There, the shortest shadow can land near one o'clock.",
-            "prompt": "What does a clock follow?"
+            "passage": "Tasters can disagree, so labs use a machine now. Pepper extract slides through a long tube. Molecules come out at different speeds. They show up as peaks. A big capsaicin peak means more of it.",
+            "prompt": "Why use a machine?"
           },
           {
             "id": "notice",
-            "passage": "Under the tree, bright coins of light cover the paving. Most coins are round. A tiny, high leaf gap is a pinhole. It draws a tiny picture of the round sun. The stick's shadow has a soft edge. The sun is a disk, not a dot.",
-            "prompt": "What does each pinhole draw?"
+            "passage": "Capsaicin does not burn your tongue. A nerve has a receptor, a tiny gate. The gate opens near 109 degrees Fahrenheit. Capsaicin opens it too, so the brain says hot.",
+            "prompt": "What does capsaicin open?"
           },
           {
             "id": "return",
-            "passage": "Indoors, a flashlight shines on a ball of play dough. Two toothpicks stand in it. The one facing the light has almost no shadow. The higher one has a long shadow. Eratosthenes used this trick on Earth.",
-            "prompt": "Which toothpick has the longer shadow?"
+            "passage": "Paprika stays in specks in water. In oil and milk, the red spreads out. Milk has fat and casein, which can grab capsaicin. Water helps a little, but milk helps more.",
+            "prompt": "Why does milk help?"
           },
           {
             "id": "keep",
-            "passage": "In Hawaii, the noon sun stands overhead twice a year. A stick's shadow shrinks to a tiny coin. People call this Lahaina Noon. Most of the United States never gets it.",
-            "prompt": "Where can the noon sun stand overhead?"
+            "passage": "A bell pepper scores 0. A jalapeño scores a few thousand. Pure capsaicin scores 16 million. People feel heat differently. Twice the score may not feel twice as hot.",
+            "prompt": "Does twice the score feel twice as hot?"
           }
         ],
         "words": [
           {
-            "word": "solar noon",
-            "meaning": "when the sun is highest and a shadow is shortest"
+            "word": "dilute",
+            "meaning": "to add water so something gets weaker"
           },
           {
-            "word": "time zone",
-            "meaning": "a wide stripe of land that shares one time"
+            "word": "capsaicin",
+            "meaning": "the molecule in peppers that feels hot"
           },
           {
-            "word": "pinhole",
-            "meaning": "a tiny gap that lets light through"
+            "word": "receptor",
+            "meaning": "a part of a cell that senses a signal"
           },
           {
-            "word": "overhead",
-            "meaning": "straight up above you"
+            "word": "casein",
+            "meaning": "a milk protein that can grab capsaicin"
           }
         ]
       },
@@ -717,111 +739,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A helper chalks 23 dots in the morning and 14 in the afternoon. How many dots is that?",
-            "expression": "23 + 14",
-            "equation": "23 + 14 =",
-            "answer": 37,
+            "prompt": "A tray holds 24 mild peppers and 17 hot peppers. How many peppers in all?",
+            "expression": "24 + 17",
+            "equation": "24 + 17 =",
+            "answer": 41,
             "hint": "Add the ones, then the tens.",
-            "worked": "23 + 14 = 37. Add both sets of dots."
+            "worked": "24 + 17 = 41. Add both kinds of peppers."
           },
           {
             "plate": "wake",
-            "prompt": "A bag has 40 pieces of chalk. A helper uses 16. How many are left?",
+            "prompt": "A shop has 45 bottles and sells 18. How many are left?",
+            "expression": "45 − 18",
+            "equation": "45 − 18 =",
+            "answer": 27,
+            "hint": "Count back by tens, then ones.",
+            "worked": "45 − 18 = 27. Take away the bottles that were sold."
+          },
+          {
+            "plate": "reach",
+            "prompt": "The tasters sip 28 cups in the morning and 19 in the afternoon. How many cups in all?",
+            "expression": "28 + 19",
+            "equation": "28 + 19 =",
+            "answer": 47,
+            "hint": "Add 20, then take away 1.",
+            "worked": "28 + 19 = 47. Add both parts of the day."
+          },
+          {
+            "plate": "reach",
+            "prompt": "There are 40 flasks. The chemist uses 16. How many are left?",
             "expression": "40 − 16",
             "equation": "40 − 16 =",
             "answer": 24,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "40 − 16 = 24. Take away the chalk that was used."
-          },
-          {
-            "plate": "reach",
-            "prompt": "Two fans of shadow lines have 18 and 25 chalk dots. How many dots is that?",
-            "expression": "18 + 25",
-            "equation": "18 + 25 =",
-            "answer": 43,
-            "hint": "Add the ones, then the tens.",
-            "worked": "18 + 25 = 43. Add both fans of dots."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A path has 35 chalk dots. Rain washes away 19. How many dots are left?",
-            "expression": "35 − 19",
-            "equation": "35 − 19 =",
-            "answer": 16,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "35 − 19 = 16. Take away the dots that washed away."
+            "hint": "Count back by tens, then ones.",
+            "worked": "40 − 16 = 24. Take away the flasks that were used."
           },
           {
             "plate": "change",
-            "prompt": "A clock shop has 27 wall clocks and 12 table clocks. How many clocks is that?",
-            "expression": "27 + 12",
-            "equation": "27 + 12 =",
-            "answer": 39,
-            "hint": "Add the ones, then the tens.",
-            "worked": "27 + 12 = 39. Add both kinds of clocks."
-          },
-          {
-            "plate": "change",
-            "prompt": "A shop has 48 clocks, and 21 are already set ahead. How many are left to set?",
-            "expression": "48 − 21",
-            "equation": "48 − 21 =",
-            "answer": 27,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "48 − 21 = 27. Take away the clocks already set."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Under one tree there are 16 round light spots, and under another there are 29. How many spots is that?",
-            "expression": "16 + 29",
-            "equation": "16 + 29 =",
+            "prompt": "A chart shows 33 small peaks and 12 tall peaks. How many peaks in all?",
+            "expression": "33 + 12",
+            "equation": "33 + 12 =",
             "answer": 45,
-            "hint": "Add the ones, then the tens.",
-            "worked": "16 + 29 = 45. Add both trees of spots."
+            "hint": "Add the tens, then the ones.",
+            "worked": "33 + 12 = 45. Add both kinds of peaks."
+          },
+          {
+            "plate": "change",
+            "prompt": "A lab has 50 vials and tests 27. How many are left?",
+            "expression": "50 − 27",
+            "equation": "50 − 27 =",
+            "answer": 23,
+            "hint": "Count back by tens, then ones.",
+            "worked": "50 − 27 = 23. Take away the vials that were tested."
           },
           {
             "plate": "notice",
-            "prompt": "A path has 50 light coins. A cloud covers 33. How many are still bright?",
-            "expression": "50 − 33",
-            "equation": "50 − 33 =",
+            "prompt": "On a nerve, 36 gates are shut and 13 are open. How many gates in all?",
+            "expression": "36 + 13",
+            "equation": "36 + 13 =",
+            "answer": 49,
+            "hint": "Add the tens, then the ones.",
+            "worked": "36 + 13 = 49. Add the shut gates and the open gates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 42 red teardrops. Then 25 fit into gates. How many do not fit?",
+            "expression": "42 − 25",
+            "equation": "42 − 25 =",
             "answer": 17,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "50 − 33 = 17. Take away the coins the cloud covers."
+            "hint": "Count back by tens, then ones.",
+            "worked": "42 − 25 = 17. Take away the teardrops that fit."
           },
           {
             "plate": "return",
-            "prompt": "A helper rolls 22 balls of play dough, then 19 more. How many balls is that?",
-            "expression": "22 + 19",
-            "equation": "22 + 19 =",
-            "answer": 41,
-            "hint": "Add the ones, then the tens.",
-            "worked": "22 + 19 = 41. Add both sets of balls."
+            "prompt": "The glass of oil holds 26 specks. The milk holds 18. How many specks in all?",
+            "expression": "26 + 18",
+            "equation": "26 + 18 =",
+            "answer": 44,
+            "hint": "Add the tens, then the ones.",
+            "worked": "26 + 18 = 44. Add both glasses."
           },
           {
             "plate": "return",
-            "prompt": "A box has 44 toothpicks. A helper uses 26. How many are left?",
-            "expression": "44 − 26",
-            "equation": "44 − 26 =",
-            "answer": 18,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "44 − 26 = 18. Take away the toothpicks that were used."
+            "prompt": "A jar holds 48 specks of paprika. A spoon takes 29. How many are left?",
+            "expression": "48 − 29",
+            "equation": "48 − 29 =",
+            "answer": 19,
+            "hint": "Take away 30, then add 1.",
+            "worked": "48 − 29 = 19. Take away the specks on the spoon."
           },
           {
             "plate": "keep",
-            "prompt": "A beach has 31 shells in the north and 15 in the south. How many shells is that?",
-            "expression": "31 + 15",
-            "equation": "31 + 15 =",
-            "answer": 46,
-            "hint": "Add the ones, then the tens.",
-            "worked": "31 + 15 = 46. Add both sets of shells."
+            "prompt": "A garden has 31 jalapeño plants and 14 habanero plants. How many plants in all?",
+            "expression": "31 + 14",
+            "equation": "31 + 14 =",
+            "answer": 45,
+            "hint": "Add the tens, then the ones.",
+            "worked": "31 + 14 = 45. Add both kinds of plants."
           },
           {
             "plate": "keep",
-            "prompt": "A beach has 38 shells. A wave takes 24. How many are left?",
-            "expression": "38 − 24",
-            "equation": "38 − 24 =",
-            "answer": 14,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "38 − 24 = 14. Take away the shells the wave took."
+            "prompt": "A farm stand has 50 peppers and sells 35. How many are left?",
+            "expression": "50 − 35",
+            "equation": "50 − 35 =",
+            "answer": 15,
+            "hint": "Count back by tens, then ones.",
+            "worked": "50 − 35 = 15. Take away the peppers that were sold."
           }
         ]
       }
@@ -831,55 +853,59 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "On a sunny morning, Little Wonderer plants a straight stick in a pot of sand, and Big Wonderer chalks a dot at the very tip of its long shadow. Every hour, the two of them add another dot. As the sun climbs, the shadow shrinks across the paving. The dots creep toward the stick. Around midday, the dots stop creeping closer and begin to move away again. When is the shadow at its shortest?",
-            "prompt": "When does the stick's shadow reach its shortest length?"
+            "passage": "A closed bottle of hot sauce sits on the kitchen table. Some sauces barely tingle on the tongue, but others make eyes water. Nobody wants a surprise like that, so people invented ways to put a number on how hot a pepper is. The big one studies the bottle while the little one points at it.",
+            "prompt": "How could a number help someone choose a sauce?"
           },
           {
             "id": "reach",
-            "passage": "Seen from above, the chalk dots make a rough curve. The first and last dots sit far from the stick on opposite sides. One dot sits closest, and the line from the stick to that dot is the shortest shadow measured. In most of the United States, the day's shortest shadow points about north, because the noon sun is in the southern half of the sky. A stick and some chalk have become a sun compass.",
-            "prompt": "Why does the shortest shadow point north?"
+            "passage": "In 1912, chemist Wilbur Scoville soaked ground peppers in alcohol to pull out their heat. He mixed a little of that extract into sugar water and kept diluting it while tasters sipped each mix. The dilution at which heat was only just felt became the score. Adults, not children, did all the tasting. A score of 5,000 means about 1 part of pepper in 5,000 parts of the mix.",
+            "prompt": "What did the Scoville score tell about the mix?"
           },
           {
             "id": "change",
-            "passage": "Here is a surprise: the clock says twelve, yet the shadow is still shrinking. A clock follows its time zone, a wide stripe of land that shares one time. The sun follows your own spot on Earth. Solar noon arrives a few minutes later for each degree you live farther west. In places that set clocks ahead an hour for summer, the shortest shadow can land near one o'clock.",
-            "prompt": "Why can the clock and the shadow disagree?"
+            "passage": "Tasters disagree, and tired tongues stop noticing, so modern labs use a machine called HPLC. Pepper extract is pushed through a long tube packed with beads. Molecules slide out at different speeds, and the machine draws the heat molecules as peaks on a chart. A bigger capsaicin peak means more of it in the sample.",
+            "prompt": "Why is a machine more steady than a panel of tasters?"
           },
           {
             "id": "notice",
-            "passage": "Under a leafy tree, the paving is covered in bright coins of light, and most coins are round even though the leaf gaps come in all shapes. Each small, high gap works like a pinhole and drops a tiny picture of the sun on the ground. Nearby, the stick's shadow has a soft edge, because the sun is a disk, not a dot. The tip, cast by the top of the stick, is the blurriest part.",
-            "prompt": "What makes most spots of light round?"
+            "passage": "Capsaicin does not burn your tongue. A nerve ending has a receptor, a tiny gate called TRPV1, that opens when something is hotter than about 109 degrees Fahrenheit. Capsaicin fits that gate and pops it open at body temperature, so the brain hears a warning though nothing is burned. Birds' versions of the gate mostly ignore capsaicin.",
+            "prompt": "Why does the brain say hot when nothing burns?"
           },
           {
             "id": "return",
-            "passage": "Indoors, Big Wonderer rolls a ball of play dough and presses two toothpicks into it while a flashlight shines from across the table. The guess changes here. The little one had thought one sun makes the same shadow everywhere. But the toothpick facing the light has almost no shadow, and the one higher on the curve has a long one. Eratosthenes used this same trick to measure the whole Earth.",
-            "prompt": "What do the two different shadows show about the ground?"
+            "passage": "Capsaicin dissolves in fat and oil, but hardly in water. Sweet paprika shows the same pattern in glasses of water, milk and oil, because its red colour also slides into fat. Milk holds fat and a protein called casein that can grab capsaicin. Water helps a little, but milk usually helps more. The sweet paprika we used is mild, so it makes a safe model.",
+            "prompt": "Why does the oil glass look redder than the water glass?"
           },
           {
             "id": "keep",
-            "passage": "In Hawaii, twice a year, the noon sun stands straight overhead, and a stick's shadow shrinks to a tiny coin at its foot. People there call it Lahaina Noon. Hawaii lies in the tropics, the belt around the equator where the sun can pass overhead. Most of the United States lies farther north, so the noon sun never climbs that high. A shadow can hint at how high the sun stands where you live.",
-            "prompt": "Why does Hawaii get shadowless noons when most of the United States does not?"
+            "passage": "A bell pepper scores 0, a jalapeño a few thousand and a habanero 100,000 or more. The hottest peppers pass a million. Pure capsaicin scores about 16 million. The score measures the sample, but people feel heat differently, so twice the score may not feel twice as hot. Why might that be?",
+            "prompt": "Why might twice the score not feel twice as hot?"
           }
         ],
         "words": [
           {
-            "word": "solar noon",
-            "meaning": "the moment the sun is highest in the sky, when shadows are shortest"
+            "word": "dilute",
+            "meaning": "to add water so something gets weaker"
           },
           {
-            "word": "time zone",
-            "meaning": "a wide stripe of land that shares one clock time"
+            "word": "extract",
+            "meaning": "the heat and flavour pulled out of a pepper"
           },
           {
-            "word": "pinhole",
-            "meaning": "a tiny gap that lets light through and draws a small picture of its source"
+            "word": "capsaicin",
+            "meaning": "the molecule in peppers that feels hot"
           },
           {
-            "word": "disk",
-            "meaning": "a flat, round shape like a coin"
+            "word": "receptor",
+            "meaning": "a part of a cell that senses a signal"
           },
           {
-            "word": "overhead",
-            "meaning": "straight above your head"
+            "word": "casein",
+            "meaning": "a milk protein that can grab capsaicin"
+          },
+          {
+            "word": "panel",
+            "meaning": "a small group chosen to judge something"
           }
         ]
       },
@@ -887,111 +913,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A park path has 346 chalk dots, and the next path has 278. How many chalk dots is that?",
-            "expression": "346 + 278",
-            "equation": "346 + 278 =",
-            "answer": 624,
-            "hint": "Add each place, starting with the ones, and carry when you need to.",
-            "worked": "346 + 278 = 624. Add both paths of dots."
+            "prompt": "A store has 328 bottles of mild sauce and 275 bottles of hot sauce. How many bottles in all?",
+            "expression": "328 + 275",
+            "equation": "328 + 275 =",
+            "answer": 603,
+            "hint": "Add each place, starting with the ones.",
+            "worked": "328 + 275 = 603. Add both kinds of bottles."
           },
           {
             "plate": "wake",
-            "prompt": "A box of 900 chalk sticks loses 457 to sidewalk drawings. How many are left?",
-            "expression": "900 − 457",
-            "equation": "900 − 457 =",
-            "answer": 443,
-            "hint": "Regroup if you need to, then subtract each place.",
-            "worked": "900 − 457 = 443. Take away the chalk that was used."
+            "prompt": "A store has 640 bottles and sells 285. How many are left?",
+            "expression": "640 − 285",
+            "equation": "640 − 285 =",
+            "answer": 355,
+            "hint": "Regroup, then subtract each place.",
+            "worked": "640 − 285 = 355. Take away the bottles that were sold."
           },
           {
             "plate": "reach",
-            "prompt": "Each of 6 shadow lines is traced with 7 chalk dots. How many dots is that?",
-            "expression": "6 × 7",
-            "equation": "6 × 7 =",
-            "answer": 42,
-            "hint": "Split the big number into parts, multiply each part, then add.",
-            "worked": "6 × 7 = 42. Six lines of 7 dots."
+            "prompt": "The chemist fills 8 flasks for each of 9 tests. How many flasks in all?",
+            "expression": "8 × 9",
+            "equation": "8 × 9 =",
+            "answer": 72,
+            "hint": "Think of 8 groups of 9, or 9 groups of 8.",
+            "worked": "8 × 9 = 72. Nine tests of 8 flasks."
           },
           {
             "plate": "reach",
-            "prompt": "A total of 72 chalk dots are shared equally among 8 shadow fans. How many dots does each fan get?",
-            "expression": "72 ÷ 8",
-            "equation": "72 ÷ 8 =",
+            "prompt": "A panel pours 54 cups equally onto 6 trays. How many cups are on each tray?",
+            "expression": "54 ÷ 6",
+            "equation": "54 ÷ 6 =",
             "answer": 9,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "72 ÷ 8 = 9. Each fan gets the same number."
+            "hint": "Think which number times 6 makes 54.",
+            "worked": "54 ÷ 6 = 9. Each tray gets the same number."
           },
           {
             "plate": "change",
-            "prompt": "A clock factory ships 487 clocks on Monday and 356 on Tuesday. How many clocks is that?",
-            "expression": "487 + 356",
-            "equation": "487 + 356 =",
-            "answer": 843,
-            "hint": "Add each place, starting with the ones, and carry when you need to.",
-            "worked": "487 + 356 = 843. Add both days of clocks."
+            "prompt": "A lab runs 457 tests in May and 326 tests in June. How many tests in all?",
+            "expression": "457 + 326",
+            "equation": "457 + 326 =",
+            "answer": 783,
+            "hint": "Add each place, starting with the ones.",
+            "worked": "457 + 326 = 783. Add both months."
           },
           {
             "plate": "change",
-            "prompt": "A shop has 1000 clocks, and 385 are already set ahead an hour. How many are left to set?",
-            "expression": "1000 − 385",
-            "equation": "1000 − 385 =",
-            "answer": 615,
-            "hint": "Regroup if you need to, then subtract each place.",
-            "worked": "1000 − 385 = 615. Take away the clocks already set."
+            "prompt": "A lab has 900 vials and uses 465 of them. How many are left?",
+            "expression": "900 − 465",
+            "equation": "900 − 465 =",
+            "answer": 435,
+            "hint": "Regroup across the zeros.",
+            "worked": "900 − 465 = 435. Take away the vials that were used."
           },
           {
             "plate": "notice",
-            "prompt": "Each of 7 trees drops 9 round spots of light on the paving. How many spots is that?",
-            "expression": "9 × 7",
-            "equation": "9 × 7 =",
-            "answer": 63,
-            "hint": "Split the big number into parts, multiply each part, then add.",
-            "worked": "9 × 7 = 63. Seven trees of 9 spots."
+            "prompt": "A nerve has 9 patches, and each patch has 6 gates. How many gates in all?",
+            "expression": "9 × 6",
+            "equation": "9 × 6 =",
+            "answer": 54,
+            "hint": "Think of 9 groups of 6, or 6 groups of 9.",
+            "worked": "9 × 6 = 54. Nine patches with 6 gates each."
           },
           {
             "plate": "notice",
-            "prompt": "A total of 45 light spots fall evenly on 5 garden stones. How many spots land on each stone?",
-            "expression": "45 ÷ 5",
-            "equation": "45 ÷ 5 =",
+            "prompt": "There are 63 teardrops shared equally among 7 patches. How many are on each patch?",
+            "expression": "63 ÷ 7",
+            "equation": "63 ÷ 7 =",
             "answer": 9,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "45 ÷ 5 = 9. Each stone gets the same number."
+            "hint": "Think which number times 7 makes 63.",
+            "worked": "63 ÷ 7 = 9. Each patch gets the same number."
           },
           {
             "plate": "return",
-            "prompt": "A helper rolls 168 play-dough balls, then 275 more. How many balls is that?",
-            "expression": "168 + 275",
-            "equation": "168 + 275 =",
-            "answer": 443,
-            "hint": "Add each place, starting with the ones, and carry when you need to.",
-            "worked": "168 + 275 = 443. Add both batches of balls."
+            "prompt": "A cook stirs paprika into 8 glasses, with 7 specks in each. How many specks in all?",
+            "expression": "8 × 7",
+            "equation": "8 × 7 =",
+            "answer": 56,
+            "hint": "Think of 8 groups of 7, or 7 groups of 8.",
+            "worked": "8 × 7 = 56. Eight glasses with 7 specks each."
           },
           {
             "plate": "return",
-            "prompt": "A tub holds 600 toothpicks, and a class uses 238. How many are left?",
-            "expression": "600 − 238",
-            "equation": "600 − 238 =",
-            "answer": 362,
-            "hint": "Regroup if you need to, then subtract each place.",
-            "worked": "600 − 238 = 362. Take away the toothpicks that were used."
+            "prompt": "A jar holds 750 specks and the cook uses 385. How many are left?",
+            "expression": "750 − 385",
+            "equation": "750 − 385 =",
+            "answer": 365,
+            "hint": "Regroup, then subtract each place.",
+            "worked": "750 − 385 = 365. Take away the specks that were used."
           },
           {
             "plate": "keep",
-            "prompt": "Each of 8 beach sticks has 6 shells around its foot. How many shells is that?",
-            "expression": "8 × 6",
-            "equation": "8 × 6 =",
-            "answer": 48,
-            "hint": "Split the big number into parts, multiply each part, then add.",
-            "worked": "8 × 6 = 48. Eight sticks of 6 shells."
+            "prompt": "A market sells 215 jalapeños on Friday and 468 on Saturday. How many jalapeños in all?",
+            "expression": "215 + 468",
+            "equation": "215 + 468 =",
+            "answer": 683,
+            "hint": "Add each place, starting with the ones.",
+            "worked": "215 + 468 = 683. Add both days."
           },
           {
             "plate": "keep",
-            "prompt": "A total of 81 shells are shared equally into 9 baskets. How many shells go in each basket?",
-            "expression": "81 ÷ 9",
-            "equation": "81 ÷ 9 =",
-            "answer": 9,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "81 ÷ 9 = 9. Each basket gets the same number."
+            "prompt": "A farm packs 72 peppers equally into 9 crates. How many peppers go in each crate?",
+            "expression": "72 ÷ 9",
+            "equation": "72 ÷ 9 =",
+            "answer": 8,
+            "hint": "Think which number times 9 makes 72.",
+            "worked": "72 ÷ 9 = 8. Each crate gets the same number."
           }
         ]
       }
@@ -1001,59 +1027,63 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "On a sunny morning, Little Wonderer pushes a straight stick into a pot of sand, and Big Wonderer chalks a small dot at the tip of its long shadow. Every hour, the two of them add another dot to the row. As the sun climbs higher, the shadow shrinks slowly across the paving, so the dots creep toward the stick. Around midday, the dots stop creeping closer and start sliding away again, which leaves a puzzle: exactly when is the shadow at its very shortest?",
-            "prompt": "At what moment does the stick's shadow reach its shortest length?"
+            "passage": "A closed bottle of hot sauce sits on the kitchen table, where Big Wonderer studies it. Some sauces barely tingle on the tongue, but others are fiery enough to make eyes water. Nobody wants a surprise like that, so people invented careful ways to put a number on how hot a pepper really is. A good rating works before anyone takes a bite.",
+            "prompt": "How could a number help someone choose a sauce before tasting it?"
           },
           {
             "id": "reach",
-            "passage": "Seen from above, the chalk dots trace a rough curve, with the first and last dots sitting far from the stick on opposite sides. One dot lies closest, and the line from the stick to that dot is the shortest shadow measured. In most of the United States, the day's shortest shadow points about north, because at midday the sun stands in the southern half of the sky and every shadow points away from it. With nothing but a stick and some chalk, the pair have built a sun compass.",
-            "prompt": "Why does the shortest shadow point north in most of the United States?"
+            "passage": "In 1912, a chemist named Wilbur Scoville soaked ground peppers in alcohol to pull out their heat. He dissolved a little of that extract in sugar water, then kept diluting it again and again while a panel of adult tasters sipped each mix. The dilution at which tasters could only just feel any heat became the pepper's score. Adults, not children, did all the tasting.",
+            "prompt": "How diluted was the mix when tasters could only just feel heat?"
           },
           {
             "id": "change",
-            "passage": "Here is a surprise: the clock says twelve, yet the shadow is still shrinking. A clock follows its time zone, a wide stripe of land that shares one agreed time, while the sun follows your own spot on Earth, so solar noon arrives about four minutes later for each degree you live farther west. In places that set clocks ahead an hour for summer, the shortest shadow comes an hour later by the clock. A shadow keeps sun time, whatever the clock may say.",
-            "prompt": "Why can the clock and the shadow disagree about noon?"
+            "passage": "Because tasters disagree and tired tongues stop noticing, modern laboratories use a machine called HPLC, short for high-performance liquid chromatography. Pepper extract is pushed through a long tube packed with tiny beads, and molecules slide out at different speeds. The machine draws the capsaicinoids as peaks on a chart, and a bigger peak means a larger amount of that kind. Experts then convert the amounts into Scoville units.",
+            "prompt": "Why can a machine give steadier scores than a panel of tasters?"
           },
           {
             "id": "notice",
-            "passage": "Under a leafy tree, the paving is covered in bright coins of light, and most coins are round even though the gaps between the leaves come in all shapes. Each small, high gap works like a pinhole and drops a tiny picture of the sun on the ground. Nearby, the stick's shadow has a soft edge, because the sun is a disk, not a dot, and light from its edges slips around the stick. The tip, cast by the very top of the stick, is the blurriest part of all.",
-            "prompt": "How can differently shaped leaf gaps still make round spots of light?"
+            "passage": "Here is the surprise: capsaicin does not burn your tongue at all. A heat-sensing nerve ending carries a receptor, a tiny gate called TRPV1, that normally opens when something is hotter than about 109 degrees Fahrenheit. Capsaicin fits into that gate and pops it open at ordinary body temperature, so the brain hears a loud warning of heat even though nothing has been burned.",
+            "prompt": "Why does the brain report heat when no tissue is burned?"
           },
           {
             "id": "return",
-            "passage": "Indoors, Big Wonderer rolls a ball of play dough and presses two toothpicks into it while a flashlight shines from across the table. The guess changes here. The little one had thought that a single sun makes the same shadow everywhere. But the toothpick facing the light has almost no shadow, and the one higher on the curve has a long one. Eratosthenes used this same trick, with two sticks in two distant towns, to measure the whole Earth.",
-            "prompt": "What do the different shadows on the play-dough ball show about the ground?"
+            "passage": "Back at the table, the paprika shows what capsaicin prefers. Capsaicin dissolves in fat and oil, but hardly in water, and sweet paprika's red colour behaves the same way, sliding into oil and milk while barely entering water. Milk holds fat and a protein called casein that can grab capsaicin molecules, whereas water helps only a little. The sweet paprika we used is mild, so it makes a safe model of the same idea.",
+            "prompt": "Why does the oil glass end up redder than the water glass?"
           },
           {
             "id": "keep",
-            "passage": "Here is a puzzle for the porch. In Hawaii, twice a year, the noon sun stands straight overhead, and a stick's shadow shrinks to a tiny coin at its foot. People there call it Lahaina Noon. Hawaii lies in the tropics, the belt around the equator where the sun can pass straight overhead. Most of the United States lies farther north, so the noon sun never climbs that high and a stick always keeps a shadow at midday. How could the length of a shadow tell you how high the sun stands where you live?",
-            "prompt": "Why does Hawaii get shadowless noons when most of the United States does not?"
+            "passage": "Now look along the row of peppers. A bell pepper scores 0, a jalapeño scores a few thousand, and a habanero scores 100,000 or more. The hottest peppers pass a million units, and pure capsaicin scores about 16 million. The score measures the sample, but how hot it feels also depends on the person, so twice the score may not feel twice as hot. Why do you think that is?",
+            "prompt": "Why might a score twice as big not feel twice as hot?"
           }
         ],
         "words": [
           {
-            "word": "solar noon",
-            "meaning": "the moment the sun reaches its highest point in the sky, when shadows are shortest"
+            "word": "dilute",
+            "meaning": "to add water so something gets weaker"
           },
           {
-            "word": "time zone",
-            "meaning": "a wide stripe of land that shares one agreed clock time"
+            "word": "extract",
+            "meaning": "the heat and flavour pulled out of a pepper"
           },
           {
-            "word": "pinhole",
-            "meaning": "a tiny gap that lets light through and draws a small picture of its source"
+            "word": "capsaicin",
+            "meaning": "the molecule in peppers that feels hot"
           },
           {
-            "word": "disk",
-            "meaning": "a flat, round shape like a coin"
+            "word": "receptor",
+            "meaning": "a part of a cell that senses a signal"
           },
           {
-            "word": "overhead",
-            "meaning": "straight above your head"
+            "word": "casein",
+            "meaning": "a milk protein that can grab capsaicin"
           },
           {
-            "word": "Eratosthenes",
-            "meaning": "an ancient scholar who used shadows to measure the Earth"
+            "word": "panel",
+            "meaning": "a small group chosen to judge something"
+          },
+          {
+            "word": "capsaicinoid",
+            "meaning": "any of the family of heat molecules in peppers"
           }
         ]
       },
@@ -1061,195 +1091,209 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A city park has 4386 chalk dots in the east lawn and 2759 in the west lawn. How many chalk dots is that?",
-            "expression": "4386 + 2759",
-            "equation": "4386 + 2759 =",
-            "answer": 7145,
-            "hint": "Add each place from the ones up, and carry when you need to.",
-            "worked": "4386 + 2759 = 7145. Add both lawns of dots."
+            "prompt": "A store sells 2750 bottles of mild sauce and 3480 bottles of hot sauce. How many bottles in all?",
+            "expression": "2750 + 3480",
+            "equation": "2750 + 3480 =",
+            "answer": 6230,
+            "hint": "Add each place, starting with the ones.",
+            "worked": "2750 + 3480 = 6230. Add both kinds of bottles."
           },
           {
             "plate": "wake",
-            "prompt": "A school keeps 9000 pieces of chalk and uses 4567 over a year. How many pieces are left?",
-            "expression": "9000 − 4567",
-            "equation": "9000 − 4567 =",
-            "answer": 4433,
-            "hint": "Regroup across the places, then subtract each place.",
-            "worked": "9000 − 4567 = 4433. Take away the chalk that was used."
+            "prompt": "A warehouse holds 9000 bottles and ships 4650. How many are left?",
+            "expression": "9000 − 4650",
+            "equation": "9000 − 4650 =",
+            "answer": 4350,
+            "hint": "Regroup across the zeros.",
+            "worked": "9000 − 4650 = 4350. Take away the bottles that were shipped."
           },
           {
             "plate": "reach",
-            "prompt": "Each of 6 shadow fans is marked with 1425 chalk dots. How many dots is that?",
-            "expression": "1425 × 6",
-            "equation": "1425 × 6 =",
-            "answer": 8550,
-            "hint": "Multiply each place by the single digit, then add the parts.",
-            "worked": "1425 × 6 = 8550. Six fans of 1425 dots."
+            "prompt": "A panel tests 125 peppers a day for 8 days. How many peppers in all?",
+            "expression": "125 × 8",
+            "equation": "125 × 8 =",
+            "answer": 1000,
+            "hint": "Think 100 × 8 and 25 × 8, then add.",
+            "worked": "125 × 8 = 1000. Eight days of 125 peppers."
           },
           {
             "plate": "reach",
-            "prompt": "A total of 7200 chalk dots are shared equally among 8 sidewalks. How many dots does each sidewalk get?",
-            "expression": "7200 ÷ 8",
-            "equation": "7200 ÷ 8 =",
-            "answer": 900,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "7200 ÷ 8 = 900. Each sidewalk gets the same number."
+            "prompt": "A panel pours 4800 cups equally onto 8 trays. How many cups are on each tray?",
+            "expression": "4800 ÷ 8",
+            "equation": "4800 ÷ 8 =",
+            "answer": 600,
+            "hint": "Think 48 ÷ 8 = 6, then 4800 ÷ 8.",
+            "worked": "4800 ÷ 8 = 600. Each tray gets the same number."
           },
           {
             "plate": "change",
-            "prompt": "A clock factory ships 5248 clocks in spring and 3967 in summer. How many clocks is that?",
-            "expression": "5248 + 3967",
-            "equation": "5248 + 3967 =",
-            "answer": 9215,
-            "hint": "Add each place from the ones up, and carry when you need to.",
-            "worked": "5248 + 3967 = 9215. Add both seasons of clocks."
+            "prompt": "A lab runs 3560 tests in spring and 2875 tests in fall. How many tests in all?",
+            "expression": "3560 + 2875",
+            "equation": "3560 + 2875 =",
+            "answer": 6435,
+            "hint": "Add each place, starting with the ones.",
+            "worked": "3560 + 2875 = 6435. Add both seasons."
           },
           {
             "plate": "change",
-            "prompt": "A warehouse holds 8000 clocks, and 3405 are already set an hour ahead. How many clocks are left to set?",
-            "expression": "8000 − 3405",
-            "equation": "8000 − 3405 =",
-            "answer": 4595,
-            "hint": "Regroup across the places, then subtract each place.",
-            "worked": "8000 − 3405 = 4595. Take away the clocks already set."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Each of 7 forests drops 1308 round spots of light on its ground. How many spots is that?",
-            "expression": "1308 × 7",
-            "equation": "1308 × 7 =",
-            "answer": 9156,
-            "hint": "Multiply each place by the single digit, then add the parts.",
-            "worked": "1308 × 7 = 9156. Seven forests of 1308 spots."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A total of 9000 light spots fall evenly on 6 clearings. How many spots land in each clearing?",
-            "expression": "9000 ÷ 6",
-            "equation": "9000 ÷ 6 =",
-            "answer": 1500,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "9000 ÷ 6 = 1500. Each clearing gets the same number."
-          },
-          {
-            "plate": "return",
-            "prompt": "A museum rolls 3786 play-dough balls on Saturday and 4859 on Sunday. How many balls is that?",
-            "expression": "3786 + 4859",
-            "equation": "3786 + 4859 =",
-            "answer": 8645,
-            "hint": "Add each place from the ones up, and carry when you need to.",
-            "worked": "3786 + 4859 = 8645. Add both days of balls."
-          },
-          {
-            "plate": "return",
-            "prompt": "A warehouse holds 7200 toothpicks, and classes use 3845 of them. How many toothpicks are left?",
+            "prompt": "A lab has 7200 vials and uses 3845 of them. How many are left?",
             "expression": "7200 − 3845",
             "equation": "7200 − 3845 =",
             "answer": 3355,
-            "hint": "Regroup across the places, then subtract each place.",
-            "worked": "7200 − 3845 = 3355. Take away the toothpicks that were used."
+            "hint": "Regroup, then subtract each place.",
+            "worked": "7200 − 3845 = 3355. Take away the vials that were used."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A nerve map has 1250 patches, and each patch has 6 gates. How many gates in all?",
+            "expression": "1250 × 6",
+            "equation": "1250 × 6 =",
+            "answer": 7500,
+            "hint": "Think 1000 × 6 and 250 × 6, then add.",
+            "worked": "1250 × 6 = 7500. Six gates in each of 1250 patches."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 6300 teardrops shared equally among 9 patches. How many are on each patch?",
+            "expression": "6300 ÷ 9",
+            "equation": "6300 ÷ 9 =",
+            "answer": 700,
+            "hint": "Think 63 ÷ 9 = 7, then 6300 ÷ 9.",
+            "worked": "6300 ÷ 9 = 700. Each patch gets the same number."
+          },
+          {
+            "plate": "return",
+            "prompt": "A cook stirs paprika into 7 jars, with 1150 specks in each. How many specks in all?",
+            "expression": "7 × 1150",
+            "equation": "7 × 1150 =",
+            "answer": 8050,
+            "hint": "Think 7 × 1000 and 7 × 150, then add.",
+            "worked": "7 × 1150 = 8050. Seven jars of 1150 specks."
+          },
+          {
+            "plate": "return",
+            "prompt": "A cook has 9200 specks and uses 4175 of them. How many are left?",
+            "expression": "9200 − 4175",
+            "equation": "9200 − 4175 =",
+            "answer": 5025,
+            "hint": "Regroup, then subtract each place.",
+            "worked": "9200 − 4175 = 5025. Take away the specks that were used."
           },
           {
             "plate": "keep",
-            "prompt": "Each of 8 beaches has 1125 shells around its sticks. How many shells is that?",
-            "expression": "1125 × 8",
-            "equation": "1125 × 8 =",
-            "answer": 9000,
-            "hint": "Multiply each place by the single digit, then add the parts.",
-            "worked": "1125 × 8 = 9000. Eight beaches of 1125 shells."
+            "prompt": "A farm picks 2480 jalapeños and 5315 habaneros. How many peppers in all?",
+            "expression": "2480 + 5315",
+            "equation": "2480 + 5315 =",
+            "answer": 7795,
+            "hint": "Add each place, starting with the ones.",
+            "worked": "2480 + 5315 = 7795. Add both kinds of peppers."
           },
           {
             "plate": "keep",
-            "prompt": "A total of 8100 shells are packed equally into 9 crates. How many shells go in each crate?",
-            "expression": "8100 ÷ 9",
-            "equation": "8100 ÷ 9 =",
-            "answer": 900,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "8100 ÷ 9 = 900. Each crate gets the same number."
+            "prompt": "A farm packs 8400 peppers equally into 10 crates. How many peppers go in each crate?",
+            "expression": "8400 ÷ 10",
+            "equation": "8400 ÷ 10 =",
+            "answer": 840,
+            "hint": "Think which number times 10 makes 8400.",
+            "worked": "8400 ÷ 10 = 840. Each crate gets the same number."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "quiz-cards"
+    "lab-page"
   ],
-  "quiz": {
-    "title": "Four looks at a shadow",
-    "intro": "Follow the shadow from a chalk dot to a ball of play dough.",
-    "questions": [
-      {
-        "id": "compass",
-        "prompt": "In most of the United States, which way does the shortest shadow point?",
-        "choices": [
-          "North",
-          "South",
-          "Straight up"
-        ],
-        "answerIndex": 0,
-        "answer": "About north, away from the noon sun."
-      },
-      {
-        "id": "clock",
-        "prompt": "What does a shadow follow?",
-        "choices": [
-          "The clock",
-          "The sun",
-          "The wind"
-        ],
-        "answerIndex": 1,
-        "answer": "The sun, not the clock."
-      },
-      {
-        "id": "pinhole",
-        "prompt": "What are the round spots under a tree?",
-        "choices": [
-          "Pictures of the sun",
-          "Tiny puddles",
-          "Round leaves"
-        ],
-        "answerIndex": 0,
-        "answer": "Tiny gaps draw pictures of the sun."
-      },
-      {
-        "id": "measure",
-        "prompt": "What does the toothpick facing the light have?",
-        "choices": [
-          "Almost no shadow",
-          "The longest shadow",
-          "A rainbow"
-        ],
-        "answerIndex": 0,
-        "answer": "Almost no shadow, like the stick in Syene."
-      }
+  "labPage": {
+    "materials": [
+      "clear cups or glasses",
+      "water",
+      "red food colouring",
+      "milk",
+      "cooking oil",
+      "sweet paprika (not hot)",
+      "a coffee filter",
+      "a black washable marker",
+      "paper card; scissors for an adult"
     ]
   },
   "titleCard": {
     "eyebrow": "Wonder Daily",
-    "title": "The Shortest Shadow of the Day",
-    "line": "Chalk dots, round suns and a ball of dough.",
+    "title": "Putting a Number on Hot",
+    "line": "Dilute until it fades, compare the peaks, trick a gate.",
     "plate": "wake"
   },
+  "quiz": {
+    "title": "Four looks at hot",
+    "intro": "Follow a bottle of hot sauce from a 1912 taste panel to a glass of milk.",
+    "questions": [
+      {
+        "id": "panel",
+        "prompt": "What did the tasters sip as the heat faded?",
+        "choices": [
+          "Diluted extract",
+          "Plain milk",
+          "Lemon juice"
+        ],
+        "answerIndex": 0,
+        "answer": "They sipped pepper extract mixed with more and more sugar water until heat was only just there."
+      },
+      {
+        "id": "peaks",
+        "prompt": "Same test on two samples: what does a bigger capsaicin peak mean?",
+        "choices": [
+          "More capsaicin",
+          "A hotter room",
+          "A colder tube"
+        ],
+        "answerIndex": 0,
+        "answer": "A bigger capsaicin peak means more capsaicin was in that sample."
+      },
+      {
+        "id": "gate",
+        "prompt": "What does capsaicin do to the TRPV1 gate?",
+        "choices": [
+          "Burns it",
+          "Pops it open",
+          "Locks it shut"
+        ],
+        "answerIndex": 1,
+        "answer": "Capsaicin fits the gate and opens it, so the brain says hot though nothing burns."
+      },
+      {
+        "id": "milk",
+        "prompt": "Which glass takes the red of paprika best?",
+        "choices": [
+          "Water",
+          "Oil",
+          "Neither"
+        ],
+        "answerIndex": 1,
+        "answer": "Oil takes the red best, because paprika's colour and capsaicin both love fat."
+      }
+    ]
+  },
   "poem": {
-    "title": "The Westbound Pitch",
+    "title": "The Judge on the Sill",
     "lines": [
-      "Two sticks in the dirt. Two watches that match.",
-      "One time zone, two towns, one long game of catch.",
+      "“One ding for a tingle and ten for a sting!”",
+      "The bell in Big Wonderer’s hand goes RRRING.",
+      "Little Wonderer bows to the bird on the sill.",
+      "The judge wipes a bug off the tip of its bill.",
       "",
-      "Out east, Little Wonderer kneels on the bricks",
-      "and measures the shadow with little chalk ticks.",
-      "Still shrinking past twelve ... then it grows by a hair.",
-      "“I just threw you noon! Is it there? Is it there?”",
+      "Hot peppers ring tiny alarms in your cheek,",
+      "but barely a bell rings inside a bird’s beak.",
       "",
-      "Out west, where Big Wonderer waits for the throw,",
-      "the shadow keeps shrinking. “You pitch pretty slow.”",
+      "Six red pods.",
+      "Six quick gulps.",
+      "Six brass dings.",
       "",
-      "“It grew! I just caught it! You want it back soon?”",
-      "“Pitch west. I’ll be ready tomorrow at noon.”"
+      "“Six points for heat?”",
+      "“Six more to eat!”"
     ],
     "drawing": {
-      "src": "assets/shadows-at-noon-2026-12-02/poem.jpg",
-      "alt": "Black-ink line drawing: Big Wonderer stands beside a stick in a pot on the left with one mitten hand raised, ready to catch a small plain round ball arcing through the air, while Little Wonderer kneels beside a second stick in a pot on the right, marking the ground by its foot with a chalk stub. Each stick has a short hatched shadow. Plain white paper around."
+      "src": "assets/hot-sauce-spice-rating-system/poem.jpg",
+      "alt": "Black-ink line drawing: Big Wonderer stands holding a small hand bell up high in one raised mitten hand while Little Wonderer leans forward in a polite bow toward a small songbird perched on a windowsill line beside three chili peppers."
     }
   }
 }

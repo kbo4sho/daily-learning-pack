@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T07:28:33.384Z",
-  "latest": "shadows-at-noon-2026-12-02",
+  "generatedAt": "2026-12-02T14:43:21.106Z",
+  "latest": "hot-sauce-spice-rating-system",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "hot-sauce-spice-rating-system",
+      "date": "2026-12-02",
+      "topic": "hot sauce spice rating system",
+      "title": "Putting a Number on Hot",
+      "teaser": "Pour red water paler, cup by cup. In 1912, tasters followed fading heat instead. Then watch a machine count heat, see a pepper trick a nerve, and find out why milk beats water.",
+      "href": "./days/hot-sauce-spice-rating-system/",
+      "latest": true
+    },
     {
       "slug": "shadows-at-noon-2026-12-02",
       "date": "2026-12-02",
@@ -11,7 +20,7 @@
       "title": "The Shortest Shadow of the Day",
       "teaser": "Chalk a stick's shadow tips all day to find the shortest. Then meet round suns under a tree, a clock that disagrees with the sun, and a play-dough ball that shows how shadows measured Earth.",
       "href": "./days/shadows-at-noon-2026-12-02/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "how-reclining-chairs-work",

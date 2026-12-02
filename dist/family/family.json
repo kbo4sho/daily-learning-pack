@@ -8,8 +8,8 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "the shortest shadow of the day",
-        "why": "Chalking a stick's shadow tips all day, then lighting a ball of play dough, helps your child explain why shadows shrink and why clocks and sun disagree.",
+        "topic": "hot sauce spice rating system",
+        "why": "Diluting red water cup by cup and stirring paprika into water, milk and oil helps your child explain how a heat number is made and why milk beats water.",
         "date": "2026-12-02",
         "pdfs": [
           {
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/quiz-cards.pdf",
-            "label": "Quiz cards"
+            "href": "./today/pdf/lab-page.pdf",
+            "label": "Table-top lab"
           },
           {
-            "href": "./today/pdf/quiz-cards-key.pdf",
-            "label": "Grown-ups: quiz cards answer key"
+            "href": "./today/pdf/lab-page-key.pdf",
+            "label": "Grown-ups: table-top lab guide"
           }
         ]
       }
