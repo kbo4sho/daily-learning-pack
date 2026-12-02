@@ -145,7 +145,7 @@ p {
   color: #826633;
   font-size: 2rem;
 }
-.door-link:hover,
+a.door-link:hover,
 .today-door:hover {
   background: var(--sage);
 }
