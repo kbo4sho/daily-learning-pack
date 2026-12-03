@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:43:21.106Z",
-  "latest": "hot-sauce-spice-rating-system",
+  "generatedAt": "2026-12-03T07:16:51.001Z",
+  "latest": "trophic-cascade",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "trophic-cascade",
+      "date": "2026-12-03",
+      "topic": "trophic cascade",
+      "title": "A Chain Reaction Called a Trophic Cascade",
+      "teaser": "Follow a chain reaction from wolves to elk to willows to beavers. Then dive into a kelp forest, deal out four cards at the kitchen table and meet a small sea star that holds a shore together.",
+      "href": "./days/trophic-cascade/",
+      "latest": true
+    },
     {
       "slug": "hot-sauce-spice-rating-system",
       "date": "2026-12-02",
@@ -11,7 +20,7 @@
       "title": "Putting a Number on Hot",
       "teaser": "Pour red water paler, cup by cup. In 1912, tasters followed fading heat instead. Then watch a machine count heat, see a pepper trick a nerve, and find out why milk beats water.",
       "href": "./days/hot-sauce-spice-rating-system/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "shadows-at-noon-2026-12-02",

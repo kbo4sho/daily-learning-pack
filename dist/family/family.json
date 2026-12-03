@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "hot sauce spice rating system",
-        "why": "Diluting red water cup by cup and stirring paprika into water, milk and oil helps your child explain how a heat number is made and why milk beats water.",
-        "date": "2026-12-02",
+        "topic": "trophic cascade",
+        "why": "Following a chain reaction from wolves to willows to beavers, then otters to kelp, helps your child explain how one animal can change a whole place.",
+        "date": "2026-12-03",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/lab-page.pdf",
-            "label": "Table-top lab"
+            "href": "./today/pdf/quiz-cards.pdf",
+            "label": "Quiz cards"
           },
           {
-            "href": "./today/pdf/lab-page-key.pdf",
-            "label": "Grown-ups: table-top lab guide"
+            "href": "./today/pdf/quiz-cards-key.pdf",
+            "label": "Grown-ups: quiz cards answer key"
           }
         ]
       }

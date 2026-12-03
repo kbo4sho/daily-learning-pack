@@ -267,6 +267,29 @@ assert.deepEqual(headerAges("WONDER DAILY    A G E 8–10 · M AT H"), [
   "AGE8–10",
 ]);
 
+// A stacked add/subtract problem as pdftotext -layout prints it: the top
+// operand alone on a line, then the operator and bottom operand on the next.
+function stackedEquation(text, equation) {
+  const m = equation.match(/^\s*(\d+)\s*([+\u2212\u2013-])\s*(\d+)\s*=\s*$/);
+  if (!m) return false;
+  const [, top, op, bottom] = m;
+  const lines = text
+    .split("\n")
+    .map((l) => l.replace(/\s+/g, ""))
+    .filter(Boolean);
+  return lines.some(
+    (l, i) =>
+      l === top &&
+      /^[+\u2212\u2013-]/.test(lines[i + 1] ?? "") &&
+      lines[i + 1].slice(1) === bottom &&
+      (op === "+") === (lines[i + 1][0] === "+"),
+  );
+}
+assert.ok(stackedEquation("   38\n + 47\n", "38 + 47 ="));
+assert.ok(stackedEquation("   72\n \u2013 38\n", "72 \u2212 38 ="));
+assert.ok(!stackedEquation("   38\n + 47\n", "38 \u2212 47 ="));
+assert.ok(!stackedEquation("38 + 47 =", "38 + 47 ="));
+
 function info(path) {
   const first = run("pdfinfo", [path]);
   const pages = Number(first.match(/^Pages:\s*(\d+)/m)?.[1]);
@@ -1168,7 +1191,11 @@ try {
         );
       for (const task of pack.math.tasks) {
         has("math", task.prompt, `math story "${task.prompt.slice(0, 30)}"`);
-        has("math", task.equation, `equation ${task.equation}`);
+        // Column arithmetic prints stacked (gens #161): top number on one line,
+        // operator plus bottom number on the next, so "38 + 47 =" never appears
+        // on one line. Accept either layout.
+        if (!stackedEquation(checked.math.text, task.equation))
+          has("math", task.equation, `equation ${task.equation}`);
         has("kid-worksheets", task.prompt, "a math story");
       }
       for (const frame of pack.writing.frames)
