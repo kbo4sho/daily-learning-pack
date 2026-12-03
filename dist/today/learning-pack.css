@@ -139,3 +139,67 @@ body[data-learning="six"] .skip:not(:focus) {
   white-space: nowrap;
   padding: 0;
 }
+
+/* Stacked column arithmetic (src/vertical-math.mjs): each operand is one
+   right-aligned run of tabular figures in a font whose digits share a width,
+   the operator sits left of the bottom row, then a rule and room to write
+   the answer. Black on white only; no fills. */
+.learning-sheet .vertical-workspace {
+  height: auto;
+  min-height: 100pt;
+  padding: 8pt 12pt;
+  align-items: flex-start;
+}
+.vertical-problem {
+  --vp-size: 19pt;
+  display: inline-grid;
+  grid-template-columns: 1em minmax(calc(var(--vp-cols) * 0.75em), auto);
+  padding-top: 0.4em;
+  margin-left: 6pt;
+  font:
+    var(--vp-size) / 1 Inter,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: #000;
+}
+/* Taller stacks shrink a little so three still fit a Letter page. */
+.vertical-problem[data-vertical-rows="3"] {
+  --vp-size: 17pt;
+}
+.vertical-problem[data-vertical-rows="4"] {
+  --vp-size: 14pt;
+}
+.vp-row {
+  display: contents;
+}
+.vp-op,
+.vp-num {
+  height: 1.3em;
+  line-height: 1.3em;
+}
+.vp-op {
+  text-align: center;
+}
+.vp-num {
+  justify-self: end;
+  text-align: right;
+  letter-spacing: 0.12em;
+  margin-right: -0.12em;
+}
+.vp-rule {
+  grid-column: 1 / -1;
+  height: 0;
+  border-top: 1.5pt solid #000;
+}
+.vp-answer {
+  grid-column: 1 / -1;
+  height: 1.9em;
+}
+/* The workspace's generic caption rule styles every span; the stacked
+   problem's cells keep the problem's own size and color. */
+.learning-sheet .vertical-workspace .vertical-problem span {
+  font-size: inherit;
+  color: inherit;
+}
