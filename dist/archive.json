@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:16:51.001Z",
-  "latest": "trophic-cascade",
+  "generatedAt": "2026-12-04T05:46:38.973Z",
+  "latest": "how-a-clapper-light-switch-works",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "how-a-clapper-light-switch-works",
+      "date": "2026-12-04",
+      "topic": "how a clapper light switch works",
+      "title": "Two Claps, One Click",
+      "teaser": "Follow a clap from the air to a tiny microphone, then see how a box tells a clap from a voice, counts two sharp sounds and holds a lamp on like a clicky pen.",
+      "href": "./days/how-a-clapper-light-switch-works/",
+      "latest": true
+    },
     {
       "slug": "trophic-cascade",
       "date": "2026-12-03",
@@ -11,7 +20,7 @@
       "title": "A Chain Reaction Called a Trophic Cascade",
       "teaser": "Follow a chain reaction from wolves to elk to willows to beavers. Then dive into a kelp forest, deal out four cards at the kitchen table and meet a small sea star that holds a shore together.",
       "href": "./days/trophic-cascade/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "hot-sauce-spice-rating-system",

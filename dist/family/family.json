@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "trophic cascade",
-        "why": "Following a chain reaction from wolves to willows to beavers, then otters to kelp, helps your child explain how one animal can change a whole place.",
-        "date": "2026-12-03",
+        "topic": "how a clapper light switch works",
+        "why": "Following a clap from a trembling membrane to a flipping switch helps your child explain how a box can listen for just one kind of sound.",
+        "date": "2026-12-04",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/quiz-cards.pdf",
-            "label": "Quiz cards"
+            "href": "./today/pdf/lab-page.pdf",
+            "label": "Table-top lab"
           },
           {
-            "href": "./today/pdf/quiz-cards-key.pdf",
-            "label": "Grown-ups: quiz cards answer key"
+            "href": "./today/pdf/lab-page-key.pdf",
+            "label": "Grown-ups: table-top lab guide"
           }
         ]
       }
