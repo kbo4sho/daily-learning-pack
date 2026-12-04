@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "trophic-cascade",
-  "topic": "trophic cascade",
-  "why": "Following a chain reaction from wolves to willows to beavers, then otters to kelp, helps your child explain how one animal can change a whole place.",
-  "teaser": "Follow a chain reaction from wolves to elk to willows to beavers. Then dive into a kelp forest, deal out four cards at the kitchen table and meet a small sea star that holds a shore together.",
+  "slug": "how-a-clapper-light-switch-works",
+  "topic": "how a clapper light switch works",
+  "why": "Following a clap from a trembling membrane to a flipping switch helps your child explain how a box can listen for just one kind of sound.",
+  "teaser": "Follow a clap from the air to a tiny microphone, then see how a box tells a clap from a voice, counts two sharp sounds and holds a lamp on like a clicky pen.",
   "aliases": [
-    "top-down effect",
-    "keystone predator",
-    "Yellowstone wolves",
-    "sea otters and kelp",
-    "food chain",
-    "wolves and willows",
-    "landscape of fear"
+    "clap on clap off",
+    "clap switch",
+    "sound-activated switch",
+    "clapper switch",
+    "microphone",
+    "magnet switch",
+    "how a clapper works"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "number-crunch",
+  "mathTemplate": "story-problems",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "addition-regrouping",
-      "subtraction-regrouping"
+      "one-step-add",
+      "one-step-subtract"
     ],
     "format": "curiosity-day"
   },
@@ -33,468 +33,454 @@
     8
   ],
   "editionLabel": "Wonder Daily",
-  "wonderLabel": "Cascade",
-  "title": "A Chain Reaction Called a Trophic Cascade",
-  "question": "How can one animal change a whole river valley, or a whole kelp forest?",
-  "idea": "A trophic cascade happens when a predator changes its prey, and that change reaches other living things farther down the food chain. Along a chain of eaters and the eaten, each link flips the one before it, so the effects zigzag. Wolves, elk and willows in Yellowstone and otters, urchins and kelp in Alaska show the pattern, though scientists still argue about how strong it is in Yellowstone.",
+  "wonderLabel": "Clapper",
+  "title": "Two Claps, One Click",
+  "question": "How can a little box in the wall outlet tell when you clap twice?",
+  "idea": "A clapper switch listens with a tiny microphone and an amplifier. A filter and a loudness check pick out the loud, sharp, very short burst of a clap, a short timer waits for a second one, and a switch that stays where it is put turns the lamp on or off. It checks a pattern of sounds, not who made them, so other sharp sounds can fool it.",
   "curiosity": {
-    "intro": "Follow a chain reaction from wolves to willows to beavers. Then dive to a kelp forest, deal out four cards and meet a small sea star.",
-    "carryForward": "Next time you spot a bird, a bug or a bush, ask what eats it and what it eats.",
+    "intro": "Follow a clap from the air into a tiny microphone. Then see how a box picks a clap out of the noise, counts to two and keeps a lamp lit.",
+    "carryForward": "Next time a machine reacts to your voice or a sound, ask what it listens for and what it ignores.",
     "questions": [
       {
-        "id": "wolves",
+        "id": "ear",
         "plate": "reach",
-        "question": "How can wolves help willows grow?",
-        "notice": "Find the wolves on the ridge and the elk drifting toward the trees. Which plants along the river are a little taller than the rest?",
-        "say": "Yellowstone National Park had no known wolf packs for about seventy years. In 1995 and 1996, thirty-one wolves from Canada were set free there. Over the next years there were fewer elk, and some elk may have avoided open riverbanks where wolves could catch them. Less nibbling let some willows grow taller. That chain, from a top predator down to plants, is a trophic cascade.",
-        "try": "Draw a riverbank with short willows. Then draw it again with tall ones. Add one living thing to the second picture that likes tall willows. What did you pick?"
+        "question": "How does a little box hear a clap?",
+        "notice": "Find the thin sheet at the front of the microphone. Where do the wires leave it?",
+        "say": "Sound is air being squeezed and stretched in waves. A clap makes one big, quick squeeze. In most small microphones, a thin sheet called a membrane sits just in front of a metal plate. When the squeeze arrives, the sheet trembles, and that makes a tiny electric signal wiggle in step. An amplifier then makes the signal much bigger.",
+        "try": "Stretch plastic wrap tight over a big bowl and put a few grains of rice on top. With a helper, gently tap an all-metal pot lid with a wooden spoon at arm's length from the bowl, away from your ears. Do any grains wiggle? It is fine if they stay still."
       },
       {
-        "id": "river",
+        "id": "sharp",
         "plate": "change",
-        "question": "Do wolves really change rivers?",
-        "notice": "Find the stick lodge and the long dam of sticks. Which one holds the pond back?",
-        "say": "Beavers eat willow twigs and build dams with the stems. On the northern range of Yellowstone, beaver colonies grew from one in 1996 to twelve in 2009. Dams slow a stream and make ponds for frogs and birds. Scientists still argue about how much of this was thanks to wolves, because drought, bears and the shape of the stream matter too, and some willows have not come back.",
-        "try": "With a helper, tilt a baking tray in the sink. Lay a row of twigs across it and pour a cup of water at the top. How does the water change when it reaches the twigs?"
+        "question": "How can it tell a clap from a voice?",
+        "notice": "Compare the three loudness lines. Which one jumps up fastest, and which one stays level?",
+        "say": "A clap is loud and sharp. Its loudest part can last just a few thousandths of a second, and then the sound fades. A clap holds many pitches at once, while a long “ahhh” can swell slowly and a steady hum stays level. Many clapper switches use a filter, a bit like a sieve for sound, that lets through some of the pitches in a clap's snap. Then a loudness check decides if a sound is big enough to count.",
+        "try": "Start a long “ahhh” softly and let it grow louder, then clap, both at about the same top loudness. After each one, draw how loud it gets over time: a tall spike that fades, or a long, swelling hill. Which sound reaches its loudest part fastest?"
       },
       {
-        "id": "kelp",
+        "id": "window",
         "plate": "notice",
-        "question": "What happens to kelp when otters disappear?",
-        "notice": "Compare the two halves of the picture. Where are the purple urchins, and where is the tall kelp? Find the otter at the top.",
-        "say": "Sea urchins eat kelp, and sea otters eat urchins, especially the bigger ones. Scientists counted urchins and kelp at 153 places in Alaska and found a pattern: where otters live, big urchins are scarce and kelp can grow thicker. In the 1990s, otter numbers fell fast in western Alaska, probably because killer whales hunted them more. Then urchins ate many kelp forests down to bare rock. That cascade is four steps long.",
-        "try": "Tape ten green paper ribbons to a wall for kelp. Pretend your fingers are urchins and nibble off one ribbon a turn. Then let a helper be an otter who taps your hand away. How many ribbons stay?"
+        "question": "Why do two claps work better than one?",
+        "notice": "Compare the two paper strips. Which strip has two spikes close enough to beat the sand timer?",
+        "say": "One loud bang happens all day long: a door, a dropped pan, a cough. Two sharp sounds close together are much rarer. So the box starts a short timer at the first sharp sound. If a second sharp snap arrives at the right pace, which in many designs means within about a second or two, it counts. Some boxes also want a tiny pause between claps. If the timer runs out, the box forgets the first one.",
+        "try": "Close your eyes while a helper claps once, waits a slow count of three, then claps twice with a tiny pause between. Say “Light!” only after the two claps that come close together. Which claps do you ignore?"
       },
       {
-        "id": "cards",
-        "plate": "return",
-        "question": "How can four cards show a cascade?",
-        "notice": "Find the four cards in a row: killer whale, sea otter, urchin and kelp. Which card is first in the chain?",
-        "say": "In a cascade, each animal that gets eaten moves the opposite way from the one that eats it. When killer whales hunt otters more, otters go down, urchins go up and kelp goes down. When whales hunt otters less, it flips: more otters, fewer urchins, more kelp. The arrows go up, down, up, down, so effects zigzag. Real food webs have many more links, so real cascades are messier than four cards.",
-        "try": "Draw four cards: whale, otter, urchin, kelp. Under each, draw a small arrow, up for more and down for fewer. Start with whales hunting more. Then change the story to whales hunting less. Which arrows flip?"
+        "id": "latch",
+        "plate": "keep",
+        "question": "How does the lamp stay on after the claps stop?",
+        "notice": "Find the coil of copper wire and the springy arm. Which part do you think moves when the coil pulls?",
+        "say": "After a good pair of claps, the box remembers “on,” like a clicky pen that stays out. Some clappers use a magnet switch, where a coil turns into a magnet and pulls a springy metal arm to close a switch. Others use a triac, a switch made of silicon with nothing to move. A small circuit holds the setting until the next pair of claps. A clapper cannot tell who clapped, so a barking dog or a dropped pan might fool it.",
+        "try": "Click a pen to push its tip out, then click again to pull it in. Does the pen need you to keep pressing to stay out? Then list three sounds at home that come twice in a row and might fool a clapper."
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/trophic-cascade/01-wake.jpg",
-      "original": "assets/trophic-cascade/01-wake.png",
-      "foldSrc": "assets/trophic-cascade/01-wake-fold.jpg",
-      "title": "A bare riverbank",
-      "alt": "A wide, shallow river runs through a mountain valley in soft morning light. Big Wonderer kneels on the gravel bank pointing at a row of short, thin-stemmed willow shrubs, while Little Wonderer leans beside Big looking across the water at five tawny elk grazing on the grassy far bank.",
-      "caption": "These willows are nibbled down to knee height. No wolf pack has lived in this valley for decades."
+      "src": "assets/how-a-clapper-light-switch-works/01-wake.jpg",
+      "original": "assets/how-a-clapper-light-switch-works/01-wake.png",
+      "foldSrc": "assets/how-a-clapper-light-switch-works/01-wake-fold.jpg",
+      "title": "Two claps, one click",
+      "alt": "A warm living-room corner in morning light. A round-shaded table lamp on a small wooden table glows softly. Behind it, a small plain grey box sits in the wall outlet with the lamp's cord running down to it. Little Wonderer stands on the left pointing at the lamp, and Big Wonderer leans in on the right to look at the grey box.",
+      "caption": "Two claps, and the lamp clicks on. The little grey box in the outlet has no eyes."
     },
     {
       "id": "reach",
-      "src": "assets/trophic-cascade/02-reach.jpg",
-      "original": "assets/trophic-cascade/02-reach.png",
-      "foldSrc": "assets/trophic-cascade/02-reach-fold.jpg",
-      "title": "The wolves return",
-      "alt": "A river valley seen from a slope. Two grey wolves stand on a rocky ridge at the upper left looking down the valley. Six tawny elk stand close together on the grassy flat, walking toward pine trees on the right, away from the river. Along the riverbank, willow shrubs grow, a few taller than the rest.",
-      "caption": "Wolves watch from the ridge. The elk drift toward the trees, and some willows by the river grow taller."
+      "src": "assets/how-a-clapper-light-switch-works/02-reach.jpg",
+      "original": "assets/how-a-clapper-light-switch-works/02-reach.png",
+      "foldSrc": "assets/how-a-clapper-light-switch-works/02-reach-fold.jpg",
+      "title": "A tiny ear",
+      "alt": "A large cut-away drawing of a tiny round microphone capsule. A thin, slightly bowed sheet is stretched across its open front, with a narrow gap and a small flat plate behind it. Two thin wires lead to a small green circuit board with a few tiny parts. Pale curved ripples reach the sheet from the left.",
+      "caption": "Sound squeezes the air. The thin sheet in a tiny microphone trembles in step with it."
     },
     {
       "id": "change",
-      "src": "assets/trophic-cascade/03-change.jpg",
-      "original": "assets/trophic-cascade/03-change.png",
-      "foldSrc": "assets/trophic-cascade/03-change-fold.jpg",
-      "title": "Willows and beavers",
-      "alt": "Years later, tall leafy willows crowd both banks of a narrow stream. A beaver dam of sticks and mud holds back a calm pond with a stick lodge on the bank, a brown beaver swims in the pond, a small songbird sits on a willow twig, three frogs rest on the muddy edge, and one elk grazes far away on the hillside.",
-      "caption": "Tall willows, a beaver dam and a pond. Frogs and birds have moved in."
+      "src": "assets/how-a-clapper-light-switch-works/03-change.jpg",
+      "original": "assets/how-a-clapper-light-switch-works/03-change.png",
+      "foldSrc": "assets/how-a-clapper-light-switch-works/03-change-fold.jpg",
+      "title": "Which sounds count?",
+      "alt": "Three cream paper cards stand in a row on a wooden table, each with a dark ink line showing how loud a sound gets over time. The left card has a flat line with one tall, sharp spike. The middle card has one long, smooth, gentle hill. The right card has a long, steady, level line. A small kitchen sieve with a few beads in it sits beside the cards.",
+      "caption": "Loudness lines: a clap is one tall, quick spike, a slow ahhh is a hill, and a steady hum stays level."
     },
     {
       "id": "notice",
-      "src": "assets/trophic-cascade/04-notice.jpg",
-      "original": "assets/trophic-cascade/04-notice.png",
-      "foldSrc": "assets/trophic-cascade/04-notice-fold.jpg",
-      "title": "Otters, urchins, kelp",
-      "alt": "A cut-away view of a cold sea. On the left, the rocky sea floor is bare and crowded with purple sea urchins and a few torn kelp stumps. On the right, tall olive-brown kelp rises to the surface in a swaying forest with small fish. A sea otter floats on its back at the surface, holding a purple urchin on its chest.",
-      "caption": "Left: urchins have eaten the kelp. Right: a thick kelp forest, where an otter eats urchins."
+      "src": "assets/how-a-clapper-light-switch-works/04-notice.jpg",
+      "original": "assets/how-a-clapper-light-switch-works/04-notice.png",
+      "foldSrc": "assets/how-a-clapper-light-switch-works/04-notice-fold.jpg",
+      "title": "The two-clap window",
+      "alt": "Two long strips of paper tape lie one above the other on a wooden table, each with a dark ink line. The top strip has two tall sharp spikes close together with a small sand timer between them that is about half run. The bottom strip has one spike, a long flat stretch, then a second spike far away, with a sand timer whose sand has all run out.",
+      "caption": "Two spikes close together beat the timer. Two spikes far apart do not."
     },
     {
       "id": "return",
-      "src": "assets/trophic-cascade/05-return.jpg",
-      "original": "assets/trophic-cascade/05-return.png",
-      "foldSrc": "assets/trophic-cascade/05-return-fold.jpg",
-      "title": "Cards on the table",
-      "alt": "At a wooden kitchen table by a sunny window, four paper cards stand in a row, painted with a killer whale, a sea otter, a purple sea urchin and a kelp frond. Little Wonderer stands on a cushion reaching up toward the cards, while Big sits on a chair on the other side. A pencil and a few blank paper slips lie on the table.",
-      "caption": "If whales hunt more otters, which way would you draw the other three arrows?"
+      "src": "assets/how-a-clapper-light-switch-works/05-return.jpg",
+      "original": "assets/how-a-clapper-light-switch-works/05-return.png",
+      "foldSrc": "assets/how-a-clapper-light-switch-works/05-return-fold.jpg",
+      "title": "A pretend clapper",
+      "alt": "A plain wooden kitchen table in a warm room. A glass bowl covered tight with plastic wrap has a few grains of rice on top. Beside it stand a small egg timer, a clicky pen, and a pot lid with a wooden spoon. Little Wonderer sits forward on the left leaning toward the bowl, and Big Wonderer sits steadily on the right.",
+      "caption": "A bowl, rice, an egg timer, a clicky pen and a pot lid: a pretend clapper on the kitchen table."
     },
     {
       "id": "keep",
-      "src": "assets/trophic-cascade/06-keep.jpg",
-      "original": "assets/trophic-cascade/06-keep.png",
-      "foldSrc": "assets/trophic-cascade/06-keep-fold.jpg",
-      "title": "One small sea star",
-      "alt": "A rocky tide pool at low tide. On the left, an orange and purple sea star clings to a smooth grey rock with a few barnacles and pink crusts. On the right, a thick mat of blue-black mussels covers the rest of the rock. A frond of bladder kelp floats in the shallow water in the foreground.",
-      "caption": "A sea star keeps the mussels from covering the whole rock. Small predators can matter a lot."
+      "src": "assets/how-a-clapper-light-switch-works/06-keep.jpg",
+      "original": "assets/how-a-clapper-light-switch-works/06-keep.png",
+      "foldSrc": "assets/how-a-clapper-light-switch-works/06-keep-fold.jpg",
+      "title": "A switch that stays",
+      "alt": "A large cut-away drawing of a small magnet switch. A coil of copper wire is wound around a short iron core. A thin springy metal arm above it carries a small silver contact that sits just above a fixed contact; when the coil pulls the arm down, the two contacts touch. Two thin wires leave the box. Beside it stands a clicky ballpoint pen with its tip pushed out.",
+      "caption": "A tiny electromagnet pulls a springy arm to close a switch, and the box remembers, like a pen click."
     }
   ],
   "reading": {
-    "title": "The chain reaction",
+    "title": "Two claps, one click",
     "coverPlate": "wake",
-    "coverText": "Follow a chain reaction from wolves to willows to beavers. Then dive into a kelp forest, deal out four cards and meet a small sea star.",
+    "coverText": "Follow a clap into a tiny microphone, learn how a box tells it from a voice, and see how a lamp stays lit.",
     "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "A bare riverbank",
-        "passage": "Big Wonderer kneels on a gravel bank and points at the willows. They are short and ragged, nibbled down to the height of a knee. Little Wonderer looks across the river, where elk graze and nibble. Elk eat willow tips, and wolves hunt elk. But no wolf pack has lived in this valley for decades. What might that mean for the plants by the water?",
-        "prompt": "What is nibbling the willows?",
+        "title": "Two claps, one click",
+        "passage": "In the corner, a lamp stands dark. Little Wonderer claps twice, and click, the lamp glows. Behind it, a small grey box sits in the wall outlet, and Big Wonderer leans in to look. The box has no eyes, yet it somehow knows. What is it listening with?",
+        "prompt": "What do you think is listening inside?",
         "foldable": {
-          "heading": "A bare riverbank",
-          "body": "Elk nibble willow tips, and wolves hunt elk. But no wolf pack has lived in this valley for decades."
+          "heading": "Two claps, one click",
+          "body": "Two claps, and the lamp clicks on. A small grey box in the outlet has no eyes. So what is listening inside it?"
         }
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "The wolves return",
-        "passage": "Yellowstone National Park had no known wolf packs for about seventy years. In 1995 and 1996, thirty-one wolves from Canada were set free there. Over the next years, there were fewer elk. The elk that stayed may have avoided open riverbanks, where wolves could catch them. With less nibbling, some willows began to grow taller.",
-        "prompt": "Why did some willows grow taller?",
+        "title": "A tiny ear",
+        "passage": "A clap squeezes the air, and the squeeze spreads out as a sound wave. Inside the box, a tiny microphone has a thin sheet called a membrane. When the wave arrives, the sheet trembles in step with the air. That trembling becomes a small, wiggling electric signal. An amplifier then makes it big enough to use.",
+        "prompt": "What trembles when the sound wave arrives?",
         "foldable": {
-          "heading": "The wolves return",
-          "body": "Wolves came back in 1995. Fewer elk nibbled the riverbank, and some willows grew taller again."
+          "heading": "A tiny ear",
+          "body": "A clap squeezes the air. A thin sheet in a tiny microphone trembles in step, and an amplifier makes the signal bigger."
         }
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "Willows and beavers",
-        "passage": "Beavers eat willow twigs and build their dams with the stems. In northern Yellowstone, beaver colonies grew from one in 1996 to twelve in 2009. A dam slows a stream and makes a pond for frogs and birds. Still, scientists argue about how much of this was thanks to wolves. Drought, bears and the shape of the stream matter too.",
-        "prompt": "How do willows help beavers?",
+        "title": "Which sounds count?",
+        "passage": "A clap is not like a long ahhh. A clap is loud and sharp, and its loudest part can last just a few thousandths of a second. It holds many pitches at once. A long ahhh can swell slowly, and a steady hum stays level. Many clapper switches use a filter that lets through some of the pitches in a clap's snap.",
+        "prompt": "What is special about a clap's sound?",
         "foldable": {
-          "heading": "Willows and beavers",
-          "body": "More willows meant more beaver food and dam sticks. Ponds spread, though scientists still argue about the wolves' part."
+          "heading": "Which sounds count?",
+          "body": "A clap is loud and sharp, and its peak is super short. A long ahhh can swell slowly. A filter lets through some of a clap's pitches."
         }
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "Otters, urchins, kelp",
-        "passage": "The same pattern happens in the sea. Sea urchins eat kelp, a tall seaweed that grows in underwater forests. Where sea otters live, they eat urchins, so kelp can grow thicker. In the 1990s, many otters in western Alaska were lost, probably to killer whales. Without otters, urchins can mow a kelp forest down to bare rock.",
-        "prompt": "What do sea urchins eat?",
+        "title": "The two-clap window",
+        "passage": "One bang is not enough. When the box hears a first sharp sound, it starts a short timer. If a second one comes at the right pace, in many designs within about a second or two, it counts. If the timer runs out first, the box forgets and waits again.",
+        "prompt": "Why does the box start a timer?",
         "foldable": {
-          "heading": "Otters, urchins, kelp",
-          "body": "Otters eat urchins, so kelp grows tall. Without otters, urchins can mow a kelp forest to bare rock."
+          "heading": "The two-clap window",
+          "body": "One bang could be a door. So a first sharp sound starts a short timer, and a second one must arrive in time."
         }
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "Cards on the table",
-        "passage": "Big Wonderer stands four picture cards in a row on the kitchen table. They show a killer whale, a sea otter, an urchin and kelp. Then Little Wonderer slides a paper arrow under each card. Suppose killer whales hunt otters more often. Then the otter arrow points down, the urchin arrow points up and the kelp arrow points down. Each eater pushes the next link the opposite way. What flips if the otters come back?",
-        "prompt": "Which arrows flip if the otters come back?",
+        "title": "A pretend clapper",
+        "passage": "At the kitchen table, Big Wonderer stretches plastic wrap over a bowl and sprinkles on some rice. When a spoon gently taps a pot lid, the rice may hop. The wrap plays the membrane, and the little one sets an egg timer to play the window. Then the lid clangs twice, and the pretend box is fooled. A real clapper checks the pattern, not who made it.",
+        "prompt": "What else could fool the box?",
         "foldable": {
-          "heading": "Cards on the table",
-          "body": "Each eater pushes the next link the opposite way: whales hunt more, otters down, urchins up, kelp down."
+          "heading": "A pretend clapper",
+          "body": "A bowl with rice is the ear, and an egg timer is the clock. A pot lid clanging twice fools it, because it checks the pattern."
         }
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "One small sea star",
-        "passage": "In the 1960s, a scientist named Robert Paine pulled the sea stars, which eat mussels, off one rocky patch of shore in Washington. Within a few years, mussels had spread over the rocks and left less room for other living things. The number of kinds fell from about fifteen to about eight. A predator does not have to be big to matter. Which small animals around you might hold a place together?",
-        "prompt": "Why did mussels take over the rock?",
+        "title": "A switch that stays",
+        "passage": "After a good pair of claps, the box remembers “on,” like a clicky pen that stays out. Some clappers use a magnet switch, where a magnet pulls a springy metal arm to close a switch. Others use a triac, a silicon switch with nothing to move. The lamp stays on until the next pair of claps. What secret pattern would you pick?",
+        "prompt": "What secret pattern would you pick?",
         "foldable": {
-          "heading": "One small sea star",
-          "body": "Sea stars eat mussels. Where sea stars were kept off a patch, mussels spread and crowded out other life."
+          "heading": "A switch that stays",
+          "body": "The box remembers “on,” like a clicked pen. A magnet switch or a triac switches the lamp, and the next pair of claps flips it back."
         }
       }
     ],
     "words": [
       {
-        "word": "predator",
-        "meaning": "an animal that hunts and eats other animals"
+        "word": "microphone",
+        "meaning": "a tiny ear that turns sound into an electric signal"
       },
       {
-        "word": "trophic cascade",
-        "meaning": "a chain of effects that starts with a predator and reaches living things farther down the food chain"
+        "word": "membrane",
+        "meaning": "a thin sheet that trembles when sound reaches it"
       },
       {
-        "word": "willow",
-        "meaning": "a shrub with thin stems that grows beside water"
+        "word": "amplifier",
+        "meaning": "a part that makes a weak signal stronger"
       },
       {
-        "word": "kelp",
-        "meaning": "a tall seaweed that grows in underwater forests"
+        "word": "filter",
+        "meaning": "a part that lets some sounds through and holds back others"
       },
       {
-        "word": "urchin",
-        "meaning": "a small round sea animal covered in spines"
+        "word": "magnet",
+        "meaning": "a piece of metal that pulls on iron"
       }
     ],
     "questions": [
-      "What is nibbling the willows?",
-      "Why did some willows grow taller?",
-      "How do willows help beavers?",
-      "What do sea urchins eat?"
+      "What do you think is listening inside?",
+      "What trembles when the sound wave arrives?",
+      "What is special about a clap's sound?",
+      "Why does the box start a timer?"
     ],
     "yourTurn": {
       "title": "Your turn",
-      "prompt": "Write or dictate two sentences: what fewer elk did for the willows, and what urchins do to kelp.",
-      "example": "Example: Fewer elk meant willows could grow taller. Urchins can eat a kelp forest down to bare rock."
+      "prompt": "Write or dictate two sentences: what the box listens for, and why it waits for a second clap.",
+      "example": "Example: The box listens for a loud, sharp sound. It waits for a second clap so one bang cannot flip the lamp."
     },
-    "foldableTitle": "A little book of cascades",
-    "foldableCoverLine": "Cascade",
-    "foldableNote": "Carry six chain-reaction clues in a small book."
+    "foldableTitle": "A little book of claps",
+    "foldableCoverLine": "Clap",
+    "foldableNote": "Carry six listening clues in a small book."
   },
   "math": {
-    "title": "Count the cascade",
-    "plate": "reach",
-    "intro": "Count willow shoots, elk, urchins and mussels. These numbers are pretend; the pictures are not a ruler.",
-    "measurements": [
-      {
-        "day": 2,
-        "height": 18
-      },
-      {
-        "day": 6,
-        "height": 37
-      },
-      {
-        "day": 10,
-        "height": 64
-      }
-    ],
+    "title": "Count the clicks",
+    "plate": "notice",
+    "intro": "Count claps, clicks and sounds. These numbers are pretend; the pictures are not a ruler.",
     "tasks": [
       {
-        "skill": "addition-regrouping",
+        "skill": "one-step-add",
         "operands": [
           38,
           47
         ],
-        "prompt": "Elk nibble 38 willow tips on Monday and 47 on Tuesday. How many tips is that?",
+        "prompt": "A helper claps 38 times before lunch and 47 times after lunch. How many claps is that?",
         "equation": "38 + 47 =",
         "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
         "answer": 85,
-        "worked": "38 + 47 = 85. Combine the tips, regrouping the ones and tens.",
+        "worked": "38 + 47 = 85. Combine the claps, regrouping the ones and tens.",
         "plate": "wake",
         "label": "TASK 1"
       },
       {
-        "skill": "subtraction-regrouping",
+        "skill": "one-step-subtract",
         "operands": [
           72,
           38
         ],
-        "prompt": "A riverbank has 72 willow shoots. Elk nibble 38 of them. How many shoots are untouched?",
+        "prompt": "A toy-shop test flips a lamp 72 times. 38 flips are by hand and the rest are by claps. How many are by claps?",
         "equation": "72 − 38 =",
         "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
         "answer": 34,
-        "worked": "72 − 38 = 34. Subtract the nibbled shoots, regrouping the ones and tens.",
+        "worked": "72 − 38 = 34. Subtract the flips by hand, regrouping the ones and tens.",
         "plate": "wake",
         "label": "TASK 2"
       },
       {
-        "skill": "addition-regrouping",
+        "skill": "one-step-add",
         "operands": [
           26,
           35
         ],
-        "prompt": "A ranger counts 26 elk on a flat and 35 more on a hillside. How many elk is that?",
+        "prompt": "A thin sheet in a microphone trembles 26 times in one burst and 35 times in the next. How many trembles is that?",
         "equation": "26 + 35 =",
         "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
         "answer": 61,
-        "worked": "26 + 35 = 61. Combine the elk, regrouping the ones and tens.",
+        "worked": "26 + 35 = 61. Combine the trembles, regrouping the ones and tens.",
         "plate": "reach",
         "label": "TASK 3"
       },
       {
-        "skill": "subtraction-regrouping",
+        "skill": "one-step-subtract",
         "operands": [
           61,
           24
         ],
-        "prompt": "A herd of 61 elk grazes in the open. Then 24 drift into the trees. How many stay in the open?",
+        "prompt": "A microphone sends 61 tiny signals. The loudness check ignores 24 that are too quiet. How many signals are kept?",
         "equation": "61 − 24 =",
         "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
         "answer": 37,
-        "worked": "61 − 24 = 37. Subtract the elk that left, regrouping the ones and tens.",
+        "worked": "61 − 24 = 37. Subtract the quiet signals, regrouping the ones and tens.",
         "plate": "reach",
         "label": "TASK 4"
       },
       {
-        "skill": "addition-regrouping",
+        "skill": "one-step-add",
         "operands": [
           47,
           18
         ],
-        "prompt": "One bank has 47 tall willow stems and the other bank has 18. How many tall stems is that?",
+        "prompt": "A filter lets 47 sharp sounds through in the morning and 18 in the evening. How many sharp sounds is that?",
         "equation": "47 + 18 =",
         "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
         "answer": 65,
-        "worked": "47 + 18 = 65. Combine the stems, regrouping the ones and tens.",
+        "worked": "47 + 18 = 65. Combine the sharp sounds, regrouping the ones and tens.",
         "plate": "change",
         "label": "TASK 5"
       },
       {
-        "skill": "subtraction-regrouping",
+        "skill": "one-step-subtract",
         "operands": [
           83,
           46
         ],
-        "prompt": "A beaver has a pile of 83 twigs and gnaws 46 for its dam. How many twigs are left in the pile?",
+        "prompt": "A kitchen makes 83 sounds in an hour. 46 of them are voice sounds. How many are not voice sounds?",
         "equation": "83 − 46 =",
         "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
         "answer": 37,
-        "worked": "83 − 46 = 37. Subtract the twigs used, regrouping the ones and tens.",
+        "worked": "83 − 46 = 37. Subtract the voice sounds, regrouping the ones and tens.",
         "plate": "change",
         "label": "TASK 6"
       },
       {
-        "skill": "addition-regrouping",
+        "skill": "one-step-add",
         "operands": [
           29,
           54
         ],
-        "prompt": "One rock has 29 purple urchins and the next rock has 54. How many urchins is that?",
+        "prompt": "A box keeps a log. One week has 29 single-bang entries and 54 double-clap entries. How many entries is that?",
         "equation": "29 + 54 =",
         "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
         "answer": 83,
-        "worked": "29 + 54 = 83. Combine the urchins, regrouping the ones and tens.",
+        "worked": "29 + 54 = 83. Combine the entries, regrouping the ones and tens.",
         "plate": "notice",
         "label": "TASK 7"
       },
       {
-        "skill": "subtraction-regrouping",
+        "skill": "one-step-subtract",
         "operands": [
           91,
           47
         ],
-        "prompt": "A reef has 91 urchins. Otters eat 47 of them. How many urchins are left?",
+        "prompt": "A box's log has 91 entries. 47 are single bangs and the rest are double claps. How many are double claps?",
         "equation": "91 − 47 =",
         "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
         "answer": 44,
-        "worked": "91 − 47 = 44. Subtract the urchins eaten, regrouping the ones and tens.",
+        "worked": "91 − 47 = 44. Subtract the single bangs, regrouping the ones and tens.",
         "plate": "notice",
         "label": "TASK 8"
       },
       {
-        "skill": "addition-regrouping",
+        "skill": "one-step-add",
         "operands": [
           35,
           49
         ],
-        "prompt": "A helper cuts 35 paper arrows on Monday and 49 on Tuesday. How many arrows is that?",
+        "prompt": "A pot lid clangs 35 times at breakfast and 49 times at dinner. How many clangs is that?",
         "equation": "35 + 49 =",
         "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
         "answer": 84,
-        "worked": "35 + 49 = 84. Combine the arrows, regrouping the ones and tens.",
+        "worked": "35 + 49 = 84. Combine the clangs, regrouping the ones and tens.",
         "plate": "return",
         "label": "TASK 9"
       },
       {
-        "skill": "subtraction-regrouping",
+        "skill": "one-step-subtract",
         "operands": [
           60,
           28
         ],
-        "prompt": "A pad of 60 paper arrows loses 28 to the card game. How many arrows are left?",
+        "prompt": "A pretend box is fooled 60 times. 28 of those times it was a dog. How many times was it not a dog?",
         "equation": "60 − 28 =",
         "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
         "answer": 32,
-        "worked": "60 − 28 = 32. Subtract the arrows used, regrouping the ones and tens.",
+        "worked": "60 − 28 = 32. Subtract the dog times, regrouping the ones and tens.",
         "plate": "return",
         "label": "TASK 10"
       },
       {
-        "skill": "addition-regrouping",
+        "skill": "one-step-add",
         "operands": [
           56,
           27
         ],
-        "prompt": "A tide pool has 56 mussels on one rock and 27 on another. How many mussels is that?",
+        "prompt": "A switch clicks 56 times on Monday and 27 times on Tuesday. How many clicks is that?",
         "equation": "56 + 27 =",
         "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
         "answer": 83,
-        "worked": "56 + 27 = 83. Combine the mussels, regrouping the ones and tens.",
+        "worked": "56 + 27 = 83. Combine the clicks, regrouping the ones and tens.",
         "plate": "keep",
         "label": "TASK 11"
       },
       {
-        "skill": "subtraction-regrouping",
+        "skill": "one-step-subtract",
         "operands": [
           74,
           36
         ],
-        "prompt": "A rock has 74 mussels. Sea stars eat 36 of them over the summer. How many mussels are left?",
+        "prompt": "A shop tests some lamps, and they are switched 74 times in all. 36 clicks turn a lamp off. How many clicks turn one on?",
         "equation": "74 − 36 =",
         "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
         "answer": 38,
-        "worked": "74 − 36 = 38. Subtract the mussels eaten, regrouping the ones and tens.",
+        "worked": "74 − 36 = 38. Subtract the off clicks, regrouping the ones and tens.",
         "plate": "keep",
         "label": "TASK 12"
       }
     ],
-    "extension": "Would every real willow grow this much? No. These numbers are invented for our math story.",
+    "extension": "Would a real box hear exactly these counts? No. These numbers are invented for our math story.",
     "parentNote": "About 15 min. Numbers are pretend practice, not real counts. Do not measure the illustration as data.",
     "answerKeyIntro": "Math answers (pretend numbers):"
   },
   "writing": {
-    "title": "Explain a chain reaction in your words",
+    "title": "Explain how a clapper listens, in your words",
     "intro": "Choose one picture. Say your idea first, then draw or write it.",
     "plateIds": [
       "reach",
-      "change",
-      "notice"
+      "notice",
+      "keep"
     ],
-    "draw": "Draw a chain of three living things where each one changes the next.",
-    "starter": "My chain reaction",
+    "draw": "Draw the path from a clap to the lamp: ear, amplifier, filter, timer, switch.",
+    "starter": "How a clapper listens",
     "frames": [
       {
         "plate": "reach",
-        "start": "When the wolves came back, willows could grow taller because",
-        "hint": "what happened to the nibbling?"
-      },
-      {
-        "plate": "change",
-        "start": "Beavers need willows because",
-        "hint": "what do they eat and build with?"
+        "start": "A microphone can hear a clap because",
+        "hint": "what trembles in step with the air?"
       },
       {
         "plate": "notice",
-        "start": "Without otters, kelp can disappear because",
-        "hint": "who eats the kelp?"
+        "start": "The box waits for two claps because",
+        "hint": "what could one bang be?"
+      },
+      {
+        "plate": "keep",
+        "start": "A pen click is like the lamp switch because",
+        "hint": "what happens when you stop pressing?"
       }
     ],
     "words": [
-      "predator",
-      "cascade",
-      "willow",
-      "urchin",
-      "because",
-      "maybe"
+      "microphone",
+      "membrane",
+      "filter",
+      "timer",
+      "magnet",
+      "because"
     ],
-    "check": "Does your sentence tell what changed and use because or maybe to explain it?",
+    "check": "Does your sentence tell what the box listens for and use because to explain it?",
     "parentNote": "Offer dictation: let the child say a complete thought while you write it, then invite a picture or label."
   },
   "answers": [
     {
       "label": "Reading · 1",
-      "text": "Elk."
+      "text": "Any guess; the next page shows a microphone."
     },
     {
       "label": "Reading · 2",
-      "text": "Fewer elk meant less nibbling, so some willows grew taller."
+      "text": "A thin sheet called a membrane."
     },
     {
       "label": "Reading · 3",
-      "text": "Beavers eat willow twigs and build dams with the stems."
+      "text": "Loud, sharp, a very short peak, many pitches."
     },
     {
       "label": "Reading · 4",
-      "text": "Kelp."
+      "text": "One bang may be a door; the box wants a second in time."
     },
     {
       "label": "Talk · 5",
-      "text": "Otters up, urchins down, kelp up."
+      "text": "Any loud, sharp pair close together, like two dog barks or two pot-lid clangs."
     },
     {
       "label": "Talk · 6",
-      "text": "Without sea stars, mussels spread and left less room for other life."
+      "text": "Any idea, such as three quick claps."
     },
     {
       "label": "Math · all",
@@ -502,34 +488,30 @@
     },
     {
       "label": "Screen-free",
-      "text": "Urchins; taller willows; beavers; it can get eaten away."
+      "text": "Answers vary: rice may or may not wiggle; the clap peaks fastest; ignore the lone clap; the pen stays out until clicked."
     }
   ],
-  "parentGuidance": "Keep a safe distance from wild animals: never approach elk, wolves or beavers, and watch them from far away. Do the tray dam in the sink and wipe up the water. A helper handles scissors and tape. Real cascades are messy and scientists still debate how strong the Yellowstone one is, so treat the cards as a model, not a rule.",
+  "parentGuidance": "A real clapper plugs into a wall outlet: never open one or poke anything into an outlet. These activities use no electricity. Keep bangs gentle and away from ears, use an all-metal lid (never glass) held by a helper, and keep rice off mouths. Real clappers differ and cheap ones can be fooled, so treat the box as a model.",
   "sources": [
     {
-      "label": "Wikipedia — Trophic cascade (how a predator's effects pass down a food chain)",
-      "url": "https://en.wikipedia.org/wiki/Trophic_cascade"
+      "label": "Wikipedia — Clapper (clap-activated switch and how sound switches work)",
+      "url": "https://en.wikipedia.org/wiki/The_Clapper"
     },
     {
-      "label": "Ripple and Beschta (2012) — Trophic cascades in Yellowstone: the first 15 years after wolf reintroduction",
-      "url": "https://www.pacificwolves.org/wp-content/uploads/2019/06/Ripple-and-Beschta_2012.pdf"
+      "label": "Wikipedia — Electret microphone (a thin charged membrane in a small microphone)",
+      "url": "https://en.wikipedia.org/wiki/Electret_microphone"
     },
     {
-      "label": "Northwest Science — The history and current status and distribution of beavers in Yellowstone National Park",
-      "url": "https://bioone.org/journals/northwest-science/volume-86/issue-4/046.086.0404/The-History-and-Current-Status-and-Distribution-of-Beavers-in/10.3955/046.086.0404.full"
+      "label": "Wikipedia — Electromagnet (a coil that acts like a magnet)",
+      "url": "https://en.wikipedia.org/wiki/Electromagnet"
     },
     {
-      "label": "Estes and Duggins (1995) — Sea otters and kelp forests in Alaska",
-      "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.2307/2937159"
+      "label": "Wikipedia — TRIAC (a silicon switch with no moving parts)",
+      "url": "https://en.wikipedia.org/wiki/TRIAC"
     },
     {
-      "label": "Estes and others (1998) — Killer whale predation on sea otters linking oceanic and nearshore ecosystems",
-      "url": "https://www.science.org/doi/10.1126/science.282.5388.473"
-    },
-    {
-      "label": "Wikipedia — Keystone species (small predators with a big effect)",
-      "url": "https://en.wikipedia.org/wiki/Keystone_species"
+      "label": "Wikipedia — Sound (sound as pressure waves in air)",
+      "url": "https://en.wikipedia.org/wiki/Sound"
     }
   ],
   "levels": {
@@ -538,47 +520,47 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "The willows by the river are short. Elk nibble them every winter. There are no wolves here. What could change this?",
-            "prompt": "What nibbles the willows?"
+            "passage": "A lamp is dark. Two claps! Click! The lamp glows. A small box sits by the wall. It has no eyes. How does it know?",
+            "prompt": "What do you think listens inside?"
           },
           {
             "id": "reach",
-            "passage": "Wolves come back to the park. There are fewer elk. Some elk may avoid open banks. Willows can grow tall now.",
-            "prompt": "Why can willows grow tall?"
+            "passage": "A clap shakes the air. The air shakes a thin sheet. The sheet is in a tiny microphone. The shake becomes a small signal.",
+            "prompt": "What thin part shakes inside the microphone?"
           },
           {
             "id": "change",
-            "passage": "Beavers eat willow twigs. They build dams with sticks. A dam makes a pond. Frogs and birds come to the pond.",
-            "prompt": "What do beavers build?"
+            "passage": "A clap is loud and sharp. Its loud part is very short. A long ahhh can swell slowly. A filter lets some clap pitches through.",
+            "prompt": "What is special about a clap?"
           },
           {
             "id": "notice",
-            "passage": "Sea urchins eat kelp. Otters eat urchins. Killer whales eat otters. With otters, kelp can grow tall. Without otters, kelp can vanish.",
-            "prompt": "What do urchins eat?"
+            "passage": "One clap starts a timer. Is there a second clap soon? Then the lamp flips. If not, the box waits again.",
+            "prompt": "Why does the box start a timer?"
           },
           {
             "id": "return",
-            "passage": "Four cards stand in a row. Whale, otter, urchin, kelp. Whales hunt more otters. Otters go down. Urchins go up. Kelp goes down.",
-            "prompt": "What happens to the kelp?"
+            "passage": "A bowl with wrap is the ear. A timer is the clock. A pot lid clangs twice. Oh no! The box is fooled.",
+            "prompt": "What fools the box?"
           },
           {
             "id": "keep",
-            "passage": "A sea star sits on a rock. It eats mussels. Without it, mussels spread out. Fewer kinds of life remain.",
-            "prompt": "What does the sea star eat?"
+            "passage": "A pen clicks on and stays on. The box remembers like that. Claps click the lamp on or off. What secret pattern would you pick?",
+            "prompt": "What secret pattern would you pick?"
           }
         ],
         "words": [
           {
-            "word": "predator",
-            "meaning": "an animal that hunts other animals"
+            "word": "microphone",
+            "meaning": "a tiny ear that hears sound"
           },
           {
-            "word": "kelp",
-            "meaning": "a tall seaweed"
+            "word": "filter",
+            "meaning": "a part that lets some sounds pass"
           },
           {
-            "word": "willow",
-            "meaning": "a shrub that grows by water"
+            "word": "timer",
+            "meaning": "a clock that counts a short time"
           }
         ]
       },
@@ -586,111 +568,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "Elk nibble 6 willow shoots in the morning and 5 more at night. How many shoots is that?",
-            "expression": "6 + 5",
-            "equation": "6 + 5 =",
-            "answer": 11,
+            "prompt": "A helper claps 8 times, then 5 more times. How many claps is that?",
+            "expression": "8 + 5",
+            "equation": "8 + 5 =",
+            "answer": 13,
             "hint": "Count on from the bigger number.",
-            "worked": "6 + 5 = 11. Add both sets of shoots."
+            "worked": "8 + 5 = 13. Add both sets of claps."
           },
           {
             "plate": "wake",
-            "prompt": "A bank has 15 willow shoots. Elk nibble 7. How many are untouched?",
-            "expression": "15 − 7",
-            "equation": "15 − 7 =",
-            "answer": 8,
+            "prompt": "A lamp clicks 15 times. Of those clicks, 6 are by hand and the rest are by claps. How many are by claps?",
+            "expression": "15 − 6",
+            "equation": "15 − 6 =",
+            "answer": 9,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "15 − 7 = 8. Take away the shoots that were nibbled."
+            "worked": "15 − 6 = 9. Take away the clicks by hand."
           },
           {
             "plate": "reach",
-            "prompt": "A ranger sees 9 elk on a flat and 4 more by the trees. How many elk is that?",
-            "expression": "9 + 4",
-            "equation": "9 + 4 =",
+            "prompt": "A thin sheet shakes 7 times, then 6 more times. How many shakes is that?",
+            "expression": "7 + 6",
+            "equation": "7 + 6 =",
             "answer": 13,
             "hint": "Count on from the bigger number.",
-            "worked": "9 + 4 = 13. Add both groups of elk."
+            "worked": "7 + 6 = 13. Add both bursts of shakes."
           },
           {
             "plate": "reach",
-            "prompt": "A herd has 14 elk. Then 5 walk into the trees. How many are left in the open?",
+            "prompt": "A microphone hears 14 sounds. Of those, 5 are too quiet to use. How many sounds are left?",
             "expression": "14 − 5",
             "equation": "14 − 5 =",
             "answer": 9,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 5 = 9. Take away the elk that left."
+            "worked": "14 − 5 = 9. Take away the quiet sounds."
           },
           {
             "plate": "change",
-            "prompt": "A beaver pond has 8 frogs on one log and 8 on another. How many frogs is that?",
-            "expression": "8 + 8",
-            "equation": "8 + 8 =",
-            "answer": 16,
-            "hint": "Start at 8 and count on 8 more.",
-            "worked": "8 + 8 = 16. Add both logs of frogs."
+            "prompt": "A filter lets through 9 sharp sounds, then 8 more. How many sharp sounds is that?",
+            "expression": "9 + 8",
+            "equation": "9 + 8 =",
+            "answer": 17,
+            "hint": "Count on from the bigger number.",
+            "worked": "9 + 8 = 17. Add both sets of sharp sounds."
           },
           {
             "plate": "change",
-            "prompt": "A dam has 18 sticks, and a storm knocks off 9. How many sticks are left?",
-            "expression": "18 − 9",
-            "equation": "18 − 9 =",
-            "answer": 9,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "18 − 9 = 9. Take away the sticks that fell."
-          },
-          {
-            "plate": "notice",
-            "prompt": "One rock has 7 urchins and the next rock has 7. How many urchins is that?",
-            "expression": "7 + 7",
-            "equation": "7 + 7 =",
-            "answer": 14,
-            "hint": "Start at 7 and count on 7 more.",
-            "worked": "7 + 7 = 14. Add both rocks of urchins."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A reef has 20 urchins. An otter eats 6. How many are left?",
-            "expression": "20 − 6",
-            "equation": "20 − 6 =",
-            "answer": 14,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "20 − 6 = 14. Take away the urchins that were eaten."
-          },
-          {
-            "plate": "return",
-            "prompt": "A helper has 3 cards and finds 12 more. How many cards is that?",
-            "expression": "3 + 12",
-            "equation": "3 + 12 =",
-            "answer": 15,
-            "hint": "Count on from the bigger number.",
-            "worked": "3 + 12 = 15. Add both sets of cards."
-          },
-          {
-            "plate": "return",
-            "prompt": "A pile has 16 paper arrows. A helper uses 4. How many are left?",
-            "expression": "16 − 4",
-            "equation": "16 − 4 =",
-            "answer": 12,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "16 − 4 = 12. Take away the arrows that were used."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A tide pool has 5 mussels by the sea star and 13 on a far rock. How many mussels is that?",
-            "expression": "5 + 13",
-            "equation": "5 + 13 =",
-            "answer": 18,
-            "hint": "Count on from the bigger number.",
-            "worked": "5 + 13 = 18. Add both rocks of mussels."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A rock has 19 mussels. A sea star eats 11. How many are left?",
-            "expression": "19 − 11",
-            "equation": "19 − 11 =",
+            "prompt": "A room has 16 sounds in a minute. Of those, 8 are voice sounds. How many are not voice sounds?",
+            "expression": "16 − 8",
+            "equation": "16 − 8 =",
             "answer": 8,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "19 − 11 = 8. Take away the mussels that were eaten."
+            "worked": "16 − 8 = 8. Take away the voice sounds."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A box logs 6 single-bang entries and 9 double-clap entries. How many entries is that?",
+            "expression": "6 + 9",
+            "equation": "6 + 9 =",
+            "answer": 15,
+            "hint": "Count on from the bigger number.",
+            "worked": "6 + 9 = 15. Add both kinds of entries."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A box logs 13 entries. Each is a single bang or a double clap, and 6 are double claps. How many are single bangs?",
+            "expression": "13 − 6",
+            "equation": "13 − 6 =",
+            "answer": 7,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "13 − 6 = 7. Take away the double-clap entries."
+          },
+          {
+            "plate": "return",
+            "prompt": "A pot lid clangs 5 times, then 7 more times. How many clangs is that?",
+            "expression": "5 + 7",
+            "equation": "5 + 7 =",
+            "answer": 12,
+            "hint": "Count on from the bigger number.",
+            "worked": "5 + 7 = 12. Add both sets of clangs."
+          },
+          {
+            "plate": "return",
+            "prompt": "A pretend box is fooled 12 times. Of those, 4 were a dog. How many were not a dog?",
+            "expression": "12 − 4",
+            "equation": "12 − 4 =",
+            "answer": 8,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "12 − 4 = 8. Take away the dog times."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A switch clicks 9 times on Monday and 6 times on Tuesday. How many clicks is that?",
+            "expression": "9 + 6",
+            "equation": "9 + 6 =",
+            "answer": 15,
+            "hint": "Count on from the bigger number.",
+            "worked": "9 + 6 = 15. Add both days of clicks."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Some lamps are switched 14 times in all. Of those clicks, 6 turn a lamp off. How many clicks turn one on?",
+            "expression": "14 − 6",
+            "equation": "14 − 6 =",
+            "answer": 8,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "14 − 6 = 8. Take away the off clicks."
           }
         ]
       }
@@ -700,51 +682,51 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "The willows along this river are short and ragged. Elk nibble their tips every winter. No wolves live in this valley now. Without wolves, what could happen to the willows?",
-            "prompt": "What nibbles the willow tips?"
+            "passage": "A lamp sits dark in the corner. Two claps, and click, it glows! A small grey box sits in the outlet. It has no eyes. How does it know?",
+            "prompt": "What do you think is listening inside?"
           },
           {
             "id": "reach",
-            "passage": "Wolves came back to Yellowstone in 1995. There were fewer elk after that. Elk may have avoided open riverbanks. With less nibbling, willows began to grow taller.",
-            "prompt": "Why did the willows grow taller?"
+            "passage": "A clap squeezes the air. The squeeze moves out as a wave. A thin sheet in the microphone trembles. The trembling makes a tiny signal. An amplifier makes it bigger.",
+            "prompt": "What trembles in the microphone?"
           },
           {
             "id": "change",
-            "passage": "Beavers eat willow twigs and build dams with them. Dams slow a stream and make ponds. Frogs and birds use the ponds. Scientists still argue about how much wolves helped.",
-            "prompt": "How do beavers use willows?"
+            "passage": "A clap is loud and sharp. Its loud part is very short. A long ahhh can swell slowly. A steady hum stays level. A filter lets some clap pitches through.",
+            "prompt": "What is special about a clap?"
           },
           {
             "id": "notice",
-            "passage": "Sea urchins eat kelp, a tall seaweed. Sea otters eat the urchins, so kelp can grow thick. In western Alaska, killer whales probably hunted otters more often. Then urchins ate the kelp forests down to bare rock.",
-            "prompt": "What do otters eat?"
+            "passage": "One bang is not enough. The first clap starts a timer. A second clap must come soon. Then the lamp flips. If the timer ends, the box forgets.",
+            "prompt": "Why does the box start a timer?"
           },
           {
             "id": "return",
-            "passage": "Four cards stand in a row. They are whale, otter, urchin and kelp. Each animal pushes the next one the opposite way. If whales hunt more otters, urchins go up. Then the kelp goes down.",
-            "prompt": "What happens to kelp when urchins go up?"
+            "passage": "A bowl with plastic wrap is the ear. The wrap shakes and the rice hops. An egg timer is the clock. A pot lid clangs twice. Oh no, the box is fooled!",
+            "prompt": "What else could fool the box?"
           },
           {
             "id": "keep",
-            "passage": "A scientist pulled the sea stars off one rocky shore. Sea stars eat mussels. Mussels spread without them. Fewer kinds of life lived there. A small predator can matter a lot.",
-            "prompt": "Why did the mussels spread?"
+            "passage": "A clicky pen stays out until you click again. The box remembers like that. Two claps flip the lamp on. Two more flip it off. What secret pattern would you pick?",
+            "prompt": "What secret pattern would you pick?"
           }
         ],
         "words": [
           {
-            "word": "predator",
-            "meaning": "an animal that hunts and eats other animals"
+            "word": "microphone",
+            "meaning": "a tiny ear that turns sound into a signal"
           },
           {
-            "word": "willow",
-            "meaning": "a shrub with thin stems that grows by water"
+            "word": "filter",
+            "meaning": "a part that lets some sounds pass and stops others"
           },
           {
-            "word": "kelp",
-            "meaning": "a tall seaweed that grows in the sea"
+            "word": "timer",
+            "meaning": "a clock that counts a short time"
           },
           {
-            "word": "urchin",
-            "meaning": "a small round sea animal with spines"
+            "word": "magnet",
+            "meaning": "a piece of metal that pulls on iron"
           }
         ]
       },
@@ -752,111 +734,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "Elk nibble 23 willow tips on Monday and 14 on Tuesday. How many tips is that?",
-            "expression": "23 + 14",
-            "equation": "23 + 14 =",
-            "answer": 37,
+            "prompt": "A helper claps 23 times before lunch and 19 times after. How many claps is that?",
+            "expression": "23 + 19",
+            "equation": "23 + 19 =",
+            "answer": 42,
             "hint": "Add the ones, then the tens.",
-            "worked": "23 + 14 = 37. Add both days of tips."
+            "worked": "23 + 19 = 42. Add both parts of the day."
           },
           {
             "plate": "wake",
-            "prompt": "A bank has 40 willow shoots. Elk nibble 16. How many are untouched?",
-            "expression": "40 − 16",
-            "equation": "40 − 16 =",
+            "prompt": "A lamp is flipped 41 times in a test. Of those flips, 17 are by hand and the rest are by claps. How many are by claps?",
+            "expression": "41 − 17",
+            "equation": "41 − 17 =",
             "answer": 24,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "40 − 16 = 24. Take away the shoots that were nibbled."
+            "worked": "41 − 17 = 24. Take away the flips by hand."
           },
           {
             "plate": "reach",
-            "prompt": "A ranger counts 18 elk on a flat and 25 on a hillside. How many elk is that?",
-            "expression": "18 + 25",
-            "equation": "18 + 25 =",
+            "prompt": "A thin sheet trembles 28 times in one burst and 15 times in the next. How many trembles is that?",
+            "expression": "28 + 15",
+            "equation": "28 + 15 =",
             "answer": 43,
             "hint": "Add the ones, then the tens.",
-            "worked": "18 + 25 = 43. Add both groups of elk."
+            "worked": "28 + 15 = 43. Add both bursts."
           },
           {
             "plate": "reach",
-            "prompt": "A herd of 35 elk grazes in the open. Then 19 drift into the trees. How many stay in the open?",
-            "expression": "35 − 19",
-            "equation": "35 − 19 =",
-            "answer": 16,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "35 − 19 = 16. Take away the elk that left."
-          },
-          {
-            "plate": "change",
-            "prompt": "One bank has 27 tall willows and the other has 12. How many tall willows is that?",
-            "expression": "27 + 12",
-            "equation": "27 + 12 =",
-            "answer": 39,
-            "hint": "Add the ones, then the tens.",
-            "worked": "27 + 12 = 39. Add both banks of willows."
-          },
-          {
-            "plate": "change",
-            "prompt": "A beaver pile has 48 twigs, and 21 go into the dam. How many twigs are left?",
-            "expression": "48 − 21",
-            "equation": "48 − 21 =",
-            "answer": 27,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "48 − 21 = 27. Take away the twigs used."
-          },
-          {
-            "plate": "notice",
-            "prompt": "One rock has 16 urchins and the next has 29. How many urchins is that?",
-            "expression": "16 + 29",
-            "equation": "16 + 29 =",
-            "answer": 45,
-            "hint": "Add the ones, then the tens.",
-            "worked": "16 + 29 = 45. Add both rocks of urchins."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A reef has 50 urchins. Otters eat 33. How many urchins are left?",
-            "expression": "50 − 33",
-            "equation": "50 − 33 =",
-            "answer": 17,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "50 − 33 = 17. Take away the urchins that were eaten."
-          },
-          {
-            "plate": "return",
-            "prompt": "A helper cuts 22 paper arrows, then 19 more. How many arrows is that?",
-            "expression": "22 + 19",
-            "equation": "22 + 19 =",
-            "answer": 41,
-            "hint": "Add the ones, then the tens.",
-            "worked": "22 + 19 = 41. Add both sets of arrows."
-          },
-          {
-            "plate": "return",
-            "prompt": "A pad has 44 paper arrows. A helper uses 26. How many are left?",
-            "expression": "44 − 26",
-            "equation": "44 − 26 =",
+            "prompt": "A microphone hears 36 sounds. The loudness check ignores 18 quiet ones. How many sounds are kept?",
+            "expression": "36 − 18",
+            "equation": "36 − 18 =",
             "answer": 18,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "44 − 26 = 18. Take away the arrows that were used."
+            "worked": "36 − 18 = 18. Take away the ignored sounds."
           },
           {
-            "plate": "keep",
-            "prompt": "A tide pool has 31 mussels on one rock and 15 on another. How many mussels is that?",
-            "expression": "31 + 15",
-            "equation": "31 + 15 =",
-            "answer": 46,
+            "plate": "change",
+            "prompt": "A filter passes 25 sharp sounds in the morning and 13 in the evening. How many is that?",
+            "expression": "25 + 13",
+            "equation": "25 + 13 =",
+            "answer": 38,
             "hint": "Add the ones, then the tens.",
-            "worked": "31 + 15 = 46. Add both rocks of mussels."
+            "worked": "25 + 13 = 38. Add both sets of sharp sounds."
           },
           {
-            "plate": "keep",
-            "prompt": "A rock has 38 mussels. A sea star eats 24. How many are left?",
-            "expression": "38 − 24",
-            "equation": "38 − 24 =",
+            "plate": "change",
+            "prompt": "A kitchen makes 47 sounds in an hour. Of those, 29 are voice sounds. How many are not voice sounds?",
+            "expression": "47 − 29",
+            "equation": "47 − 29 =",
+            "answer": 18,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "47 − 29 = 18. Take away the voice sounds."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A box logs 19 single-bang entries and 24 double-clap entries in a week. How many entries is that?",
+            "expression": "19 + 24",
+            "equation": "19 + 24 =",
+            "answer": 43,
+            "hint": "Add the ones, then the tens.",
+            "worked": "19 + 24 = 43. Add both kinds of entries."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A box logs 50 entries. Each is a single bang or a double clap, and 27 are double claps. How many are single bangs?",
+            "expression": "50 − 27",
+            "equation": "50 − 27 =",
+            "answer": 23,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "50 − 27 = 23. Take away the double-clap entries."
+          },
+          {
+            "plate": "return",
+            "prompt": "A pot lid clangs 35 times at breakfast and 9 times at dinner. How many clangs is that?",
+            "expression": "35 + 9",
+            "equation": "35 + 9 =",
+            "answer": 44,
+            "hint": "Add the ones, then the tens.",
+            "worked": "35 + 9 = 44. Add both meals of clangs."
+          },
+          {
+            "plate": "return",
+            "prompt": "A pretend box is fooled 42 times. Of those, 28 were a dog. How many were not a dog?",
+            "expression": "42 − 28",
+            "equation": "42 − 28 =",
             "answer": 14,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "38 − 24 = 14. Take away the mussels that were eaten."
+            "worked": "42 − 28 = 14. Take away the dog times."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A switch clicks 26 times on Monday and 17 times on Tuesday. How many clicks is that?",
+            "expression": "26 + 17",
+            "equation": "26 + 17 =",
+            "answer": 43,
+            "hint": "Add the ones, then the tens.",
+            "worked": "26 + 17 = 43. Add both days of clicks."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Some lamps are switched 44 times in all. Of those clicks, 18 turn a lamp off. How many clicks turn one on?",
+            "expression": "44 − 18",
+            "equation": "44 − 18 =",
+            "answer": 26,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "44 − 18 = 26. Take away the off clicks."
           }
         ]
       }
@@ -866,59 +848,55 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Big Wonderer kneels on a gravel bank and points at the willows. They have been nibbled down to the height of a knee. Across the river, a herd of elk grazes on the open grass. Elk nibble willow tips, and wolves hunt elk. Yellowstone National Park went about seventy years without a known wolf pack. Without wolves hunting them, elk could nibble more willow tips.",
-            "prompt": "What might the missing wolves have to do with the willows?"
+            "passage": "In the corner of the room, a lamp stands dark and still. Little Wonderer claps twice, and with a click the lamp glows. Behind it, a small grey box sits in the wall outlet, and Big Wonderer leans in to look. The box has no eyes and no buttons for the claps, yet it seems to know. What is it listening with?",
+            "prompt": "What do you think is listening inside?"
           },
           {
             "id": "reach",
-            "passage": "In 1995 and 1996, scientists set thirty-one wolves from Canada free in Yellowstone. The next years brought fewer elk to the northern part of the park. The elk that stayed may have avoided open riverbanks, where wolves could catch them. With less nibbling, some willows grew taller for the first time in decades.",
-            "prompt": "Why did some willows grow taller?"
+            "passage": "A clap squeezes the air, and the squeeze spreads out in every direction as a sound wave. Inside the box, a tiny microphone holds a thin, light sheet called a membrane. When the wave arrives, the sheet trembles in step with the air, and that trembling becomes a tiny, wiggling electric signal. An amplifier then makes the signal big enough to use.",
+            "prompt": "What trembles in step with the air?"
           },
           {
             "id": "change",
-            "passage": "Beavers eat willow twigs, and they use the stems to build their dams. On the northern range, beaver colonies grew from one in 1996 to twelve in 2009. A dam slows a stream and spreads it into a pond, where frogs and birds find homes. Even so, scientists still argue about how much of this was thanks to wolves, because drought and the shape of the stream matter too.",
-            "prompt": "Why do scientists still argue about the wolves?"
+            "passage": "A clap is loud and sharp. Its loudest part can last just a few thousandths of a second, and then the sound fades. A clap holds many pitches at once, while a long ahhh can swell slowly and a steady hum stays level. Many clapper switches use a filter that lets through some of the pitches in a clap's snap. A loudness check then decides whether a sound is big enough to count.",
+            "prompt": "What is special about a clap's sound?"
           },
           {
             "id": "notice",
-            "passage": "The same chain shows up in the ocean. Sea urchins graze on kelp, the tall seaweed that grows in underwater forests. Sea otters eat urchins, so where otters live, kelp can grow thicker. In the 1990s, many otters in western Alaska were lost, probably to killer whales. Without otters, urchins mowed many kelp forests down to bare rock.",
-            "prompt": "What happens to kelp when the otters are lost?"
+            "passage": "One loud bang is not enough, because doors slam and pans drop all day long. When the box hears the first sharp sound, it starts a short timer. If a second sharp sound arrives at the right pace, which in many designs means within about a second or two, the box counts a double clap. If the timer runs out first, it forgets the first sound and waits again.",
+            "prompt": "Why does the box wait for a second sound?"
           },
           {
             "id": "return",
-            "passage": "Big Wonderer stands four picture cards in a row on the kitchen table: a killer whale, a sea otter, an urchin and kelp. Then Little Wonderer slides a paper arrow under each card. Suppose killer whales hunt otters more often. The otter arrow points down, the urchin arrow points up, and the kelp arrow points down. Each eater pushes the next link the opposite way. What flips if the otters come back?",
-            "prompt": "Which arrows flip if the otters come back?"
+            "passage": "At the kitchen table, Big Wonderer stretches plastic wrap over a bowl and sprinkles on a few grains of rice. When a spoon gently taps a pot lid nearby, the rice may hop, so the wrap acts like the microphone's membrane. The little one sets an egg timer to play the box's timing window. Then the lid clangs twice, and the pretend box is fooled, because it checks only the pattern, not who made it.",
+            "prompt": "What else could fool the box?"
           },
           {
             "id": "keep",
-            "passage": "In the 1960s, a scientist named Robert Paine pulled the purple sea stars, which eat mussels, off one patch of rocky shore in Washington. Within a few years, mussels had spread across the rocks and left less room for other living things. The number of kinds living there fell from about fifteen to about eight. A predator does not have to be big to matter, so which small animals around you might hold a place together?",
-            "prompt": "Why did the number of kinds of living things drop?"
+            "passage": "After a good pair of claps, the box remembers “on,” just like a pen that stays clicked out. Some clappers use a magnet switch, where a coil becomes a magnet and pulls a springy metal arm to close a switch. Others use a triac, a switch made of silicon with nothing to move. Either way, a small circuit keeps the lamp on until the next pair of claps arrives. What secret pattern would you pick?",
+            "prompt": "What secret pattern would you pick?"
           }
         ],
         "words": [
           {
-            "word": "predator",
-            "meaning": "an animal that hunts and eats other animals"
+            "word": "microphone",
+            "meaning": "a tiny ear that turns sound into an electric signal"
           },
           {
-            "word": "cascade",
-            "meaning": "a chain of effects, one pushing the next"
+            "word": "membrane",
+            "meaning": "a thin sheet that trembles when sound reaches it"
           },
           {
-            "word": "willow",
-            "meaning": "a shrub with thin stems that grows beside water"
+            "word": "amplifier",
+            "meaning": "a part that makes a weak signal stronger"
           },
           {
-            "word": "kelp",
-            "meaning": "a tall seaweed that grows in underwater forests"
+            "word": "filter",
+            "meaning": "a part that lets some sounds through and holds back others"
           },
           {
-            "word": "urchin",
-            "meaning": "a small round sea animal covered in spines"
-          },
-          {
-            "word": "herbivore",
-            "meaning": "an animal that eats plants"
+            "word": "magnet",
+            "meaning": "a piece of metal that pulls on iron"
           }
         ]
       },
@@ -926,111 +904,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "Elk nibble 346 willow tips in one valley and 278 in the next. How many tips is that?",
-            "expression": "346 + 278",
-            "equation": "346 + 278 =",
-            "answer": 624,
-            "hint": "Add each place, starting with the ones, and carry when you need to.",
-            "worked": "346 + 278 = 624. Add both valleys of tips."
+            "prompt": "A helper claps 248 times in the morning and 375 times in the afternoon. How many claps is that?",
+            "expression": "248 + 375",
+            "equation": "248 + 375 =",
+            "answer": 623,
+            "hint": "Add the ones, then the tens, then the next place. Trade 10 for 1 in the next place whenever you can.",
+            "worked": "248 + 375 = 623. Add both parts of the day."
           },
           {
             "plate": "wake",
-            "prompt": "A valley has 900 willow shoots, and elk nibble 457. How many shoots are untouched?",
-            "expression": "900 − 457",
-            "equation": "900 − 457 =",
-            "answer": 443,
-            "hint": "Regroup if you need to, then subtract each place.",
-            "worked": "900 − 457 = 443. Take away the shoots that were nibbled."
+            "prompt": "A toy shop flips a lamp 612 times. Of those flips, 238 are by hand and the rest are by claps. How many are by claps?",
+            "expression": "612 − 238",
+            "equation": "612 − 238 =",
+            "answer": 374,
+            "hint": "Subtract place by place from the right, trading when you need to.",
+            "worked": "612 − 238 = 374. Take away the flips by hand."
           },
           {
             "plate": "reach",
-            "prompt": "Each of 6 elk herds has 7 calves. How many calves is that?",
+            "prompt": "A thin sheet trembles 6 times in each burst. How many trembles are there in 7 bursts?",
             "expression": "6 × 7",
             "equation": "6 × 7 =",
             "answer": 42,
-            "hint": "Split the big number into parts, multiply each part, then add.",
-            "worked": "6 × 7 = 42. Six herds of 7 calves."
+            "hint": "Think of 7 groups of 6, or count by 6s.",
+            "worked": "6 × 7 = 42. Seven bursts is seven groups of 6."
           },
           {
             "plate": "reach",
-            "prompt": "A total of 72 elk are shared equally among 8 hillsides. How many elk are on each hillside?",
-            "expression": "72 ÷ 8",
-            "equation": "72 ÷ 8 =",
-            "answer": 9,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "72 ÷ 8 = 9. Each hillside gets the same number."
+            "prompt": "A microphone hears 9 bursts, and each burst has 4 ripples of air. How many ripples is that?",
+            "expression": "9 × 4",
+            "equation": "9 × 4 =",
+            "answer": 36,
+            "hint": "Count by 4s nine times, or think of the fact 9 × 4 = 36.",
+            "worked": "9 × 4 = 36. Nine bursts is nine groups of 4."
           },
           {
             "plate": "change",
-            "prompt": "A park counts 487 willow stems on the north bank and 356 on the south bank. How many stems is that?",
-            "expression": "487 + 356",
-            "equation": "487 + 356 =",
-            "answer": 843,
-            "hint": "Add each place, starting with the ones, and carry when you need to.",
-            "worked": "487 + 356 = 843. Add both banks of stems."
+            "prompt": "A filter blocks 56 test tones with the wrong pitch over 8 hours, the same number each hour. How many is that each hour?",
+            "expression": "56 ÷ 8",
+            "equation": "56 ÷ 8 =",
+            "answer": 7,
+            "hint": "Think of the fact 8 × 7 = 56.",
+            "worked": "56 ÷ 8 = 7. Share 56 into 8 equal hours."
           },
           {
             "plate": "change",
-            "prompt": "A dam needs 1000 sticks, and beavers have gathered 385. How many sticks are still needed?",
-            "expression": "1000 − 385",
-            "equation": "1000 − 385 =",
-            "answer": 615,
-            "hint": "Regroup if you need to, then subtract each place.",
-            "worked": "1000 − 385 = 615. Take away the sticks already gathered."
+            "prompt": "A kitchen makes 450 slow voice sounds and 365 sharp sounds in a day. How many sounds is that?",
+            "expression": "450 + 365",
+            "equation": "450 + 365 =",
+            "answer": 815,
+            "hint": "Add the ones, then the tens.",
+            "worked": "450 + 365 = 815. Add both kinds of sound."
           },
           {
             "plate": "notice",
-            "prompt": "Each of 7 reef rocks has 9 urchins. How many urchins is that?",
-            "expression": "9 × 7",
-            "equation": "9 × 7 =",
-            "answer": 63,
-            "hint": "Split the big number into parts, multiply each part, then add.",
-            "worked": "9 × 7 = 63. Seven rocks of 9 urchins."
+            "prompt": "A box hears 725 sounds in a week. Of those, 389 are single bangs. How many are not single bangs?",
+            "expression": "725 − 389",
+            "equation": "725 − 389 =",
+            "answer": 336,
+            "hint": "Trade 1 from the next place when you need to.",
+            "worked": "725 − 389 = 336. Take away the single bangs."
           },
           {
             "plate": "notice",
-            "prompt": "A total of 45 urchins crowd evenly onto 5 rocks. How many urchins are on each rock?",
-            "expression": "45 ÷ 5",
-            "equation": "45 ÷ 5 =",
-            "answer": 9,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "45 ÷ 5 = 9. Each rock gets the same number."
+            "prompt": "In a test, 9 helpers each clap 6 times. How many claps is that in all?",
+            "expression": "6 × 9",
+            "equation": "6 × 9 =",
+            "answer": 54,
+            "hint": "Think of the fact 9 × 6 = 54.",
+            "worked": "6 × 9 = 54. Nine helpers is nine groups of 6."
           },
           {
             "plate": "return",
-            "prompt": "A class makes 168 cards on Monday and 275 on Tuesday. How many cards is that?",
-            "expression": "168 + 275",
-            "equation": "168 + 275 =",
-            "answer": 443,
-            "hint": "Add each place, starting with the ones, and carry when you need to.",
-            "worked": "168 + 275 = 443. Add both days of cards."
+            "prompt": "A pot lid clangs 275 times at breakfast and 488 times at dinner. How many clangs is that?",
+            "expression": "275 + 488",
+            "equation": "275 + 488 =",
+            "answer": 763,
+            "hint": "Add the ones, then the tens.",
+            "worked": "275 + 488 = 763. Add both meals of clangs."
           },
           {
             "plate": "return",
-            "prompt": "A box holds 600 paper arrows, and a class uses 238. How many are left?",
-            "expression": "600 − 238",
-            "equation": "600 − 238 =",
-            "answer": 362,
-            "hint": "Regroup if you need to, then subtract each place.",
-            "worked": "600 − 238 = 362. Take away the arrows that were used."
+            "prompt": "A pretend box is fooled 72 times over 9 weeks, the same number each week. How many times is that each week?",
+            "expression": "72 ÷ 9",
+            "equation": "72 ÷ 9 =",
+            "answer": 8,
+            "hint": "Think of the fact 9 × 8 = 72.",
+            "worked": "72 ÷ 9 = 8. Share 72 into 9 equal weeks."
           },
           {
             "plate": "keep",
-            "prompt": "Each of 8 tide pools has 6 sea stars. How many sea stars is that?",
-            "expression": "8 × 6",
-            "equation": "8 × 6 =",
-            "answer": 48,
-            "hint": "Split the big number into parts, multiply each part, then add.",
-            "worked": "8 × 6 = 48. Eight pools of 6 sea stars."
+            "prompt": "A switch clicks 42 times over 6 days, the same number each day. How many clicks is that each day?",
+            "expression": "42 ÷ 6",
+            "equation": "42 ÷ 6 =",
+            "answer": 7,
+            "hint": "Think of the fact 6 × 7 = 42.",
+            "worked": "42 ÷ 6 = 7. Share 42 into 6 equal days."
           },
           {
             "plate": "keep",
-            "prompt": "A total of 81 mussels are shared evenly among 9 rocks. How many mussels are on each rock?",
-            "expression": "81 ÷ 9",
-            "equation": "81 ÷ 9 =",
-            "answer": 9,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "81 ÷ 9 = 9. Each rock gets the same number."
+            "prompt": "Some lamps are switched 903 times in all. Of those clicks, 478 turn a lamp off. How many clicks turn one on?",
+            "expression": "903 − 478",
+            "equation": "903 − 478 =",
+            "answer": 425,
+            "hint": "Trade 1 from the next place when you need to.",
+            "worked": "903 − 478 = 425. Take away the off clicks."
           }
         ]
       }
@@ -1040,63 +1018,59 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Big Wonderer kneels on a gravel bank and points at the willows, which have been nibbled down to the height of a knee. Across the river, a herd of elk grazes on the open grass. Elk nibble willow tips, and wolves hunt elk. Yellowstone National Park went about seventy years without a known wolf pack, and without wolves hunting them, elk could nibble more willow tips along the water.",
-            "prompt": "What might the missing wolves have to do with the nibbled willows?"
+            "passage": "In the corner of a quiet living room, a lamp stands dark and still on a small wooden table. Little Wonderer claps twice, and with a soft click the lamp glows warmly. Behind it, a small grey box sits in the wall outlet, and Big Wonderer leans in to look at it closely. The box has no eyes and no buttons for the claps. Yet it seems to know exactly when two claps have happened. What could it be listening with?",
+            "prompt": "What do you think is listening inside?"
           },
           {
             "id": "reach",
-            "passage": "In 1995 and 1996, scientists set thirty-one wolves from Canada free in Yellowstone, after about seventy years without a known wolf pack. In the years that followed, the number of elk in the northern part of the park dropped, and the elk that stayed may have avoided open riverbanks, where wolves could catch them. With less nibbling in those places, some willows grew taller for the first time in decades.",
-            "prompt": "How could wolves help willows without touching them?"
+            "passage": "A clap squeezes the air, and that squeeze spreads out in every direction as a sound wave, like a ripple in a pond that you cannot see. Inside the box, a tiny microphone holds a thin, light sheet called a membrane, which sits just in front of a small metal plate. When the wave arrives, the sheet trembles in step with the air, and the changing gap between sheet and plate becomes a tiny, wiggling signal. An amplifier then makes that weak signal big enough to use.",
+            "prompt": "What part trembles when the sound wave arrives?"
           },
           {
             "id": "change",
-            "passage": "Beavers eat willow twigs and use the stems to build dams, so more willows can mean more beavers. On the northern range, beaver colonies grew from one in 1996 to twelve in 2009. A dam slows a stream and spreads water into a pond, where frogs, fish and birds find new homes. Even so, scientists still argue about how much of this was thanks to wolves, because drought, bears and the shape of the stream matter too.",
-            "prompt": "Why is the wolf story still debated?"
+            "passage": "A clap is loud and sharp, and its loudest part can last only a few thousandths of a second before the sound fades. It also holds many different pitches at the very same moment. A long ahhh can swell slowly, like a rolling hill. A steady hum stays level. Many clapper switches use a filter. It works a little like a sieve for sound, letting through some of the pitches in the snap of a clap. A loudness check then decides whether a sound is big enough to count.",
+            "prompt": "What makes a clap different from a long vowel or a hum?"
           },
           {
             "id": "notice",
-            "passage": "The same chain shows up in the ocean. Sea urchins graze on kelp, the tall seaweed that grows in underwater forests, and sea otters eat the urchins, so where otters live kelp can grow thicker. In the 1990s, many otters in western Alaska were lost, probably to killer whales, and the urchins that were left mowed many kelp forests down to bare rock. That is a cascade four steps long: whales, otters, urchins and kelp.",
-            "prompt": "How long is the cascade, and why does it flip?"
+            "passage": "One loud bang is not enough to flip a lamp, because doors slam, pans drop and dogs bark many times a day. When the box hears the first sharp sound, it starts a short timer, a bit like turning a sand timer over. If a second sharp sound arrives at the right pace, before the timer ends, the box counts a double clap and acts on it. In many designs, that window is about a second or two. If the timer runs out first, the box forgets the first sound completely and goes back to waiting.",
+            "prompt": "Why does the box wait for a second sharp sound?"
           },
           {
             "id": "return",
-            "passage": "Big Wonderer stands four picture cards in a row on the kitchen table, showing a killer whale, a sea otter, an urchin and a piece of kelp. Then Little Wonderer slides a paper arrow under each card. Suppose killer whales hunt otters more often: the otter arrow points down, the urchin arrow points up, and the kelp arrow points down. Each eater pushes the next link the opposite way, so the arrows zigzag. What flips if the otters come back?",
-            "prompt": "Which arrows flip if the otters come back, and why?"
+            "passage": "At the kitchen table, Big Wonderer stretches plastic wrap tightly over a bowl and sprinkles on a few grains of rice. When a wooden spoon gently taps a pot lid nearby, the rice may hop, so the wrap plays the part of the microphone's membrane. The little one sets an egg timer to stand in for the box's timing window, and a clicky pen waits to play the switch. Then the lid clangs twice, and the pretend box is fooled. It checks only the pattern of sharp sounds and never asks who or what made them.",
+            "prompt": "What kinds of sounds could fool a clapper switch?"
           },
           {
             "id": "keep",
-            "passage": "In the 1960s, a scientist named Robert Paine pulled the purple sea stars off one patch of rocky shore in Washington, and then he watched what happened. Within a few years, mussels had spread across the rocks and left less room for other living things, and the number of kinds living there fell from about fifteen to about eight. A predator does not have to be big to matter, so which small animals around you might be holding a place together?",
-            "prompt": "Why can a small predator matter so much?"
+            "passage": "After a good pair of claps, the box remembers “on,” just like a pen that stays clicked out. Some clappers use a magnet switch, in which a coil of wire becomes a small magnet and pulls a springy metal arm down until two contacts touch. Others use a triac, a switch made of silicon that has nothing to move at all. Either way, a small circuit keeps the lamp on until the next pair of claps arrives. A real plug-in box like this should only ever be opened by an expert. What secret pattern of sounds would you choose?",
+            "prompt": "What secret pattern would you pick?"
           }
         ],
         "words": [
           {
-            "word": "predator",
-            "meaning": "an animal that hunts and eats other animals"
+            "word": "microphone",
+            "meaning": "a tiny ear that turns sound into an electric signal"
           },
           {
-            "word": "trophic cascade",
-            "meaning": "a chain of effects that starts with a predator and reaches living things farther down the food chain"
+            "word": "membrane",
+            "meaning": "a thin sheet that trembles when a sound wave reaches it"
           },
           {
-            "word": "herbivore",
-            "meaning": "an animal that eats plants"
+            "word": "amplifier",
+            "meaning": "a circuit part that makes a weak signal stronger"
           },
           {
-            "word": "willow",
-            "meaning": "a shrub with thin stems that grows beside water"
+            "word": "filter",
+            "meaning": "a part that lets some sounds through and holds back others"
           },
           {
-            "word": "kelp",
-            "meaning": "a tall seaweed that grows in underwater forests"
+            "word": "magnet",
+            "meaning": "a piece of metal that pulls on iron"
           },
           {
-            "word": "urchin",
-            "meaning": "a small round sea animal covered in spines"
-          },
-          {
-            "word": "keystone",
-            "meaning": "a species that has a surprisingly big effect on its home for how common it is there"
+            "word": "triac",
+            "meaning": "a silicon switch with no moving parts"
           }
         ]
       },
@@ -1104,198 +1078,209 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "In one season elk nibble 3465 willow tips on the north range and 2789 on the south. How many tips is that?",
-            "expression": "3465 + 2789",
-            "equation": "3465 + 2789 =",
-            "answer": 6254,
-            "hint": "Add each place from the ones up, and carry when you need to.",
-            "worked": "3465 + 2789 = 6254. Add both ranges of tips."
+            "prompt": "A helper claps 3482 times in the morning and 2767 times in the afternoon. How many claps is that in all?",
+            "expression": "3482 + 2767",
+            "equation": "3482 + 2767 =",
+            "answer": 6249,
+            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
+            "worked": "3482 + 2767 = 6249. Add both parts of the day."
           },
           {
             "plate": "wake",
-            "prompt": "A valley starts a winter with 9000 willow tips, and elk nibble 4572. How many tips are untouched?",
-            "expression": "9000 − 4572",
-            "equation": "9000 − 4572 =",
-            "answer": 4428,
-            "hint": "Regroup across the places, then subtract each place.",
-            "worked": "9000 − 4572 = 4428. Take away the tips that were nibbled."
+            "prompt": "A toy shop flips a lamp 8015 times in a long test. Of those flips, 3468 are by hand and the rest are by claps. How many are by claps?",
+            "expression": "8015 − 3468",
+            "equation": "8015 − 3468 =",
+            "answer": 4547,
+            "hint": "Trade across zeros one place at a time.",
+            "worked": "8015 − 3468 = 4547. Take away the flips by hand."
           },
           {
             "plate": "reach",
-            "prompt": "Each of 9 elk herds ranges across its own 450 acres. How many acres is that?",
-            "expression": "450 × 9",
-            "equation": "450 × 9 =",
-            "answer": 4050,
-            "hint": "Multiply each place by the single digit, then add the parts.",
-            "worked": "450 × 9 = 4050. Nine herds of 450 acres."
+            "prompt": "Sound travels about 343 metres in one second. How far does it go in 9 seconds?",
+            "expression": "343 × 9",
+            "equation": "343 × 9 =",
+            "answer": 3087,
+            "hint": "Think 343 times 10, then take away one 343.",
+            "worked": "343 × 9 = 3087. Nine seconds is nine jumps of 343."
           },
           {
             "plate": "reach",
-            "prompt": "A grid has 7200 willow seeds spread evenly over 8 gravel bars. How many seeds land on each bar?",
+            "prompt": "A membrane trembles 1200 times each second for a high note. How many trembles is that in 6 seconds?",
+            "expression": "1200 × 6",
+            "equation": "1200 × 6 =",
+            "answer": 7200,
+            "hint": "Use the fact 12 × 6 = 72, then fit in the zeros.",
+            "worked": "1200 × 6 = 7200. Six seconds is six groups of 1200."
+          },
+          {
+            "plate": "change",
+            "prompt": "A filter blocks 7200 test tones with the wrong pitch over 8 days, the same number each day. How many is that each day?",
             "expression": "7200 ÷ 8",
             "equation": "7200 ÷ 8 =",
             "answer": 900,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "7200 ÷ 8 = 900. Each bar gets the same number."
+            "hint": "Use the fact 72 ÷ 8 = 9, then fit in the zeros.",
+            "worked": "7200 ÷ 8 = 900. Share 7200 into 8 equal days."
           },
           {
             "plate": "change",
-            "prompt": "A river valley has 4875 willow stems on one side and 3926 on the other. How many stems is that?",
-            "expression": "4875 + 3926",
-            "equation": "4875 + 3926 =",
-            "answer": 8801,
-            "hint": "Add each place from the ones up, and carry when you need to.",
-            "worked": "4875 + 3926 = 8801. Add both sides of stems."
-          },
-          {
-            "plate": "change",
-            "prompt": "Beavers have collected 8000 sticks for a lodge and dam, and they have used 5357. How many sticks are left?",
-            "expression": "8000 − 5357",
-            "equation": "8000 − 5357 =",
-            "answer": 2643,
-            "hint": "Regroup across the places, then subtract each place.",
-            "worked": "8000 − 5357 = 2643. Take away the sticks that were used."
+            "prompt": "A busy house makes 4650 slow voice sounds and 3875 sharp sounds in a month. How many sounds is that?",
+            "expression": "4650 + 3875",
+            "equation": "4650 + 3875 =",
+            "answer": 8525,
+            "hint": "Add the ones, then the tens.",
+            "worked": "4650 + 3875 = 8525. Add both kinds of sound."
           },
           {
             "plate": "notice",
-            "prompt": "Each of 8 reef patches has 1125 urchins. How many urchins is that?",
-            "expression": "1125 × 8",
-            "equation": "1125 × 8 =",
-            "answer": 9000,
-            "hint": "Multiply each place by the single digit, then add the parts.",
-            "worked": "1125 × 8 = 9000. Eight patches of 1125 urchins."
+            "prompt": "A box hears 9100 sounds in a year. Of those, 4875 are single bangs. How many are not single bangs?",
+            "expression": "9100 − 4875",
+            "equation": "9100 − 4875 =",
+            "answer": 4225,
+            "hint": "Trade across the zeros one place at a time.",
+            "worked": "9100 − 4875 = 4225. Take away the single bangs."
           },
           {
             "plate": "notice",
-            "prompt": "A reef has 8100 urchins spread evenly among 9 patches. How many urchins are on each patch?",
-            "expression": "8100 ÷ 9",
-            "equation": "8100 ÷ 9 =",
-            "answer": 900,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "8100 ÷ 9 = 900. Each patch gets the same number."
+            "prompt": "In a big test, 9 helpers each clap 450 times. How many claps is that in all?",
+            "expression": "450 × 9",
+            "equation": "450 × 9 =",
+            "answer": 4050,
+            "hint": "Think 450 times 10, then take away one 450.",
+            "worked": "450 × 9 = 4050. Nine helpers is nine groups of 450."
           },
           {
             "plate": "return",
-            "prompt": "A school makes 3786 paper cards in one month and 4859 in the next. How many cards is that?",
-            "expression": "3786 + 4859",
-            "equation": "3786 + 4859 =",
-            "answer": 8645,
-            "hint": "Add each place from the ones up, and carry when you need to.",
-            "worked": "3786 + 4859 = 8645. Add both months of cards."
+            "prompt": "A pot lid clangs 5362 times in one season and 2849 times in the next. How many clangs is that?",
+            "expression": "5362 + 2849",
+            "equation": "5362 + 2849 =",
+            "answer": 8211,
+            "hint": "Add the ones, then the tens.",
+            "worked": "5362 + 2849 = 8211. Add both seasons of clangs."
           },
           {
             "plate": "return",
-            "prompt": "A warehouse holds 7200 paper arrows, and classes use 3845 of them. How many arrows are left?",
-            "expression": "7200 − 3845",
-            "equation": "7200 − 3845 =",
-            "answer": 3355,
-            "hint": "Regroup across the places, then subtract each place.",
-            "worked": "7200 − 3845 = 3355. Take away the arrows that were used."
+            "prompt": "A pretend box is fooled 8400 times over 6 weeks, the same number each week. How many times is that each week?",
+            "expression": "8400 ÷ 6",
+            "equation": "8400 ÷ 6 =",
+            "answer": 1400,
+            "hint": "Use the fact 84 ÷ 6 = 14, then fit in the zeros.",
+            "worked": "8400 ÷ 6 = 1400. Share 8400 into 6 equal weeks."
           },
           {
             "plate": "keep",
-            "prompt": "Each of 7 stretches of coast has 1250 mussels. How many mussels is that?",
-            "expression": "1250 × 7",
-            "equation": "1250 × 7 =",
-            "answer": 8750,
-            "hint": "Multiply each place by the single digit, then add the parts.",
-            "worked": "1250 × 7 = 8750. Seven stretches of 1250 mussels."
+            "prompt": "A switch clicks 4320 times over 8 weeks, the same number each week. How many clicks is that each week?",
+            "expression": "4320 ÷ 8",
+            "equation": "4320 ÷ 8 =",
+            "answer": 540,
+            "hint": "Split 4320 into 4000 and 320, then divide each by 8.",
+            "worked": "4320 ÷ 8 = 540. Share 4320 into 8 equal weeks."
           },
           {
             "plate": "keep",
-            "prompt": "A total of 6400 mussels are spread evenly over 8 shores. How many mussels are on each shore?",
-            "expression": "6400 ÷ 8",
-            "equation": "6400 ÷ 8 =",
-            "answer": 800,
-            "hint": "Think which number times the divisor makes the total.",
-            "worked": "6400 ÷ 8 = 800. Each shore gets the same number."
+            "prompt": "Some lamps are switched 9003 times in all. Of those clicks, 4678 turn a lamp off. How many clicks turn one on?",
+            "expression": "9003 − 4678",
+            "equation": "9003 − 4678 =",
+            "answer": 4325,
+            "hint": "Trade across the zeros one place at a time.",
+            "worked": "9003 − 4678 = 4325. Take away the off clicks."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "quiz-cards"
+    "lab-page"
   ],
-  "quiz": {
-    "title": "Four looks at a cascade",
-    "intro": "Follow each chain from a hunter on down.",
-    "questions": [
-      {
-        "id": "otter",
-        "prompt": "What does an otter eat?",
-        "choices": [
-          "Kelp",
-          "Urchins",
-          "Willows"
-        ],
-        "answerIndex": 1,
-        "answer": "Urchins, which eat kelp."
-      },
-      {
-        "id": "elk",
-        "prompt": "With fewer elk, what grows?",
-        "choices": [
-          "Taller willows",
-          "Taller wolves",
-          "Bigger rocks"
-        ],
-        "answerIndex": 0,
-        "answer": "Less nibbling lets willows grow."
-      },
-      {
-        "id": "beaver",
-        "prompt": "Who builds dams of willow?",
-        "choices": [
-          "Beavers",
-          "Wolves",
-          "Otters"
-        ],
-        "answerIndex": 0,
-        "answer": "Beavers, with sticks and mud."
-      },
-      {
-        "id": "kelp",
-        "prompt": "No otters: kelp does what?",
-        "choices": [
-          "It can get eaten away",
-          "It grows taller",
-          "It turns red"
-        ],
-        "answerIndex": 0,
-        "answer": "Urchins can eat it to bare rock."
-      }
+  "labPage": {
+    "materials": [
+      "plastic wrap and a big bowl",
+      "a few grains of rice",
+      "an all-metal pot lid, wooden spoon",
+      "a clicky ballpoint pen",
+      "a clock that shows seconds",
+      "paper and a pencil",
+      "a helper"
     ]
   },
   "titleCard": {
     "eyebrow": "Wonder Daily",
-    "title": "A Chain Reaction Called a Trophic Cascade",
-    "line": "Wolves, willows, otters and kelp.",
+    "title": "Two Claps, One Click",
+    "line": "A tiny microphone, a timer and a switch.",
     "plate": "wake"
   },
   "poem": {
-    "title": "Please Sign Below",
+    "title": "Standing Room Only",
     "lines": [
-      "WHO BUILT THIS POND? Big Wonderer brushed",
-      "the words on yellow pine.",
-      "Then Little Wonderer dabbed on dots",
-      "and asked, “Who gets to sign?”",
+      "Admission cost one carrot stick",
+      "for Little Wonderer’s magic trick.",
+      "Big Wonderer paid and had to stand.",
+      "The carrot got the chair.",
+      "“The box forgets one lonely clap.",
+      "It wants a quick, sharp pair.”",
       "",
-      "“The wolves? They hunt the elk that strip",
-      "the willow branches bare.",
-      "With fewer elk, more shoots can grow.”",
-      "“Put WOLF and WILLOW there.”",
+      "Clap CLAP. The lamp went out. Then CRUNCH.",
+      "Since when did dark have jaws?",
+      "A gulp. A burp. A little voice",
+      "said, “Now for some applause!”",
       "",
-      "One tug. The paintbrush dabbed thin air.",
-      "The plank slid down the creek.",
-      "A beaver shoved WHO BUILT THIS POND?",
-      "into a bubbling leak.",
-      "And on the dotted line beneath?",
-      "Two chisel marks from beaver teeth."
+      "Clap CLAP. The lamp came on. A bow.",
+      "A grin one carrot wide.",
+      "“Encore! I’ve got a Brussels sprout.”",
+      "“I’m full,” the grin replied."
     ],
     "drawing": {
-      "src": "assets/trophic-cascade/poem.jpg",
-      "alt": "A loose black-ink drawing of a blank wooden plank leaning at the edge of a creek. A beaver sits on a small stick dam gnawing the plank's lower corner. Little Wonderer kneels holding a small paintbrush, and Big stands behind, reaching up to steady the top of the plank."
+      "src": "assets/how-a-clapper-light-switch-works/poem.jpg",
+      "alt": "A loose black-ink drawing of a small table lamp glowing on an upturned crate like a tiny stage. A grinning rabbit sits upright in a kitchen chair holding a carrot stick. Little Wonderer stands beside the crate pointing at the lamp, and Big Wonderer stands behind the chair, leaning in."
     }
+  },
+  "quiz": {
+    "title": "Four looks at a clapper",
+    "intro": "Think about how a little box listens.",
+    "questions": [
+      {
+        "id": "ear",
+        "prompt": "What listens to a clap?",
+        "choices": [
+          "A microphone",
+          "A tiny lamp",
+          "A big drum"
+        ],
+        "answerIndex": 0,
+        "answer": "A tiny microphone with a thin sheet."
+      },
+      {
+        "id": "sharp",
+        "prompt": "Which sound is a quick spike?",
+        "choices": [
+          "A clap",
+          "A steady hum",
+          "A slow ahhh"
+        ],
+        "answerIndex": 0,
+        "answer": "A clap is loud, sharp and quick."
+      },
+      {
+        "id": "window",
+        "prompt": "Why wait for two claps?",
+        "choices": [
+          "One bang may be a pan",
+          "Lamps like waiting",
+          "Claps are quiet"
+        ],
+        "answerIndex": 0,
+        "answer": "One bang could be a door or a pan."
+      },
+      {
+        "id": "latch",
+        "prompt": "What keeps the lamp on?",
+        "choices": [
+          "A box that remembers",
+          "A bigger clap",
+          "A longer cord"
+        ],
+        "answerIndex": 0,
+        "answer": "The box remembers on until the next pair."
+      }
+    ]
   }
 }
