@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "how a clapper light switch works",
-        "why": "Following a clap from a trembling membrane to a flipping switch helps your child explain how a box can listen for just one kind of sound.",
-        "date": "2026-12-04",
+        "topic": "inside the atomic nucleus",
+        "why": "Following a tiny nucleus from protons and neutrons to the Sun's light helps your child explain how a little mass can become a lot of energy.",
+        "date": "2026-12-07",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/lab-page.pdf",
-            "label": "Table-top lab"
+            "href": "./today/pdf/quiz-cards.pdf",
+            "label": "Quiz cards"
           },
           {
-            "href": "./today/pdf/lab-page-key.pdf",
-            "label": "Grown-ups: table-top lab guide"
+            "href": "./today/pdf/quiz-cards-key.pdf",
+            "label": "Grown-ups: quiz cards answer key"
           }
         ]
       }
