@@ -1,30 +1,33 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "how-a-clapper-light-switch-works",
-  "topic": "how a clapper light switch works",
-  "why": "Following a clap from a trembling membrane to a flipping switch helps your child explain how a box can listen for just one kind of sound.",
-  "teaser": "Follow a clap from the air to a tiny microphone, then see how a box tells a clap from a voice, counts two sharp sounds and holds a lamp on like a clicky pen.",
+  "slug": "inside-the-atomic-nucleus",
+  "topic": "inside the atomic nucleus",
+  "why": "Following a tiny nucleus from protons and neutrons to the Sun's light helps your child explain how a little mass can become a lot of energy.",
+  "teaser": "Shrink into an atom's tiny middle, count protons and neutrons, meet the strong glue that holds them together and see how a hair of lost mass becomes the Sun's light.",
   "aliases": [
-    "clap on clap off",
-    "clap switch",
-    "sound-activated switch",
-    "clapper switch",
-    "microphone",
-    "magnet switch",
-    "how a clapper works"
+    "atom",
+    "nucleus",
+    "atomic nucleus",
+    "protons and neutrons",
+    "strong force",
+    "E=mc2",
+    "e equals mc squared",
+    "mass and energy",
+    "how the sun shines",
+    "nuclear fusion"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "story-problems",
+  "mathTemplate": "pattern-detective",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "one-step-add",
-      "one-step-subtract"
+      "skip-next",
+      "skip-missing"
     ],
     "format": "curiosity-day"
   },
@@ -33,485 +36,535 @@
     8
   ],
   "editionLabel": "Wonder Daily",
-  "wonderLabel": "Clapper",
-  "title": "Two Claps, One Click",
-  "question": "How can a little box in the wall outlet tell when you clap twice?",
-  "idea": "A clapper switch listens with a tiny microphone and an amplifier. A filter and a loudness check pick out the loud, sharp, very short burst of a clap, a short timer waits for a second one, and a switch that stays where it is put turns the lamp on or off. It checks a pattern of sounds, not who made them, so other sharp sounds can fool it.",
+  "wonderLabel": "Nucleus",
+  "title": "The Tiny Heart of an Atom",
+  "question": "What is packed into an atom's tiny middle, and what does E = mc² have to do with it?",
+  "idea": "An atom's nucleus is a tiny bunch of protons, usually with neutrons, held together by the strong force. A helium nucleus has a hair less mass than its separate pieces, and E = mc² says that missing mass is energy, which is how the Sun makes light.",
   "curiosity": {
-    "intro": "Follow a clap from the air into a tiny microphone. Then see how a box picks a clap out of the noise, counts to two and keeps a lamp lit.",
-    "carryForward": "Next time a machine reacts to your voice or a sound, ask what it listens for and what it ignores.",
+    "intro": "Follow a sunbeam's warmth down into a tiny nucleus. Count its pieces, find the glue that holds them and see how a hair of lost mass becomes light.",
+    "carryForward": "Next time you feel sunshine, remember that it began as tiny nuclei joining in the Sun.",
     "questions": [
       {
-        "id": "ear",
+        "id": "tiny",
         "plate": "reach",
-        "question": "How does a little box hear a clap?",
-        "notice": "Find the thin sheet at the front of the microphone. Where do the wires leave it?",
-        "say": "Sound is air being squeezed and stretched in waves. A clap makes one big, quick squeeze. In most small microphones, a thin sheet called a membrane sits just in front of a metal plate. When the squeeze arrives, the sheet trembles, and that makes a tiny electric signal wiggle in step. An amplifier then makes the signal much bigger.",
-        "try": "Stretch plastic wrap tight over a big bowl and put a few grains of rice on top. With a helper, gently tap an all-metal pot lid with a wooden spoon at arm's length from the bowl, away from your ears. Do any grains wiggle? It is fine if they stay still."
+        "question": "How small is the middle of an atom?",
+        "notice": "Find the tiny grain in the middle of the big lawn. What is it made of in the little circle?",
+        "say": "The floor, the mat and your hand are made of atoms, and each atom has a tiny middle called the nucleus. A thin cloud of electrons moves around it. If an atom were as wide as a football stadium, its nucleus would be about a grain of rice in the center. Yet nearly all of the atom's mass is packed into that speck.",
+        "try": "Put one grain of rice on the ground in the middle of a big open space, like a park. If the rice were a nucleus, its atom would be about as wide as a football field. How many of your steps does it take to walk from the rice to where the atom's edge would be?"
       },
       {
-        "id": "sharp",
+        "id": "parts",
         "plate": "change",
-        "question": "How can it tell a clap from a voice?",
-        "notice": "Compare the three loudness lines. Which one jumps up fastest, and which one stays level?",
-        "say": "A clap is loud and sharp. Its loudest part can last just a few thousandths of a second, and then the sound fades. A clap holds many pitches at once, while a long “ahhh” can swell slowly and a steady hum stays level. Many clapper switches use a filter, a bit like a sieve for sound, that lets through some of the pitches in a clap's snap. Then a loudness check decides if a sound is big enough to count.",
-        "try": "Start a long “ahhh” softly and let it grow louder, then clap, both at about the same top loudness. After each one, draw how loud it gets over time: a tall spike that fades, or a long, swelling hill. Which sound reaches its loudest part fastest?"
+        "question": "What is a nucleus made of?",
+        "notice": "Find the lone coral bead and the four-bead cluster. How many coral and how many grey-blue beads are in the cluster?",
+        "say": "Every nucleus has protons, and most kinds of atoms have neutrons too. Protons carry a positive electric charge, and neutrons carry no charge. The number of protons decides which element an atom is: one makes hydrogen, two make helium, six make carbon and 79 make gold. Light atoms often have about as many neutrons as protons, and heavy atoms have more.",
+        "try": "Pick one color of bead, button or dough ball for protons and another color for neutrons. Build hydrogen with 1 proton, helium with 2 protons and 2 neutrons, and carbon with 6 and 6. Which color do you count to name each element?"
       },
       {
-        "id": "window",
+        "id": "glue",
         "plate": "notice",
-        "question": "Why do two claps work better than one?",
-        "notice": "Compare the two paper strips. Which strip has two spikes close enough to beat the sand timer?",
-        "say": "One loud bang happens all day long: a door, a dropped pan, a cough. Two sharp sounds close together are much rarer. So the box starts a short timer at the first sharp sound. If a second sharp snap arrives at the right pace, which in many designs means within about a second or two, it counts. Some boxes also want a tiny pause between claps. If the timer runs out, the box forgets the first one.",
-        "try": "Close your eyes while a helper claps once, waits a slow count of three, then claps twice with a tiny pause between. Say “Light!” only after the two claps that come close together. Which claps do you ignore?"
+        "question": "What holds a nucleus together?",
+        "notice": "Look at where the golden sheen shows. Which beads touch, and which beads sit apart?",
+        "say": "Protons all have a positive charge, and positive charges push each other apart. So why does a nucleus stay in one piece? The strong force pulls protons and neutrons together harder than the push does. It works like glue, but only across a tiny distance, about the width of the nucleus. Neutrons add glue without adding any push.",
+        "try": "Roll two small balls of sticky tack. Press them together, then hold them a finger's width apart. Which way are they stuck, and which way are they not? The strong force is a bit like that: it pulls pieces together when they are very close."
       },
       {
-        "id": "latch",
+        "id": "energy",
         "plate": "keep",
-        "question": "How does the lamp stay on after the claps stop?",
-        "notice": "Find the coil of copper wire and the springy arm. Which part do you think moves when the coil pulls?",
-        "say": "After a good pair of claps, the box remembers “on,” like a clicky pen that stays out. Some clappers use a magnet switch, where a coil turns into a magnet and pulls a springy metal arm to close a switch. Others use a triac, a switch made of silicon with nothing to move. A small circuit holds the setting until the next pair of claps. A clapper cannot tell who clapped, so a barking dog or a dropped pan might fool it.",
-        "try": "Click a pen to push its tip out, then click again to pull it in. Does the pen need you to keep pressing to stay out? Then list three sounds at home that come twice in a row and might fool a clapper."
+        "question": "How can a tiny bit of mass become energy?",
+        "notice": "Find the two pans. Which one sits higher, the loose beads or the joined cluster?",
+        "say": "Albert Einstein found that mass and energy are two forms of one thing, and he wrote it as E = mc². E is energy, m is mass, and c is the speed of light. Light is so fast that c times c is gigantic, so a tiny bit of mass is worth a huge amount of energy. In the Sun, four hydrogen nuclei join, in several steps, into one helium nucleus that has a hair less mass. The missing bit leaves as energy, mostly light and heat.",
+        "try": "Hold a hand near a sunny window and feel the warmth. Never look straight at the Sun. That warmth began when tiny nuclei joined deep inside the Sun. Say E equals m times c times c out loud. Why can a very tiny m still make a big E?"
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/how-a-clapper-light-switch-works/01-wake.jpg",
-      "original": "assets/how-a-clapper-light-switch-works/01-wake.png",
-      "foldSrc": "assets/how-a-clapper-light-switch-works/01-wake-fold.jpg",
-      "title": "Two claps, one click",
-      "alt": "A warm living-room corner in morning light. A round-shaded table lamp on a small wooden table glows softly. Behind it, a small plain grey box sits in the wall outlet with the lamp's cord running down to it. Little Wonderer stands on the left pointing at the lamp, and Big Wonderer leans in on the right to look at the grey box.",
-      "caption": "Two claps, and the lamp clicks on. The little grey box in the outlet has no eyes."
+      "src": "assets/inside-the-atomic-nucleus/01-wake.jpg",
+      "original": "assets/inside-the-atomic-nucleus/01-wake.png",
+      "foldSrc": "assets/inside-the-atomic-nucleus/01-wake-fold.jpg",
+      "title": "A warm beam",
+      "alt": "A calm living-room corner on a winter morning. A beam of sunlight from a tall window falls across the wooden floor, and a small pale sun hangs low over a snowy field outside. Little Wonderer stands near the window pointing toward the window while Big Wonderer leans in behind.",
+      "caption": "A sunbeam feels warm on a cold morning. Where does that warmth begin?"
     },
     {
       "id": "reach",
-      "src": "assets/how-a-clapper-light-switch-works/02-reach.jpg",
-      "original": "assets/how-a-clapper-light-switch-works/02-reach.png",
-      "foldSrc": "assets/how-a-clapper-light-switch-works/02-reach-fold.jpg",
-      "title": "A tiny ear",
-      "alt": "A large cut-away drawing of a tiny round microphone capsule. A thin, slightly bowed sheet is stretched across its open front, with a narrow gap and a small flat plate behind it. Two thin wires lead to a small green circuit board with a few tiny parts. Pale curved ripples reach the sheet from the left.",
-      "caption": "Sound squeezes the air. The thin sheet in a tiny microphone trembles in step with it."
+      "src": "assets/inside-the-atomic-nucleus/02-reach.jpg",
+      "original": "assets/inside-the-atomic-nucleus/02-reach.png",
+      "foldSrc": "assets/inside-the-atomic-nucleus/02-reach-fold.jpg",
+      "title": "A grain in a stadium",
+      "alt": "A huge round green lawn seen from above, like a stadium field with pale curved stands around it and trees outside. A single tiny grain sits in the exact center. In a small circle in the lower right corner, the grain is enlarged to show a tight cluster of coral and grey-blue beads.",
+      "caption": "If an atom were a stadium, its nucleus would be a grain of rice in the center."
     },
     {
       "id": "change",
-      "src": "assets/how-a-clapper-light-switch-works/03-change.jpg",
-      "original": "assets/how-a-clapper-light-switch-works/03-change.png",
-      "foldSrc": "assets/how-a-clapper-light-switch-works/03-change-fold.jpg",
-      "title": "Which sounds count?",
-      "alt": "Three cream paper cards stand in a row on a wooden table, each with a dark ink line showing how loud a sound gets over time. The left card has a flat line with one tall, sharp spike. The middle card has one long, smooth, gentle hill. The right card has a long, steady, level line. A small kitchen sieve with a few beads in it sits beside the cards.",
-      "caption": "Loudness lines: a clap is one tall, quick spike, a slow ahhh is a hill, and a steady hum stays level."
+      "src": "assets/inside-the-atomic-nucleus/03-change.jpg",
+      "original": "assets/inside-the-atomic-nucleus/03-change.png",
+      "foldSrc": "assets/inside-the-atomic-nucleus/03-change-fold.jpg",
+      "title": "Two kinds of pieces",
+      "alt": "Three bead models stand in a row on a wooden table. On the left, one coral bead sits alone. In the middle, four beads touch in a tight cluster, two coral and two grey-blue. On the right, a larger, tight, roundish cluster mixes many coral and grey-blue beads.",
+      "caption": "Coral beads are protons and grey-blue beads are neutrons. The proton count names the element."
     },
     {
       "id": "notice",
-      "src": "assets/how-a-clapper-light-switch-works/04-notice.jpg",
-      "original": "assets/how-a-clapper-light-switch-works/04-notice.png",
-      "foldSrc": "assets/how-a-clapper-light-switch-works/04-notice-fold.jpg",
-      "title": "The two-clap window",
-      "alt": "Two long strips of paper tape lie one above the other on a wooden table, each with a dark ink line. The top strip has two tall sharp spikes close together with a small sand timer between them that is about half run. The bottom strip has one spike, a long flat stretch, then a second spike far away, with a sand timer whose sand has all run out.",
-      "caption": "Two spikes close together beat the timer. Two spikes far apart do not."
+      "src": "assets/inside-the-atomic-nucleus/04-notice.jpg",
+      "original": "assets/inside-the-atomic-nucleus/04-notice.png",
+      "foldSrc": "assets/inside-the-atomic-nucleus/04-notice-fold.jpg",
+      "title": "The strong glue",
+      "alt": "On pale paper, two coral beads sit apart with a gap between them, each with a faint pale-coral shimmer on the side facing the other. A single grey-blue bead rests alone in the middle. On the right, a tight cluster of coral and grey-blue beads presses together with a warm golden sheen only where they touch.",
+      "caption": "Touching beads share a golden glue. Beads held apart have none, and the coral ones push away."
     },
     {
       "id": "return",
-      "src": "assets/how-a-clapper-light-switch-works/05-return.jpg",
-      "original": "assets/how-a-clapper-light-switch-works/05-return.png",
-      "foldSrc": "assets/how-a-clapper-light-switch-works/05-return-fold.jpg",
-      "title": "A pretend clapper",
-      "alt": "A plain wooden kitchen table in a warm room. A glass bowl covered tight with plastic wrap has a few grains of rice on top. Beside it stand a small egg timer, a clicky pen, and a pot lid with a wooden spoon. Little Wonderer sits forward on the left leaning toward the bowl, and Big Wonderer sits steadily on the right.",
-      "caption": "A bowl, rice, an egg timer, a clicky pen and a pot lid: a pretend clapper on the kitchen table."
+      "src": "assets/inside-the-atomic-nucleus/05-return.jpg",
+      "original": "assets/inside-the-atomic-nucleus/05-return.png",
+      "foldSrc": "assets/inside-the-atomic-nucleus/05-return-fold.jpg",
+      "title": "A bead nucleus",
+      "alt": "Big Wonderer and Little Wonderer sit at a wooden kitchen table. A big sheet of pale paper has a round pencil circle with one grain of rice at its center. Beside it are a saucer of coral beads, a saucer of grey-blue beads, a small saucer with a four-bead cluster and a lump of sticky tack.",
+      "caption": "If the rice is the nucleus, its atom is a stadium wide. Tack joins touching beads, like the strong glue."
     },
     {
       "id": "keep",
-      "src": "assets/how-a-clapper-light-switch-works/06-keep.jpg",
-      "original": "assets/how-a-clapper-light-switch-works/06-keep.png",
-      "foldSrc": "assets/how-a-clapper-light-switch-works/06-keep-fold.jpg",
-      "title": "A switch that stays",
-      "alt": "A large cut-away drawing of a small magnet switch. A coil of copper wire is wound around a short iron core. A thin springy metal arm above it carries a small silver contact that sits just above a fixed contact; when the coil pulls the arm down, the two contacts touch. Two thin wires leave the box. Beside it stands a clicky ballpoint pen with its tip pushed out.",
-      "caption": "A tiny electromagnet pulls a springy arm to close a switch, and the box remembers, like a pen click."
+      "src": "assets/inside-the-atomic-nucleus/06-keep.jpg",
+      "original": "assets/inside-the-atomic-nucleus/06-keep.png",
+      "foldSrc": "assets/inside-the-atomic-nucleus/06-keep-fold.jpg",
+      "title": "A hair lighter",
+      "alt": "A small brass balance scale on a wooden table in front of a sunny window. The left pan holds four loose beads, two coral and two grey-blue (the pieces of a helium nucleus), and sits lower. The right pan holds the same four beads joined in a tight cluster and sits slightly higher. A few pale-gold wisps of light drift up above it.",
+      "caption": "Two protons and two neutrons apart have a hair more mass than joined as helium. The tilt is drawn big to show it."
     }
   ],
   "reading": {
-    "title": "Two claps, one click",
+    "title": "The tiny heart of an atom",
     "coverPlate": "wake",
-    "coverText": "Follow a clap into a tiny microphone, learn how a box tells it from a voice, and see how a lamp stays lit.",
+    "coverText": "Shrink into an atom's tiny middle, count its pieces and follow a hair of lost mass into the Sun's light.",
     "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "Two claps, one click",
-        "passage": "In the corner, a lamp stands dark. Little Wonderer claps twice, and click, the lamp glows. Behind it, a small grey box sits in the wall outlet, and Big Wonderer leans in to look. The box has no eyes, yet it somehow knows. What is it listening with?",
-        "prompt": "What do you think is listening inside?",
+        "title": "A warm beam",
+        "passage": "On a cold morning, a beam of sunlight slants across the floor. Little Wonderer holds out a hand and feels the warmth, while Big Wonderer leans in and wonders where all that warmth begins. The answer begins deep in the Sun, in the tiny middles of atoms. A famous short equation, E = mc², tells how.",
+        "prompt": "Where do you think the Sun's warmth comes from?",
         "foldable": {
-          "heading": "Two claps, one click",
-          "body": "Two claps, and the lamp clicks on. A small grey box in the outlet has no eyes. So what is listening inside it?"
+          "heading": "A warm beam",
+          "body": "A sunbeam feels warm on a cold morning. Where does the warmth begin? Deep in the Sun, tiny nuclei join and release energy. E = mc² tells how much."
         }
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "A tiny ear",
-        "passage": "A clap squeezes the air, and the squeeze spreads out as a sound wave. Inside the box, a tiny microphone has a thin sheet called a membrane. When the wave arrives, the sheet trembles in step with the air. That trembling becomes a small, wiggling electric signal. An amplifier then makes it big enough to use.",
-        "prompt": "What trembles when the sound wave arrives?",
+        "title": "A grain in a stadium",
+        "passage": "Every atom has a tiny middle called the nucleus. If an atom were as wide as a football stadium, its nucleus would be about a grain of rice in the center. A thin cloud of electrons zips around it through mostly empty space. Yet nearly all of the atom's mass sits in that one speck.",
+        "prompt": "How big is the nucleus compared with the whole atom?",
         "foldable": {
-          "heading": "A tiny ear",
-          "body": "A clap squeezes the air. A thin sheet in a tiny microphone trembles in step, and an amplifier makes the signal bigger."
+          "heading": "A grain in a stadium",
+          "body": "A nucleus is like a grain of rice in the middle of a stadium. It is tiny, but it holds nearly all of the atom's mass."
         }
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "Which sounds count?",
-        "passage": "A clap is not like a long ahhh. A clap is loud and sharp, and its loudest part can last just a few thousandths of a second. It holds many pitches at once. A long ahhh can swell slowly, and a steady hum stays level. Many clapper switches use a filter that lets through some of the pitches in a clap's snap.",
-        "prompt": "What is special about a clap's sound?",
+        "title": "Two kinds of pieces",
+        "passage": "Zoom into the grain, and you find a tight bunch of protons, with neutrons too in most kinds of atoms. Protons have a positive charge. Neutrons have no charge at all. The number of protons names the element: one is hydrogen, two is helium and six is carbon. Light nuclei often have about as many neutrons as protons.",
+        "prompt": "What does the number of protons tell us?",
         "foldable": {
-          "heading": "Which sounds count?",
-          "body": "A clap is loud and sharp, and its peak is super short. A long ahhh can swell slowly. A filter lets through some of a clap's pitches."
+          "heading": "Two kinds of pieces",
+          "body": "Every nucleus has protons. Most kinds of atoms have neutrons too. Count the protons to name the element: one is hydrogen, two is helium."
         }
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "The two-clap window",
-        "passage": "One bang is not enough. When the box hears a first sharp sound, it starts a short timer. If a second one comes at the right pace, in many designs within about a second or two, it counts. If the timer runs out first, the box forgets and waits again.",
-        "prompt": "Why does the box start a timer?",
+        "title": "The strong glue",
+        "passage": "Here is a puzzle. Protons all have a positive charge, and positive charges push each other apart. So why does a nucleus stay in one piece? A force called the strong force pulls the pieces together, harder than the push. It works like glue, but only across a tiny distance about as wide as the nucleus.",
+        "prompt": "Why does a nucleus not fly apart?",
         "foldable": {
-          "heading": "The two-clap window",
-          "body": "One bang could be a door. So a first sharp sound starts a short timer, and a second one must arrive in time."
+          "heading": "The strong glue",
+          "body": "Protons push each other apart. The strong force pulls harder, but only across a tiny distance. That glue holds the nucleus together."
         }
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "A pretend clapper",
-        "passage": "At the kitchen table, Big Wonderer stretches plastic wrap over a bowl and sprinkles on some rice. When a spoon gently taps a pot lid, the rice may hop. The wrap plays the membrane, and the little one sets an egg timer to play the window. Then the lid clangs twice, and the pretend box is fooled. A real clapper checks the pattern, not who made it.",
-        "prompt": "What else could fool the box?",
+        "title": "A bead nucleus",
+        "passage": "At the kitchen table, Big Wonderer sets a grain of rice in the middle of a big paper circle. The little one builds a pretend helium nucleus from two coral beads and two grey-blue beads. Where the beads touch, a dab of sticky tack holds them, a bit like the strong glue. Held apart, they are not joined. So a nucleus can be tiny and still hold on tight.",
+        "prompt": "What happens when the beads are held apart?",
         "foldable": {
-          "heading": "A pretend clapper",
-          "body": "A bowl with rice is the ear, and an egg timer is the clock. A pot lid clanging twice fools it, because it checks the pattern."
+          "heading": "A bead nucleus",
+          "body": "The rice marks the middle. If the rice is the nucleus, its atom is a stadium wide. Sticky tack is like the strong force."
         }
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "A switch that stays",
-        "passage": "After a good pair of claps, the box remembers “on,” like a clicky pen that stays out. Some clappers use a magnet switch, where a magnet pulls a springy metal arm to close a switch. Others use a triac, a silicon switch with nothing to move. The lamp stays on until the next pair of claps. What secret pattern would you pick?",
-        "prompt": "What secret pattern would you pick?",
+        "title": "A hair lighter",
+        "passage": "Now picture four hydrogen nuclei joining, in several steps, into one helium nucleus. Along the way, two of the four protons turn into neutrons. The helium has a hair less mass than the four hydrogen nuclei did. That missing mass did not vanish. It left as energy, mostly light and heat, and E = mc² tells how much. Because c is huge, a tiny bit of mass makes a great deal of energy. The Sun turns about four million tonnes of itself into energy every second.",
+        "prompt": "Where did the missing mass go?",
         "foldable": {
-          "heading": "A switch that stays",
-          "body": "The box remembers “on,” like a clicked pen. A magnet switch or a triac switches the lamp, and the next pair of claps flips it back."
+          "heading": "A hair lighter",
+          "body": "The scale: helium has a hair less mass than its loose pieces. In the Sun, four hydrogen nuclei join into helium and release energy."
         }
       }
     ],
     "words": [
       {
-        "word": "microphone",
-        "meaning": "a tiny ear that turns sound into an electric signal"
+        "word": "nucleus",
+        "meaning": "the tiny middle of an atom, made of protons and usually neutrons"
       },
       {
-        "word": "membrane",
-        "meaning": "a thin sheet that trembles when sound reaches it"
+        "word": "proton",
+        "meaning": "a piece of the nucleus with a positive charge"
       },
       {
-        "word": "amplifier",
-        "meaning": "a part that makes a weak signal stronger"
+        "word": "neutron",
+        "meaning": "a piece of the nucleus with no charge"
       },
       {
-        "word": "filter",
-        "meaning": "a part that lets some sounds through and holds back others"
+        "word": "mass",
+        "meaning": "how much stuff something is made of"
       },
       {
-        "word": "magnet",
-        "meaning": "a piece of metal that pulls on iron"
+        "word": "energy",
+        "meaning": "what makes things move, glow and get warm"
       }
     ],
     "questions": [
-      "What do you think is listening inside?",
-      "What trembles when the sound wave arrives?",
-      "What is special about a clap's sound?",
-      "Why does the box start a timer?"
+      "Where do you think the Sun's warmth comes from?",
+      "How big is the nucleus compared with the whole atom?",
+      "What does the number of protons tell us?",
+      "Why does a nucleus not fly apart?"
     ],
     "yourTurn": {
       "title": "Your turn",
-      "prompt": "Write or dictate two sentences: what the box listens for, and why it waits for a second clap.",
-      "example": "Example: The box listens for a loud, sharp sound. It waits for a second clap so one bang cannot flip the lamp."
+      "prompt": "Write or dictate two sentences: what is inside a nucleus, and what holds it together.",
+      "example": "Example: A nucleus has protons and usually neutrons too. The strong force holds its pieces together."
     },
-    "foldableTitle": "A little book of claps",
-    "foldableCoverLine": "Clap",
-    "foldableNote": "Carry six listening clues in a small book."
+    "foldableTitle": "A little book of the nucleus",
+    "foldableCoverLine": "Nucleus",
+    "foldableNote": "Carry six clues about the tiny middle of an atom in a small book."
   },
   "math": {
-    "title": "Count the clicks",
+    "title": "Count the atom patterns",
     "plate": "notice",
-    "intro": "Count claps, clicks and sounds. These numbers are pretend; the pictures are not a ruler.",
+    "intro": "Look for the step between numbers. Fill each missing number.",
     "tasks": [
       {
-        "skill": "one-step-add",
-        "operands": [
-          38,
-          47
+        "skill": "skip-next",
+        "sequence": [
+          10,
+          20,
+          30,
+          40
         ],
-        "prompt": "A helper claps 38 times before lunch and 47 times after lunch. How many claps is that?",
-        "equation": "38 + 47 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 85,
-        "worked": "38 + 47 = 85. Combine the claps, regrouping the ones and tens.",
+        "step": 10,
+        "blankIndex": 3,
+        "prompt": "A sunbeam creeps across the floor, and Little Wonderer marks it every 10 minutes. What number comes next?",
+        "equation": "10, 20, 30, ___",
+        "answer": 40,
+        "hint": "Count on by 10 from the number just before the blank.",
+        "worked": "30 + 10 = 40. Each step adds 10.",
         "plate": "wake",
         "label": "TASK 1"
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
-          72,
-          38
+        "skill": "skip-missing",
+        "sequence": [
+          5,
+          10,
+          15,
+          20
         ],
-        "prompt": "A toy-shop test flips a lamp 72 times. 38 flips are by hand and the rest are by claps. How many are by claps?",
-        "equation": "72 − 38 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 34,
-        "worked": "72 − 38 = 34. Subtract the flips by hand, regrouping the ones and tens.",
+        "step": 5,
+        "blankIndex": 1,
+        "prompt": "The sunny floor tiles come in rows of 5. Counting by fives, what number is missing?",
+        "equation": "5, ___, 15, 20",
+        "answer": 10,
+        "hint": "Count on by 5 from the number just before the blank.",
+        "worked": "5 + 5 = 10. Each step adds 5.",
         "plate": "wake",
         "label": "TASK 2"
       },
       {
-        "skill": "one-step-add",
-        "operands": [
-          26,
-          35
+        "skill": "skip-next",
+        "sequence": [
+          4,
+          6,
+          8,
+          10
         ],
-        "prompt": "A thin sheet in a microphone trembles 26 times in one burst and 35 times in the next. How many trembles is that?",
-        "equation": "26 + 35 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 61,
-        "worked": "26 + 35 = 61. Combine the trembles, regrouping the ones and tens.",
+        "step": 2,
+        "blankIndex": 3,
+        "prompt": "Pairs of rice grains sit in a pretend stadium. Counting by twos, what number comes next?",
+        "equation": "4, 6, 8, ___",
+        "answer": 10,
+        "hint": "Count on by 2 from the number just before the blank.",
+        "worked": "8 + 2 = 10. Each step adds 2.",
         "plate": "reach",
         "label": "TASK 3"
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
-          61,
-          24
+        "skill": "skip-missing",
+        "sequence": [
+          20,
+          30,
+          40,
+          50
         ],
-        "prompt": "A microphone sends 61 tiny signals. The loudness check ignores 24 that are too quiet. How many signals are kept?",
-        "equation": "61 − 24 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 37,
-        "worked": "61 − 24 = 37. Subtract the quiet signals, regrouping the ones and tens.",
+        "step": 10,
+        "blankIndex": 2,
+        "prompt": "Steps from the rice grain toward the pretend atom's edge are counted by tens. What number is missing?",
+        "equation": "20, 30, ___, 50",
+        "answer": 40,
+        "hint": "Count on by 10 from the number just before the blank.",
+        "worked": "30 + 10 = 40. Each step adds 10.",
         "plate": "reach",
         "label": "TASK 4"
       },
       {
-        "skill": "one-step-add",
-        "operands": [
-          47,
-          18
+        "skill": "skip-next",
+        "sequence": [
+          2,
+          4,
+          6,
+          8
         ],
-        "prompt": "A filter lets 47 sharp sounds through in the morning and 18 in the evening. How many sharp sounds is that?",
-        "equation": "47 + 18 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 65,
-        "worked": "47 + 18 = 65. Combine the sharp sounds, regrouping the ones and tens.",
+        "step": 2,
+        "blankIndex": 3,
+        "prompt": "Each pretend helium nucleus has 2 protons. Counting protons in more nuclei by twos, what number comes next?",
+        "equation": "2, 4, 6, ___",
+        "answer": 8,
+        "hint": "Count on by 2 from the number just before the blank.",
+        "worked": "6 + 2 = 8. Each step adds 2.",
         "plate": "change",
         "label": "TASK 5"
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
-          83,
-          46
+        "skill": "skip-missing",
+        "sequence": [
+          15,
+          20,
+          25,
+          30
         ],
-        "prompt": "A kitchen makes 83 sounds in an hour. 46 of them are voice sounds. How many are not voice sounds?",
-        "equation": "83 − 46 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 37,
-        "worked": "83 − 46 = 37. Subtract the voice sounds, regrouping the ones and tens.",
+        "step": 5,
+        "blankIndex": 1,
+        "prompt": "A bead bag holds beads in groups of 5. Counting by fives, what number is missing?",
+        "equation": "15, ___, 25, 30",
+        "answer": 20,
+        "hint": "Count on by 5 from the number just before the blank.",
+        "worked": "15 + 5 = 20. Each step adds 5.",
         "plate": "change",
         "label": "TASK 6"
       },
       {
-        "skill": "one-step-add",
-        "operands": [
-          29,
-          54
+        "skill": "skip-next",
+        "sequence": [
+          30,
+          40,
+          50,
+          60
         ],
-        "prompt": "A box keeps a log. One week has 29 single-bang entries and 54 double-clap entries. How many entries is that?",
-        "equation": "29 + 54 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 83,
-        "worked": "29 + 54 = 83. Combine the entries, regrouping the ones and tens.",
+        "step": 10,
+        "blankIndex": 3,
+        "prompt": "Sticky-tack balls come in packs of 10. Counting the balls by tens, what number comes next?",
+        "equation": "30, 40, 50, ___",
+        "answer": 60,
+        "hint": "Count on by 10 from the number just before the blank.",
+        "worked": "50 + 10 = 60. Each step adds 10.",
         "plate": "notice",
         "label": "TASK 7"
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
-          91,
-          47
+        "skill": "skip-missing",
+        "sequence": [
+          12,
+          14,
+          16,
+          18
         ],
-        "prompt": "A box's log has 91 entries. 47 are single bangs and the rest are double claps. How many are double claps?",
-        "equation": "91 − 47 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 44,
-        "worked": "91 − 47 = 44. Subtract the single bangs, regrouping the ones and tens.",
+        "step": 2,
+        "blankIndex": 2,
+        "prompt": "Coral beads are pressed together in pairs. Counting by twos, what number is missing?",
+        "equation": "12, 14, ___, 18",
+        "answer": 16,
+        "hint": "Count on by 2 from the number just before the blank.",
+        "worked": "14 + 2 = 16. Each step adds 2.",
         "plate": "notice",
         "label": "TASK 8"
       },
       {
-        "skill": "one-step-add",
-        "operands": [
-          35,
-          49
+        "skill": "skip-next",
+        "sequence": [
+          40,
+          45,
+          50,
+          55
         ],
-        "prompt": "A pot lid clangs 35 times at breakfast and 49 times at dinner. How many clangs is that?",
-        "equation": "35 + 49 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 84,
-        "worked": "35 + 49 = 84. Combine the clangs, regrouping the ones and tens.",
+        "step": 5,
+        "blankIndex": 3,
+        "prompt": "A saucer is filled with beads, 5 at a time. Counting by fives, what number comes next?",
+        "equation": "40, 45, 50, ___",
+        "answer": 55,
+        "hint": "Count on by 5 from the number just before the blank.",
+        "worked": "50 + 5 = 55. Each step adds 5.",
         "plate": "return",
         "label": "TASK 9"
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
+        "skill": "skip-missing",
+        "sequence": [
           60,
-          28
+          70,
+          80,
+          90
         ],
-        "prompt": "A pretend box is fooled 60 times. 28 of those times it was a dog. How many times was it not a dog?",
-        "equation": "60 − 28 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 32,
-        "worked": "60 − 28 = 32. Subtract the dog times, regrouping the ones and tens.",
+        "step": 10,
+        "blankIndex": 2,
+        "prompt": "Big Wonderer counts the beads in the bowls by tens. What number is missing?",
+        "equation": "60, 70, ___, 90",
+        "answer": 80,
+        "hint": "Count on by 10 from the number just before the blank.",
+        "worked": "70 + 10 = 80. Each step adds 10.",
         "plate": "return",
         "label": "TASK 10"
       },
       {
-        "skill": "one-step-add",
-        "operands": [
-          56,
-          27
+        "skill": "skip-next",
+        "sequence": [
+          20,
+          22,
+          24,
+          26
         ],
-        "prompt": "A switch clicks 56 times on Monday and 27 times on Tuesday. How many clicks is that?",
-        "equation": "56 + 27 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 83,
-        "worked": "56 + 27 = 83. Combine the clicks, regrouping the ones and tens.",
+        "step": 2,
+        "blankIndex": 3,
+        "prompt": "A pretend model Sun makes light in pairs of flashes. Counting the flashes by twos, what number comes next?",
+        "equation": "20, 22, 24, ___",
+        "answer": 26,
+        "hint": "Count on by 2 from the number just before the blank.",
+        "worked": "24 + 2 = 26. Each step adds 2.",
         "plate": "keep",
         "label": "TASK 11"
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
-          74,
-          36
+        "skill": "skip-missing",
+        "sequence": [
+          75,
+          80,
+          85,
+          90
         ],
-        "prompt": "A shop tests some lamps, and they are switched 74 times in all. 36 clicks turn a lamp off. How many clicks turn one on?",
-        "equation": "74 − 36 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 38,
-        "worked": "74 − 36 = 38. Subtract the off clicks, regrouping the ones and tens.",
+        "step": 5,
+        "blankIndex": 1,
+        "prompt": "A model Sun gives out light in steps of 5. Counting by fives, what number is missing?",
+        "equation": "75, ___, 85, 90",
+        "answer": 80,
+        "hint": "Count on by 5 from the number just before the blank.",
+        "worked": "75 + 5 = 80. Each step adds 5.",
         "plate": "keep",
         "label": "TASK 12"
       }
     ],
-    "extension": "Would a real box hear exactly these counts? No. These numbers are invented for our math story.",
-    "parentNote": "About 15 min. Numbers are pretend practice, not real counts. Do not measure the illustration as data.",
-    "answerKeyIntro": "Math answers (pretend numbers):"
+    "extension": "Make your own pattern of beads that counts by 2, 5 or 10, and leave one blank for someone to fill.",
+    "parentNote": "Twelve skip-counting patterns by 2, 5 and 10 within 100. Numbers are pretend practice, not real atom data.",
+    "eyebrow": "TWELVE ATOM PATTERNS",
+    "actionLabel": "Find the step, then fill the gap",
+    "printNote": "Use these pretend atom numbers. The pictures are not counting data.",
+    "answerKeyIntro": "Math answers (pretend atom numbers):"
   },
   "writing": {
-    "title": "Explain how a clapper listens, in your words",
+    "title": "Explain the tiny nucleus, in your words",
     "intro": "Choose one picture. Say your idea first, then draw or write it.",
     "plateIds": [
       "reach",
       "notice",
       "keep"
     ],
-    "draw": "Draw the path from a clap to the lamp: ear, amplifier, filter, timer, switch.",
-    "starter": "How a clapper listens",
+    "draw": "Draw an atom: a big circle with a tiny nucleus of two kinds of beads in the middle.",
+    "starter": "Inside the nucleus",
     "frames": [
       {
         "plate": "reach",
-        "start": "A microphone can hear a clap because",
-        "hint": "what trembles in step with the air?"
+        "start": "The nucleus is tiny, like",
+        "hint": "what is a grain of rice in a stadium?"
       },
       {
         "plate": "notice",
-        "start": "The box waits for two claps because",
-        "hint": "what could one bang be?"
+        "start": "The nucleus stays together because",
+        "hint": "what pulls the pieces close?"
       },
       {
         "plate": "keep",
-        "start": "A pen click is like the lamp switch because",
-        "hint": "what happens when you stop pressing?"
+        "start": "The Sun can shine because",
+        "hint": "what happens to a hair of mass?"
       }
     ],
     "words": [
-      "microphone",
-      "membrane",
-      "filter",
-      "timer",
-      "magnet",
+      "nucleus",
+      "proton",
+      "neutron",
+      "energy",
       "because"
     ],
-    "check": "Does your sentence tell what the box listens for and use because to explain it?",
+    "check": "Does your picture or sentence show what is in the nucleus, what holds it together or why the Sun shines? If you write, try because.",
     "parentNote": "Offer dictation: let the child say a complete thought while you write it, then invite a picture or label."
   },
   "answers": [
     {
       "label": "Reading · 1",
-      "text": "Any guess; the next page shows a microphone."
+      "text": "Any guess; the next pages say it begins deep in the Sun, where tiny nuclei join."
     },
     {
       "label": "Reading · 2",
-      "text": "A thin sheet called a membrane."
+      "text": "Tiny: a grain of rice in the middle of a stadium."
     },
     {
       "label": "Reading · 3",
-      "text": "Loud, sharp, a very short peak, many pitches."
+      "text": "The proton count names the element."
     },
     {
       "label": "Reading · 4",
-      "text": "One bang may be a door; the box wants a second in time."
+      "text": "The strong force pulls harder than the push, but only up close."
     },
     {
       "label": "Talk · 5",
-      "text": "Any loud, sharp pair close together, like two dog barks or two pot-lid clangs."
+      "text": "They are not joined: the glue only works up close."
     },
     {
       "label": "Talk · 6",
-      "text": "Any idea, such as three quick claps."
+      "text": "It left as energy, like light and heat."
     },
     {
       "label": "Math · all",
-      "text": "85, 34, 61, 37, 65, 37, 83, 44, 84, 32, 83, 38."
+      "text": "40, 10, 10, 40, 8, 20, 60, 16, 55, 80, 26, 80."
     },
     {
       "label": "Screen-free",
-      "text": "Answers vary: rice may or may not wiggle; the clap peaks fastest; ignore the lone clap; the pen stays out until clicked."
+      "text": "Quiz key: a grain of rice in the stadium model; its proton count; the strong force; light and heat."
     }
   ],
-  "parentGuidance": "A real clapper plugs into a wall outlet: never open one or poke anything into an outlet. These activities use no electricity. Keep bangs gentle and away from ears, use an all-metal lid (never glass) held by a helper, and keep rice off mouths. Real clappers differ and cheap ones can be fooled, so treat the box as a model.",
+  "parentGuidance": "These activities use no special or radioactive materials, and atoms are far too small to handle. Keep rice, beads and sticky tack away from mouths, and never look straight at the Sun. The pictures are bead models, not photos of real atoms.",
   "sources": [
     {
-      "label": "Wikipedia — Clapper (clap-activated switch and how sound switches work)",
-      "url": "https://en.wikipedia.org/wiki/The_Clapper"
+      "label": "Wikipedia — Atomic nucleus (protons, neutrons and how small a nucleus is)",
+      "url": "https://en.wikipedia.org/wiki/Atomic_nucleus"
     },
     {
-      "label": "Wikipedia — Electret microphone (a thin charged membrane in a small microphone)",
-      "url": "https://en.wikipedia.org/wiki/Electret_microphone"
+      "label": "Wikipedia — Nuclear force (the strong force that binds a nucleus)",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_force"
     },
     {
-      "label": "Wikipedia — Electromagnet (a coil that acts like a magnet)",
-      "url": "https://en.wikipedia.org/wiki/Electromagnet"
+      "label": "Wikipedia — Mass–energy equivalence (E = mc²)",
+      "url": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence"
     },
     {
-      "label": "Wikipedia — TRIAC (a silicon switch with no moving parts)",
-      "url": "https://en.wikipedia.org/wiki/TRIAC"
+      "label": "Wikipedia — Proton–proton chain (how the Sun turns hydrogen into helium)",
+      "url": "https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain"
     },
     {
-      "label": "Wikipedia — Sound (sound as pressure waves in air)",
-      "url": "https://en.wikipedia.org/wiki/Sound"
+      "label": "Wikipedia — Nuclear binding energy (why a nucleus weighs less than its pieces)",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_binding_energy"
     }
   ],
   "levels": {
@@ -520,47 +573,47 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A lamp is dark. Two claps! Click! The lamp glows. A small box sits by the wall. It has no eyes. How does it know?",
-            "prompt": "What do you think listens inside?"
+            "passage": "Sunlight is warm on the floor. Where does the warmth come from? It starts deep in the Sun. E = mc² tells how.",
+            "prompt": "Where does the warmth begin?"
           },
           {
             "id": "reach",
-            "passage": "A clap shakes the air. The air shakes a thin sheet. The sheet is in a tiny microphone. The shake becomes a small signal.",
-            "prompt": "What thin part shakes inside the microphone?"
+            "passage": "An atom has a tiny middle. It is called the nucleus. Picture rice in a stadium. The rice is the nucleus. It holds most of the atom's stuff.",
+            "prompt": "How big is the nucleus?"
           },
           {
             "id": "change",
-            "passage": "A clap is loud and sharp. Its loud part is very short. A long ahhh can swell slowly. A filter lets some clap pitches through.",
-            "prompt": "What is special about a clap?"
+            "passage": "A nucleus has protons. Most kinds of atoms have neutrons too. Count the protons to name the atom. One proton is hydrogen.",
+            "prompt": "What do we count to name the atom?"
           },
           {
             "id": "notice",
-            "passage": "One clap starts a timer. Is there a second clap soon? Then the lamp flips. If not, the box waits again.",
-            "prompt": "Why does the box start a timer?"
+            "passage": "Protons push each other away. So why does a nucleus hold? The strong force is like glue. It works up close.",
+            "prompt": "What pulls the pieces in?"
           },
           {
             "id": "return",
-            "passage": "A bowl with wrap is the ear. A timer is the clock. A pot lid clangs twice. Oh no! The box is fooled.",
-            "prompt": "What fools the box?"
+            "passage": "A grain of rice is the nucleus. The paper circle is the atom. Tack holds beads that touch. Beads far apart are free.",
+            "prompt": "What happens to beads far apart?"
           },
           {
             "id": "keep",
-            "passage": "A pen clicks on and stays on. The box remembers like that. Claps click the lamp on or off. What secret pattern would you pick?",
-            "prompt": "What secret pattern would you pick?"
+            "passage": "Four hydrogen nuclei join in steps. They make one helium nucleus. It has a tiny bit less stuff. The missing stuff becomes light and heat.",
+            "prompt": "What does the missing stuff become?"
           }
         ],
         "words": [
           {
-            "word": "microphone",
-            "meaning": "a tiny ear that hears sound"
+            "word": "atom",
+            "meaning": "a tiny piece that things are made of"
           },
           {
-            "word": "filter",
-            "meaning": "a part that lets some sounds pass"
+            "word": "nucleus",
+            "meaning": "the tiny middle of an atom"
           },
           {
-            "word": "timer",
-            "meaning": "a clock that counts a short time"
+            "word": "proton",
+            "meaning": "a tiny piece in the nucleus"
           }
         ]
       },
@@ -568,111 +621,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A helper claps 8 times, then 5 more times. How many claps is that?",
+            "prompt": "A sunbeam crosses 8 floor tiles, then 5 more. How many tiles is that?",
             "expression": "8 + 5",
             "equation": "8 + 5 =",
             "answer": 13,
             "hint": "Count on from the bigger number.",
-            "worked": "8 + 5 = 13. Add both sets of claps."
+            "worked": "8 + 5 = 13. Add both sets of tiles."
           },
           {
             "plate": "wake",
-            "prompt": "A lamp clicks 15 times. Of those clicks, 6 are by hand and the rest are by claps. How many are by claps?",
+            "prompt": "A shelf has 15 pebbles. A helper takes 6 away. How many pebbles are left?",
             "expression": "15 − 6",
             "equation": "15 − 6 =",
             "answer": 9,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "15 − 6 = 9. Take away the clicks by hand."
+            "worked": "15 − 6 = 9. Take away the pebbles."
           },
           {
             "plate": "reach",
-            "prompt": "A thin sheet shakes 7 times, then 6 more times. How many shakes is that?",
+            "prompt": "A path goes out 7 steps, then 6 more steps. How many steps is that?",
             "expression": "7 + 6",
             "equation": "7 + 6 =",
             "answer": 13,
             "hint": "Count on from the bigger number.",
-            "worked": "7 + 6 = 13. Add both bursts of shakes."
+            "worked": "7 + 6 = 13. Add both parts of the path."
           },
           {
             "plate": "reach",
-            "prompt": "A microphone hears 14 sounds. Of those, 5 are too quiet to use. How many sounds are left?",
+            "prompt": "A path has 14 steps. The little one has walked 5. How many steps are left?",
             "expression": "14 − 5",
             "equation": "14 − 5 =",
             "answer": 9,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 5 = 9. Take away the quiet sounds."
+            "worked": "14 − 5 = 9. Take away the steps walked."
           },
           {
             "plate": "change",
-            "prompt": "A filter lets through 9 sharp sounds, then 8 more. How many sharp sounds is that?",
+            "prompt": "A bead tray holds 9 coral beads and 8 grey beads. How many beads is that?",
             "expression": "9 + 8",
             "equation": "9 + 8 =",
             "answer": 17,
             "hint": "Count on from the bigger number.",
-            "worked": "9 + 8 = 17. Add both sets of sharp sounds."
+            "worked": "9 + 8 = 17. Add both colors of beads."
           },
           {
             "plate": "change",
-            "prompt": "A room has 16 sounds in a minute. Of those, 8 are voice sounds. How many are not voice sounds?",
+            "prompt": "A tray has 16 beads. Of those, 8 are coral and the rest are grey. How many are grey?",
             "expression": "16 − 8",
             "equation": "16 − 8 =",
             "answer": 8,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "16 − 8 = 8. Take away the voice sounds."
+            "worked": "16 − 8 = 8. Take away the coral beads."
           },
           {
             "plate": "notice",
-            "prompt": "A box logs 6 single-bang entries and 9 double-clap entries. How many entries is that?",
+            "prompt": "One cluster has 6 beads and another has 9. How many beads is that in all?",
             "expression": "6 + 9",
             "equation": "6 + 9 =",
             "answer": 15,
             "hint": "Count on from the bigger number.",
-            "worked": "6 + 9 = 15. Add both kinds of entries."
+            "worked": "6 + 9 = 15. Add both clusters."
           },
           {
             "plate": "notice",
-            "prompt": "A box logs 13 entries. Each is a single bang or a double clap, and 6 are double claps. How many are single bangs?",
+            "prompt": "A bag has 13 sticky-tack balls. A helper uses 6. How many are left?",
             "expression": "13 − 6",
             "equation": "13 − 6 =",
             "answer": 7,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "13 − 6 = 7. Take away the double-clap entries."
+            "worked": "13 − 6 = 7. Take away the used balls."
           },
           {
             "plate": "return",
-            "prompt": "A pot lid clangs 5 times, then 7 more times. How many clangs is that?",
+            "prompt": "The table has 5 coral beads and 7 grey beads. How many beads is that?",
             "expression": "5 + 7",
             "equation": "5 + 7 =",
             "answer": 12,
             "hint": "Count on from the bigger number.",
-            "worked": "5 + 7 = 12. Add both sets of clangs."
+            "worked": "5 + 7 = 12. Add both colors of beads."
           },
           {
             "plate": "return",
-            "prompt": "A pretend box is fooled 12 times. Of those, 4 were a dog. How many were not a dog?",
+            "prompt": "A saucer holds 12 beads. A helper moves 4 away. How many are left?",
             "expression": "12 − 4",
             "equation": "12 − 4 =",
             "answer": 8,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "12 − 4 = 8. Take away the dog times."
+            "worked": "12 − 4 = 8. Take away the moved beads."
           },
           {
             "plate": "keep",
-            "prompt": "A switch clicks 9 times on Monday and 6 times on Tuesday. How many clicks is that?",
+            "prompt": "A pan holds 9 beads. A helper adds 6 more. How many beads is that?",
             "expression": "9 + 6",
             "equation": "9 + 6 =",
             "answer": 15,
             "hint": "Count on from the bigger number.",
-            "worked": "9 + 6 = 15. Add both days of clicks."
+            "worked": "9 + 6 = 15. Add both sets of beads."
           },
           {
             "plate": "keep",
-            "prompt": "Some lamps are switched 14 times in all. Of those clicks, 6 turn a lamp off. How many clicks turn one on?",
+            "prompt": "The other pan holds 14 beads. A helper lifts out 6. How many are left?",
             "expression": "14 − 6",
             "equation": "14 − 6 =",
             "answer": 8,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 6 = 8. Take away the off clicks."
+            "worked": "14 − 6 = 8. Take away the lifted beads."
           }
         ]
       }
@@ -682,51 +735,51 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A lamp sits dark in the corner. Two claps, and click, it glows! A small grey box sits in the outlet. It has no eyes. How does it know?",
-            "prompt": "What do you think is listening inside?"
+            "passage": "A warm beam of sun lights the floor. Where does the warmth come from? It begins deep in the Sun. A famous idea, E = mc², tells how.",
+            "prompt": "Where does the warmth begin?"
           },
           {
             "id": "reach",
-            "passage": "A clap squeezes the air. The squeeze moves out as a wave. A thin sheet in the microphone trembles. The trembling makes a tiny signal. An amplifier makes it bigger.",
-            "prompt": "What trembles in the microphone?"
+            "passage": "Every atom has a tiny middle called the nucleus. Picture one grain of rice in a stadium. The rice is the nucleus. It holds nearly all the atom's mass.",
+            "prompt": "How big is the nucleus?"
           },
           {
             "id": "change",
-            "passage": "A clap is loud and sharp. Its loud part is very short. A long ahhh can swell slowly. A steady hum stays level. A filter lets some clap pitches through.",
-            "prompt": "What is special about a clap?"
+            "passage": "A nucleus has protons. Most kinds of atoms have neutrons too. Protons have a plus charge. Neutrons have no charge. The proton count names the element. Two protons make helium.",
+            "prompt": "What does the proton count tell us?"
           },
           {
             "id": "notice",
-            "passage": "One bang is not enough. The first clap starts a timer. A second clap must come soon. Then the lamp flips. If the timer ends, the box forgets.",
-            "prompt": "Why does the box start a timer?"
+            "passage": "Protons all have a plus charge, so they push apart. What keeps a nucleus together? The strong force pulls them close. It works like glue, but only up close.",
+            "prompt": "Why does a nucleus not fly apart?"
           },
           {
             "id": "return",
-            "passage": "A bowl with plastic wrap is the ear. The wrap shakes and the rice hops. An egg timer is the clock. A pot lid clangs twice. Oh no, the box is fooled!",
-            "prompt": "What else could fool the box?"
+            "passage": "A grain of rice sits inside a paper circle. The circle is the atom. The rice is the nucleus. Tack holds beads that touch, like strong glue. Beads far apart are free.",
+            "prompt": "What happens to beads far apart?"
           },
           {
             "id": "keep",
-            "passage": "A clicky pen stays out until you click again. The box remembers like that. Two claps flip the lamp on. Two more flip it off. What secret pattern would you pick?",
-            "prompt": "What secret pattern would you pick?"
+            "passage": "Four hydrogen nuclei join to make one helium nucleus. The helium has a little less mass. That missing mass leaves as energy, mostly light and heat. This is how the Sun shines.",
+            "prompt": "Where does the missing mass go?"
           }
         ],
         "words": [
           {
-            "word": "microphone",
-            "meaning": "a tiny ear that turns sound into a signal"
+            "word": "atom",
+            "meaning": "a tiny piece that things are made of"
           },
           {
-            "word": "filter",
-            "meaning": "a part that lets some sounds pass and stops others"
+            "word": "nucleus",
+            "meaning": "the tiny middle of an atom"
           },
           {
-            "word": "timer",
-            "meaning": "a clock that counts a short time"
+            "word": "proton",
+            "meaning": "a piece of the nucleus with a plus charge"
           },
           {
-            "word": "magnet",
-            "meaning": "a piece of metal that pulls on iron"
+            "word": "neutron",
+            "meaning": "a piece of the nucleus with no charge"
           }
         ]
       },
@@ -734,7 +787,7 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A helper claps 23 times before lunch and 19 times after. How many claps is that?",
+            "prompt": "A sunbeam crosses 23 floor tiles in the morning and 19 in the afternoon. How many tiles is that?",
             "expression": "23 + 19",
             "equation": "23 + 19 =",
             "answer": 42,
@@ -743,102 +796,102 @@
           },
           {
             "plate": "wake",
-            "prompt": "A lamp is flipped 41 times in a test. Of those flips, 17 are by hand and the rest are by claps. How many are by claps?",
+            "prompt": "A shelf has 41 pebbles. A helper takes 17 away. How many pebbles are left?",
             "expression": "41 − 17",
             "equation": "41 − 17 =",
             "answer": 24,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "41 − 17 = 24. Take away the flips by hand."
+            "worked": "41 − 17 = 24. Take away the pebbles."
           },
           {
             "plate": "reach",
-            "prompt": "A thin sheet trembles 28 times in one burst and 15 times in the next. How many trembles is that?",
+            "prompt": "A path goes out 28 steps, then 15 more steps. How many steps is that?",
             "expression": "28 + 15",
             "equation": "28 + 15 =",
             "answer": 43,
             "hint": "Add the ones, then the tens.",
-            "worked": "28 + 15 = 43. Add both bursts."
+            "worked": "28 + 15 = 43. Add both parts of the path."
           },
           {
             "plate": "reach",
-            "prompt": "A microphone hears 36 sounds. The loudness check ignores 18 quiet ones. How many sounds are kept?",
+            "prompt": "A path has 36 steps. The little one has walked 18. How many steps are left?",
             "expression": "36 − 18",
             "equation": "36 − 18 =",
             "answer": 18,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "36 − 18 = 18. Take away the ignored sounds."
+            "worked": "36 − 18 = 18. Take away the steps walked."
           },
           {
             "plate": "change",
-            "prompt": "A filter passes 25 sharp sounds in the morning and 13 in the evening. How many is that?",
+            "prompt": "A bead tray holds 25 coral beads and 13 grey beads. How many beads is that?",
             "expression": "25 + 13",
             "equation": "25 + 13 =",
             "answer": 38,
             "hint": "Add the ones, then the tens.",
-            "worked": "25 + 13 = 38. Add both sets of sharp sounds."
+            "worked": "25 + 13 = 38. Add both colors of beads."
           },
           {
             "plate": "change",
-            "prompt": "A kitchen makes 47 sounds in an hour. Of those, 29 are voice sounds. How many are not voice sounds?",
+            "prompt": "A tray has 47 beads. Of those, 29 are coral and the rest are grey. How many are grey?",
             "expression": "47 − 29",
             "equation": "47 − 29 =",
             "answer": 18,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "47 − 29 = 18. Take away the voice sounds."
+            "worked": "47 − 29 = 18. Take away the coral beads."
           },
           {
             "plate": "notice",
-            "prompt": "A box logs 19 single-bang entries and 24 double-clap entries in a week. How many entries is that?",
+            "prompt": "One cluster has 19 beads and another has 24. How many beads is that in all?",
             "expression": "19 + 24",
             "equation": "19 + 24 =",
             "answer": 43,
             "hint": "Add the ones, then the tens.",
-            "worked": "19 + 24 = 43. Add both kinds of entries."
+            "worked": "19 + 24 = 43. Add both clusters."
           },
           {
             "plate": "notice",
-            "prompt": "A box logs 50 entries. Each is a single bang or a double clap, and 27 are double claps. How many are single bangs?",
+            "prompt": "A bag has 50 sticky-tack balls. A helper uses 27. How many are left?",
             "expression": "50 − 27",
             "equation": "50 − 27 =",
             "answer": 23,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "50 − 27 = 23. Take away the double-clap entries."
+            "worked": "50 − 27 = 23. Take away the used balls."
           },
           {
             "plate": "return",
-            "prompt": "A pot lid clangs 35 times at breakfast and 9 times at dinner. How many clangs is that?",
+            "prompt": "The table has 35 coral beads and 9 grey beads. How many beads is that?",
             "expression": "35 + 9",
             "equation": "35 + 9 =",
             "answer": 44,
             "hint": "Add the ones, then the tens.",
-            "worked": "35 + 9 = 44. Add both meals of clangs."
+            "worked": "35 + 9 = 44. Add both colors of beads."
           },
           {
             "plate": "return",
-            "prompt": "A pretend box is fooled 42 times. Of those, 28 were a dog. How many were not a dog?",
+            "prompt": "A saucer holds 42 beads. A helper moves 28 away. How many are left?",
             "expression": "42 − 28",
             "equation": "42 − 28 =",
             "answer": 14,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "42 − 28 = 14. Take away the dog times."
+            "worked": "42 − 28 = 14. Take away the moved beads."
           },
           {
             "plate": "keep",
-            "prompt": "A switch clicks 26 times on Monday and 17 times on Tuesday. How many clicks is that?",
+            "prompt": "A pan holds 26 beads. A helper adds 17 more. How many beads is that?",
             "expression": "26 + 17",
             "equation": "26 + 17 =",
             "answer": 43,
             "hint": "Add the ones, then the tens.",
-            "worked": "26 + 17 = 43. Add both days of clicks."
+            "worked": "26 + 17 = 43. Add both sets of beads."
           },
           {
             "plate": "keep",
-            "prompt": "Some lamps are switched 44 times in all. Of those clicks, 18 turn a lamp off. How many clicks turn one on?",
+            "prompt": "The other pan holds 44 beads. A helper lifts out 18. How many are left?",
             "expression": "44 − 18",
             "equation": "44 − 18 =",
             "answer": 26,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "44 − 18 = 26. Take away the off clicks."
+            "worked": "44 − 18 = 26. Take away the lifted beads."
           }
         ]
       }
@@ -848,55 +901,59 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "In the corner of the room, a lamp stands dark and still. Little Wonderer claps twice, and with a click the lamp glows. Behind it, a small grey box sits in the wall outlet, and Big Wonderer leans in to look. The box has no eyes and no buttons for the claps, yet it seems to know. What is it listening with?",
-            "prompt": "What do you think is listening inside?"
+            "passage": "A beam of sunlight slants across the floor on a cold morning. It feels warm on a hand held out in it. Where does all that warmth begin? The answer begins deep in the Sun, in the tiny middles of atoms. A famous equation, E = mc², explains how a little mass can become energy.",
+            "prompt": "Where does the warmth begin?"
           },
           {
             "id": "reach",
-            "passage": "A clap squeezes the air, and the squeeze spreads out in every direction as a sound wave. Inside the box, a tiny microphone holds a thin, light sheet called a membrane. When the wave arrives, the sheet trembles in step with the air, and that trembling becomes a tiny, wiggling electric signal. An amplifier then makes the signal big enough to use.",
-            "prompt": "What trembles in step with the air?"
+            "passage": "Every atom has a nucleus at its center, and it is astonishingly small. If an atom were as wide as a football stadium, its nucleus would be about a grain of rice. Around it, a thin cloud of electrons moves through mostly empty space. Yet almost all of the atom's mass is packed into that one speck.",
+            "prompt": "How big is the nucleus?"
           },
           {
             "id": "change",
-            "passage": "A clap is loud and sharp. Its loudest part can last just a few thousandths of a second, and then the sound fades. A clap holds many pitches at once, while a long ahhh can swell slowly and a steady hum stays level. Many clapper switches use a filter that lets through some of the pitches in a clap's snap. A loudness check then decides whether a sound is big enough to count.",
-            "prompt": "What is special about a clap's sound?"
+            "passage": "A nucleus is a tight bunch of protons, and most kinds of atoms have neutrons there too. Protons carry a positive electric charge, while neutrons carry no charge at all. The number of protons decides which element an atom is. One proton makes hydrogen, two make helium, and six make carbon. Lighter atoms often have about as many neutrons as protons.",
+            "prompt": "What does the proton count decide?"
           },
           {
             "id": "notice",
-            "passage": "One loud bang is not enough, because doors slam and pans drop all day long. When the box hears the first sharp sound, it starts a short timer. If a second sharp sound arrives at the right pace, which in many designs means within about a second or two, the box counts a double clap. If the timer runs out first, it forgets the first sound and waits again.",
-            "prompt": "Why does the box wait for a second sound?"
+            "passage": "Here is a puzzle, because protons all have a positive charge and positive charges push each other apart. So why does a nucleus stay together? The strong force pulls protons and neutrons together harder than the push does. It works like glue, but only across a distance about as wide as the nucleus itself.",
+            "prompt": "Why does a nucleus not fly apart?"
           },
           {
             "id": "return",
-            "passage": "At the kitchen table, Big Wonderer stretches plastic wrap over a bowl and sprinkles on a few grains of rice. When a spoon gently taps a pot lid nearby, the rice may hop, so the wrap acts like the microphone's membrane. The little one sets an egg timer to play the box's timing window. Then the lid clangs twice, and the pretend box is fooled, because it checks only the pattern, not who made it.",
-            "prompt": "What else could fool the box?"
+            "passage": "At the kitchen table, Big Wonderer sets a grain of rice in the middle of a big paper circle to stand for a nucleus. The little one presses two coral beads and two grey-blue beads into a pretend helium nucleus. Sticky tack holds touching beads, a bit like the strong force, but beads held apart are not joined, because the real glue reaches only a tiny distance.",
+            "prompt": "What happens when beads are held apart?"
           },
           {
             "id": "keep",
-            "passage": "After a good pair of claps, the box remembers “on,” just like a pen that stays clicked out. Some clappers use a magnet switch, where a coil becomes a magnet and pulls a springy metal arm to close a switch. Others use a triac, a switch made of silicon with nothing to move. Either way, a small circuit keeps the lamp on until the next pair of claps arrives. What secret pattern would you pick?",
-            "prompt": "What secret pattern would you pick?"
+            "passage": "Now picture four hydrogen nuclei joining, in several steps, to make one helium nucleus. Two of the four protons turn into neutrons along the way. The helium has a hair less mass than the four hydrogen nuclei did. That missing mass leaves as energy, mostly light and heat, and E = mc² says how much. Because c is enormous, even a tiny bit of mass is a huge amount of energy.",
+            "prompt": "Where did the missing mass go?"
           }
         ],
         "words": [
           {
-            "word": "microphone",
-            "meaning": "a tiny ear that turns sound into an electric signal"
+            "word": "nucleus",
+            "meaning": "the tiny middle of an atom, made of protons and usually neutrons"
           },
           {
-            "word": "membrane",
-            "meaning": "a thin sheet that trembles when sound reaches it"
+            "word": "proton",
+            "meaning": "a nucleus piece with a positive electric charge"
           },
           {
-            "word": "amplifier",
-            "meaning": "a part that makes a weak signal stronger"
+            "word": "neutron",
+            "meaning": "a nucleus piece with no electric charge"
           },
           {
-            "word": "filter",
-            "meaning": "a part that lets some sounds through and holds back others"
+            "word": "electron",
+            "meaning": "a tiny particle with a negative charge found around the nucleus"
           },
           {
-            "word": "magnet",
-            "meaning": "a piece of metal that pulls on iron"
+            "word": "charge",
+            "meaning": "an electric property that can push or pull"
+          },
+          {
+            "word": "energy",
+            "meaning": "what makes things move, glow and get warm"
           }
         ]
       },
@@ -904,111 +961,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A helper claps 248 times in the morning and 375 times in the afternoon. How many claps is that?",
-            "expression": "248 + 375",
-            "equation": "248 + 375 =",
-            "answer": 623,
-            "hint": "Add the ones, then the tens, then the next place. Trade 10 for 1 in the next place whenever you can.",
-            "worked": "248 + 375 = 623. Add both parts of the day."
+            "prompt": "A sunny window lets in 348 minutes of light one week and 276 minutes the next. How many minutes is that in all?",
+            "expression": "348 + 276",
+            "equation": "348 + 276 =",
+            "answer": 624,
+            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
+            "worked": "348 + 276 = 624. Add both weeks of sunlight."
           },
           {
             "plate": "wake",
-            "prompt": "A toy shop flips a lamp 612 times. Of those flips, 238 are by hand and the rest are by claps. How many are by claps?",
-            "expression": "612 − 238",
-            "equation": "612 − 238 =",
-            "answer": 374,
-            "hint": "Subtract place by place from the right, trading when you need to.",
-            "worked": "612 − 238 = 374. Take away the flips by hand."
+            "prompt": "Without clouds, a window could get 840 minutes of sunlight in a month. Clouds block 365 of those minutes. How many minutes of sunlight come through?",
+            "expression": "840 − 365",
+            "equation": "840 − 365 =",
+            "answer": 475,
+            "hint": "Trade a ten for ones, then trade down from the next place.",
+            "worked": "840 − 365 = 475. Take away the blocked minutes."
           },
           {
             "plate": "reach",
-            "prompt": "A thin sheet trembles 6 times in each burst. How many trembles are there in 7 bursts?",
-            "expression": "6 × 7",
-            "equation": "6 × 7 =",
-            "answer": 42,
-            "hint": "Think of 7 groups of 6, or count by 6s.",
-            "worked": "6 × 7 = 42. Seven bursts is seven groups of 6."
+            "prompt": "Each row of a stadium has 9 seats, and 7 rows are near the grain of rice. How many seats is that?",
+            "expression": "9 × 7",
+            "equation": "9 × 7 =",
+            "answer": 63,
+            "hint": "Use the multiplication fact.",
+            "worked": "9 × 7 = 63. Seven rows of 9 seats."
           },
           {
             "plate": "reach",
-            "prompt": "A microphone hears 9 bursts, and each burst has 4 ripples of air. How many ripples is that?",
-            "expression": "9 × 4",
-            "equation": "9 × 4 =",
-            "answer": 36,
-            "hint": "Count by 4s nine times, or think of the fact 9 × 4 = 36.",
-            "worked": "9 × 4 = 36. Nine bursts is nine groups of 4."
-          },
-          {
-            "plate": "change",
-            "prompt": "A filter blocks 56 test tones with the wrong pitch over 8 hours, the same number each hour. How many is that each hour?",
+            "prompt": "A path of 56 steps is split into 8 equal parts. How many steps are in each part?",
             "expression": "56 ÷ 8",
             "equation": "56 ÷ 8 =",
             "answer": 7,
-            "hint": "Think of the fact 8 × 7 = 56.",
-            "worked": "56 ÷ 8 = 7. Share 56 into 8 equal hours."
+            "hint": "Think of the matching multiplication fact.",
+            "worked": "56 ÷ 8 = 7. Share 56 steps into 8 equal parts."
           },
           {
             "plate": "change",
-            "prompt": "A kitchen makes 450 slow voice sounds and 365 sharp sounds in a day. How many sounds is that?",
-            "expression": "450 + 365",
-            "equation": "450 + 365 =",
-            "answer": 815,
-            "hint": "Add the ones, then the tens.",
-            "worked": "450 + 365 = 815. Add both kinds of sound."
+            "prompt": "Each pretend helium model needs 4 beads. How many beads do 9 models need?",
+            "expression": "4 × 9",
+            "equation": "4 × 9 =",
+            "answer": 36,
+            "hint": "Use the multiplication fact.",
+            "worked": "4 × 9 = 36. Nine models of 4 beads."
+          },
+          {
+            "plate": "change",
+            "prompt": "A shop has 458 coral beads and 367 grey-blue beads. How many beads is that in all?",
+            "expression": "458 + 367",
+            "equation": "458 + 367 =",
+            "answer": 825,
+            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
+            "worked": "458 + 367 = 825. Add both colors of beads."
           },
           {
             "plate": "notice",
-            "prompt": "A box hears 725 sounds in a week. Of those, 389 are single bangs. How many are not single bangs?",
-            "expression": "725 − 389",
-            "equation": "725 − 389 =",
-            "answer": 336,
-            "hint": "Trade 1 from the next place when you need to.",
-            "worked": "725 − 389 = 336. Take away the single bangs."
+            "prompt": "A box has 930 sticky-tack balls. Helpers use 478 of them. How many are left?",
+            "expression": "930 − 478",
+            "equation": "930 − 478 =",
+            "answer": 452,
+            "hint": "Trade a ten for ones, then trade down from the next place.",
+            "worked": "930 − 478 = 452. Take away the used balls."
           },
           {
             "plate": "notice",
-            "prompt": "In a test, 9 helpers each clap 6 times. How many claps is that in all?",
-            "expression": "6 × 9",
-            "equation": "6 × 9 =",
-            "answer": 54,
-            "hint": "Think of the fact 9 × 6 = 54.",
-            "worked": "6 × 9 = 54. Nine helpers is nine groups of 6."
-          },
-          {
-            "plate": "return",
-            "prompt": "A pot lid clangs 275 times at breakfast and 488 times at dinner. How many clangs is that?",
-            "expression": "275 + 488",
-            "equation": "275 + 488 =",
-            "answer": 763,
-            "hint": "Add the ones, then the tens.",
-            "worked": "275 + 488 = 763. Add both meals of clangs."
-          },
-          {
-            "plate": "return",
-            "prompt": "A pretend box is fooled 72 times over 9 weeks, the same number each week. How many times is that each week?",
+            "prompt": "A helper shares 72 beads equally among 9 clusters. How many beads are in each cluster?",
             "expression": "72 ÷ 9",
             "equation": "72 ÷ 9 =",
             "answer": 8,
-            "hint": "Think of the fact 9 × 8 = 72.",
-            "worked": "72 ÷ 9 = 8. Share 72 into 9 equal weeks."
+            "hint": "Think of the matching multiplication fact.",
+            "worked": "72 ÷ 9 = 8. Share 72 beads into 9 equal clusters."
+          },
+          {
+            "plate": "return",
+            "prompt": "The kitchen table has 6 saucers with 8 beads on each. How many beads is that in all?",
+            "expression": "6 × 8",
+            "equation": "6 × 8 =",
+            "answer": 48,
+            "hint": "Use the multiplication fact.",
+            "worked": "6 × 8 = 48. Six saucers of 8 beads."
+          },
+          {
+            "plate": "return",
+            "prompt": "A bowl holds 205 beads. The little one adds 397 more. How many beads are in the bowl now?",
+            "expression": "205 + 397",
+            "equation": "205 + 397 =",
+            "answer": 602,
+            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
+            "worked": "205 + 397 = 602. Add the new beads."
           },
           {
             "plate": "keep",
-            "prompt": "A switch clicks 42 times over 6 days, the same number each day. How many clicks is that each day?",
-            "expression": "42 ÷ 6",
-            "equation": "42 ÷ 6 =",
-            "answer": 7,
-            "hint": "Think of the fact 6 × 7 = 42.",
-            "worked": "42 ÷ 6 = 7. Share 42 into 6 equal days."
+            "prompt": "A model Sun gives out 6 units of light each minute. How many units is that in 9 minutes?",
+            "expression": "6 × 9",
+            "equation": "6 × 9 =",
+            "answer": 54,
+            "hint": "Use the multiplication fact.",
+            "worked": "6 × 9 = 54. Nine minutes of 6 units."
           },
           {
             "plate": "keep",
-            "prompt": "Some lamps are switched 903 times in all. Of those clicks, 478 turn a lamp off. How many clicks turn one on?",
-            "expression": "903 − 478",
-            "equation": "903 − 478 =",
-            "answer": 425,
-            "hint": "Trade 1 from the next place when you need to.",
-            "worked": "903 − 478 = 425. Take away the off clicks."
+            "prompt": "A pan starts with 1000 beads. Helpers move 654 of them to the other pan. How many beads are left?",
+            "expression": "1000 − 654",
+            "equation": "1000 − 654 =",
+            "answer": 346,
+            "hint": "Trade across the zeros one place at a time.",
+            "worked": "1000 − 654 = 346. Take away the moved beads."
           }
         ]
       }
@@ -1018,59 +1075,67 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "In the corner of a quiet living room, a lamp stands dark and still on a small wooden table. Little Wonderer claps twice, and with a soft click the lamp glows warmly. Behind it, a small grey box sits in the wall outlet, and Big Wonderer leans in to look at it closely. The box has no eyes and no buttons for the claps. Yet it seems to know exactly when two claps have happened. What could it be listening with?",
-            "prompt": "What do you think is listening inside?"
+            "passage": "On a cold morning, a beam of sunlight slants across the floor, and it feels warm on any hand held out in it. Where does all that warmth begin? The answer begins deep in the Sun, in the tiny middles of atoms, and a famous short equation, E = mc², explains how a little mass can become a great deal of energy.",
+            "prompt": "Where does the warmth begin?"
           },
           {
             "id": "reach",
-            "passage": "A clap squeezes the air, and that squeeze spreads out in every direction as a sound wave, like a ripple in a pond that you cannot see. Inside the box, a tiny microphone holds a thin, light sheet called a membrane, which sits just in front of a small metal plate. When the wave arrives, the sheet trembles in step with the air, and the changing gap between sheet and plate becomes a tiny, wiggling signal. An amplifier then makes that weak signal big enough to use.",
-            "prompt": "What part trembles when the sound wave arrives?"
+            "passage": "Every atom has a nucleus at its center, and it is astonishingly small. If an atom were as wide as a football stadium, its nucleus would be about as big as a grain of rice, with a thin cloud of electrons moving through the empty space around it. Even so, nearly all of the atom's mass is packed into that single speck.",
+            "prompt": "How big is the nucleus?"
           },
           {
             "id": "change",
-            "passage": "A clap is loud and sharp, and its loudest part can last only a few thousandths of a second before the sound fades. It also holds many different pitches at the very same moment. A long ahhh can swell slowly, like a rolling hill. A steady hum stays level. Many clapper switches use a filter. It works a little like a sieve for sound, letting through some of the pitches in the snap of a clap. A loudness check then decides whether a sound is big enough to count.",
-            "prompt": "What makes a clap different from a long vowel or a hum?"
+            "passage": "A nucleus is a tight bunch of protons, and most kinds of atoms have neutrons there too. Protons carry a positive electric charge, while neutrons carry none. The number of protons decides which element an atom belongs to, so one proton means hydrogen, two mean helium, six mean carbon and 79 mean gold. Light nuclei often have about as many neutrons as protons, but heavy ones need extra neutrons.",
+            "prompt": "What does the proton count decide?"
           },
           {
             "id": "notice",
-            "passage": "One loud bang is not enough to flip a lamp, because doors slam, pans drop and dogs bark many times a day. When the box hears the first sharp sound, it starts a short timer, a bit like turning a sand timer over. If a second sharp sound arrives at the right pace, before the timer ends, the box counts a double clap and acts on it. In many designs, that window is about a second or two. If the timer runs out first, the box forgets the first sound completely and goes back to waiting.",
-            "prompt": "Why does the box wait for a second sharp sound?"
+            "passage": "Here is a puzzle: protons all carry a positive charge, and positive charges push each other apart. Something stronger must hold a nucleus together, and that something is the strong force. It pulls protons and neutrons toward one another more powerfully than the electric push, but only across a distance about as wide as the nucleus itself. Neutrons add this glue without adding any push.",
+            "prompt": "Why does a nucleus not fly apart?"
           },
           {
             "id": "return",
-            "passage": "At the kitchen table, Big Wonderer stretches plastic wrap tightly over a bowl and sprinkles on a few grains of rice. When a wooden spoon gently taps a pot lid nearby, the rice may hop, so the wrap plays the part of the microphone's membrane. The little one sets an egg timer to stand in for the box's timing window, and a clicky pen waits to play the switch. Then the lid clangs twice, and the pretend box is fooled. It checks only the pattern of sharp sounds and never asks who or what made them.",
-            "prompt": "What kinds of sounds could fool a clapper switch?"
+            "passage": "At the kitchen table, Big Wonderer sets a grain of rice in the middle of a big paper circle, so that the rice stands for a nucleus and the circle stands for the whole atom. The little one presses two coral beads and two grey-blue beads into a pretend helium nucleus. Sticky tack holds beads that touch, a bit like the strong force, while beads held apart are not joined, because the real glue reaches only a tiny distance.",
+            "prompt": "What happens when beads are held apart?"
           },
           {
             "id": "keep",
-            "passage": "After a good pair of claps, the box remembers “on,” just like a pen that stays clicked out. Some clappers use a magnet switch, in which a coil of wire becomes a small magnet and pulls a springy metal arm down until two contacts touch. Others use a triac, a switch made of silicon that has nothing to move at all. Either way, a small circuit keeps the lamp on until the next pair of claps arrives. A real plug-in box like this should only ever be opened by an expert. What secret pattern of sounds would you choose?",
-            "prompt": "What secret pattern would you pick?"
+            "passage": "Now picture four hydrogen nuclei joining, in several steps, into one helium nucleus, a joining called fusion. Two of the four protons turn into neutrons along the way. The helium has a hair less mass than the four hydrogen nuclei did, and that missing mass leaves as energy, mostly light and heat. Albert Einstein's equation, E = mc², tells how much: because c, the speed of light, is enormous and is multiplied by itself, even a tiny bit of mass is worth a huge amount of energy. That is how the Sun turns about four million tonnes of itself into sunshine every second.",
+            "prompt": "Where did the missing mass go?"
           }
         ],
         "words": [
           {
-            "word": "microphone",
-            "meaning": "a tiny ear that turns sound into an electric signal"
+            "word": "nucleus",
+            "meaning": "the tiny middle of an atom, made of protons and usually neutrons"
           },
           {
-            "word": "membrane",
-            "meaning": "a thin sheet that trembles when a sound wave reaches it"
+            "word": "proton",
+            "meaning": "a nucleus particle with a positive electric charge"
           },
           {
-            "word": "amplifier",
-            "meaning": "a circuit part that makes a weak signal stronger"
+            "word": "neutron",
+            "meaning": "a nucleus particle with no electric charge"
           },
           {
-            "word": "filter",
-            "meaning": "a part that lets some sounds through and holds back others"
+            "word": "electron",
+            "meaning": "a tiny particle with a negative charge found around the nucleus"
           },
           {
-            "word": "magnet",
-            "meaning": "a piece of metal that pulls on iron"
+            "word": "charge",
+            "meaning": "an electric property that can push or pull"
           },
           {
-            "word": "triac",
-            "meaning": "a silicon switch with no moving parts"
+            "word": "mass",
+            "meaning": "the amount of matter in something"
+          },
+          {
+            "word": "energy",
+            "meaning": "the ability to make things move, glow and get warm"
+          },
+          {
+            "word": "fusion",
+            "meaning": "small nuclei joining into a bigger one"
           }
         ]
       },
@@ -1078,209 +1143,195 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A helper claps 3482 times in the morning and 2767 times in the afternoon. How many claps is that in all?",
-            "expression": "3482 + 2767",
-            "equation": "3482 + 2767 =",
-            "answer": 6249,
+            "prompt": "A sunny window gets 4825 minutes of sunlight in one season and 3967 minutes in the next. How many minutes is that in all?",
+            "expression": "4825 + 3967",
+            "equation": "4825 + 3967 =",
+            "answer": 8792,
             "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "3482 + 2767 = 6249. Add both parts of the day."
+            "worked": "4825 + 3967 = 8792. Add both seasons of sunlight."
           },
           {
             "plate": "wake",
-            "prompt": "A toy shop flips a lamp 8015 times in a long test. Of those flips, 3468 are by hand and the rest are by claps. How many are by claps?",
-            "expression": "8015 − 3468",
-            "equation": "8015 − 3468 =",
-            "answer": 4547,
-            "hint": "Trade across zeros one place at a time.",
-            "worked": "8015 − 3468 = 4547. Take away the flips by hand."
+            "prompt": "Without clouds, a window could get 9100 minutes of sunlight in a season. Clouds block 4685 of those minutes. How many minutes of light come through?",
+            "expression": "9100 − 4685",
+            "equation": "9100 − 4685 =",
+            "answer": 4415,
+            "hint": "Trade across the zeros one place at a time.",
+            "worked": "9100 − 4685 = 4415. Take away the blocked minutes."
           },
           {
             "plate": "reach",
-            "prompt": "Sound travels about 343 metres in one second. How far does it go in 9 seconds?",
-            "expression": "343 × 9",
-            "equation": "343 × 9 =",
-            "answer": 3087,
-            "hint": "Think 343 times 10, then take away one 343.",
-            "worked": "343 × 9 = 3087. Nine seconds is nine jumps of 343."
+            "prompt": "A pretend stadium has 8 sections of 1125 seats each. How many seats is that in all?",
+            "expression": "1125 × 8",
+            "equation": "1125 × 8 =",
+            "answer": 9000,
+            "hint": "Think 1125 times 8 as 1000 times 8 plus 125 times 8.",
+            "worked": "1125 × 8 = 9000. Eight sections of 1125 seats."
           },
           {
             "plate": "reach",
-            "prompt": "A membrane trembles 1200 times each second for a high note. How many trembles is that in 6 seconds?",
-            "expression": "1200 × 6",
-            "equation": "1200 × 6 =",
-            "answer": 7200,
-            "hint": "Use the fact 12 × 6 = 72, then fit in the zeros.",
-            "worked": "1200 × 6 = 7200. Six seconds is six groups of 1200."
+            "prompt": "A path of 4200 steps is split into 6 equal parts. How many steps are in each part?",
+            "expression": "4200 ÷ 6",
+            "equation": "4200 ÷ 6 =",
+            "answer": 700,
+            "hint": "Use the fact 42 ÷ 6 = 7, then fit in the zeros.",
+            "worked": "4200 ÷ 6 = 700. Share 4200 steps into 6 equal parts."
           },
           {
             "plate": "change",
-            "prompt": "A filter blocks 7200 test tones with the wrong pitch over 8 days, the same number each day. How many is that each day?",
-            "expression": "7200 ÷ 8",
-            "equation": "7200 ÷ 8 =",
+            "prompt": "A bead shop packs 875 beads in each box. How many beads are in 9 boxes?",
+            "expression": "875 × 9",
+            "equation": "875 × 9 =",
+            "answer": 7875,
+            "hint": "Think 875 times 10, then take away one 875.",
+            "worked": "875 × 9 = 7875. Nine boxes of 875 beads."
+          },
+          {
+            "plate": "change",
+            "prompt": "A shop has 6482 coral beads and 2859 grey-blue beads. How many beads is that in all?",
+            "expression": "6482 + 2859",
+            "equation": "6482 + 2859 =",
+            "answer": 9341,
+            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
+            "worked": "6482 + 2859 = 9341. Add both colors of beads."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A tub holds 7003 sticky-tack balls. Helpers use 3548 of them. How many are left?",
+            "expression": "7003 − 3548",
+            "equation": "7003 − 3548 =",
+            "answer": 3455,
+            "hint": "Trade across the zeros one place at a time.",
+            "worked": "7003 − 3548 = 3455. Take away the used balls."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A helper shares 7200 beads equally among 9 clusters. How many beads are in each cluster?",
+            "expression": "7200 ÷ 9",
+            "equation": "7200 ÷ 9 =",
+            "answer": 800,
+            "hint": "Use the fact 72 ÷ 9 = 8, then fit in the zeros.",
+            "worked": "7200 ÷ 9 = 800. Share 7200 beads into 9 equal clusters."
+          },
+          {
+            "plate": "return",
+            "prompt": "A kitchen drawer holds 2468 beads and a bag holds 3759 more. How many beads is that in all?",
+            "expression": "2468 + 3759",
+            "equation": "2468 + 3759 =",
+            "answer": 6227,
+            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
+            "worked": "2468 + 3759 = 6227. Add both sets of beads."
+          },
+          {
+            "plate": "return",
+            "prompt": "A helper packs 6300 beads equally into 7 saucers. How many beads are in each saucer?",
+            "expression": "6300 ÷ 7",
+            "equation": "6300 ÷ 7 =",
             "answer": 900,
-            "hint": "Use the fact 72 ÷ 8 = 9, then fit in the zeros.",
-            "worked": "7200 ÷ 8 = 900. Share 7200 into 8 equal days."
-          },
-          {
-            "plate": "change",
-            "prompt": "A busy house makes 4650 slow voice sounds and 3875 sharp sounds in a month. How many sounds is that?",
-            "expression": "4650 + 3875",
-            "equation": "4650 + 3875 =",
-            "answer": 8525,
-            "hint": "Add the ones, then the tens.",
-            "worked": "4650 + 3875 = 8525. Add both kinds of sound."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A box hears 9100 sounds in a year. Of those, 4875 are single bangs. How many are not single bangs?",
-            "expression": "9100 − 4875",
-            "equation": "9100 − 4875 =",
-            "answer": 4225,
-            "hint": "Trade across the zeros one place at a time.",
-            "worked": "9100 − 4875 = 4225. Take away the single bangs."
-          },
-          {
-            "plate": "notice",
-            "prompt": "In a big test, 9 helpers each clap 450 times. How many claps is that in all?",
-            "expression": "450 × 9",
-            "equation": "450 × 9 =",
-            "answer": 4050,
-            "hint": "Think 450 times 10, then take away one 450.",
-            "worked": "450 × 9 = 4050. Nine helpers is nine groups of 450."
-          },
-          {
-            "plate": "return",
-            "prompt": "A pot lid clangs 5362 times in one season and 2849 times in the next. How many clangs is that?",
-            "expression": "5362 + 2849",
-            "equation": "5362 + 2849 =",
-            "answer": 8211,
-            "hint": "Add the ones, then the tens.",
-            "worked": "5362 + 2849 = 8211. Add both seasons of clangs."
-          },
-          {
-            "plate": "return",
-            "prompt": "A pretend box is fooled 8400 times over 6 weeks, the same number each week. How many times is that each week?",
-            "expression": "8400 ÷ 6",
-            "equation": "8400 ÷ 6 =",
-            "answer": 1400,
-            "hint": "Use the fact 84 ÷ 6 = 14, then fit in the zeros.",
-            "worked": "8400 ÷ 6 = 1400. Share 8400 into 6 equal weeks."
+            "hint": "Use the fact 63 ÷ 7 = 9, then fit in the zeros.",
+            "worked": "6300 ÷ 7 = 900. Share 6300 beads into 7 equal saucers."
           },
           {
             "plate": "keep",
-            "prompt": "A switch clicks 4320 times over 8 weeks, the same number each week. How many clicks is that each week?",
-            "expression": "4320 ÷ 8",
-            "equation": "4320 ÷ 8 =",
-            "answer": 540,
-            "hint": "Split 4320 into 4000 and 320, then divide each by 8.",
-            "worked": "4320 ÷ 8 = 540. Share 4320 into 8 equal weeks."
+            "prompt": "A pretend model Sun gives out 925 units of light each hour. How many units is that in 8 hours?",
+            "expression": "925 × 8",
+            "equation": "925 × 8 =",
+            "answer": 7400,
+            "hint": "Think 900 times 8 plus 25 times 8.",
+            "worked": "925 × 8 = 7400. Eight hours of 925 units."
           },
           {
             "plate": "keep",
-            "prompt": "Some lamps are switched 9003 times in all. Of those clicks, 4678 turn a lamp off. How many clicks turn one on?",
-            "expression": "9003 − 4678",
-            "equation": "9003 − 4678 =",
-            "answer": 4325,
+            "prompt": "A pan starts with 9000 beads. Helpers lift out 4376 of them. How many beads are left?",
+            "expression": "9000 − 4376",
+            "equation": "9000 − 4376 =",
+            "answer": 4624,
             "hint": "Trade across the zeros one place at a time.",
-            "worked": "9003 − 4678 = 4325. Take away the off clicks."
+            "worked": "9000 − 4376 = 4624. Take away the lifted beads."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "lab-page"
+    "quiz-cards"
   ],
-  "labPage": {
-    "materials": [
-      "plastic wrap and a big bowl",
-      "a few grains of rice",
-      "an all-metal pot lid, wooden spoon",
-      "a clicky ballpoint pen",
-      "a clock that shows seconds",
-      "paper and a pencil",
-      "a helper"
+  "quiz": {
+    "title": "Four looks at a nucleus",
+    "intro": "Think about the tiny middle of an atom.",
+    "questions": [
+      {
+        "id": "tiny",
+        "prompt": "Nucleus in a stadium atom?",
+        "choices": [
+          "A grain of rice",
+          "A beach ball",
+          "The whole atom"
+        ],
+        "answerIndex": 0,
+        "answer": "A grain of rice in the middle."
+      },
+      {
+        "id": "parts",
+        "prompt": "What names an element?",
+        "choices": [
+          "Its proton count",
+          "Its color",
+          "Its neutron count"
+        ],
+        "answerIndex": 0,
+        "answer": "Hydrogen has 1 proton, helium has 2."
+      },
+      {
+        "id": "glue",
+        "prompt": "What holds the nucleus?",
+        "choices": [
+          "The strong force",
+          "A tiny rubber band",
+          "Sunlight"
+        ],
+        "answerIndex": 0,
+        "answer": "The strong force pulls the pieces close."
+      },
+      {
+        "id": "energy",
+        "prompt": "Missing mass becomes what?",
+        "choices": [
+          "Light and heat",
+          "More protons",
+          "A bigger rock"
+        ],
+        "answerIndex": 0,
+        "answer": "Energy, like light and heat."
+      }
     ]
   },
   "titleCard": {
     "eyebrow": "Wonder Daily",
-    "title": "Two Claps, One Click",
-    "line": "A tiny microphone, a timer and a switch.",
+    "title": "The Tiny Heart of an Atom",
+    "line": "Protons, neutrons, a strong glue and E = mc².",
     "plate": "wake"
   },
   "poem": {
-    "title": "Standing Room Only",
+    "title": "A Bill for the Cat",
     "lines": [
-      "Admission cost one carrot stick",
-      "for Little Wonderer’s magic trick.",
-      "Big Wonderer paid and had to stand.",
-      "The carrot got the chair.",
-      "“The box forgets one lonely clap.",
-      "It wants a quick, sharp pair.”",
+      "Who pays for the warm patch that falls on the mat?",
+      "Big Wonderer writes out a bill for the cat.",
       "",
-      "Clap CLAP. The lamp went out. Then CRUNCH.",
-      "Since when did dark have jaws?",
-      "A gulp. A burp. A little voice",
-      "said, “Now for some applause!”",
+      "One gently warmed belly. One gently warmed nose.",
+      "A charge for the snug little gaps between toes.",
       "",
-      "Clap CLAP. The lamp came on. A bow.",
-      "A grin one carrot wide.",
-      "“Encore! I’ve got a Brussels sprout.”",
-      "“I’m full,” the grin replied."
+      "“It’s paid,” Little Wonderer says. “In the Sun,",
+      "four hydrogen middles have joined into one.",
+      "The helium weighs just a whisker less.",
+      "That whisker paid cash for your nap, I’d guess.”",
+      "",
+      "The cat tucks the bill in a fold of warm fur",
+      "and tips them exactly one rumbling purr."
     ],
     "drawing": {
-      "src": "assets/how-a-clapper-light-switch-works/poem.jpg",
-      "alt": "A loose black-ink drawing of a small table lamp glowing on an upturned crate like a tiny stage. A grinning rabbit sits upright in a kitchen chair holding a carrot stick. Little Wonderer stands beside the crate pointing at the lamp, and Big Wonderer stands behind the chair, leaning in."
+      "src": "assets/inside-the-atomic-nucleus/poem.jpg",
+      "alt": "A loose black-ink drawing of a plump cat curled asleep on a small square mat in a slanting patch of window sunlight. Little Wonderer stands on the left pointing at the sunny patch, and Big Wonderer stands on the right, leaning in with a long scribbled receipt strip."
     }
-  },
-  "quiz": {
-    "title": "Four looks at a clapper",
-    "intro": "Think about how a little box listens.",
-    "questions": [
-      {
-        "id": "ear",
-        "prompt": "What listens to a clap?",
-        "choices": [
-          "A microphone",
-          "A tiny lamp",
-          "A big drum"
-        ],
-        "answerIndex": 0,
-        "answer": "A tiny microphone with a thin sheet."
-      },
-      {
-        "id": "sharp",
-        "prompt": "Which sound is a quick spike?",
-        "choices": [
-          "A clap",
-          "A steady hum",
-          "A slow ahhh"
-        ],
-        "answerIndex": 0,
-        "answer": "A clap is loud, sharp and quick."
-      },
-      {
-        "id": "window",
-        "prompt": "Why wait for two claps?",
-        "choices": [
-          "One bang may be a pan",
-          "Lamps like waiting",
-          "Claps are quiet"
-        ],
-        "answerIndex": 0,
-        "answer": "One bang could be a door or a pan."
-      },
-      {
-        "id": "latch",
-        "prompt": "What keeps the lamp on?",
-        "choices": [
-          "A box that remembers",
-          "A bigger clap",
-          "A longer cord"
-        ],
-        "answerIndex": 0,
-        "answer": "The box remembers on until the next pair."
-      }
-    ]
   }
 }
