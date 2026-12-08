@@ -514,7 +514,7 @@
           },
           {
             "id": "return",
-            "passage": "Will one more squeeze empty it? They squeeze harder. A few drops fall. The sponge is still damp. Tiny holes keep some water.",
+            "passage": "Will one more squeeze empty it? You squeeze harder. A few drops fall. The sponge is still damp. Tiny holes keep some water.",
             "prompt": "Does a squeeze empty a sponge?"
           },
           {
@@ -1028,7 +1028,7 @@
         "words": [
           {
             "word": "porous",
-            "meaning": "full of tiny holes that let liquid or air pass through"
+            "meaning": "full of tiny holes or spaces"
           },
           {
             "word": "cellulose",
