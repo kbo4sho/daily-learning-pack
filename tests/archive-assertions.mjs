@@ -72,6 +72,14 @@ export async function assertPublishedMornings(root, previousDays) {
       archive.days.map((day) => `${prefix}days/${day.slug}/`),
       `${file} shelf links to every approved morning in archive order`,
     );
+    assert.ok(
+      [...html.matchAll(/<a\b[^>]*>/g)].some((match) =>
+        /\bhref="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/"/.test(
+          match[0],
+        ),
+      ),
+      `${file} has an <a> whose href is exactly https://kbo4sho.github.io/wonder-world-play/`,
+    );
   }
   return archive;
 }
