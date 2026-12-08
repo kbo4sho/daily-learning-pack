@@ -1,33 +1,29 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "inside-the-atomic-nucleus",
-  "topic": "inside the atomic nucleus",
-  "why": "Following a tiny nucleus from protons and neutrons to the Sun's light helps your child explain how a little mass can become a lot of energy.",
-  "teaser": "Shrink into an atom's tiny middle, count protons and neutrons, meet the strong glue that holds them together and see how a hair of lost mass becomes the Sun's light.",
+  "slug": "a-kitchen-sponge-2026-12-08",
+  "topic": "inside a kitchen sponge",
+  "why": "Tracing water into and out of a sponge helps your child explain an everyday change using a hidden structure.",
+  "teaser": "Peek into a kitchen sponge's hidden rooms, watch water climb uphill, squeeze out only some of it and meet the crystals that made the holes.",
   "aliases": [
-    "atom",
-    "nucleus",
-    "atomic nucleus",
-    "protons and neutrons",
-    "strong force",
-    "E=mc2",
-    "e equals mc squared",
-    "mass and energy",
-    "how the sun shines",
-    "nuclear fusion"
+    "kitchen sponge",
+    "sponge holes",
+    "capillary action",
+    "squeezing a sponge",
+    "pores",
+    "cellulose sponge"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "pattern-detective",
+  "mathTemplate": "groups-and-arrays",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "skip-next",
-      "skip-missing"
+      "equal-groups",
+      "array"
     ],
     "format": "curiosity-day"
   },
@@ -36,535 +32,460 @@
     8
   ],
   "editionLabel": "Wonder Daily",
-  "wonderLabel": "Nucleus",
-  "title": "The Tiny Heart of an Atom",
-  "question": "What is packed into an atom's tiny middle, and what does E = mc² have to do with it?",
-  "idea": "An atom's nucleus is a tiny bunch of protons, usually with neutrons, held together by the strong force. A helium nucleus has a hair less mass than its separate pieces, and E = mc² says that missing mass is energy, which is how the Sun makes light.",
+  "wonderLabel": "Sponge",
+  "title": "The Secret Rooms of a Sponge",
+  "question": "Where does the water go when a sponge soaks it up, and why is a squeezed sponge still damp?",
+  "idea": "A cellulose sponge is mostly connected holes. Narrow holes pull water in and upward by capillary action, a squeeze mostly empties the bigger holes while the tiniest holes keep some water, and in many sponges the holes were left behind by salt crystals that melted and washed out.",
   "curiosity": {
-    "intro": "Follow a sunbeam's warmth down into a tiny nucleus. Count its pieces, find the glue that holds them and see how a hair of lost mass becomes light.",
-    "carryForward": "Next time you feel sunshine, remember that it began as tiny nuclei joining in the Sun.",
+    "intro": "Open up a sponge in your mind: a maze of rooms with doorways. Then watch water climb, squeeze out only some of it, and find out where the holes came from.",
+    "carryForward": "Next time you squeeze a sponge, notice how much water comes out the second time, and how the sponge feels afterward.",
     "questions": [
       {
-        "id": "tiny",
+        "id": "rooms",
         "plate": "reach",
-        "question": "How small is the middle of an atom?",
-        "notice": "Find the tiny grain in the middle of the big lawn. What is it made of in the little circle?",
-        "say": "The floor, the mat and your hand are made of atoms, and each atom has a tiny middle called the nucleus. A thin cloud of electrons moves around it. If an atom were as wide as a football stadium, its nucleus would be about a grain of rice in the center. Yet nearly all of the atom's mass is packed into that speck.",
-        "try": "Put one grain of rice on the ground in the middle of a big open space, like a park. If the rice were a nucleus, its atom would be about as wide as a football field. How many of your steps does it take to walk from the rice to where the atom's edge would be?"
+        "question": "What is inside a kitchen sponge?",
+        "notice": "Find the cut face of the sponge. Look for the widest hole, the tiniest hole and the thin walls between them.",
+        "say": "A dry cellulose sponge is mostly air. Its holes, called pores, come in many sizes, and many of them open into their neighbors, like a maze of rooms with doorways. That connected maze lets water travel deep inside. The thin walls are cellulose, a plant fiber that likes water.",
+        "try": "Ask your helper to cut a new, clean sponge in half with blunt scissors. Look at the cut face with a magnifying glass. How many different hole sizes can you spot? Wash your hands afterward, and keep the sponge away from your mouth."
       },
       {
-        "id": "parts",
+        "id": "climb",
         "plate": "change",
-        "question": "What is a nucleus made of?",
-        "notice": "Find the lone coral bead and the four-bead cluster. How many coral and how many grey-blue beads are in the cluster?",
-        "say": "Every nucleus has protons, and most kinds of atoms have neutrons too. Protons carry a positive electric charge, and neutrons carry no charge. The number of protons decides which element an atom is: one makes hydrogen, two make helium, six make carbon and 79 make gold. Light atoms often have about as many neutrons as protons, and heavy atoms have more.",
-        "try": "Pick one color of bead, button or dough ball for protons and another color for neutrons. Build hydrogen with 1 proton, helium with 2 protons and 2 neutrons, and carbon with 6 and 6. Which color do you count to name each element?"
+        "question": "Why does water climb into a dry sponge?",
+        "notice": "Look at the dark patch on the sponge. Is its top edge flat or ragged? Which part of the sponge is still dry?",
+        "say": "Water sticks to the walls of the pores, and water also pulls on itself at its surface. In a narrow hole, those two pulls drag a thin thread of water along the wall, even upward. This is capillary action. The narrower the hole, the stronger the pull. A dry surface can be slow to wet, so a first drop may sit like a bead before it sinks in.",
+        "try": "Pour a thumb's depth of water into a shallow dish, then stand a dry sponge on its short end in the water. Every minute, say how many finger-widths the dark patch has climbed. Does it climb as fast at the end as at the start?"
       },
       {
-        "id": "glue",
+        "id": "squeeze",
         "plate": "notice",
-        "question": "What holds a nucleus together?",
-        "notice": "Look at where the golden sheen shows. Which beads touch, and which beads sit apart?",
-        "say": "Protons all have a positive charge, and positive charges push each other apart. So why does a nucleus stay in one piece? The strong force pulls protons and neutrons together harder than the push does. It works like glue, but only across a tiny distance, about the width of the nucleus. Neutrons add glue without adding any push.",
-        "try": "Roll two small balls of sticky tack. Press them together, then hold them a finger's width apart. Which way are they stuck, and which way are they not? The strong force is a bit like that: it pulls pieces together when they are very close."
+        "question": "Why is a squeezed sponge still damp?",
+        "notice": "Compare the two sponges. Which sponge is dripping? What tells you the other one was squeezed?",
+        "say": "A squeeze shrinks the pores and pushes water out through the open ones, so water usually leaves the bigger, open holes more easily. The tiniest holes hold on, using the same pull that filled them. A squeeze can not empty them all, so some water stays. When you let go, the sponge springs back and pulls in air, or water if it sits in a dish.",
+        "try": "Soak a sponge in a bowl of water, lift it out and hold it over the bowl. Squeeze once, hard. Then squeeze again, harder. Is it dry? Next, squeeze it under the water. Do you see any air bubbles escape? Now let go while it is still underwater. Lift it out and squeeze it over the bowl."
       },
       {
-        "id": "energy",
+        "id": "made",
         "plate": "keep",
-        "question": "How can a tiny bit of mass become energy?",
-        "notice": "Find the two pans. Which one sits higher, the loose beads or the joined cluster?",
-        "say": "Albert Einstein found that mass and energy are two forms of one thing, and he wrote it as E = mc². E is energy, m is mass, and c is the speed of light. Light is so fast that c times c is gigantic, so a tiny bit of mass is worth a huge amount of energy. In the Sun, four hydrogen nuclei join, in several steps, into one helium nucleus that has a hair less mass. The missing bit leaves as energy, mostly light and heat.",
-        "try": "Hold a hand near a sunny window and feel the warmth. Never look straight at the Sun. That warmth began when tiny nuclei joined deep inside the Sun. Say E equals m times c times c out loud. Why can a very tiny m still make a big E?"
+        "question": "How did the holes get into a sponge?",
+        "notice": "Find the crystals in the paste. Which crystals are big, and which are tiny? Now find the holes in the finished slice.",
+        "say": "To make many cellulose sponges, a factory stirs a thick plant-fiber paste together with crystals of a special salt. When the paste is heated, it sets, and the crystals melt and wash out. Each crystal leaves a hole about its own size. Big crystals make big holes, and fine crystals make fine holes. At home, you can watch table salt dissolve and then form crystals again as the water dries.",
+        "try": "Stir a pinch of table salt into a little room-temperature water until it dissolves. Put a few drops on a dark plate and wait a day. Where did the salt go, and what do you see on the plate? Do not taste it, and keep the plate away from small children."
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/inside-the-atomic-nucleus/01-wake.jpg",
-      "original": "assets/inside-the-atomic-nucleus/01-wake.png",
-      "foldSrc": "assets/inside-the-atomic-nucleus/01-wake-fold.jpg",
-      "title": "A warm beam",
-      "alt": "A calm living-room corner on a winter morning. A beam of sunlight from a tall window falls across the wooden floor, and a small pale sun hangs low over a snowy field outside. Little Wonderer stands near the window pointing toward the window while Big Wonderer leans in behind.",
-      "caption": "A sunbeam feels warm on a cold morning. Where does that warmth begin?"
+      "src": "assets/a-kitchen-sponge-2026-12-08/01-wake.jpg",
+      "original": "assets/a-kitchen-sponge-2026-12-08/01-wake.png",
+      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/01-wake-fold.jpg",
+      "title": "A drop that waits",
+      "alt": "Two round cream Wonderers on a sunny kitchen counter study a new yellow sponge with one clear water drop sitting on top; the small one points at it.",
+      "caption": "A drop sits on a dry sponge. Where will it go?"
     },
     {
       "id": "reach",
-      "src": "assets/inside-the-atomic-nucleus/02-reach.jpg",
-      "original": "assets/inside-the-atomic-nucleus/02-reach.png",
-      "foldSrc": "assets/inside-the-atomic-nucleus/02-reach-fold.jpg",
-      "title": "A grain in a stadium",
-      "alt": "A huge round green lawn seen from above, like a stadium field with pale curved stands around it and trees outside. A single tiny grain sits in the exact center. In a small circle in the lower right corner, the grain is enlarged to show a tight cluster of coral and grey-blue beads.",
-      "caption": "If an atom were a stadium, its nucleus would be a grain of rice in the center."
+      "src": "assets/a-kitchen-sponge-2026-12-08/02-reach.jpg",
+      "original": "assets/a-kitchen-sponge-2026-12-08/02-reach.png",
+      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/02-reach-fold.jpg",
+      "title": "Mostly holes",
+      "alt": "A yellow sponge cut open to show many holes of different sizes joined together, with a round inset magnifying the thin walls between them.",
+      "caption": "Cut open, a sponge is mostly holes, joined like rooms."
     },
     {
       "id": "change",
-      "src": "assets/inside-the-atomic-nucleus/03-change.jpg",
-      "original": "assets/inside-the-atomic-nucleus/03-change.png",
-      "foldSrc": "assets/inside-the-atomic-nucleus/03-change-fold.jpg",
-      "title": "Two kinds of pieces",
-      "alt": "Three bead models stand in a row on a wooden table. On the left, one coral bead sits alone. In the middle, four beads touch in a tight cluster, two coral and two grey-blue. On the right, a larger, tight, roundish cluster mixes many coral and grey-blue beads.",
-      "caption": "Coral beads are protons and grey-blue beads are neutrons. The proton count names the element."
+      "src": "assets/a-kitchen-sponge-2026-12-08/03-change.jpg",
+      "original": "assets/a-kitchen-sponge-2026-12-08/03-change.png",
+      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/03-change-fold.jpg",
+      "title": "The slow climb",
+      "alt": "A dry yellow sponge standing in a shallow dish of water, with the upper part still pale and the lower part dark where water has climbed.",
+      "caption": "Water climbs the sponge, fast at first, then slower."
     },
     {
       "id": "notice",
-      "src": "assets/inside-the-atomic-nucleus/04-notice.jpg",
-      "original": "assets/inside-the-atomic-nucleus/04-notice.png",
-      "foldSrc": "assets/inside-the-atomic-nucleus/04-notice-fold.jpg",
-      "title": "The strong glue",
-      "alt": "On pale paper, two coral beads sit apart with a gap between them, each with a faint pale-coral shimmer on the side facing the other. A single grey-blue bead rests alone in the middle. On the right, a tight cluster of coral and grey-blue beads presses together with a warm golden sheen only where they touch.",
-      "caption": "Touching beads share a golden glue. Beads held apart have none, and the coral ones push away."
+      "src": "assets/a-kitchen-sponge-2026-12-08/04-notice.jpg",
+      "original": "assets/a-kitchen-sponge-2026-12-08/04-notice.png",
+      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/04-notice-fold.jpg",
+      "title": "The squeeze",
+      "alt": "Two sponges on a tray over a bowl: a full one drips water into the bowl, and a squeezed one beside it is crumpled but still damp.",
+      "caption": "Squeeze hard and most water leaves, but some stays."
     },
     {
       "id": "return",
-      "src": "assets/inside-the-atomic-nucleus/05-return.jpg",
-      "original": "assets/inside-the-atomic-nucleus/05-return.png",
-      "foldSrc": "assets/inside-the-atomic-nucleus/05-return-fold.jpg",
-      "title": "A bead nucleus",
-      "alt": "Big Wonderer and Little Wonderer sit at a wooden kitchen table. A big sheet of pale paper has a round pencil circle with one grain of rice at its center. Beside it are a saucer of coral beads, a saucer of grey-blue beads, a small saucer with a four-bead cluster and a lump of sticky tack.",
-      "caption": "If the rice is the nucleus, its atom is a stadium wide. Tack joins touching beads, like the strong glue."
+      "src": "assets/a-kitchen-sponge-2026-12-08/05-return.jpg",
+      "original": "assets/a-kitchen-sponge-2026-12-08/05-return.png",
+      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/05-return-fold.jpg",
+      "title": "Not every drop",
+      "alt": "A small and a big round cream Wonderer sit at a table, thinking, with a damp sponge on a plate and a sponge floating in a bowl of water.",
+      "caption": "The Wonderers check their guess: did the squeeze get every drop?"
     },
     {
       "id": "keep",
-      "src": "assets/inside-the-atomic-nucleus/06-keep.jpg",
-      "original": "assets/inside-the-atomic-nucleus/06-keep.png",
-      "foldSrc": "assets/inside-the-atomic-nucleus/06-keep-fold.jpg",
-      "title": "A hair lighter",
-      "alt": "A small brass balance scale on a wooden table in front of a sunny window. The left pan holds four loose beads, two coral and two grey-blue (the pieces of a helium nucleus), and sits lower. The right pan holds the same four beads joined in a tight cluster and sits slightly higher. A few pale-gold wisps of light drift up above it.",
-      "caption": "Two protons and two neutrons apart have a hair more mass than joined as helium. The tilt is drawn big to show it."
+      "src": "assets/a-kitchen-sponge-2026-12-08/06-keep.jpg",
+      "original": "assets/a-kitchen-sponge-2026-12-08/06-keep.png",
+      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/06-keep-fold.jpg",
+      "title": "Holes on purpose",
+      "alt": "A pale lump of paste studded with clear salt crystals sits beside a finished yellow sponge whose holes are about the sizes of the crystals.",
+      "caption": "Crystals once filled the holes of many sponges."
     }
   ],
   "reading": {
-    "title": "The tiny heart of an atom",
+    "title": "The secret rooms of a sponge",
     "coverPlate": "wake",
-    "coverText": "Shrink into an atom's tiny middle, count its pieces and follow a hair of lost mass into the Sun's light.",
+    "coverText": "A drop that waits, a maze of rooms with doorways, water that climbs uphill and a squeeze that leaves some behind. Peek inside a kitchen sponge.",
     "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "A warm beam",
-        "passage": "On a cold morning, a beam of sunlight slants across the floor. Little Wonderer holds out a hand and feels the warmth, while Big Wonderer leans in and wonders where all that warmth begins. The answer begins deep in the Sun, in the tiny middles of atoms. A famous short equation, E = mc², tells how.",
-        "prompt": "Where do you think the Sun's warmth comes from?",
+        "title": "A drop that waits",
+        "passage": "At the kitchen sink, Big Wonderer hands the little one a brand-new, dry sponge. It feels stiff and light. Little Wonderer lets one drop of water fall on it. The drop does not vanish. It sits on top like a glassy bead for a moment, and then it sinks in. A dry surface can be slow to wet.",
+        "prompt": "Where did the drop go, and why did it wait?",
         "foldable": {
-          "heading": "A warm beam",
-          "body": "A sunbeam feels warm on a cold morning. Where does the warmth begin? Deep in the Sun, tiny nuclei join and release energy. E = mc² tells how much."
+          "heading": "A drop that waits",
+          "body": "A drop on a dry sponge can sit like a bead for a moment. Then it sinks in, and the sponge gets darker."
         }
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "A grain in a stadium",
-        "passage": "Every atom has a tiny middle called the nucleus. If an atom were as wide as a football stadium, its nucleus would be about a grain of rice in the center. A thin cloud of electrons zips around it through mostly empty space. Yet nearly all of the atom's mass sits in that one speck.",
-        "prompt": "How big is the nucleus compared with the whole atom?",
+        "title": "Mostly holes",
+        "passage": "Look at a sponge that has been cut in half. It is mostly holes, called pores, some wide and some tiny, with thin walls between them. The pores are not sealed boxes. Many open into their neighbors, like rooms with doorways, so water can wander all the way through.",
+        "prompt": "Why can water wander all the way through a sponge?",
         "foldable": {
-          "heading": "A grain in a stadium",
-          "body": "A nucleus is like a grain of rice in the middle of a stadium. It is tiny, but it holds nearly all of the atom's mass."
+          "heading": "Mostly holes",
+          "body": "A sponge is mostly holes, and many holes open into each other like rooms with doorways. That is how water wanders all the way through."
         }
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "Two kinds of pieces",
-        "passage": "Zoom into the grain, and you find a tight bunch of protons, with neutrons too in most kinds of atoms. Protons have a positive charge. Neutrons have no charge at all. The number of protons names the element: one is hydrogen, two is helium and six is carbon. Light nuclei often have about as many neutrons as protons.",
-        "prompt": "What does the number of protons tell us?",
+        "title": "The slow climb",
+        "passage": "Stand a dry sponge on its end in a shallow dish of water. The dark patch creeps upward, even though gravity pulls water down. The walls of the holes tug on the water, and the narrowest holes tug the hardest. This pull is called capillary action. Little Wonderer holds up a finger to measure each minute's climb, and the big one notices that the climb gets slower.",
+        "prompt": "Why does the water climb up the sponge?",
         "foldable": {
-          "heading": "Two kinds of pieces",
-          "body": "Every nucleus has protons. Most kinds of atoms have neutrons too. Count the protons to name the element: one is hydrogen, two is helium."
+          "heading": "The slow climb",
+          "body": "Water creeps up into a dry sponge, pulled by the walls of narrow holes. The narrowest holes pull the hardest. This is capillary action."
         }
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "The strong glue",
-        "passage": "Here is a puzzle. Protons all have a positive charge, and positive charges push each other apart. So why does a nucleus stay in one piece? A force called the strong force pulls the pieces together, harder than the push. It works like glue, but only across a tiny distance about as wide as the nucleus.",
-        "prompt": "Why does a nucleus not fly apart?",
+        "title": "The squeeze",
+        "passage": "Now squeeze a full sponge over a bowl. The water in the big holes pours out more easily. The water in the tiniest holes hangs on, held by the same pull that drew it in. That is why a squeezed sponge is still damp. When Big Wonderer lets go, the sponge springs back and sucks air into the holes.",
+        "prompt": "Why is a squeezed sponge still damp?",
         "foldable": {
-          "heading": "The strong glue",
-          "body": "Protons push each other apart. The strong force pulls harder, but only across a tiny distance. That glue holds the nucleus together."
+          "heading": "The squeeze",
+          "body": "A squeeze pushes water out of the big holes more easily. The tiny holes hold on, so a squeezed sponge stays damp."
         }
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "A bead nucleus",
-        "passage": "At the kitchen table, Big Wonderer sets a grain of rice in the middle of a big paper circle. The little one builds a pretend helium nucleus from two coral beads and two grey-blue beads. Where the beads touch, a dab of sticky tack holds them, a bit like the strong glue. Held apart, they are not joined. So a nucleus can be tiny and still hold on tight.",
-        "prompt": "What happens when the beads are held apart?",
+        "title": "Not every drop",
+        "passage": "At the table, Little Wonderer is sure that a hard squeeze can empty a sponge. The big one soaks a dry sponge in a bowl, then squeezes it over the water, once, and then again, harder. The second squeeze gives a few more drops, but the sponge still feels cool and damp. The guess changes: a squeeze moves most of the water, not all of it.",
+        "prompt": "Why does a hard squeeze not empty a sponge?",
         "foldable": {
-          "heading": "A bead nucleus",
-          "body": "The rice marks the middle. If the rice is the nucleus, its atom is a stadium wide. Sticky tack is like the strong force."
+          "heading": "Not every drop",
+          "body": "A hard squeeze pushes out most of the water. The tiniest holes keep some, so a squeezed sponge still feels damp."
         }
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "A hair lighter",
-        "passage": "Now picture four hydrogen nuclei joining, in several steps, into one helium nucleus. Along the way, two of the four protons turn into neutrons. The helium has a hair less mass than the four hydrogen nuclei did. That missing mass did not vanish. It left as energy, mostly light and heat, and E = mc² tells how much. Because c is huge, a tiny bit of mass makes a great deal of energy. The Sun turns about four million tonnes of itself into energy every second.",
-        "prompt": "Where did the missing mass go?",
+        "title": "Holes on purpose",
+        "passage": "The holes were put there on purpose. To make many cellulose sponges, a factory stirs a thick plant-fiber paste together with crystals of a special salt. When the paste is heated, it sets hard, and the crystals melt and wash out. Each crystal leaves a hole about its own size. Big crystals make big holes, and fine crystals make fine holes.",
+        "prompt": "How did the holes get into many sponges?",
         "foldable": {
-          "heading": "A hair lighter",
-          "body": "The scale: helium has a hair less mass than its loose pieces. In the Sun, four hydrogen nuclei join into helium and release energy."
+          "heading": "Holes on purpose",
+          "body": "Many sponges are made with paste and crystals of a special salt. The crystals melt and wash out, leaving holes about their own size."
         }
       }
     ],
     "words": [
       {
-        "word": "nucleus",
-        "meaning": "the tiny middle of an atom, made of protons and usually neutrons"
+        "word": "pore",
+        "meaning": "a tiny hole in a material"
       },
       {
-        "word": "proton",
-        "meaning": "a piece of the nucleus with a positive charge"
+        "word": "capillary action",
+        "meaning": "water being pulled into narrow gaps by the walls around it"
       },
       {
-        "word": "neutron",
-        "meaning": "a piece of the nucleus with no charge"
+        "word": "cellulose",
+        "meaning": "the stringy plant fiber many sponges are made of"
       },
       {
-        "word": "mass",
-        "meaning": "how much stuff something is made of"
-      },
-      {
-        "word": "energy",
-        "meaning": "what makes things move, glow and get warm"
+        "word": "crystal",
+        "meaning": "a solid whose tiny parts line up in a pattern, like a grain of salt"
       }
     ],
     "questions": [
-      "Where do you think the Sun's warmth comes from?",
-      "How big is the nucleus compared with the whole atom?",
-      "What does the number of protons tell us?",
-      "Why does a nucleus not fly apart?"
+      "Where did the drop go, and why did it wait?",
+      "Why can water wander all the way through a sponge?",
+      "Why does the water climb up the sponge?",
+      "Why is a squeezed sponge still damp?"
     ],
     "yourTurn": {
       "title": "Your turn",
-      "prompt": "Write or dictate two sentences: what is inside a nucleus, and what holds it together.",
-      "example": "Example: A nucleus has protons and usually neutrons too. The strong force holds its pieces together."
+      "prompt": "Write or dictate three sentences: what is inside a sponge, why water climbs into it, and why a squeezed sponge stays damp.",
+      "example": "Example: A sponge is mostly holes. Narrow holes pull water up. Tiny holes keep some water after a squeeze."
     },
-    "foldableTitle": "A little book of the nucleus",
-    "foldableCoverLine": "Nucleus",
-    "foldableNote": "Carry six clues about the tiny middle of an atom in a small book."
+    "foldableTitle": "A little book of sponges",
+    "foldableCoverLine": "Sponge",
+    "foldableNote": "Carry six sponge clues in a small book."
   },
   "math": {
-    "title": "Count the atom patterns",
-    "plate": "notice",
-    "intro": "Look for the step between numbers. Fill each missing number.",
+    "title": "Count the sponge holes",
+    "eyebrow": "TWELVE SPONGE GROUPS",
+    "plate": "reach",
+    "intro": "Follow the sponge story in each problem. Use the equation to find the missing amount.",
+    "actionLabel": "Add the equal groups",
     "tasks": [
       {
-        "skill": "skip-next",
-        "sequence": [
-          10,
-          20,
-          30,
-          40
-        ],
-        "step": 10,
-        "blankIndex": 3,
-        "prompt": "A sunbeam creeps across the floor, and Little Wonderer marks it every 10 minutes. What number comes next?",
-        "equation": "10, 20, 30, ___",
-        "answer": 40,
-        "hint": "Count on by 10 from the number just before the blank.",
-        "worked": "30 + 10 = 40. Each step adds 10.",
+        "skill": "equal-groups",
+        "rows": 3,
+        "columns": 2,
+        "prompt": "Each of 3 dry sponges gets 2 drops of water on top. How many drops are there in all?",
+        "equation": "2 + 2 + 2 =",
+        "hint": "Use repeated addition: 2 + 2 + 2.",
+        "answer": 6,
+        "worked": "2 + 2 + 2 = 6. Add all the equal groups.",
         "plate": "wake",
         "label": "TASK 1"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          5,
-          10,
-          15,
-          20
-        ],
-        "step": 5,
-        "blankIndex": 1,
-        "prompt": "The sunny floor tiles come in rows of 5. Counting by fives, what number is missing?",
-        "equation": "5, ___, 15, 20",
-        "answer": 10,
-        "hint": "Count on by 5 from the number just before the blank.",
-        "worked": "5 + 5 = 10. Each step adds 5.",
+        "skill": "array",
+        "rows": 2,
+        "columns": 4,
+        "prompt": "A tray holds new sponges in 2 rows of 4. How many sponges are there?",
+        "equation": "4 + 4 =",
+        "hint": "Use repeated addition: 4 + 4.",
+        "answer": 8,
+        "worked": "4 + 4 = 8. Add all the equal groups.",
         "plate": "wake",
         "label": "TASK 2"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          4,
-          6,
-          8,
-          10
-        ],
-        "step": 2,
-        "blankIndex": 3,
-        "prompt": "Pairs of rice grains sit in a pretend stadium. Counting by twos, what number comes next?",
-        "equation": "4, 6, 8, ___",
-        "answer": 10,
-        "hint": "Count on by 2 from the number just before the blank.",
-        "worked": "8 + 2 = 10. Each step adds 2.",
+        "skill": "equal-groups",
+        "rows": 4,
+        "columns": 5,
+        "prompt": "Each of 4 sponge slices has 5 big holes you can count. How many big holes is that?",
+        "equation": "5 + 5 + 5 + 5 =",
+        "hint": "Use repeated addition: 5 + 5 + 5 + 5.",
+        "answer": 20,
+        "worked": "5 + 5 + 5 + 5 = 20. Add all the equal groups.",
         "plate": "reach",
         "label": "TASK 3"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          20,
-          30,
-          40,
-          50
-        ],
-        "step": 10,
-        "blankIndex": 2,
-        "prompt": "Steps from the rice grain toward the pretend atom's edge are counted by tens. What number is missing?",
-        "equation": "20, 30, ___, 50",
-        "answer": 40,
-        "hint": "Count on by 10 from the number just before the blank.",
-        "worked": "30 + 10 = 40. Each step adds 10.",
+        "skill": "array",
+        "rows": 3,
+        "columns": 3,
+        "prompt": "A magnified picture shows holes in 3 rows of 3. How many holes are there?",
+        "equation": "3 + 3 + 3 =",
+        "hint": "Use repeated addition: 3 + 3 + 3.",
+        "answer": 9,
+        "worked": "3 + 3 + 3 = 9. Add all the equal groups.",
         "plate": "reach",
         "label": "TASK 4"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          2,
-          4,
-          6,
-          8
-        ],
-        "step": 2,
-        "blankIndex": 3,
-        "prompt": "Each pretend helium nucleus has 2 protons. Counting protons in more nuclei by twos, what number comes next?",
-        "equation": "2, 4, 6, ___",
-        "answer": 8,
-        "hint": "Count on by 2 from the number just before the blank.",
-        "worked": "6 + 2 = 8. Each step adds 2.",
+        "skill": "equal-groups",
+        "rows": 5,
+        "columns": 3,
+        "prompt": "A pretend wet patch climbs 3 finger-widths in each of 5 minutes. How many finger-widths is that?",
+        "equation": "3 + 3 + 3 + 3 + 3 =",
+        "hint": "Use repeated addition: 3 + 3 + 3 + 3 + 3.",
+        "answer": 15,
+        "worked": "3 + 3 + 3 + 3 + 3 = 15. Add all the equal groups.",
         "plate": "change",
         "label": "TASK 5"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          15,
-          20,
-          25,
-          30
-        ],
-        "step": 5,
-        "blankIndex": 1,
-        "prompt": "A bead bag holds beads in groups of 5. Counting by fives, what number is missing?",
-        "equation": "15, ___, 25, 30",
-        "answer": 20,
-        "hint": "Count on by 5 from the number just before the blank.",
-        "worked": "15 + 5 = 20. Each step adds 5.",
+        "skill": "array",
+        "rows": 4,
+        "columns": 2,
+        "prompt": "Sponge cubes stand in a pan in 4 rows of 2. How many cubes are there?",
+        "equation": "2 + 2 + 2 + 2 =",
+        "hint": "Use repeated addition: 2 + 2 + 2 + 2.",
+        "answer": 8,
+        "worked": "2 + 2 + 2 + 2 = 8. Add all the equal groups.",
         "plate": "change",
         "label": "TASK 6"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          30,
-          40,
-          50,
-          60
-        ],
-        "step": 10,
-        "blankIndex": 3,
-        "prompt": "Sticky-tack balls come in packs of 10. Counting the balls by tens, what number comes next?",
-        "equation": "30, 40, 50, ___",
-        "answer": 60,
-        "hint": "Count on by 10 from the number just before the blank.",
-        "worked": "50 + 10 = 60. Each step adds 10.",
+        "skill": "equal-groups",
+        "rows": 3,
+        "columns": 5,
+        "prompt": "Each of 3 squeezed sponges drips 5 last drops. How many drops is that in all?",
+        "equation": "5 + 5 + 5 =",
+        "hint": "Use repeated addition: 5 + 5 + 5.",
+        "answer": 15,
+        "worked": "5 + 5 + 5 = 15. Add all the equal groups.",
         "plate": "notice",
         "label": "TASK 7"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          12,
-          14,
-          16,
-          18
-        ],
-        "step": 2,
-        "blankIndex": 2,
-        "prompt": "Coral beads are pressed together in pairs. Counting by twos, what number is missing?",
-        "equation": "12, 14, ___, 18",
-        "answer": 16,
-        "hint": "Count on by 2 from the number just before the blank.",
-        "worked": "14 + 2 = 16. Each step adds 2.",
+        "skill": "array",
+        "rows": 5,
+        "columns": 2,
+        "prompt": "A drying rack holds sponges in 5 rows of 2. How many sponges are there?",
+        "equation": "2 + 2 + 2 + 2 + 2 =",
+        "hint": "Use repeated addition: 2 + 2 + 2 + 2 + 2.",
+        "answer": 10,
+        "worked": "2 + 2 + 2 + 2 + 2 = 10. Add all the equal groups.",
         "plate": "notice",
         "label": "TASK 8"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          40,
-          45,
-          50,
-          55
-        ],
-        "step": 5,
-        "blankIndex": 3,
-        "prompt": "A saucer is filled with beads, 5 at a time. Counting by fives, what number comes next?",
-        "equation": "40, 45, 50, ___",
-        "answer": 55,
-        "hint": "Count on by 5 from the number just before the blank.",
-        "worked": "50 + 5 = 55. Each step adds 5.",
+        "skill": "equal-groups",
+        "rows": 4,
+        "columns": 4,
+        "prompt": "Each of 4 cups holds 4 spoonfuls of water. How many spoonfuls is that?",
+        "equation": "4 + 4 + 4 + 4 =",
+        "hint": "Use repeated addition: 4 + 4 + 4 + 4.",
+        "answer": 16,
+        "worked": "4 + 4 + 4 + 4 = 16. Add all the equal groups.",
         "plate": "return",
         "label": "TASK 9"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          60,
-          70,
-          80,
-          90
-        ],
-        "step": 10,
-        "blankIndex": 2,
-        "prompt": "Big Wonderer counts the beads in the bowls by tens. What number is missing?",
-        "equation": "60, 70, ___, 90",
-        "answer": 80,
-        "hint": "Count on by 10 from the number just before the blank.",
-        "worked": "70 + 10 = 80. Each step adds 10.",
+        "skill": "array",
+        "rows": 5,
+        "columns": 4,
+        "prompt": "Water drops on a plate sit in 5 rows of 4. How many drops are there?",
+        "equation": "4 + 4 + 4 + 4 + 4 =",
+        "hint": "Use repeated addition: 4 + 4 + 4 + 4 + 4.",
+        "answer": 20,
+        "worked": "4 + 4 + 4 + 4 + 4 = 20. Add all the equal groups.",
         "plate": "return",
         "label": "TASK 10"
       },
       {
-        "skill": "skip-next",
-        "sequence": [
-          20,
-          22,
-          24,
-          26
-        ],
-        "step": 2,
-        "blankIndex": 3,
-        "prompt": "A pretend model Sun makes light in pairs of flashes. Counting the flashes by twos, what number comes next?",
-        "equation": "20, 22, 24, ___",
-        "answer": 26,
-        "hint": "Count on by 2 from the number just before the blank.",
-        "worked": "24 + 2 = 26. Each step adds 2.",
+        "skill": "equal-groups",
+        "rows": 4,
+        "columns": 3,
+        "prompt": "Each of 4 paste lumps has 3 big crystals in it. How many crystals is that?",
+        "equation": "3 + 3 + 3 + 3 =",
+        "hint": "Use repeated addition: 3 + 3 + 3 + 3.",
+        "answer": 12,
+        "worked": "3 + 3 + 3 + 3 = 12. Add all the equal groups.",
         "plate": "keep",
         "label": "TASK 11"
       },
       {
-        "skill": "skip-missing",
-        "sequence": [
-          75,
-          80,
-          85,
-          90
-        ],
-        "step": 5,
-        "blankIndex": 1,
-        "prompt": "A model Sun gives out light in steps of 5. Counting by fives, what number is missing?",
-        "equation": "75, ___, 85, 90",
-        "answer": 80,
-        "hint": "Count on by 5 from the number just before the blank.",
-        "worked": "75 + 5 = 80. Each step adds 5.",
+        "skill": "array",
+        "rows": 5,
+        "columns": 5,
+        "prompt": "Salt crystals on a dark plate sit in 5 rows of 5. How many crystals are there?",
+        "equation": "5 + 5 + 5 + 5 + 5 =",
+        "hint": "Use repeated addition: 5 + 5 + 5 + 5 + 5.",
+        "answer": 25,
+        "worked": "5 + 5 + 5 + 5 + 5 = 25. Add all the equal groups.",
         "plate": "keep",
         "label": "TASK 12"
       }
     ],
-    "extension": "Make your own pattern of beads that counts by 2, 5 or 10, and leave one blank for someone to fill.",
-    "parentNote": "Twelve skip-counting patterns by 2, 5 and 10 within 100. Numbers are pretend practice, not real atom data.",
-    "eyebrow": "TWELVE ATOM PATTERNS",
-    "actionLabel": "Find the step, then fill the gap",
-    "printNote": "Use these pretend atom numbers. The pictures are not counting data.",
-    "answerKeyIntro": "Math answers (pretend atom numbers):"
+    "extension": "Draw your own array of holes: 4 rows of 3. Add 3 + 3 + 3 + 3 to count them.",
+    "printNote": "Use these pretend sponge numbers. The pictures are not counting data.",
+    "parentNote": "Twelve equal-group and array tasks, each with rows and columns from 2 to 5. Numbers are pretend practice, not real sponge data.",
+    "answerKeyIntro": "Math answers (pretend sponge numbers):"
   },
   "writing": {
-    "title": "Explain the tiny nucleus, in your words",
+    "title": "Explain a sponge clue in your words",
     "intro": "Choose one picture. Say your idea first, then draw or write it.",
     "plateIds": [
       "reach",
-      "notice",
-      "keep"
+      "change",
+      "notice"
     ],
-    "draw": "Draw an atom: a big circle with a tiny nucleus of two kinds of beads in the middle.",
-    "starter": "Inside the nucleus",
+    "draw": "Draw a sponge before and after a squeeze, and show where the water still hides.",
+    "starter": "My sponge clue",
     "frames": [
       {
         "plate": "reach",
-        "start": "The nucleus is tiny, like",
-        "hint": "what is a grain of rice in a stadium?"
+        "start": "A sponge can let water wander all the way through because",
+        "hint": "how do the holes connect?"
+      },
+      {
+        "plate": "change",
+        "start": "Water climbs into a dry sponge because",
+        "hint": "what do narrow holes do to water?"
       },
       {
         "plate": "notice",
-        "start": "The nucleus stays together because",
-        "hint": "what pulls the pieces close?"
-      },
-      {
-        "plate": "keep",
-        "start": "The Sun can shine because",
-        "hint": "what happens to a hair of mass?"
+        "start": "A squeezed sponge is still damp because",
+        "hint": "which holes keep some water?"
       }
     ],
     "words": [
-      "nucleus",
-      "proton",
-      "neutron",
-      "energy",
-      "because"
+      "sponge",
+      "pore",
+      "capillary action",
+      "damp",
+      "because",
+      "maybe"
     ],
-    "check": "Does your picture or sentence show what is in the nucleus, what holds it together or why the Sun shines? If you write, try because.",
+    "check": "Does your sentence tell what you noticed and use because or maybe to explain?",
     "parentNote": "Offer dictation: let the child say a complete thought while you write it, then invite a picture or label."
   },
   "answers": [
     {
       "label": "Reading · 1",
-      "text": "Any guess; the next pages say it begins deep in the Sun, where tiny nuclei join."
+      "text": "It soaks in; a dry surface can be slow to wet, so a drop may sit like a bead first."
     },
     {
       "label": "Reading · 2",
-      "text": "Tiny: a grain of rice in the middle of a stadium."
+      "text": "The holes are called pores. Many open into each other, so water can travel through."
     },
     {
       "label": "Reading · 3",
-      "text": "The proton count names the element."
+      "text": "Narrow holes pull water along their walls, even upward: capillary action."
     },
     {
       "label": "Reading · 4",
-      "text": "The strong force pulls harder than the push, but only up close."
+      "text": "The tiniest holes hold on to some water."
     },
     {
       "label": "Talk · 5",
-      "text": "They are not joined: the glue only works up close."
+      "text": "A squeeze moves most of the water, but the tiniest holes keep some."
     },
     {
       "label": "Talk · 6",
-      "text": "It left as energy, like light and heat."
+      "text": "Salt crystals in the paste melted and washed out, leaving holes about their own size."
     },
     {
       "label": "Math · all",
-      "text": "40, 10, 10, 40, 8, 20, 60, 16, 55, 80, 26, 80."
+      "text": "6, 8, 20, 9, 15, 8, 15, 10, 16, 20, 12, 25."
     },
     {
       "label": "Screen-free",
-      "text": "Quiz key: a grain of rice in the stadium model; its proton count; the strong force; light and heat."
+      "text": "Connected holes; a slowing climb; dampness after a squeeze; salt crystals left on the plate."
     }
   ],
-  "parentGuidance": "These activities use no special or radioactive materials, and atoms are far too small to handle. Keep rice, beads and sticky tack away from mouths, and never look straight at the Sun. The pictures are bead models, not photos of real atoms.",
+  "parentGuidance": "Use a new sponge only for these experiments. Keep sponges and wet things out of mouths, and set dishes on a towel. A helper does the cutting with blunt scissors. Do not taste the salt water. Our table salt dissolves in water. The factory in this story uses a different salt whose crystals melt when heated. Wash hands afterward.",
   "sources": [
     {
-      "label": "Wikipedia — Atomic nucleus (protons, neutrons and how small a nucleus is)",
-      "url": "https://en.wikipedia.org/wiki/Atomic_nucleus"
+      "label": "Wikipedia — Capillary action (water pulled into narrow gaps)",
+      "url": "https://en.wikipedia.org/wiki/Capillary_action"
     },
     {
-      "label": "Wikipedia — Nuclear force (the strong force that binds a nucleus)",
-      "url": "https://en.wikipedia.org/wiki/Nuclear_force"
+      "label": "Wikipedia — Sponge (tool) (household sponges and what they are made of)",
+      "url": "https://en.wikipedia.org/wiki/Sponge_(tool)"
     },
     {
-      "label": "Wikipedia — Mass–energy equivalence (E = mc²)",
-      "url": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence"
+      "label": "Wikipedia — Cellulose (the plant fiber many sponges are made of)",
+      "url": "https://en.wikipedia.org/wiki/Cellulose"
     },
     {
-      "label": "Wikipedia — Proton–proton chain (how the Sun turns hydrogen into helium)",
-      "url": "https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain"
+      "label": "Wikipedia — Surface tension (why water pulls into beads)",
+      "url": "https://en.wikipedia.org/wiki/Surface_tension"
     },
     {
-      "label": "Wikipedia — Nuclear binding energy (why a nucleus weighs less than its pieces)",
-      "url": "https://en.wikipedia.org/wiki/Nuclear_binding_energy"
+      "label": "Google Patents — Manufacture of artificial sponges (crystals mixed into cellulose paste, then removed to set pore size)",
+      "url": "https://patents.google.com/patent/US2105380A/en"
     }
   ],
   "levels": {
@@ -573,47 +494,47 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Sunlight is warm on the floor. Where does the warmth come from? It starts deep in the Sun. E = mc² tells how.",
-            "prompt": "Where does the warmth begin?"
+            "passage": "A sponge is dry and stiff. A drop falls on it. The drop sits like a bead. A dry sponge can wet slowly. Then it sinks in. Where did it go?",
+            "prompt": "Where did the drop go?"
           },
           {
             "id": "reach",
-            "passage": "An atom has a tiny middle. It is called the nucleus. Picture rice in a stadium. The rice is the nucleus. It holds most of the atom's stuff.",
-            "prompt": "How big is the nucleus?"
+            "passage": "A sponge is mostly holes. The holes are called pores. Some are big. Some are tiny. Many holes join up. Water can go all the way through.",
+            "prompt": "What are the holes called?"
           },
           {
             "id": "change",
-            "passage": "A nucleus has protons. Most kinds of atoms have neutrons too. Count the protons to name the atom. One proton is hydrogen.",
-            "prompt": "What do we count to name the atom?"
+            "passage": "Stand a sponge in shallow water. The wet part climbs up! Tiny holes pull the water. That pull is capillary action.",
+            "prompt": "What pulls the water up?"
           },
           {
             "id": "notice",
-            "passage": "Protons push each other away. So why does a nucleus hold? The strong force is like glue. It works up close.",
-            "prompt": "What pulls the pieces in?"
+            "passage": "Squeeze a wet sponge. Water pours from big holes. Tiny holes hold on. The sponge is still damp. Let go! It springs back.",
+            "prompt": "Which holes keep some water?"
           },
           {
             "id": "return",
-            "passage": "A grain of rice is the nucleus. The paper circle is the atom. Tack holds beads that touch. Beads far apart are free.",
-            "prompt": "What happens to beads far apart?"
+            "passage": "Will one more squeeze empty it? They squeeze harder. A few drops fall. The sponge is still damp. Tiny holes keep some water.",
+            "prompt": "Does a squeeze empty a sponge?"
           },
           {
             "id": "keep",
-            "passage": "Four hydrogen nuclei join in steps. They make one helium nucleus. It has a tiny bit less stuff. The missing stuff becomes light and heat.",
-            "prompt": "What does the missing stuff become?"
+            "passage": "Many sponges start as soft paste. A special salt is mixed in. The crystals melt and wash away. Each leaves a hole.",
+            "prompt": "What did each crystal leave behind?"
           }
         ],
         "words": [
           {
-            "word": "atom",
-            "meaning": "a tiny piece that things are made of"
+            "word": "pore",
+            "meaning": "a tiny hole"
           },
           {
-            "word": "nucleus",
-            "meaning": "the tiny middle of an atom"
+            "word": "capillary action",
+            "meaning": "water pulled into tiny gaps"
           },
           {
-            "word": "proton",
-            "meaning": "a tiny piece in the nucleus"
+            "word": "crystal",
+            "meaning": "a hard bit whose parts line up, like salt"
           }
         ]
       },
@@ -621,111 +542,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A sunbeam crosses 8 floor tiles, then 5 more. How many tiles is that?",
-            "expression": "8 + 5",
-            "equation": "8 + 5 =",
-            "answer": 13,
+            "prompt": "A shelf has 8 dry sponges, and 7 more are added. How many sponges is that?",
+            "expression": "8 + 7",
+            "equation": "8 + 7 =",
+            "answer": 15,
             "hint": "Count on from the bigger number.",
-            "worked": "8 + 5 = 13. Add both sets of tiles."
+            "worked": "8 + 7 = 15. Add both sets of sponges."
           },
           {
             "plate": "wake",
-            "prompt": "A shelf has 15 pebbles. A helper takes 6 away. How many pebbles are left?",
-            "expression": "15 − 6",
-            "equation": "15 − 6 =",
-            "answer": 9,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "15 − 6 = 9. Take away the pebbles."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A path goes out 7 steps, then 6 more steps. How many steps is that?",
-            "expression": "7 + 6",
-            "equation": "7 + 6 =",
-            "answer": 13,
-            "hint": "Count on from the bigger number.",
-            "worked": "7 + 6 = 13. Add both parts of the path."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A path has 14 steps. The little one has walked 5. How many steps are left?",
-            "expression": "14 − 5",
-            "equation": "14 − 5 =",
-            "answer": 9,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 5 = 9. Take away the steps walked."
-          },
-          {
-            "plate": "change",
-            "prompt": "A bead tray holds 9 coral beads and 8 grey beads. How many beads is that?",
-            "expression": "9 + 8",
-            "equation": "9 + 8 =",
-            "answer": 17,
-            "hint": "Count on from the bigger number.",
-            "worked": "9 + 8 = 17. Add both colors of beads."
-          },
-          {
-            "plate": "change",
-            "prompt": "A tray has 16 beads. Of those, 8 are coral and the rest are grey. How many are grey?",
-            "expression": "16 − 8",
-            "equation": "16 − 8 =",
-            "answer": 8,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "16 − 8 = 8. Take away the coral beads."
-          },
-          {
-            "plate": "notice",
-            "prompt": "One cluster has 6 beads and another has 9. How many beads is that in all?",
-            "expression": "6 + 9",
-            "equation": "6 + 9 =",
-            "answer": 15,
-            "hint": "Count on from the bigger number.",
-            "worked": "6 + 9 = 15. Add both clusters."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A bag has 13 sticky-tack balls. A helper uses 6. How many are left?",
-            "expression": "13 − 6",
-            "equation": "13 − 6 =",
-            "answer": 7,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "13 − 6 = 7. Take away the used balls."
-          },
-          {
-            "plate": "return",
-            "prompt": "The table has 5 coral beads and 7 grey beads. How many beads is that?",
-            "expression": "5 + 7",
-            "equation": "5 + 7 =",
-            "answer": 12,
-            "hint": "Count on from the bigger number.",
-            "worked": "5 + 7 = 12. Add both colors of beads."
-          },
-          {
-            "plate": "return",
-            "prompt": "A saucer holds 12 beads. A helper moves 4 away. How many are left?",
-            "expression": "12 − 4",
-            "equation": "12 − 4 =",
-            "answer": 8,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "12 − 4 = 8. Take away the moved beads."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A pan holds 9 beads. A helper adds 6 more. How many beads is that?",
-            "expression": "9 + 6",
-            "equation": "9 + 6 =",
-            "answer": 15,
-            "hint": "Count on from the bigger number.",
-            "worked": "9 + 6 = 15. Add both sets of beads."
-          },
-          {
-            "plate": "keep",
-            "prompt": "The other pan holds 14 beads. A helper lifts out 6. How many are left?",
+            "prompt": "A pack holds 14 sponges. A helper takes 6 out. How many are left?",
             "expression": "14 − 6",
             "equation": "14 − 6 =",
             "answer": 8,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 6 = 8. Take away the lifted beads."
+            "worked": "14 − 6 = 8. Take away the sponges taken out."
+          },
+          {
+            "plate": "reach",
+            "prompt": "One cut face has 9 big holes and 6 tiny holes. How many holes is that?",
+            "expression": "9 + 6",
+            "equation": "9 + 6 =",
+            "answer": 15,
+            "hint": "Count on from the bigger number.",
+            "worked": "9 + 6 = 15. Add both kinds of holes."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A sponge picture has 16 holes. A helper covers 7. How many can still be seen?",
+            "expression": "16 − 7",
+            "equation": "16 − 7 =",
+            "answer": 9,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "16 − 7 = 9. Take away the covered holes."
+          },
+          {
+            "plate": "change",
+            "prompt": "The dark patch climbs 5 finger-widths, then 8 more. How many finger-widths is that?",
+            "expression": "5 + 8",
+            "equation": "5 + 8 =",
+            "answer": 13,
+            "hint": "Count on from the bigger number.",
+            "worked": "5 + 8 = 13. Add both climbs."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sponge is 12 finger-widths tall. The wet patch has climbed 5. How many are still dry?",
+            "expression": "12 − 5",
+            "equation": "12 − 5 =",
+            "answer": 7,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "12 − 5 = 7. Take away the wet part."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A bowl holds 7 spoonfuls of water. A helper pours in 9 more. How many spoonfuls is that?",
+            "expression": "7 + 9",
+            "equation": "7 + 9 =",
+            "answer": 16,
+            "hint": "Count on from the bigger number.",
+            "worked": "7 + 9 = 16. Add both pourings."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A cup holds 18 spoonfuls of water. A helper pours out 9. How many are left?",
+            "expression": "18 − 9",
+            "equation": "18 − 9 =",
+            "answer": 9,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "18 − 9 = 9. Take away the water poured out."
+          },
+          {
+            "plate": "return",
+            "prompt": "A tray has 6 damp sponges and 6 dry sponges. How many sponges is that?",
+            "expression": "6 + 6",
+            "equation": "6 + 6 =",
+            "answer": 12,
+            "hint": "Count on from the bigger number.",
+            "worked": "6 + 6 = 12. Add both kinds of sponges."
+          },
+          {
+            "plate": "return",
+            "prompt": "A rack holds 15 sponges. A helper lifts off 8. How many are left?",
+            "expression": "15 − 8",
+            "equation": "15 − 8 =",
+            "answer": 7,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "15 − 8 = 7. Take away the sponges lifted off."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A board has 4 big crystals and 11 tiny crystals. How many crystals is that?",
+            "expression": "4 + 11",
+            "equation": "4 + 11 =",
+            "answer": 15,
+            "hint": "Count on from the bigger number.",
+            "worked": "4 + 11 = 15. Add both sizes of crystals."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A dish holds 17 crystals. A helper takes out 9. How many are left?",
+            "expression": "17 − 9",
+            "equation": "17 − 9 =",
+            "answer": 8,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "17 − 9 = 8. Take away the crystals taken out."
           }
         ]
       }
@@ -735,51 +656,51 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A warm beam of sun lights the floor. Where does the warmth come from? It begins deep in the Sun. A famous idea, E = mc², tells how.",
-            "prompt": "Where does the warmth begin?"
+            "passage": "A new sponge is dry and stiff. A drop of water lands on top. It sits like a glassy bead for a moment. A dry surface can be slow to wet. Then it sinks in. Where did the water go, and why did it wait?",
+            "prompt": "Where did the drop go, and why did it wait?"
           },
           {
             "id": "reach",
-            "passage": "Every atom has a tiny middle called the nucleus. Picture one grain of rice in a stadium. The rice is the nucleus. It holds nearly all the atom's mass.",
-            "prompt": "How big is the nucleus?"
+            "passage": "Look inside a sponge that is cut in half. It is mostly holes called pores. Some are wide, and some are tiny. Many pores open into each other, like rooms with doorways. That is how water gets all the way through.",
+            "prompt": "Why can water get all the way through?"
           },
           {
             "id": "change",
-            "passage": "A nucleus has protons. Most kinds of atoms have neutrons too. Protons have a plus charge. Neutrons have no charge. The proton count names the element. Two protons make helium.",
-            "prompt": "What does the proton count tell us?"
+            "passage": "Stand a dry sponge in a dish of water. The wet patch creeps up, even though gravity pulls down. The walls of the narrow holes pull on the water. This pull is called capillary action. The wet patch climbs more slowly as it gets higher.",
+            "prompt": "What pulls the water up the sponge?"
           },
           {
             "id": "notice",
-            "passage": "Protons all have a plus charge, so they push apart. What keeps a nucleus together? The strong force pulls them close. It works like glue, but only up close.",
-            "prompt": "Why does a nucleus not fly apart?"
+            "passage": "Squeeze a full sponge over a bowl. Water in the big holes pours out more easily. Water in the tiny holes hangs on. That is why a squeezed sponge is still damp. Let go, and it springs back, pulling in air.",
+            "prompt": "Why is a squeezed sponge still damp?"
           },
           {
             "id": "return",
-            "passage": "A grain of rice sits inside a paper circle. The circle is the atom. The rice is the nucleus. Tack holds beads that touch, like strong glue. Beads far apart are free.",
-            "prompt": "What happens to beads far apart?"
+            "passage": "A hard squeeze seems like it should empty a sponge. But the second squeeze gives only a few drops. The tiniest pores keep some water. A squeeze moves most water, not all of it.",
+            "prompt": "Why does a hard squeeze not empty a sponge?"
           },
           {
             "id": "keep",
-            "passage": "Four hydrogen nuclei join to make one helium nucleus. The helium has a little less mass. That missing mass leaves as energy, mostly light and heat. This is how the Sun shines.",
-            "prompt": "Where does the missing mass go?"
+            "passage": "Many sponges start as soft plant paste. Makers mix in a special salt. The paste is heated until it sets. Then the crystals melt and wash out. Each crystal leaves a hole about its size. Big crystals leave big holes.",
+            "prompt": "How do the holes get into a sponge?"
           }
         ],
         "words": [
           {
-            "word": "atom",
-            "meaning": "a tiny piece that things are made of"
+            "word": "pore",
+            "meaning": "a tiny hole in a material"
           },
           {
-            "word": "nucleus",
-            "meaning": "the tiny middle of an atom"
+            "word": "capillary action",
+            "meaning": "water pulled into narrow gaps by the walls around it"
           },
           {
-            "word": "proton",
-            "meaning": "a piece of the nucleus with a plus charge"
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts line up in a pattern, like a grain of salt"
           },
           {
-            "word": "neutron",
-            "meaning": "a piece of the nucleus with no charge"
+            "word": "damp",
+            "meaning": "a little bit wet"
           }
         ]
       },
@@ -787,111 +708,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A sunbeam crosses 23 floor tiles in the morning and 19 in the afternoon. How many tiles is that?",
+            "prompt": "A shop has 23 sponges on one shelf and 19 on another. How many sponges is that?",
             "expression": "23 + 19",
             "equation": "23 + 19 =",
             "answer": 42,
             "hint": "Add the ones, then the tens.",
-            "worked": "23 + 19 = 42. Add both parts of the day."
+            "worked": "23 + 19 = 42. Add both shelves of sponges."
           },
           {
             "plate": "wake",
-            "prompt": "A shelf has 41 pebbles. A helper takes 17 away. How many pebbles are left?",
-            "expression": "41 − 17",
-            "equation": "41 − 17 =",
-            "answer": 24,
+            "prompt": "A box holds 45 sponges. A helper takes out 18. How many are left?",
+            "expression": "45 − 18",
+            "equation": "45 − 18 =",
+            "answer": 27,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "41 − 17 = 24. Take away the pebbles."
+            "worked": "45 − 18 = 27. Take away the sponges taken out."
           },
           {
             "plate": "reach",
-            "prompt": "A path goes out 28 steps, then 15 more steps. How many steps is that?",
-            "expression": "28 + 15",
-            "equation": "28 + 15 =",
-            "answer": 43,
-            "hint": "Add the ones, then the tens.",
-            "worked": "28 + 15 = 43. Add both parts of the path."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A path has 36 steps. The little one has walked 18. How many steps are left?",
-            "expression": "36 − 18",
-            "equation": "36 − 18 =",
-            "answer": 18,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "36 − 18 = 18. Take away the steps walked."
-          },
-          {
-            "plate": "change",
-            "prompt": "A bead tray holds 25 coral beads and 13 grey beads. How many beads is that?",
-            "expression": "25 + 13",
-            "equation": "25 + 13 =",
-            "answer": 38,
-            "hint": "Add the ones, then the tens.",
-            "worked": "25 + 13 = 38. Add both colors of beads."
-          },
-          {
-            "plate": "change",
-            "prompt": "A tray has 47 beads. Of those, 29 are coral and the rest are grey. How many are grey?",
-            "expression": "47 − 29",
-            "equation": "47 − 29 =",
-            "answer": 18,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "47 − 29 = 18. Take away the coral beads."
-          },
-          {
-            "plate": "notice",
-            "prompt": "One cluster has 19 beads and another has 24. How many beads is that in all?",
-            "expression": "19 + 24",
-            "equation": "19 + 24 =",
-            "answer": 43,
-            "hint": "Add the ones, then the tens.",
-            "worked": "19 + 24 = 43. Add both clusters."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A bag has 50 sticky-tack balls. A helper uses 27. How many are left?",
-            "expression": "50 − 27",
-            "equation": "50 − 27 =",
-            "answer": 23,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "50 − 27 = 23. Take away the used balls."
-          },
-          {
-            "plate": "return",
-            "prompt": "The table has 35 coral beads and 9 grey beads. How many beads is that?",
-            "expression": "35 + 9",
-            "equation": "35 + 9 =",
-            "answer": 44,
-            "hint": "Add the ones, then the tens.",
-            "worked": "35 + 9 = 44. Add both colors of beads."
-          },
-          {
-            "plate": "return",
-            "prompt": "A saucer holds 42 beads. A helper moves 28 away. How many are left?",
-            "expression": "42 − 28",
-            "equation": "42 − 28 =",
-            "answer": 14,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "42 − 28 = 14. Take away the moved beads."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A pan holds 26 beads. A helper adds 17 more. How many beads is that?",
+            "prompt": "One cut face has 26 big holes and 17 tiny holes. How many holes is that?",
             "expression": "26 + 17",
             "equation": "26 + 17 =",
             "answer": 43,
             "hint": "Add the ones, then the tens.",
-            "worked": "26 + 17 = 43. Add both sets of beads."
+            "worked": "26 + 17 = 43. Add both kinds of holes."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A picture shows 40 holes. A helper covers 15. How many holes can still be seen?",
+            "expression": "40 − 15",
+            "equation": "40 − 15 =",
+            "answer": 25,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "40 − 15 = 25. Take away the covered holes."
+          },
+          {
+            "plate": "change",
+            "prompt": "The wet patch climbs 24 millimeters, then 18 more. How many millimeters is that?",
+            "expression": "24 + 18",
+            "equation": "24 + 18 =",
+            "answer": 42,
+            "hint": "Add the ones, then the tens.",
+            "worked": "24 + 18 = 42. Add both climbs."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sponge is 48 millimeters tall. The wet patch has climbed 29. How many millimeters are still dry?",
+            "expression": "48 − 29",
+            "equation": "48 − 29 =",
+            "answer": 19,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "48 − 29 = 19. Take away the wet part."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A bowl holds 27 spoonfuls of water. A helper pours in 16 more. How many spoonfuls is that?",
+            "expression": "27 + 16",
+            "equation": "27 + 16 =",
+            "answer": 43,
+            "hint": "Add the ones, then the tens.",
+            "worked": "27 + 16 = 43. Add both pourings."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A sponge holds 50 drops of water. A squeeze pushes 34 drops out. How many drops stay in the sponge?",
+            "expression": "50 − 34",
+            "equation": "50 − 34 =",
+            "answer": 16,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "50 − 34 = 16. Take away the drops pushed out."
+          },
+          {
+            "plate": "return",
+            "prompt": "A table has 18 damp sponges and 25 dry sponges. How many sponges is that?",
+            "expression": "18 + 25",
+            "equation": "18 + 25 =",
+            "answer": 43,
+            "hint": "Add the ones, then the tens.",
+            "worked": "18 + 25 = 43. Add both kinds of sponges."
+          },
+          {
+            "plate": "return",
+            "prompt": "A rack holds 36 sponges. A helper takes off 17. How many are left?",
+            "expression": "36 − 17",
+            "equation": "36 − 17 =",
+            "answer": 19,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "36 − 17 = 19. Take away the sponges taken off."
           },
           {
             "plate": "keep",
-            "prompt": "The other pan holds 44 beads. A helper lifts out 18. How many are left?",
-            "expression": "44 − 18",
-            "equation": "44 − 18 =",
-            "answer": 26,
+            "prompt": "A board has 28 big crystals and 15 tiny crystals. How many crystals is that?",
+            "expression": "28 + 15",
+            "equation": "28 + 15 =",
+            "answer": 43,
+            "hint": "Add the ones, then the tens.",
+            "worked": "28 + 15 = 43. Add both sizes of crystals."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A dish holds 41 crystals. Warm water washes away 26. How many crystals are left?",
+            "expression": "41 − 26",
+            "equation": "41 − 26 =",
+            "answer": 15,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "44 − 18 = 26. Take away the lifted beads."
+            "worked": "41 − 26 = 15. Take away the crystals washed away."
           }
         ]
       }
@@ -901,59 +822,59 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A beam of sunlight slants across the floor on a cold morning. It feels warm on a hand held out in it. Where does all that warmth begin? The answer begins deep in the Sun, in the tiny middles of atoms. A famous equation, E = mc², explains how a little mass can become energy.",
-            "prompt": "Where does the warmth begin?"
+            "passage": "At the kitchen sink, Big Wonderer hands the little one a brand-new sponge that feels stiff, light and completely dry. Little Wonderer lets a single drop of water fall on top. The drop does not soak in right away. It sits on the surface like a glassy bead, because a dry surface can be slow to wet. After a moment it sinks in, and a dark spot spreads. Where did the water go?",
+            "prompt": "Where did the drop go, and why did it wait?"
           },
           {
             "id": "reach",
-            "passage": "Every atom has a nucleus at its center, and it is astonishingly small. If an atom were as wide as a football stadium, its nucleus would be about a grain of rice. Around it, a thin cloud of electrons moves through mostly empty space. Yet almost all of the atom's mass is packed into that one speck.",
-            "prompt": "How big is the nucleus?"
+            "passage": "Look at the flat face of a sponge that has been cut in half. It is mostly holes, called pores, some wide and some tiny, with thin cellulose walls between them. The pores are not sealed boxes. Many of them open into their neighbors, like rooms with doorways. A sponge can absorb a lot of water because its pores are connected and it is mostly air. How can something so full of holes keep its shape?",
+            "prompt": "Why can water wander all the way through a sponge?"
           },
           {
             "id": "change",
-            "passage": "A nucleus is a tight bunch of protons, and most kinds of atoms have neutrons there too. Protons carry a positive electric charge, while neutrons carry no charge at all. The number of protons decides which element an atom is. One proton makes hydrogen, two make helium, and six make carbon. Lighter atoms often have about as many neutrons as protons.",
-            "prompt": "What does the proton count decide?"
+            "passage": "When a dry sponge stands on its end in a shallow dish of water, a dark wet patch creeps upward, even though gravity pulls water down. The walls of the narrow pores pull on the water, and the narrowest pores pull the hardest. This pull is called capillary action. Little Wonderer holds up a finger to measure the climb each minute, and the big one notices that the patch rises more slowly as it goes.",
+            "prompt": "Why does the water climb up the sponge?"
           },
           {
             "id": "notice",
-            "passage": "Here is a puzzle, because protons all have a positive charge and positive charges push each other apart. So why does a nucleus stay together? The strong force pulls protons and neutrons together harder than the push does. It works like glue, but only across a distance about as wide as the nucleus itself.",
-            "prompt": "Why does a nucleus not fly apart?"
+            "passage": "Now squeeze a full sponge over a bowl. The water in the big pores pours out more easily. The water in the tiniest pores hangs on, held by the same pull that drew it in. That is why a squeezed sponge is still damp. When Big Wonderer lets go, the sponge springs back to its shape and sucks air into its pores, or water, if it is sitting in a dish.",
+            "prompt": "Why is a squeezed sponge still damp?"
           },
           {
             "id": "return",
-            "passage": "At the kitchen table, Big Wonderer sets a grain of rice in the middle of a big paper circle to stand for a nucleus. The little one presses two coral beads and two grey-blue beads into a pretend helium nucleus. Sticky tack holds touching beads, a bit like the strong force, but beads held apart are not joined, because the real glue reaches only a tiny distance.",
-            "prompt": "What happens when beads are held apart?"
+            "passage": "At the table, Little Wonderer is sure that a hard squeeze can empty a sponge completely. The big one soaks a dry sponge, then squeezes it over a bowl, once and then again, harder. The second squeeze gives a few more drops, yet the sponge still feels cool and damp. The guess changes: a squeeze moves most of the water out of the pores, but not all of it.",
+            "prompt": "Why does a hard squeeze not empty a sponge?"
           },
           {
             "id": "keep",
-            "passage": "Now picture four hydrogen nuclei joining, in several steps, to make one helium nucleus. Two of the four protons turn into neutrons along the way. The helium has a hair less mass than the four hydrogen nuclei did. That missing mass leaves as energy, mostly light and heat, and E = mc² says how much. Because c is enormous, even a tiny bit of mass is a huge amount of energy.",
-            "prompt": "Where did the missing mass go?"
+            "passage": "The holes in many sponges are put there on purpose. A factory stirs a thick paste of plant fibers together with crystals of a special salt. When the paste is heated, it sets firm, and the crystals melt and are washed out. Each crystal leaves a hole about its own size, so bigger crystals generally make bigger pores and finer crystals make finer pores. What might you find inside a different kind of sponge?",
+            "prompt": "How did the holes get into many sponges?"
           }
         ],
         "words": [
           {
-            "word": "nucleus",
-            "meaning": "the tiny middle of an atom, made of protons and usually neutrons"
+            "word": "pore",
+            "meaning": "a tiny hole in a material"
           },
           {
-            "word": "proton",
-            "meaning": "a nucleus piece with a positive electric charge"
+            "word": "cellulose",
+            "meaning": "the stringy plant fiber that many sponges are made of"
           },
           {
-            "word": "neutron",
-            "meaning": "a nucleus piece with no electric charge"
+            "word": "absorb",
+            "meaning": "to soak up a liquid"
           },
           {
-            "word": "electron",
-            "meaning": "a tiny particle with a negative charge found around the nucleus"
+            "word": "capillary action",
+            "meaning": "water being pulled into narrow gaps by the walls around it"
           },
           {
-            "word": "charge",
-            "meaning": "an electric property that can push or pull"
+            "word": "damp",
+            "meaning": "a little bit wet"
           },
           {
-            "word": "energy",
-            "meaning": "what makes things move, glow and get warm"
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts line up in a pattern, like a grain of salt"
           }
         ]
       },
@@ -961,111 +882,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A sunny window lets in 348 minutes of light one week and 276 minutes the next. How many minutes is that in all?",
+            "prompt": "A store has 348 sponges in one aisle and 276 in another. How many sponges is that?",
             "expression": "348 + 276",
             "equation": "348 + 276 =",
             "answer": 624,
             "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "348 + 276 = 624. Add both weeks of sunlight."
+            "worked": "348 + 276 = 624. Add both aisles of sponges."
           },
           {
             "plate": "wake",
-            "prompt": "Without clouds, a window could get 840 minutes of sunlight in a month. Clouds block 365 of those minutes. How many minutes of sunlight come through?",
-            "expression": "840 − 365",
-            "equation": "840 − 365 =",
-            "answer": 475,
-            "hint": "Trade a ten for ones, then trade down from the next place.",
-            "worked": "840 − 365 = 475. Take away the blocked minutes."
+            "prompt": "A pack holds 8 sponges. How many sponges are in 7 packs?",
+            "expression": "8 × 7",
+            "equation": "8 × 7 =",
+            "answer": 56,
+            "hint": "Use the multiplication fact 8 × 7.",
+            "worked": "8 × 7 = 56. Seven packs of 8 sponges."
           },
           {
             "plate": "reach",
-            "prompt": "Each row of a stadium has 9 seats, and 7 rows are near the grain of rice. How many seats is that?",
-            "expression": "9 × 7",
-            "equation": "9 × 7 =",
+            "prompt": "A big picture of a sponge face shows 612 pores. A sticker covers 237 of them. How many pores can still be seen?",
+            "expression": "612 − 237",
+            "equation": "612 − 237 =",
+            "answer": 375,
+            "hint": "Trade across the places one at a time.",
+            "worked": "612 − 237 = 375. Take away the covered pores."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A student divides 48 marks on a sponge picture equally into 8 groups. How many marks are in each group?",
+            "expression": "48 ÷ 8",
+            "equation": "48 ÷ 8 =",
+            "answer": 6,
+            "hint": "Eight times what number makes 48?",
+            "worked": "48 ÷ 8 = 6. Share 48 marks into 8 equal groups."
+          },
+          {
+            "plate": "change",
+            "prompt": "Pretend the wet patch climbs 9 millimeters every minute. How many millimeters is that in 6 minutes?",
+            "expression": "9 × 6",
+            "equation": "9 × 6 =",
+            "answer": 54,
+            "hint": "Use the multiplication fact 9 × 6.",
+            "worked": "9 × 6 = 54. Six minutes of 9 millimeters."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sponge strip is 150 millimeters tall. The wet patch has climbed 87 millimeters. How many millimeters are still dry?",
+            "expression": "150 − 87",
+            "equation": "150 − 87 =",
             "answer": 63,
-            "hint": "Use the multiplication fact.",
-            "worked": "9 × 7 = 63. Seven rows of 9 seats."
+            "hint": "Trade across the places one at a time.",
+            "worked": "150 − 87 = 63. Take away the wet part."
           },
           {
-            "plate": "reach",
-            "prompt": "A path of 56 steps is split into 8 equal parts. How many steps are in each part?",
-            "expression": "56 ÷ 8",
-            "equation": "56 ÷ 8 =",
-            "answer": 7,
-            "hint": "Think of the matching multiplication fact.",
-            "worked": "56 ÷ 8 = 7. Share 56 steps into 8 equal parts."
-          },
-          {
-            "plate": "change",
-            "prompt": "Each pretend helium model needs 4 beads. How many beads do 9 models need?",
-            "expression": "4 × 9",
-            "equation": "4 × 9 =",
-            "answer": 36,
-            "hint": "Use the multiplication fact.",
-            "worked": "4 × 9 = 36. Nine models of 4 beads."
-          },
-          {
-            "plate": "change",
-            "prompt": "A shop has 458 coral beads and 367 grey-blue beads. How many beads is that in all?",
-            "expression": "458 + 367",
-            "equation": "458 + 367 =",
-            "answer": 825,
+            "plate": "notice",
+            "prompt": "One bowl holds 275 drops of water and another holds 389 drops. How many drops is that in all?",
+            "expression": "275 + 389",
+            "equation": "275 + 389 =",
+            "answer": 664,
             "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "458 + 367 = 825. Add both colors of beads."
+            "worked": "275 + 389 = 664. Add both bowls of drops."
           },
           {
             "plate": "notice",
-            "prompt": "A box has 930 sticky-tack balls. Helpers use 478 of them. How many are left?",
-            "expression": "930 − 478",
-            "equation": "930 − 478 =",
-            "answer": 452,
-            "hint": "Trade a ten for ones, then trade down from the next place.",
-            "worked": "930 − 478 = 452. Take away the used balls."
+            "prompt": "A squeeze sends 35 drops into a bowl in 5 equal spurts. How many drops are in each spurt?",
+            "expression": "35 ÷ 5",
+            "equation": "35 ÷ 5 =",
+            "answer": 7,
+            "hint": "Five times what number makes 35?",
+            "worked": "35 ÷ 5 = 7. Share 35 drops into 5 equal spurts."
           },
           {
-            "plate": "notice",
-            "prompt": "A helper shares 72 beads equally among 9 clusters. How many beads are in each cluster?",
+            "plate": "return",
+            "prompt": "A soaked sponge holds 500 drops of water. A hard squeeze pushes out 365. How many drops stay inside?",
+            "expression": "500 − 365",
+            "equation": "500 − 365 =",
+            "answer": 135,
+            "hint": "Trade across the places one at a time.",
+            "worked": "500 − 365 = 135. Take away the drops pushed out."
+          },
+          {
+            "plate": "return",
+            "prompt": "A table has 9 trays of damp sponges, with 8 sponges on each tray. How many sponges is that?",
+            "expression": "8 × 9",
+            "equation": "8 × 9 =",
+            "answer": 72,
+            "hint": "Use the multiplication fact 8 × 9.",
+            "worked": "8 × 9 = 72. Nine trays of 8 sponges."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A factory mixes 235 big crystals and 468 fine crystals into one batch. How many crystals is that?",
+            "expression": "235 + 468",
+            "equation": "235 + 468 =",
+            "answer": 703,
+            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
+            "worked": "235 + 468 = 703. Add both sizes of crystals."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A tray holds 72 crystals shared equally among 9 molds. How many crystals go in each mold?",
             "expression": "72 ÷ 9",
             "equation": "72 ÷ 9 =",
             "answer": 8,
-            "hint": "Think of the matching multiplication fact.",
-            "worked": "72 ÷ 9 = 8. Share 72 beads into 9 equal clusters."
-          },
-          {
-            "plate": "return",
-            "prompt": "The kitchen table has 6 saucers with 8 beads on each. How many beads is that in all?",
-            "expression": "6 × 8",
-            "equation": "6 × 8 =",
-            "answer": 48,
-            "hint": "Use the multiplication fact.",
-            "worked": "6 × 8 = 48. Six saucers of 8 beads."
-          },
-          {
-            "plate": "return",
-            "prompt": "A bowl holds 205 beads. The little one adds 397 more. How many beads are in the bowl now?",
-            "expression": "205 + 397",
-            "equation": "205 + 397 =",
-            "answer": 602,
-            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "205 + 397 = 602. Add the new beads."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A model Sun gives out 6 units of light each minute. How many units is that in 9 minutes?",
-            "expression": "6 × 9",
-            "equation": "6 × 9 =",
-            "answer": 54,
-            "hint": "Use the multiplication fact.",
-            "worked": "6 × 9 = 54. Nine minutes of 6 units."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A pan starts with 1000 beads. Helpers move 654 of them to the other pan. How many beads are left?",
-            "expression": "1000 − 654",
-            "equation": "1000 − 654 =",
-            "answer": 346,
-            "hint": "Trade across the zeros one place at a time.",
-            "worked": "1000 − 654 = 346. Take away the moved beads."
+            "hint": "Nine times what number makes 72?",
+            "worked": "72 ÷ 9 = 8. Share 72 crystals into 9 equal molds."
           }
         ]
       }
@@ -1075,67 +996,63 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "On a cold morning, a beam of sunlight slants across the floor, and it feels warm on any hand held out in it. Where does all that warmth begin? The answer begins deep in the Sun, in the tiny middles of atoms, and a famous short equation, E = mc², explains how a little mass can become a great deal of energy.",
-            "prompt": "Where does the warmth begin?"
+            "passage": "In a quiet kitchen, Big Wonderer passes the little one a brand-new, bone-dry sponge that feels stiff and surprisingly light, almost like a crust of bread. Little Wonderer lets a single drop of water fall on top, and instead of vanishing, the drop sits on the surface like a glassy bead, because a dry surface can be slow to wet and the surface tension of the water holds it together. After a moment the bead sinks in, and a dark spot begins to spread. Where did the water go, and why did it wait?",
+            "prompt": "Where did the drop go, and why did it wait?"
           },
           {
             "id": "reach",
-            "passage": "Every atom has a nucleus at its center, and it is astonishingly small. If an atom were as wide as a football stadium, its nucleus would be about as big as a grain of rice, with a thin cloud of electrons moving through the empty space around it. Even so, nearly all of the atom's mass is packed into that single speck.",
-            "prompt": "How big is the nucleus?"
+            "passage": "On a sponge that has been cut in half, the flat face looks like a crowded city of holes. These pores range from wide caverns to tiny chambers, with walls of thin cellulose fiber between them. Because many pores open into their neighbors, like rooms joined by doorways, the whole sponge is one connected network, a porous structure that is mostly air. That network is what lets a sponge absorb so much water while it still holds its shape. How is that possible?",
+            "prompt": "Why can water wander all the way through a sponge?"
           },
           {
             "id": "change",
-            "passage": "A nucleus is a tight bunch of protons, and most kinds of atoms have neutrons there too. Protons carry a positive electric charge, while neutrons carry none. The number of protons decides which element an atom belongs to, so one proton means hydrogen, two mean helium, six mean carbon and 79 mean gold. Light nuclei often have about as many neutrons as protons, but heavy ones need extra neutrons.",
-            "prompt": "What does the proton count decide?"
+            "passage": "Stand a dry sponge on its end in a shallow dish of water, and a dark patch begins to climb, even though gravity is pulling the water down. Water clings to the walls of the pores and also pulls on itself at its surface, so a thin thread of water is dragged up along each narrow pore. This effect is called capillary action, and the narrowest pores pull the hardest. Little Wonderer measures the climb in finger-widths each minute, and the big one notices that it slows as the water rises.",
+            "prompt": "Why does the water climb up the sponge?"
           },
           {
             "id": "notice",
-            "passage": "Here is a puzzle: protons all carry a positive charge, and positive charges push each other apart. Something stronger must hold a nucleus together, and that something is the strong force. It pulls protons and neutrons toward one another more powerfully than the electric push, but only across a distance about as wide as the nucleus itself. Neutrons add this glue without adding any push.",
-            "prompt": "Why does a nucleus not fly apart?"
+            "passage": "Now squeeze a soaked sponge over a bowl. Squeezing tries to compress the pores and pushes water out through the open ones, so the water in the big pores pours out more easily. The water in the tiniest pores holds on tightly, because it is held by the same pull that drew it in, which is why a squeezed sponge is still damp. When Big Wonderer lets go, the sponge springs back to its shape and sucks air into its pores, or water, if it is sitting in a dish.",
+            "prompt": "Why is a squeezed sponge still damp?"
           },
           {
             "id": "return",
-            "passage": "At the kitchen table, Big Wonderer sets a grain of rice in the middle of a big paper circle, so that the rice stands for a nucleus and the circle stands for the whole atom. The little one presses two coral beads and two grey-blue beads into a pretend helium nucleus. Sticky tack holds beads that touch, a bit like the strong force, while beads held apart are not joined, because the real glue reaches only a tiny distance.",
-            "prompt": "What happens when beads are held apart?"
+            "passage": "At the kitchen table, Little Wonderer is certain that a hard squeeze can empty a sponge completely. The big one soaks a dry sponge in a bowl, lifts it out, and squeezes it over the water once, then again, harder. The second squeeze gives only a few more drops, and the sponge still feels cool and damp. The guess changes: squeezing moves most of the water out of the pores, but the tiniest pores keep their share.",
+            "prompt": "Why does a hard squeeze not empty a sponge?"
           },
           {
             "id": "keep",
-            "passage": "Now picture four hydrogen nuclei joining, in several steps, into one helium nucleus, a joining called fusion. Two of the four protons turn into neutrons along the way. The helium has a hair less mass than the four hydrogen nuclei did, and that missing mass leaves as energy, mostly light and heat. Albert Einstein's equation, E = mc², tells how much: because c, the speed of light, is enormous and is multiplied by itself, even a tiny bit of mass is worth a huge amount of energy. That is how the Sun turns about four million tonnes of itself into sunshine every second.",
-            "prompt": "Where did the missing mass go?"
+            "passage": "The holes inside many sponges are made on purpose. To make a cellulose sponge, a factory stirs a thick paste of plant fibers together with crystals of a special salt, pours the mixture into a mold and heats it until the paste sets firm. The crystals then melt and are washed out, and each one leaves behind a hole about its own size. Bigger crystals generally leave bigger pores, and smaller crystals leave smaller pores. What would you find inside a different kind of sponge?",
+            "prompt": "How did the holes get into many sponges?"
           }
         ],
         "words": [
           {
-            "word": "nucleus",
-            "meaning": "the tiny middle of an atom, made of protons and usually neutrons"
+            "word": "porous",
+            "meaning": "full of tiny holes that let liquid or air pass through"
           },
           {
-            "word": "proton",
-            "meaning": "a nucleus particle with a positive electric charge"
+            "word": "cellulose",
+            "meaning": "the stringy plant fiber that many sponges are made of"
           },
           {
-            "word": "neutron",
-            "meaning": "a nucleus particle with no electric charge"
+            "word": "absorb",
+            "meaning": "to soak up a liquid"
           },
           {
-            "word": "electron",
-            "meaning": "a tiny particle with a negative charge found around the nucleus"
+            "word": "capillary action",
+            "meaning": "water being pulled along narrow gaps by the walls around it"
           },
           {
-            "word": "charge",
-            "meaning": "an electric property that can push or pull"
+            "word": "surface tension",
+            "meaning": "the pull that makes the surface of water hold together like a thin skin"
           },
           {
-            "word": "mass",
-            "meaning": "the amount of matter in something"
+            "word": "compress",
+            "meaning": "to squeeze into less space"
           },
           {
-            "word": "energy",
-            "meaning": "the ability to make things move, glow and get warm"
-          },
-          {
-            "word": "fusion",
-            "meaning": "small nuclei joining into a bigger one"
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts line up in a pattern, like a grain of salt"
           }
         ]
       },
@@ -1143,195 +1060,207 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A sunny window gets 4825 minutes of sunlight in one season and 3967 minutes in the next. How many minutes is that in all?",
-            "expression": "4825 + 3967",
-            "equation": "4825 + 3967 =",
-            "answer": 8792,
+            "prompt": "A warehouse stores 3485 sponges in one room and 2759 in another. How many sponges is that?",
+            "expression": "3485 + 2759",
+            "equation": "3485 + 2759 =",
+            "answer": 6244,
             "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "4825 + 3967 = 8792. Add both seasons of sunlight."
+            "worked": "3485 + 2759 = 6244. Add both rooms of sponges."
           },
           {
             "plate": "wake",
-            "prompt": "Without clouds, a window could get 9100 minutes of sunlight in a season. Clouds block 4685 of those minutes. How many minutes of light come through?",
-            "expression": "9100 − 4685",
-            "equation": "9100 − 4685 =",
-            "answer": 4415,
-            "hint": "Trade across the zeros one place at a time.",
-            "worked": "9100 − 4685 = 4415. Take away the blocked minutes."
+            "prompt": "A pallet holds 850 sponges. How many sponges are on 9 pallets?",
+            "expression": "850 × 9",
+            "equation": "850 × 9 =",
+            "answer": 7650,
+            "hint": "Think 800 times 9 plus 50 times 9.",
+            "worked": "850 × 9 = 7650. Nine pallets of 850 sponges."
           },
           {
             "plate": "reach",
-            "prompt": "A pretend stadium has 8 sections of 1125 seats each. How many seats is that in all?",
-            "expression": "1125 × 8",
-            "equation": "1125 × 8 =",
-            "answer": 9000,
-            "hint": "Think 1125 times 8 as 1000 times 8 plus 125 times 8.",
-            "worked": "1125 × 8 = 9000. Eight sections of 1125 seats."
+            "prompt": "A scan of a sponge face shows 8200 pores. Software marks 3475 of them. How many pores are not marked yet?",
+            "expression": "8200 − 3475",
+            "equation": "8200 − 3475 =",
+            "answer": 4725,
+            "hint": "Trade across the zeros one place at a time.",
+            "worked": "8200 − 3475 = 4725. Take away the marked pores."
           },
           {
             "plate": "reach",
-            "prompt": "A path of 4200 steps is split into 6 equal parts. How many steps are in each part?",
-            "expression": "4200 ÷ 6",
-            "equation": "4200 ÷ 6 =",
-            "answer": 700,
-            "hint": "Use the fact 42 ÷ 6 = 7, then fit in the zeros.",
-            "worked": "4200 ÷ 6 = 700. Share 4200 steps into 6 equal parts."
-          },
-          {
-            "plate": "change",
-            "prompt": "A bead shop packs 875 beads in each box. How many beads are in 9 boxes?",
-            "expression": "875 × 9",
-            "equation": "875 × 9 =",
-            "answer": 7875,
-            "hint": "Think 875 times 10, then take away one 875.",
-            "worked": "875 × 9 = 7875. Nine boxes of 875 beads."
-          },
-          {
-            "plate": "change",
-            "prompt": "A shop has 6482 coral beads and 2859 grey-blue beads. How many beads is that in all?",
-            "expression": "6482 + 2859",
-            "equation": "6482 + 2859 =",
-            "answer": 9341,
-            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "6482 + 2859 = 9341. Add both colors of beads."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A tub holds 7003 sticky-tack balls. Helpers use 3548 of them. How many are left?",
-            "expression": "7003 − 3548",
-            "equation": "7003 − 3548 =",
-            "answer": 3455,
-            "hint": "Trade across the zeros one place at a time.",
-            "worked": "7003 − 3548 = 3455. Take away the used balls."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A helper shares 7200 beads equally among 9 clusters. How many beads are in each cluster?",
-            "expression": "7200 ÷ 9",
-            "equation": "7200 ÷ 9 =",
+            "prompt": "A student divides 6400 marks on a sponge picture equally into 8 groups. How many marks are in each group?",
+            "expression": "6400 ÷ 8",
+            "equation": "6400 ÷ 8 =",
             "answer": 800,
-            "hint": "Use the fact 72 ÷ 9 = 8, then fit in the zeros.",
-            "worked": "7200 ÷ 9 = 800. Share 7200 beads into 9 equal clusters."
+            "hint": "Use the fact 64 ÷ 8 = 8, then fit in the zeros.",
+            "worked": "6400 ÷ 8 = 800. Share 6400 marks into 8 equal groups."
+          },
+          {
+            "plate": "change",
+            "prompt": "A pretend wet patch passes 625 pores each minute. How many pores does it pass in 8 minutes?",
+            "expression": "625 × 8",
+            "equation": "625 × 8 =",
+            "answer": 5000,
+            "hint": "Think 600 times 8 plus 25 times 8.",
+            "worked": "625 × 8 = 5000. Eight minutes of 625 pores."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tall sponge wall has 4260 pores on the left and 3875 on the right. How many pores is that in all?",
+            "expression": "4260 + 3875",
+            "equation": "4260 + 3875 =",
+            "answer": 8135,
+            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
+            "worked": "4260 + 3875 = 8135. Add both sides of pores."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A soaked sponge holds 9000 drops of water. A squeeze pushes out 6348. How many drops stay inside?",
+            "expression": "9000 − 6348",
+            "equation": "9000 − 6348 =",
+            "answer": 2652,
+            "hint": "Trade across the zeros one place at a time.",
+            "worked": "9000 − 6348 = 2652. Take away the drops pushed out."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A squeeze sends 5400 drops out in 6 equal spurts. How many drops are in each spurt?",
+            "expression": "5400 ÷ 6",
+            "equation": "5400 ÷ 6 =",
+            "answer": 900,
+            "hint": "Use the fact 54 ÷ 6 = 9, then fit in the zeros.",
+            "worked": "5400 ÷ 6 = 900. Share 5400 drops into 6 equal spurts."
           },
           {
             "plate": "return",
-            "prompt": "A kitchen drawer holds 2468 beads and a bag holds 3759 more. How many beads is that in all?",
+            "prompt": "A bowl holds 2468 drops and a cup holds 3759 drops. How many drops do they hold altogether?",
             "expression": "2468 + 3759",
             "equation": "2468 + 3759 =",
             "answer": 6227,
             "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "2468 + 3759 = 6227. Add both sets of beads."
+            "worked": "2468 + 3759 = 6227. Add both containers of drops."
           },
           {
             "plate": "return",
-            "prompt": "A helper packs 6300 beads equally into 7 saucers. How many beads are in each saucer?",
+            "prompt": "A drying shelf has 9 racks with 745 damp sponges on each. How many damp sponges is that?",
+            "expression": "745 × 9",
+            "equation": "745 × 9 =",
+            "answer": 6705,
+            "hint": "Think 700 times 9 plus 45 times 9.",
+            "worked": "745 × 9 = 6705. Nine racks of 745 sponges."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A batch begins with 7003 crystals. Hot water washes out 3548 of them. How many crystals are left?",
+            "expression": "7003 − 3548",
+            "equation": "7003 − 3548 =",
+            "answer": 3455,
+            "hint": "Trade across the zeros one place at a time.",
+            "worked": "7003 − 3548 = 3455. Take away the crystals washed out."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A factory shares 6300 crystals equally among 7 molds. How many crystals go in each mold?",
             "expression": "6300 ÷ 7",
             "equation": "6300 ÷ 7 =",
             "answer": 900,
             "hint": "Use the fact 63 ÷ 7 = 9, then fit in the zeros.",
-            "worked": "6300 ÷ 7 = 900. Share 6300 beads into 7 equal saucers."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A pretend model Sun gives out 925 units of light each hour. How many units is that in 8 hours?",
-            "expression": "925 × 8",
-            "equation": "925 × 8 =",
-            "answer": 7400,
-            "hint": "Think 900 times 8 plus 25 times 8.",
-            "worked": "925 × 8 = 7400. Eight hours of 925 units."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A pan starts with 9000 beads. Helpers lift out 4376 of them. How many beads are left?",
-            "expression": "9000 − 4376",
-            "equation": "9000 − 4376 =",
-            "answer": 4624,
-            "hint": "Trade across the zeros one place at a time.",
-            "worked": "9000 − 4376 = 4624. Take away the lifted beads."
+            "worked": "6300 ÷ 7 = 900. Share 6300 crystals into 7 equal molds."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "quiz-cards"
+    "lab-page"
   ],
   "quiz": {
-    "title": "Four looks at a nucleus",
-    "intro": "Think about the tiny middle of an atom.",
+    "title": "Four looks at a sponge",
+    "intro": "Follow the water from the first drop to the last.",
     "questions": [
       {
-        "id": "tiny",
-        "prompt": "Nucleus in a stadium atom?",
+        "id": "rooms",
+        "prompt": "What fills a dry sponge?",
         "choices": [
-          "A grain of rice",
-          "A beach ball",
-          "The whole atom"
+          "Solid rock",
+          "Air in the pores",
+          "Sticky glue"
         ],
-        "answerIndex": 0,
-        "answer": "A grain of rice in the middle."
+        "answerIndex": 1,
+        "answer": "Air in the pores, with thin walls between them."
       },
       {
-        "id": "parts",
-        "prompt": "What names an element?",
+        "id": "climb",
+        "prompt": "What pulls water upward?",
         "choices": [
-          "Its proton count",
-          "Its color",
-          "Its neutron count"
+          "A hidden pump",
+          "Tiny hole walls",
+          "A magnet"
         ],
-        "answerIndex": 0,
-        "answer": "Hydrogen has 1 proton, helium has 2."
+        "answerIndex": 1,
+        "answer": "Narrow holes pull water along their walls."
       },
       {
-        "id": "glue",
-        "prompt": "What holds the nucleus?",
+        "id": "squeeze",
+        "prompt": "Why is it still damp?",
         "choices": [
-          "The strong force",
-          "A tiny rubber band",
-          "Sunlight"
+          "It never dries",
+          "Soap stays in",
+          "Tiny holes hold on"
         ],
-        "answerIndex": 0,
-        "answer": "The strong force pulls the pieces close."
+        "answerIndex": 2,
+        "answer": "The tiniest holes keep some water."
       },
       {
-        "id": "energy",
-        "prompt": "Missing mass becomes what?",
+        "id": "made",
+        "prompt": "What left many holes?",
         "choices": [
-          "Light and heat",
-          "More protons",
-          "A bigger rock"
+          "Melted crystals",
+          "Tiny drills",
+          "Hungry worms"
         ],
         "answerIndex": 0,
-        "answer": "Energy, like light and heat."
+        "answer": "Crystals melted and washed out."
       }
+    ]
+  },
+  "labPage": {
+    "materials": [
+      "a new, clean, dry cellulose sponge",
+      "a shallow dish and a big bowl",
+      "room-temperature water",
+      "a small clear cup",
+      "a spoon and a towel",
+      "a magnifying glass",
+      "blunt scissors (helper only)",
+      "a pinch of table salt, a dark plate",
+      "a helper"
     ]
   },
   "titleCard": {
     "eyebrow": "Wonder Daily",
-    "title": "The Tiny Heart of an Atom",
-    "line": "Protons, neutrons, a strong glue and E = mc².",
+    "title": "The Secret Rooms of a Sponge",
+    "line": "A bead of water, a maze of holes and a squeeze.",
     "plate": "wake"
   },
   "poem": {
-    "title": "A Bill for the Cat",
+    "title": "The Ghosts in the Dishpan",
     "lines": [
-      "Who pays for the warm patch that falls on the mat?",
-      "Big Wonderer writes out a bill for the cat.",
+      "The ghosts in this sponge never rattle a chain.",
+      "Each one is the shape of a long-vanished grain.",
+      "Big Wonderer plugs one ghost’s room with a thumb.",
+      "Next door there’s a pinhole too small for a crumb.",
       "",
-      "One gently warmed belly. One gently warmed nose.",
-      "A charge for the snug little gaps between toes.",
+      "Salt crystals lay snug in the sponge-maker’s paste.",
+      "It set round each elbow, each knee and each waist.",
+      "A rinse washed them out. Now the water can wear",
+      "the shapes of the crystals that used to live there.",
       "",
-      "“It’s paid,” Little Wonderer says. “In the Sun,",
-      "four hydrogen middles have joined into one.",
-      "The helium weighs just a whisker less.",
-      "That whisker paid cash for your nap, I’d guess.”",
-      "",
-      "The cat tucks the bill in a fold of warm fur",
-      "and tips them exactly one rumbling purr."
+      "“Do ghosts,” Little Wonderer whispers, “say BOO?”",
+      "One squeeze. Something cold wriggles into a shoe."
     ],
     "drawing": {
-      "src": "assets/inside-the-atomic-nucleus/poem.jpg",
-      "alt": "A loose black-ink drawing of a plump cat curled asleep on a small square mat in a slanting patch of window sunlight. Little Wonderer stands on the left pointing at the sunny patch, and Big Wonderer stands on the right, leaning in with a long scribbled receipt strip."
+      "src": "assets/a-kitchen-sponge-2026-12-08/poem.jpg",
+      "alt": "A black ink outline drawing of a sponge on a dishpan with round and cube-shaped holes, a small one pointing and a big one leaning in, and a drop falling toward a shoe."
     }
   }
 }

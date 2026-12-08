@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "inside the atomic nucleus",
-        "why": "Following a tiny nucleus from protons and neutrons to the Sun's light helps your child explain how a little mass can become a lot of energy.",
-        "date": "2026-12-07",
+        "topic": "inside a kitchen sponge",
+        "why": "Tracing water into and out of a sponge helps your child explain an everyday change using a hidden structure.",
+        "date": "2026-12-08",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/quiz-cards.pdf",
-            "label": "Quiz cards"
+            "href": "./today/pdf/lab-page.pdf",
+            "label": "Table-top lab"
           },
           {
-            "href": "./today/pdf/quiz-cards-key.pdf",
-            "label": "Grown-ups: quiz cards answer key"
+            "href": "./today/pdf/lab-page-key.pdf",
+            "label": "Grown-ups: table-top lab guide"
           }
         ]
       }

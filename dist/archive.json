@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T04:33:27.204Z",
-  "latest": "inside-the-atomic-nucleus",
+  "generatedAt": "2026-12-08T06:10:57.324Z",
+  "latest": "a-kitchen-sponge-2026-12-08",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "a-kitchen-sponge-2026-12-08",
+      "date": "2026-12-08",
+      "topic": "inside a kitchen sponge",
+      "title": "The Secret Rooms of a Sponge",
+      "teaser": "Peek into a kitchen sponge's hidden rooms, watch water climb uphill, squeeze out only some of it and meet the crystals that made the holes.",
+      "href": "./days/a-kitchen-sponge-2026-12-08/",
+      "latest": true
+    },
     {
       "slug": "inside-the-atomic-nucleus",
       "date": "2026-12-07",
@@ -11,7 +20,7 @@
       "title": "The Tiny Heart of an Atom",
       "teaser": "Shrink into an atom's tiny middle, count protons and neutrons, meet the strong glue that holds them together and see how a hair of lost mass becomes the Sun's light.",
       "href": "./days/inside-the-atomic-nucleus/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "how-a-clapper-light-switch-works",
