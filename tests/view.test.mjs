@@ -462,8 +462,16 @@ test("every packet is one named native link without ritual chrome", async () => 
     assert.equal(packets.length, days.length + 1);
     assert.equal(
       (html.match(/<a /g) || []).length,
-      days.length + 2,
-      "only the skip-to-content link is outside the packets",
+      days.length + 3,
+      "only the skip-to-content and Wonder World links are outside the packets",
+    );
+    assert.ok(
+      [...html.matchAll(/<a\b[^>]*>/g)].some((match) =>
+        /\bhref="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/"/.test(
+          match[0],
+        ),
+      ),
+      `${file} has an <a> whose href is exactly https://kbo4sho.github.io/wonder-world-play/`,
     );
     for (const [i, packet] of packets.entries()) {
       const day = ordered[i];
@@ -715,6 +723,10 @@ test("archivePage shelves today's own /days/ link beside the /today/ door", () =
   for (const entries of [[today], [today, earlier]]) {
     const html = archivePage(entries, { latest: today, homePrefix: "../" });
     const [door, shelf] = html.split('<ol class="packet-shelf">');
+    assert.match(
+      html,
+      /<a href="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/">Play in Wonder World →<\/a>/,
+    );
     assert.match(door, /href="\.\.\/today\/"/);
     for (const entry of entries)
       assert.ok(shelf.includes(`href="../days/${entry.slug}/"`), entry.slug);
