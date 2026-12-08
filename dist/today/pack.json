@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "a-kitchen-sponge-2026-12-08",
-  "topic": "inside a kitchen sponge",
-  "why": "Tracing water into and out of a sponge helps your child explain an everyday change using a hidden structure.",
-  "teaser": "Peek into a kitchen sponge's hidden rooms, watch water climb uphill, squeeze out only some of it and meet the crystals that made the holes.",
+  "slug": "vitamin-c",
+  "topic": "vitamin C",
+  "why": "Following one vitamin's letter from a placeholder to a real name shows your child how science names things before it understands them.",
+  "teaser": "Why do vitamins jump from E to K? Follow C from a saved-place letter to sailors, an apple race, a 20-bead molecule and its real name.",
   "aliases": [
-    "kitchen sponge",
-    "sponge holes",
-    "capillary action",
-    "squeezing a sponge",
-    "pores",
-    "cellulose sponge"
+    "vitamin C",
+    "ascorbic acid",
+    "vitamin letters",
+    "scurvy",
+    "vitamin alphabet",
+    "apple browning"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "groups-and-arrays",
+  "mathTemplate": "compare-and-round",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "equal-groups",
-      "array"
+      "compare",
+      "round-ten"
     ],
     "format": "curiosity-day"
   },
@@ -32,399 +32,423 @@
     8
   ],
   "editionLabel": "Wonder Daily",
-  "wonderLabel": "Sponge",
-  "title": "The Secret Rooms of a Sponge",
-  "question": "Where does the water go when a sponge soaks it up, and why is a squeezed sponge still damp?",
-  "idea": "A cellulose sponge is mostly connected holes. Narrow holes pull water in and upward by capillary action, a squeeze mostly empties the bigger holes while the tiniest holes keep some water, and in many sponges the holes were left behind by salt crystals that melted and washed out.",
+  "wonderLabel": "Vitamin C",
+  "title": "The Missing Letters of the Vitamin Alphabet",
+  "question": "Why is vitamin C called C, and what happened to the missing vitamin letters?",
+  "idea": "Vitamin letters began as placeholders for food helpers nobody had identified yet. C was most likely just the third letter, not a C for citrus. It keeps gums and skin strong, it slows a cut apple's browning, it is a molecule of 20 atoms, and in 1933 it got a real name, ascorbic acid.",
   "curiosity": {
-    "intro": "Open up a sponge in your mind: a maze of rooms with doorways. Then watch water climb, squeeze out only some of it, and find out where the holes came from.",
-    "carryForward": "Next time you squeeze a sponge, notice how much water comes out the second time, and how the sponge feels afterward.",
+    "intro": "Line up the vitamin letters and find the jump. Then follow C from a saved place to sailors, an apple race and a molecule you can build.",
+    "carryForward": "Next time you see a vitamin letter on a food box, wonder what that helper was called before it had a real name.",
     "questions": [
       {
-        "id": "rooms",
+        "id": "letters",
         "plate": "reach",
-        "question": "What is inside a kitchen sponge?",
-        "notice": "Find the cut face of the sponge. Look for the widest hole, the tiniest hole and the thin walls between them.",
-        "say": "A dry cellulose sponge is mostly air. Its holes, called pores, come in many sizes, and many of them open into their neighbors, like a maze of rooms with doorways. That connected maze lets water travel deep inside. The thin walls are cellulose, a plant fiber that likes water.",
-        "try": "Ask your helper to cut a new, clean sponge in half with blunt scissors. Look at the cut face with a magnifying glass. How many different hole sizes can you spot? Wash your hands afterward, and keep the sponge away from your mouth."
+        "question": "Why do vitamins have letters?",
+        "notice": "Find the three flasks on the old bench. Which one holds oil, and which ones hold water? What foods are waiting beside them?",
+        "say": "Scientists knew some foods held helpers the body needs, but not what they were. So they saved a place with letters: a helper found in fat got the letter A, and one found in water got B as its letter. In 1919, the helper that stops scurvy got the name water-soluble C from a scientist named Jack Drummond. The best reading of the history is that C was simply the next letter. C does not stand for citrus.",
+        "try": "Make letter cards from A to K on scraps of paper and lay them in a row. Turn over the cards from F to J, then read the row out loud. Where does it jump?"
       },
       {
-        "id": "climb",
+        "id": "sailors",
         "plate": "change",
-        "question": "Why does water climb into a dry sponge?",
-        "notice": "Look at the dark patch on the sponge. Is its top edge flat or ragged? Which part of the sponge is still dry?",
-        "say": "Water sticks to the walls of the pores, and water also pulls on itself at its surface. In a narrow hole, those two pulls drag a thin thread of water along the wall, even upward. This is capillary action. The narrower the hole, the stronger the pull. A dry surface can be slow to wet, so a first drop may sit like a bead before it sinks in.",
-        "try": "Pour a thumb's depth of water into a shallow dish, then stand a dry sponge on its short end in the water. Every minute, say how many finger-widths the dark patch has climbed. Does it climb as fast at the end as at the start?"
+        "question": "Why did sailors need lemons?",
+        "notice": "Find the crate on the deck. What is inside it? How do the resting sailors look?",
+        "say": "On long voyages, sailors went months without fresh fruit or vegetables. Many felt weak, and their gums got sore. That sickness is scurvy. In the mid-1700s, a ship's doctor named James Lind found that oranges and lemons helped. Vitamin C helps the body build collagen, a tough rope-like protein in skin and gums. People can not make vitamin C, so it comes from food.",
+        "try": "Before the apple race, make a guess with your helper. Which slice will stay pale the longest: lemon juice, orange juice or plain? Say why you think so."
       },
       {
-        "id": "squeeze",
+        "id": "apple",
         "plate": "notice",
-        "question": "Why is a squeezed sponge still damp?",
-        "notice": "Compare the two sponges. Which sponge is dripping? What tells you the other one was squeezed?",
-        "say": "A squeeze shrinks the pores and pushes water out through the open ones, so water usually leaves the bigger, open holes more easily. The tiniest holes hold on, using the same pull that filled them. A squeeze can not empty them all, so some water stays. When you let go, the sponge springs back and pulls in air, or water if it sits in a dish.",
-        "try": "Soak a sponge in a bowl of water, lift it out and hold it over the bowl. Squeeze once, hard. Then squeeze again, harder. Is it dry? Next, squeeze it under the water. Do you see any air bubbles escape? Now let go while it is still underwater. Lift it out and squeeze it over the bowl."
+        "question": "Why does a cut apple turn brown?",
+        "notice": "Compare the three slices. Which one is brown? Which ones look fresh? Find the fruit beside the plate.",
+        "say": "When an apple is cut, oxygen from the air reacts with the fruit, and the cut face turns brown. Vitamin C is an antioxidant: it takes part in that reaction first, so the browning slows. Lemon juice has vitamin C and is sour too, which also helps keep the slice pale.",
+        "try": "Ask your helper to cut three apple slices. Brush one with lemon juice and one with orange juice, and leave one plain. Wait 15 to 30 minutes, then compare. Which slice browned the least?"
       },
       {
-        "id": "made",
-        "plate": "keep",
-        "question": "How did the holes get into a sponge?",
-        "notice": "Find the crystals in the paste. Which crystals are big, and which are tiny? Now find the holes in the finished slice.",
-        "say": "To make many cellulose sponges, a factory stirs a thick plant-fiber paste together with crystals of a special salt. When the paste is heated, it sets, and the crystals melt and wash out. Each crystal leaves a hole about its own size. Big crystals make big holes, and fine crystals make fine holes. At home, you can watch table salt dissolve and then form crystals again as the water dries.",
-        "try": "Stir a pinch of table salt into a little room-temperature water until it dissolves. Put a few drops on a dark plate and wait a day. Where did the salt go, and what do you see on the plate? Do not taste it, and keep the plate away from small children."
+        "id": "atoms",
+        "plate": "return",
+        "question": "What is vitamin C made of?",
+        "notice": "Count the beads in the model. How many are grey, how many are red and how many are white?",
+        "say": "One tiny piece of vitamin C is a molecule made of 20 atoms: 6 carbon, 8 hydrogen and 6 oxygen. Scientists write it C₆H₈O₆. The small numbers tell how many atoms of each kind there are.",
+        "try": "Gather 20 beads or buttons in three colors: 6 of one color for carbon, 8 of another for hydrogen and 6 of a third for oxygen. Build one vitamin C molecule, then write C₆H₈O₆. Keep beads away from little children and mouths."
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/a-kitchen-sponge-2026-12-08/01-wake.jpg",
-      "original": "assets/a-kitchen-sponge-2026-12-08/01-wake.png",
-      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/01-wake-fold.jpg",
-      "title": "A drop that waits",
-      "alt": "Two round cream Wonderers on a sunny kitchen counter study a new yellow sponge with one clear water drop sitting on top; the small one points at it.",
-      "caption": "A drop sits on a dry sponge. Where will it go?"
+      "src": "assets/vitamin-c/01-wake.jpg",
+      "original": "assets/vitamin-c/01-wake.png",
+      "foldSrc": "assets/vitamin-c/01-wake-fold.jpg",
+      "title": "A jump in the row",
+      "alt": "A small and a big round cream Wonderer at a kitchen table look at a row of blank cards with a wide gap, beside an orange and a red pepper.",
+      "caption": "Five cards, a gap, then one more. Where did the missing letters go?"
     },
     {
       "id": "reach",
-      "src": "assets/a-kitchen-sponge-2026-12-08/02-reach.jpg",
-      "original": "assets/a-kitchen-sponge-2026-12-08/02-reach.png",
-      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/02-reach-fold.jpg",
-      "title": "Mostly holes",
-      "alt": "A yellow sponge cut open to show many holes of different sizes joined together, with a round inset magnifying the thin walls between them.",
-      "caption": "Cut open, a sponge is mostly holes, joined like rooms."
+      "src": "assets/vitamin-c/02-reach.jpg",
+      "original": "assets/vitamin-c/02-reach.png",
+      "foldSrc": "assets/vitamin-c/02-reach-fold.jpg",
+      "title": "Saving a place",
+      "alt": "An old wooden science bench with three unlabelled glass flasks, one holding golden oil and two holding water, beside halved lemons and cabbage leaves.",
+      "caption": "One helper hid in fat and one in water. Letters saved their places."
     },
     {
       "id": "change",
-      "src": "assets/a-kitchen-sponge-2026-12-08/03-change.jpg",
-      "original": "assets/a-kitchen-sponge-2026-12-08/03-change.png",
-      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/03-change-fold.jpg",
-      "title": "The slow climb",
-      "alt": "A dry yellow sponge standing in a shallow dish of water, with the upper part still pale and the lower part dark where water has climbed.",
-      "caption": "Water climbs the sponge, fast at first, then slower."
+      "src": "assets/vitamin-c/03-change.jpg",
+      "original": "assets/vitamin-c/03-change.png",
+      "foldSrc": "assets/vitamin-c/03-change-fold.jpg",
+      "title": "Sore gums at sea",
+      "alt": "The deck of an old wooden sailing ship on a calm sea, with a crate of lemons and oranges and three sailors resting calmly in the sun.",
+      "caption": "Fresh oranges and lemons came aboard for the long voyage."
     },
     {
       "id": "notice",
-      "src": "assets/a-kitchen-sponge-2026-12-08/04-notice.jpg",
-      "original": "assets/a-kitchen-sponge-2026-12-08/04-notice.png",
-      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/04-notice-fold.jpg",
-      "title": "The squeeze",
-      "alt": "Two sponges on a tray over a bowl: a full one drips water into the bowl, and a squeezed one beside it is crumpled but still damp.",
-      "caption": "Squeeze hard and most water leaves, but some stays."
+      "src": "assets/vitamin-c/04-notice.jpg",
+      "original": "assets/vitamin-c/04-notice.png",
+      "foldSrc": "assets/vitamin-c/04-notice-fold.jpg",
+      "title": "The apple race",
+      "alt": "Three apple slices on a white plate: two still pale with a shine of lemon or orange juice, and one plain slice turned brown, beside half a lemon and half an orange.",
+      "caption": "The plain slice browned first. The juicy slices stayed pale longer."
     },
     {
       "id": "return",
-      "src": "assets/a-kitchen-sponge-2026-12-08/05-return.jpg",
-      "original": "assets/a-kitchen-sponge-2026-12-08/05-return.png",
-      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/05-return-fold.jpg",
-      "title": "Not every drop",
-      "alt": "A small and a big round cream Wonderer sit at a table, thinking, with a damp sponge on a plate and a sponge floating in a bowl of water.",
-      "caption": "The Wonderers check their guess: did the squeeze get every drop?"
+      "src": "assets/vitamin-c/05-return.jpg",
+      "original": "assets/vitamin-c/05-return.png",
+      "foldSrc": "assets/vitamin-c/05-return-fold.jpg",
+      "title": "Twenty beads",
+      "alt": "A small and a big round cream Wonderer sit at a table looking at a bead model with grey, red and white beads, beside three dishes of spare beads.",
+      "caption": "Six grey, eight white and six red: twenty beads make one molecule."
     },
     {
       "id": "keep",
-      "src": "assets/a-kitchen-sponge-2026-12-08/06-keep.jpg",
-      "original": "assets/a-kitchen-sponge-2026-12-08/06-keep.png",
-      "foldSrc": "assets/a-kitchen-sponge-2026-12-08/06-keep-fold.jpg",
-      "title": "Holes on purpose",
-      "alt": "A pale lump of paste studded with clear salt crystals sits beside a finished yellow sponge whose holes are about the sizes of the crystals.",
-      "caption": "Crystals once filled the holes of many sponges."
+      "src": "assets/vitamin-c/06-keep.jpg",
+      "original": "assets/vitamin-c/06-keep.png",
+      "foldSrc": "assets/vitamin-c/06-keep-fold.jpg",
+      "title": "A real name",
+      "alt": "A red bell pepper, kiwi, strawberries, broccoli, an orange and a guava on a wooden board, with the red pepper in the middle.",
+      "caption": "Many fruits and vegetables have vitamin C, not only oranges."
     }
   ],
   "reading": {
-    "title": "The secret rooms of a sponge",
+    "title": "The missing letters of the vitamin alphabet",
     "coverPlate": "wake",
-    "coverText": "A drop that waits, a maze of rooms with doorways, water that climbs uphill and a squeeze that leaves some behind. Peek inside a kitchen sponge.",
+    "coverText": "A row of letters with a jump in it, sailors with sore gums, an apple race and 20 beads. Find out how C got its real name.",
     "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "A drop that waits",
-        "passage": "At the kitchen sink, Big Wonderer hands the little one a brand-new, dry sponge. It feels stiff and light. Little Wonderer lets one drop of water fall on it. The drop does not vanish. It sits on top like a glassy bead for a moment, and then it sinks in. A dry surface can be slow to wet.",
-        "prompt": "Where did the drop go, and why did it wait?",
+        "title": "A jump in the row",
+        "passage": "At the kitchen table, Little Wonderer lays out vitamin letter cards in a row, from the A card to the E card. The very next card is the K card. The little one points at the empty space between them. Where did F, G, H, I and J go? Big Wonderer says it is a story about letters that were only saving a place.",
+        "prompt": "Which letters are missing between E and K?",
         "foldable": {
-          "heading": "A drop that waits",
-          "body": "A drop on a dry sponge can sit like a bead for a moment. Then it sinks in, and the sponge gets darker."
+          "heading": "A jump in the row",
+          "body": "The vitamin letters go from A to E, and then they jump all the way to K! Where did F, G, H, I and J go?"
         }
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "Mostly holes",
-        "passage": "Look at a sponge that has been cut in half. It is mostly holes, called pores, some wide and some tiny, with thin walls between them. The pores are not sealed boxes. Many open into their neighbors, like rooms with doorways, so water can wander all the way through.",
-        "prompt": "Why can water wander all the way through a sponge?",
+        "title": "Saving a place",
+        "passage": "About a hundred years ago, scientists knew some foods held helpers the body needs, but nobody knew what they were. So they gave them letters, the way you save a seat. A helper found in fat got the letter A, and one found in water got B as its letter. The water helper that stops a sickness called scurvy got C as its letter. That C does not stand for citrus. Most likely, it just came next.",
+        "prompt": "Why did the helpers get letters?",
         "foldable": {
-          "heading": "Mostly holes",
-          "body": "A sponge is mostly holes, and many holes open into each other like rooms with doorways. That is how water wanders all the way through."
+          "heading": "Saving a place",
+          "body": "Scientists did not know what the helpers were, so letters saved a place. C was most likely just next, not a C for citrus."
         }
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "The slow climb",
-        "passage": "Stand a dry sponge on its end in a shallow dish of water. The dark patch creeps upward, even though gravity pulls water down. The walls of the holes tug on the water, and the narrowest holes tug the hardest. This pull is called capillary action. Little Wonderer holds up a finger to measure each minute's climb, and the big one notices that the climb gets slower.",
-        "prompt": "Why does the water climb up the sponge?",
+        "title": "Sore gums at sea",
+        "passage": "Long ago, sailors on long voyages ate hard bread and salted meat for months. Many of them felt weak, and their gums got sore. This sickness is called scurvy. A ship's doctor named James Lind found that oranges and lemons helped. People can not make vitamin C, so it has to come from food.",
+        "prompt": "What helped the sailors with sore gums?",
         "foldable": {
-          "heading": "The slow climb",
-          "body": "Water creeps up into a dry sponge, pulled by the walls of narrow holes. The narrowest holes pull the hardest. This is capillary action."
+          "heading": "Sore gums at sea",
+          "body": "Sailors at sea felt weak and got sore gums. Oranges and lemons helped, because people must get vitamin C from food."
         }
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "The squeeze",
-        "passage": "Now squeeze a full sponge over a bowl. The water in the big holes pours out more easily. The water in the tiniest holes hangs on, held by the same pull that drew it in. That is why a squeezed sponge is still damp. When Big Wonderer lets go, the sponge springs back and sucks air into the holes.",
-        "prompt": "Why is a squeezed sponge still damp?",
+        "title": "The apple race",
+        "passage": "A helper cuts an apple into three slices. One slice gets lemon juice, one gets orange juice and one gets nothing. After a while, the plain slice turns brown, because oxygen in the air reacts with the fruit. Vitamin C in the juice takes part in that reaction first, so the juicy slices stay pale longer.",
+        "prompt": "Why does the plain slice turn brown first?",
         "foldable": {
-          "heading": "The squeeze",
-          "body": "A squeeze pushes water out of the big holes more easily. The tiny holes hold on, so a squeezed sponge stays damp."
+          "heading": "The apple race",
+          "body": "A plain apple slice turns brown in the air. Vitamin C in juice reacts first, so the juicy slices stay pale longer."
         }
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "Not every drop",
-        "passage": "At the table, Little Wonderer is sure that a hard squeeze can empty a sponge. The big one soaks a dry sponge in a bowl, then squeezes it over the water, once, and then again, harder. The second squeeze gives a few more drops, but the sponge still feels cool and damp. The guess changes: a squeeze moves most of the water, not all of it.",
-        "prompt": "Why does a hard squeeze not empty a sponge?",
+        "title": "Twenty beads",
+        "passage": "Back at the table, Big Wonderer pours out beads in three colors. One tiny piece of vitamin C is a molecule made of 20 atoms. Little Wonderer counts out 6 grey beads for carbon, 8 white beads for hydrogen and 6 red beads for oxygen. Scientists write it C₆H₈O₆.",
+        "prompt": "How many atoms make one vitamin C molecule?",
         "foldable": {
-          "heading": "Not every drop",
-          "body": "A hard squeeze pushes out most of the water. The tiniest holes keep some, so a squeezed sponge still feels damp."
+          "heading": "Twenty beads",
+          "body": "One vitamin C molecule has 20 atoms: 6 carbon, 8 hydrogen and 6 oxygen. Scientists write it C₆H₈O₆."
         }
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "Holes on purpose",
-        "passage": "The holes were put there on purpose. To make many cellulose sponges, a factory stirs a thick plant-fiber paste together with crystals of a special salt. When the paste is heated, it sets hard, and the crystals melt and wash out. Each crystal leaves a hole about its own size. Big crystals make big holes, and fine crystals make fine holes.",
-        "prompt": "How did the holes get into many sponges?",
+        "title": "A real name",
+        "passage": "For years, C was only a placeholder. Then scientists found the real molecule, and in 1933 it got a real name: ascorbic acid. Ascorbic means no scurvy. Some other letters turned out to be helpers already on the list, so they got new names, and some letters just vanished. That is why the row jumps straight to the K card.",
+        "prompt": "What is vitamin C's real name?",
         "foldable": {
-          "heading": "Holes on purpose",
-          "body": "Many sponges are made with paste and crystals of a special salt. The crystals melt and wash out, leaving holes about their own size."
+          "heading": "A real name",
+          "body": "In 1933, C got its real name: ascorbic acid, which means no scurvy. Some other letters just vanished."
         }
       }
     ],
     "words": [
       {
-        "word": "pore",
-        "meaning": "a tiny hole in a material"
+        "word": "vitamin",
+        "meaning": "a tiny helper in food that the body needs to stay well"
       },
       {
-        "word": "capillary action",
-        "meaning": "water being pulled into narrow gaps by the walls around it"
+        "word": "scurvy",
+        "meaning": "a sickness from too little vitamin C that makes people weak with sore gums"
       },
       {
-        "word": "cellulose",
-        "meaning": "the stringy plant fiber many sponges are made of"
+        "word": "molecule",
+        "meaning": "a tiny piece of something, made of atoms joined together"
       },
       {
-        "word": "crystal",
-        "meaning": "a solid whose tiny parts line up in a pattern, like a grain of salt"
+        "word": "ascorbic",
+        "meaning": "vitamin C's real name; it means no scurvy"
       }
     ],
     "questions": [
-      "Where did the drop go, and why did it wait?",
-      "Why can water wander all the way through a sponge?",
-      "Why does the water climb up the sponge?",
-      "Why is a squeezed sponge still damp?"
+      "Which letters are missing between E and K?",
+      "Why did the helpers get letters?",
+      "What helped the sailors with sore gums?",
+      "Why does the plain slice turn brown first?"
     ],
     "yourTurn": {
       "title": "Your turn",
-      "prompt": "Write or dictate three sentences: what is inside a sponge, why water climbs into it, and why a squeezed sponge stays damp.",
-      "example": "Example: A sponge is mostly holes. Narrow holes pull water up. Tiny holes keep some water after a squeeze."
+      "prompt": "Write or dictate three sentences: why vitamins have letters, what helped the sailors, and what vitamin C's real name is.",
+      "example": "Example: Letters saved a place. Oranges and lemons helped. Its real name is ascorbic acid."
     },
-    "foldableTitle": "A little book of sponges",
-    "foldableCoverLine": "Sponge",
-    "foldableNote": "Carry six sponge clues in a small book."
+    "foldableTitle": "A little book of vitamin C",
+    "foldableCoverLine": "Vitamin C",
+    "foldableNote": "Carry six vitamin C clues in a small book."
   },
   "math": {
-    "title": "Count the sponge holes",
-    "eyebrow": "TWELVE SPONGE GROUPS",
-    "plate": "reach",
-    "intro": "Follow the sponge story in each problem. Use the equation to find the missing amount.",
-    "actionLabel": "Add the equal groups",
+    "title": "Compare and round vitamin counts",
+    "eyebrow": "TWELVE VITAMIN C COUNTS",
+    "plate": "return",
+    "intro": "Compare and round pretend counts of cards, lemons, apple slices and beads.",
+    "actionLabel": "Compare, then round",
     "tasks": [
       {
-        "skill": "equal-groups",
-        "rows": 3,
-        "columns": 2,
-        "prompt": "Each of 3 dry sponges gets 2 drops of water on top. How many drops are there in all?",
-        "equation": "2 + 2 + 2 =",
-        "hint": "Use repeated addition: 2 + 2 + 2.",
-        "answer": 6,
-        "worked": "2 + 2 + 2 = 6. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          42,
+          24
+        ],
+        "symbol": ">",
+        "prompt": "Little Wonderer sorts 42 letter cards into one pile and 24 into another. Put >, <, or = in the circle. What is the greater number (or the shared number if equal)?",
+        "equation": "42 ○ 24",
+        "hint": "Compare tens first, then ones. When both numbers match, use = and give that shared number.",
+        "answer": 42,
+        "worked": "42 > 24. Compare the tens first, so the greater number is 42.",
         "plate": "wake",
         "label": "TASK 1"
       },
       {
-        "skill": "array",
-        "rows": 2,
-        "columns": 4,
-        "prompt": "A tray holds new sponges in 2 rows of 4. How many sponges are there?",
-        "equation": "4 + 4 =",
-        "hint": "Use repeated addition: 4 + 4.",
-        "answer": 8,
-        "worked": "4 + 4 = 8. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          46
+        ],
+        "prompt": "The big one counts 46 blank cards in a box. What is 46 rounded to the nearest ten?",
+        "equation": "46 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 50,
+        "worked": "46 has 6 ones, so round up to 50.",
         "plate": "wake",
         "label": "TASK 2"
       },
       {
-        "skill": "equal-groups",
-        "rows": 4,
-        "columns": 5,
-        "prompt": "Each of 4 sponge slices has 5 big holes you can count. How many big holes is that?",
-        "equation": "5 + 5 + 5 + 5 =",
-        "hint": "Use repeated addition: 5 + 5 + 5 + 5.",
-        "answer": 20,
-        "worked": "5 + 5 + 5 + 5 = 20. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          19,
+          91
+        ],
+        "symbol": "<",
+        "prompt": "In a pretend lab, one flask gets 19 drops of water and another gets 91. Put >, <, or = in the circle. What is the greater number (or the shared number if equal)?",
+        "equation": "19 ○ 91",
+        "hint": "Compare tens first, then ones. When both numbers match, use = and give that shared number.",
+        "answer": 91,
+        "worked": "19 < 91. Compare the tens first, so the greater number is 91.",
         "plate": "reach",
         "label": "TASK 3"
       },
       {
-        "skill": "array",
-        "rows": 3,
-        "columns": 3,
-        "prompt": "A magnified picture shows holes in 3 rows of 3. How many holes are there?",
-        "equation": "3 + 3 + 3 =",
-        "hint": "Use repeated addition: 3 + 3 + 3.",
-        "answer": 9,
-        "worked": "3 + 3 + 3 = 9. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          63
+        ],
+        "prompt": "A pretend notebook lists 63 foods to test. What is 63 rounded to the nearest ten?",
+        "equation": "63 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 60,
+        "worked": "63 has 3 ones, so round down to 60.",
         "plate": "reach",
         "label": "TASK 4"
       },
       {
-        "skill": "equal-groups",
-        "rows": 5,
-        "columns": 3,
-        "prompt": "A pretend wet patch climbs 3 finger-widths in each of 5 minutes. How many finger-widths is that?",
-        "equation": "3 + 3 + 3 + 3 + 3 =",
-        "hint": "Use repeated addition: 3 + 3 + 3 + 3 + 3.",
-        "answer": 15,
-        "worked": "3 + 3 + 3 + 3 + 3 = 15. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          75,
+          75
+        ],
+        "symbol": "=",
+        "prompt": "A pretend ship loads 75 lemons and 75 oranges. Put >, <, or = in the circle. What is the greater number (or the shared number if equal)?",
+        "equation": "75 ○ 75",
+        "hint": "Compare tens first, then ones. When both numbers match, use = and give that shared number.",
+        "answer": 75,
+        "worked": "75 = 75. Both numbers match, so the shared number is 75.",
         "plate": "change",
         "label": "TASK 5"
       },
       {
-        "skill": "array",
-        "rows": 4,
-        "columns": 2,
-        "prompt": "Sponge cubes stand in a pan in 4 rows of 2. How many cubes are there?",
-        "equation": "2 + 2 + 2 + 2 =",
-        "hint": "Use repeated addition: 2 + 2 + 2 + 2.",
-        "answer": 8,
-        "worked": "2 + 2 + 2 + 2 = 8. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          88
+        ],
+        "prompt": "A pretend ship has 88 sailors on board. What is 88 rounded to the nearest ten?",
+        "equation": "88 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 90,
+        "worked": "88 has 8 ones, so round up to 90.",
         "plate": "change",
         "label": "TASK 6"
       },
       {
-        "skill": "equal-groups",
-        "rows": 3,
-        "columns": 5,
-        "prompt": "Each of 3 squeezed sponges drips 5 last drops. How many drops is that in all?",
-        "equation": "5 + 5 + 5 =",
-        "hint": "Use repeated addition: 5 + 5 + 5.",
-        "answer": 15,
-        "worked": "5 + 5 + 5 = 15. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          28,
+          82
+        ],
+        "symbol": "<",
+        "prompt": "A helper cuts 28 apple slices one week and 82 the next. Put >, <, or = in the circle. What is the greater number (or the shared number if equal)?",
+        "equation": "28 ○ 82",
+        "hint": "Compare tens first, then ones. When both numbers match, use = and give that shared number.",
+        "answer": 82,
+        "worked": "28 < 82. Compare the tens first, so the greater number is 82.",
         "plate": "notice",
         "label": "TASK 7"
       },
       {
-        "skill": "array",
-        "rows": 5,
-        "columns": 2,
-        "prompt": "A drying rack holds sponges in 5 rows of 2. How many sponges are there?",
-        "equation": "2 + 2 + 2 + 2 + 2 =",
-        "hint": "Use repeated addition: 2 + 2 + 2 + 2 + 2.",
-        "answer": 10,
-        "worked": "2 + 2 + 2 + 2 + 2 = 10. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          35
+        ],
+        "prompt": "A pretend apple race lasts 35 minutes. What is 35 rounded to the nearest ten?",
+        "equation": "35 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 40,
+        "worked": "35 has 5 ones, so round up to 40.",
         "plate": "notice",
         "label": "TASK 8"
       },
       {
-        "skill": "equal-groups",
-        "rows": 4,
-        "columns": 4,
-        "prompt": "Each of 4 cups holds 4 spoonfuls of water. How many spoonfuls is that?",
-        "equation": "4 + 4 + 4 + 4 =",
-        "hint": "Use repeated addition: 4 + 4 + 4 + 4.",
-        "answer": 16,
-        "worked": "4 + 4 + 4 + 4 = 16. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          20,
+          18
+        ],
+        "symbol": ">",
+        "prompt": "The molecule model has 20 beads, and a spare dish holds 18. Put >, <, or = in the circle. What is the greater number (or the shared number if equal)?",
+        "equation": "20 ○ 18",
+        "hint": "Compare tens first, then ones. When both numbers match, use = and give that shared number.",
+        "answer": 20,
+        "worked": "20 > 18. Compare the tens first, so the greater number is 20.",
         "plate": "return",
         "label": "TASK 9"
       },
       {
-        "skill": "array",
-        "rows": 5,
-        "columns": 4,
-        "prompt": "Water drops on a plate sit in 5 rows of 4. How many drops are there?",
-        "equation": "4 + 4 + 4 + 4 + 4 =",
-        "hint": "Use repeated addition: 4 + 4 + 4 + 4 + 4.",
+        "skill": "round-ten",
+        "operands": [
+          24
+        ],
+        "prompt": "Little Wonderer has 24 white beads. What is 24 rounded to the nearest ten?",
+        "equation": "24 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
         "answer": 20,
-        "worked": "4 + 4 + 4 + 4 + 4 = 20. Add all the equal groups.",
+        "worked": "24 has 4 ones, so round down to 20.",
         "plate": "return",
         "label": "TASK 10"
       },
       {
-        "skill": "equal-groups",
-        "rows": 4,
-        "columns": 3,
-        "prompt": "Each of 4 paste lumps has 3 big crystals in it. How many crystals is that?",
-        "equation": "3 + 3 + 3 + 3 =",
-        "hint": "Use repeated addition: 3 + 3 + 3 + 3.",
-        "answer": 12,
-        "worked": "3 + 3 + 3 + 3 = 12. Add all the equal groups.",
+        "skill": "compare",
+        "operands": [
+          57,
+          65
+        ],
+        "symbol": "<",
+        "prompt": "A pretend market has 57 kiwis and 65 strawberries. Put >, <, or = in the circle. What is the greater number (or the shared number if equal)?",
+        "equation": "57 ○ 65",
+        "hint": "Compare tens first, then ones. When both numbers match, use = and give that shared number.",
+        "answer": 65,
+        "worked": "57 < 65. Compare the tens first, so the greater number is 65.",
         "plate": "keep",
         "label": "TASK 11"
       },
       {
-        "skill": "array",
-        "rows": 5,
-        "columns": 5,
-        "prompt": "Salt crystals on a dark plate sit in 5 rows of 5. How many crystals are there?",
-        "equation": "5 + 5 + 5 + 5 + 5 =",
-        "hint": "Use repeated addition: 5 + 5 + 5 + 5 + 5.",
-        "answer": 25,
-        "worked": "5 + 5 + 5 + 5 + 5 = 25. Add all the equal groups.",
+        "skill": "round-ten",
+        "operands": [
+          71
+        ],
+        "prompt": "A pretend basket holds 71 red peppers. What is 71 rounded to the nearest ten?",
+        "equation": "71 → nearest ten: ___",
+        "hint": "Look at the ones. With 5 or more, go up to the next ten; otherwise go down.",
+        "answer": 70,
+        "worked": "71 has 1 ones, so round down to 70.",
         "plate": "keep",
         "label": "TASK 12"
       }
     ],
-    "extension": "Draw your own array of holes: 4 rows of 3. Add 3 + 3 + 3 + 3 to count them.",
-    "printNote": "Use these pretend sponge numbers. The pictures are not counting data.",
-    "parentNote": "Twelve equal-group and array tasks, each with rows and columns from 2 to 5. Numbers are pretend practice, not real sponge data.",
-    "answerKeyIntro": "Math answers (pretend sponge numbers):"
+    "extension": "Choose one problem and draw the tens as sticks and the ones as dots to check.",
+    "printNote": "Show your thinking with numbers, marks, or words.",
+    "parentNote": "Six two-digit comparisons and six nearest-ten roundings. The numbers are for practice, not real counts.",
+    "answerKeyIntro": "Compare tens first, then ones. For rounding, 5 or more ones rounds up."
   },
   "writing": {
-    "title": "Explain a sponge clue in your words",
+    "title": "Explain a vitamin C clue in your words",
     "intro": "Choose one picture. Say your idea first, then draw or write it.",
     "plateIds": [
       "reach",
       "change",
       "notice"
     ],
-    "draw": "Draw a sponge before and after a squeeze, and show where the water still hides.",
-    "starter": "My sponge clue",
+    "draw": "Draw the row of vitamin letters with the jump, and show which letter is vitamin C.",
+    "starter": "My vitamin C clue",
     "frames": [
       {
         "plate": "reach",
-        "start": "A sponge can let water wander all the way through because",
-        "hint": "how do the holes connect?"
+        "start": "The vitamins got letters because",
+        "hint": "did scientists know what they were yet?"
       },
       {
         "plate": "change",
-        "start": "Water climbs into a dry sponge because",
-        "hint": "what do narrow holes do to water?"
+        "start": "Oranges and lemons helped the sailors because",
+        "hint": "what can people not make?"
       },
       {
         "plate": "notice",
-        "start": "A squeezed sponge is still damp because",
-        "hint": "which holes keep some water?"
+        "start": "The juicy apple slices stayed pale because",
+        "hint": "what does vitamin C do first?"
       }
     ],
     "words": [
-      "sponge",
-      "pore",
-      "capillary action",
-      "damp",
+      "vitamin",
+      "scurvy",
+      "molecule",
+      "ascorbic",
       "because",
       "maybe"
     ],
@@ -434,58 +458,62 @@
   "answers": [
     {
       "label": "Reading · 1",
-      "text": "It soaks in; a dry surface can be slow to wet, so a drop may sit like a bead first."
+      "text": "F, G, H, I and J."
     },
     {
       "label": "Reading · 2",
-      "text": "The holes are called pores. Many open into each other, so water can travel through."
+      "text": "Nobody knew what the helpers were yet, so letters saved a place."
     },
     {
       "label": "Reading · 3",
-      "text": "Narrow holes pull water along their walls, even upward: capillary action."
+      "text": "Oranges and lemons, which have vitamin C."
     },
     {
       "label": "Reading · 4",
-      "text": "The tiniest holes hold on to some water."
+      "text": "Oxygen in the air reacts with it; vitamin C in juice reacts first."
     },
     {
       "label": "Talk · 5",
-      "text": "A squeeze moves most of the water, but the tiniest holes keep some."
+      "text": "20 atoms: 6 carbon, 8 hydrogen and 6 oxygen."
     },
     {
       "label": "Talk · 6",
-      "text": "Salt crystals in the paste melted and washed out, leaving holes about their own size."
+      "text": "Ascorbic acid, which means no scurvy."
     },
     {
       "label": "Math · all",
-      "text": "6, 8, 20, 9, 15, 8, 15, 10, 16, 20, 12, 25."
+      "text": "42, 50, 91, 60, 75, 90, 82, 40, 20, 20, 65, 70."
     },
     {
       "label": "Screen-free",
-      "text": "Connected holes; a slowing climb; dampness after a squeeze; salt crystals left on the plate."
+      "text": "It likely came third; oranges and lemons; the plain slice; 20."
     }
   ],
-  "parentGuidance": "Use a new sponge only for these experiments. Keep sponges and wet things out of mouths, and set dishes on a towel. A helper does the cutting with blunt scissors. Do not taste the salt water. Our table salt dissolves in water. The factory in this story uses a different salt whose crystals melt when heated. Wash hands afterward.",
+  "parentGuidance": "A grown-up does all the cutting. Nothing in today's activities is eaten or swallowed. Use beads only with children past the mouthing stage, and keep them away from younger siblings. No vitamin tablets or supplements are needed.",
   "sources": [
     {
-      "label": "Wikipedia — Capillary action (water pulled into narrow gaps)",
-      "url": "https://en.wikipedia.org/wiki/Capillary_action"
+      "label": "NIH Office of Dietary Supplements — Vitamin C (collagen, scurvy, James Lind, antioxidant)",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
     },
     {
-      "label": "Wikipedia — Sponge (tool) (household sponges and what they are made of)",
-      "url": "https://en.wikipedia.org/wiki/Sponge_(tool)"
+      "label": "Biochemical Journal (1919) — Drummond names the anti-scurvy factor water-soluble C",
+      "url": "https://doi.org/10.1042/bj0130077"
     },
     {
-      "label": "Wikipedia — Cellulose (the plant fiber many sponges are made of)",
-      "url": "https://en.wikipedia.org/wiki/Cellulose"
+      "label": "Science History Institute — Albert Szent-Györgyi and vitamin C",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/albert-szent-gyorgyi/"
     },
     {
-      "label": "Wikipedia — Surface tension (why water pulls into beads)",
-      "url": "https://en.wikipedia.org/wiki/Surface_tension"
+      "label": "Nature (1933) — the proposal to call vitamin C ascorbic acid",
+      "url": "https://www.nature.com/articles/131024b0"
     },
     {
-      "label": "Google Patents — Manufacture of artificial sponges (crystals mixed into cellulose paste, then removed to set pore size)",
-      "url": "https://patents.google.com/patent/US2105380A/en"
+      "label": "Wikipedia — Vitamin (how the letters were given and later dropped)",
+      "url": "https://en.wikipedia.org/wiki/Vitamin"
+    },
+    {
+      "label": "Wikipedia — Chemistry of ascorbic acid (C₆H₈O₆)",
+      "url": "https://en.wikipedia.org/wiki/Chemistry_of_ascorbic_acid"
     }
   ],
   "levels": {
@@ -494,47 +522,47 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A sponge is dry and stiff. A drop falls on it. The drop sits like a bead. A dry sponge can wet slowly. Then it sinks in. Where did it go?",
-            "prompt": "Where did the drop go?"
+            "passage": "Little Wonderer lays out letter cards. From A to E, they line up. Then comes K! Where did F to J go?",
+            "prompt": "Which letters are missing?"
           },
           {
             "id": "reach",
-            "passage": "A sponge is mostly holes. The holes are called pores. Some are big. Some are tiny. Many holes join up. Water can go all the way through.",
-            "prompt": "What are the holes called?"
+            "passage": "Long ago, nobody knew these helpers. So each got a letter. A letter saved a place. C was next in line. C is not for citrus.",
+            "prompt": "What did a letter save?"
           },
           {
             "id": "change",
-            "passage": "Stand a sponge in shallow water. The wet part climbs up! Tiny holes pull the water. That pull is capillary action.",
-            "prompt": "What pulls the water up?"
+            "passage": "Sailors spent months at sea. They felt weak. Their gums got sore. This is called scurvy. Oranges and lemons helped them.",
+            "prompt": "What helped the sailors?"
           },
           {
             "id": "notice",
-            "passage": "Squeeze a wet sponge. Water pours from big holes. Tiny holes hold on. The sponge is still damp. Let go! It springs back.",
-            "prompt": "Which holes keep some water?"
+            "passage": "A helper cuts three apple slices. Two get juice. One gets none. The plain slice turns brown. Juice slows the brown.",
+            "prompt": "Which slice turns brown?"
           },
           {
             "id": "return",
-            "passage": "Will one more squeeze empty it? You squeeze harder. A few drops fall. The sponge is still damp. Tiny holes keep some water.",
-            "prompt": "Does a squeeze empty a sponge?"
+            "passage": "Big Wonderer pours out beads. Vitamin C has 20 tiny parts. They are called atoms. Count 6, 8 and 6.",
+            "prompt": "How many atoms are there?"
           },
           {
             "id": "keep",
-            "passage": "Many sponges start as soft paste. A special salt is mixed in. The crystals melt and wash away. Each leaves a hole.",
-            "prompt": "What did each crystal leave behind?"
+            "passage": "At last, C got a real name. Its real name is ascorbic acid. It means no scurvy. Some letters just vanished.",
+            "prompt": "What is its real name?"
           }
         ],
         "words": [
           {
-            "word": "pore",
-            "meaning": "a tiny hole"
+            "word": "vitamin",
+            "meaning": "a tiny helper in food"
           },
           {
-            "word": "capillary action",
-            "meaning": "water pulled into tiny gaps"
+            "word": "scurvy",
+            "meaning": "a sickness with sore gums"
           },
           {
-            "word": "crystal",
-            "meaning": "a hard bit whose parts line up, like salt"
+            "word": "atom",
+            "meaning": "a very tiny part of everything"
           }
         ]
       },
@@ -542,111 +570,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A shelf has 8 dry sponges, and 7 more are added. How many sponges is that?",
-            "expression": "8 + 7",
-            "equation": "8 + 7 =",
-            "answer": 15,
+            "prompt": "Little Wonderer has 5 cards and makes 6 more. How many cards is that?",
+            "expression": "5 + 6",
+            "equation": "5 + 6 =",
+            "answer": 11,
             "hint": "Count on from the bigger number.",
-            "worked": "8 + 7 = 15. Add both sets of sponges."
+            "worked": "5 + 6 = 11. Add both sets of cards."
           },
           {
             "plate": "wake",
-            "prompt": "A pack holds 14 sponges. A helper takes 6 out. How many are left?",
-            "expression": "14 − 6",
-            "equation": "14 − 6 =",
-            "answer": 8,
+            "prompt": "There are 11 letter cards. Five get turned over. How many still show?",
+            "expression": "11 − 5",
+            "equation": "11 − 5 =",
+            "answer": 6,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 6 = 8. Take away the sponges taken out."
+            "worked": "11 − 5 = 6. Take away the turned cards."
           },
           {
             "plate": "reach",
-            "prompt": "One cut face has 9 big holes and 6 tiny holes. How many holes is that?",
-            "expression": "9 + 6",
-            "equation": "9 + 6 =",
-            "answer": 15,
-            "hint": "Count on from the bigger number.",
-            "worked": "9 + 6 = 15. Add both kinds of holes."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A sponge picture has 16 holes. A helper covers 7. How many can still be seen?",
-            "expression": "16 − 7",
-            "equation": "16 − 7 =",
-            "answer": 9,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "16 − 7 = 9. Take away the covered holes."
-          },
-          {
-            "plate": "change",
-            "prompt": "The dark patch climbs 5 finger-widths, then 8 more. How many finger-widths is that?",
-            "expression": "5 + 8",
-            "equation": "5 + 8 =",
+            "prompt": "A shelf holds 7 flasks, and 6 more come. How many flasks is that?",
+            "expression": "7 + 6",
+            "equation": "7 + 6 =",
             "answer": 13,
             "hint": "Count on from the bigger number.",
-            "worked": "5 + 8 = 13. Add both climbs."
+            "worked": "7 + 6 = 13. Add both sets of flasks."
           },
           {
-            "plate": "change",
-            "prompt": "A sponge is 12 finger-widths tall. The wet patch has climbed 5. How many are still dry?",
-            "expression": "12 − 5",
-            "equation": "12 − 5 =",
-            "answer": 7,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "12 − 5 = 7. Take away the wet part."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A bowl holds 7 spoonfuls of water. A helper pours in 9 more. How many spoonfuls is that?",
-            "expression": "7 + 9",
-            "equation": "7 + 9 =",
-            "answer": 16,
-            "hint": "Count on from the bigger number.",
-            "worked": "7 + 9 = 16. Add both pourings."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A cup holds 18 spoonfuls of water. A helper pours out 9. How many are left?",
-            "expression": "18 − 9",
-            "equation": "18 − 9 =",
-            "answer": 9,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "18 − 9 = 9. Take away the water poured out."
-          },
-          {
-            "plate": "return",
-            "prompt": "A tray has 6 damp sponges and 6 dry sponges. How many sponges is that?",
-            "expression": "6 + 6",
-            "equation": "6 + 6 =",
-            "answer": 12,
-            "hint": "Count on from the bigger number.",
-            "worked": "6 + 6 = 12. Add both kinds of sponges."
-          },
-          {
-            "plate": "return",
-            "prompt": "A rack holds 15 sponges. A helper lifts off 8. How many are left?",
+            "plate": "reach",
+            "prompt": "A box has 15 lemons. A helper uses 8. How many are left?",
             "expression": "15 − 8",
             "equation": "15 − 8 =",
             "answer": 7,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "15 − 8 = 7. Take away the sponges lifted off."
+            "worked": "15 − 8 = 7. Take away the lemons used."
           },
           {
-            "plate": "keep",
-            "prompt": "A board has 4 big crystals and 11 tiny crystals. How many crystals is that?",
-            "expression": "4 + 11",
-            "equation": "4 + 11 =",
-            "answer": 15,
+            "plate": "change",
+            "prompt": "A crate has 9 lemons and 8 oranges. How many fruits is that?",
+            "expression": "9 + 8",
+            "equation": "9 + 8 =",
+            "answer": 17,
             "hint": "Count on from the bigger number.",
-            "worked": "4 + 11 = 15. Add both sizes of crystals."
+            "worked": "9 + 8 = 17. Add both kinds of fruit."
+          },
+          {
+            "plate": "change",
+            "prompt": "A ship has 18 oranges. The sailors eat 9. How many are left?",
+            "expression": "18 − 9",
+            "equation": "18 − 9 =",
+            "answer": 9,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "18 − 9 = 9. Take away the oranges eaten."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A plate has 3 apple slices, and a helper adds 3 more. How many slices is that?",
+            "expression": "3 + 3",
+            "equation": "3 + 3 =",
+            "answer": 6,
+            "hint": "Count on from the bigger number.",
+            "worked": "3 + 3 = 6. Add both sets of slices."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A helper cuts 12 slices. Seven stay pale. How many turn brown?",
+            "expression": "12 − 7",
+            "equation": "12 − 7 =",
+            "answer": 5,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "12 − 7 = 5. Take away the pale slices."
+          },
+          {
+            "plate": "return",
+            "prompt": "The model has 6 grey beads and 8 white beads. How many is that?",
+            "expression": "6 + 8",
+            "equation": "6 + 8 =",
+            "answer": 14,
+            "hint": "Count on from the bigger number.",
+            "worked": "6 + 8 = 14. Add the grey and white beads."
+          },
+          {
+            "plate": "return",
+            "prompt": "The model has 20 beads. Six are red. How many are not red?",
+            "expression": "20 − 6",
+            "equation": "20 − 6 =",
+            "answer": 14,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "20 − 6 = 14. Take away the red beads."
           },
           {
             "plate": "keep",
-            "prompt": "A dish holds 17 crystals. A helper takes out 9. How many are left?",
-            "expression": "17 − 9",
-            "equation": "17 − 9 =",
-            "answer": 8,
+            "prompt": "A board has 4 kiwis and 9 strawberries. How many fruits is that?",
+            "expression": "4 + 9",
+            "equation": "4 + 9 =",
+            "answer": 13,
+            "hint": "Count on from the bigger number.",
+            "worked": "4 + 9 = 13. Add both kinds of fruit."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A bowl has 16 strawberries. The family eats 7. How many are left?",
+            "expression": "16 − 7",
+            "equation": "16 − 7 =",
+            "answer": 9,
             "hint": "Count back, or think of an addition fact.",
-            "worked": "17 − 9 = 8. Take away the crystals taken out."
+            "worked": "16 − 7 = 9. Take away the strawberries eaten."
           }
         ]
       }
@@ -656,51 +684,51 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A new sponge is dry and stiff. A drop of water lands on top. It sits like a glassy bead for a moment. A dry surface can be slow to wet. Then it sinks in. Where did the water go, and why did it wait?",
-            "prompt": "Where did the drop go, and why did it wait?"
+            "passage": "Little Wonderer lays out vitamin letter cards in a row. The cards go from A to E, then K! The little one points at the gap. Where did F, G, H, I and J go?",
+            "prompt": "Where did F, G, H, I and J go?"
           },
           {
             "id": "reach",
-            "passage": "Look inside a sponge that is cut in half. It is mostly holes called pores. Some are wide, and some are tiny. Many pores open into each other, like rooms with doorways. That is how water gets all the way through.",
-            "prompt": "Why can water get all the way through?"
+            "passage": "Long ago, scientists knew some foods held tiny helpers. But nobody knew what the helpers were. So each one got a letter to save its place. C was most likely just the next letter. It does not stand for citrus.",
+            "prompt": "Why did the helpers get letters?"
           },
           {
             "id": "change",
-            "passage": "Stand a dry sponge in a dish of water. The wet patch creeps up, even though gravity pulls down. The walls of the narrow holes pull on the water. This pull is called capillary action. The wet patch climbs more slowly as it gets higher.",
-            "prompt": "What pulls the water up the sponge?"
+            "passage": "Long ago, sailors spent months at sea without fresh fruit. Many felt weak, and their gums got sore. This sickness is called scurvy. A ship's doctor found that oranges and lemons helped. Our bodies can not make vitamin C on their own.",
+            "prompt": "Why did sailors need oranges and lemons?"
           },
           {
             "id": "notice",
-            "passage": "Squeeze a full sponge over a bowl. Water in the big holes pours out more easily. Water in the tiny holes hangs on. That is why a squeezed sponge is still damp. Let go, and it springs back, pulling in air.",
-            "prompt": "Why is a squeezed sponge still damp?"
+            "passage": "A helper cuts an apple into three slices. One gets lemon juice, and one gets orange juice. The last slice gets nothing. Soon the plain slice turns brown. Vitamin C in the juice slows the browning.",
+            "prompt": "Which apple slice turns brown first?"
           },
           {
             "id": "return",
-            "passage": "A hard squeeze seems like it should empty a sponge. But the second squeeze gives only a few drops. The tiniest pores keep some water. A squeeze moves most water, not all of it.",
-            "prompt": "Why does a hard squeeze not empty a sponge?"
+            "passage": "Big Wonderer pours out beads in three colors. One tiny piece of vitamin C is a molecule. It has 20 atoms in all. There are 6 carbon, 8 hydrogen and 6 oxygen atoms.",
+            "prompt": "How many atoms are in the molecule?"
           },
           {
             "id": "keep",
-            "passage": "Many sponges start as soft plant paste. Makers mix in a special salt. The paste is heated until it sets. Then the crystals melt and wash out. Each crystal leaves a hole about its size. Big crystals leave big holes.",
-            "prompt": "How do the holes get into a sponge?"
+            "passage": "For years, C was only a saved place. In 1933, it got a real name, ascorbic acid. Ascorbic means no scurvy. Some other letters got new names. Some letters just vanished.",
+            "prompt": "What does ascorbic mean?"
           }
         ],
         "words": [
           {
-            "word": "pore",
-            "meaning": "a tiny hole in a material"
+            "word": "vitamin",
+            "meaning": "a tiny helper in food that the body needs"
           },
           {
-            "word": "capillary action",
-            "meaning": "water pulled into narrow gaps by the walls around it"
+            "word": "scurvy",
+            "meaning": "a sickness from too little vitamin C"
           },
           {
-            "word": "crystal",
-            "meaning": "a solid whose tiny parts line up in a pattern, like a grain of salt"
+            "word": "molecule",
+            "meaning": "a tiny piece made of atoms joined together"
           },
           {
-            "word": "damp",
-            "meaning": "a little bit wet"
+            "word": "ascorbic",
+            "meaning": "vitamin C's real name; it means no scurvy"
           }
         ]
       },
@@ -708,111 +736,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A shop has 23 sponges on one shelf and 19 on another. How many sponges is that?",
-            "expression": "23 + 19",
-            "equation": "23 + 19 =",
-            "answer": 42,
+            "prompt": "A class makes 24 letter cards, then 17 more. How many cards is that?",
+            "expression": "24 + 17",
+            "equation": "24 + 17 =",
+            "answer": 41,
             "hint": "Add the ones, then the tens.",
-            "worked": "23 + 19 = 42. Add both shelves of sponges."
+            "worked": "24 + 17 = 41. Add both sets of cards."
           },
           {
             "plate": "wake",
-            "prompt": "A box holds 45 sponges. A helper takes out 18. How many are left?",
-            "expression": "45 − 18",
-            "equation": "45 − 18 =",
-            "answer": 27,
+            "prompt": "A box holds 44 cards. A helper takes out 26. How many are left?",
+            "expression": "44 − 26",
+            "equation": "44 − 26 =",
+            "answer": 18,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "45 − 18 = 27. Take away the sponges taken out."
+            "worked": "44 − 26 = 18. Take away the cards taken out."
           },
           {
             "plate": "reach",
-            "prompt": "One cut face has 26 big holes and 17 tiny holes. How many holes is that?",
-            "expression": "26 + 17",
-            "equation": "26 + 17 =",
-            "answer": 43,
-            "hint": "Add the ones, then the tens.",
-            "worked": "26 + 17 = 43. Add both kinds of holes."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A picture shows 40 holes. A helper covers 15. How many holes can still be seen?",
-            "expression": "40 − 15",
-            "equation": "40 − 15 =",
-            "answer": 25,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "40 − 15 = 25. Take away the covered holes."
-          },
-          {
-            "plate": "change",
-            "prompt": "The wet patch climbs 24 millimeters, then 18 more. How many millimeters is that?",
-            "expression": "24 + 18",
-            "equation": "24 + 18 =",
-            "answer": 42,
-            "hint": "Add the ones, then the tens.",
-            "worked": "24 + 18 = 42. Add both climbs."
-          },
-          {
-            "plate": "change",
-            "prompt": "A sponge is 48 millimeters tall. The wet patch has climbed 29. How many millimeters are still dry?",
-            "expression": "48 − 29",
-            "equation": "48 − 29 =",
-            "answer": 19,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "48 − 29 = 19. Take away the wet part."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A bowl holds 27 spoonfuls of water. A helper pours in 16 more. How many spoonfuls is that?",
-            "expression": "27 + 16",
-            "equation": "27 + 16 =",
-            "answer": 43,
-            "hint": "Add the ones, then the tens.",
-            "worked": "27 + 16 = 43. Add both pourings."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A sponge holds 50 drops of water. A squeeze pushes 34 drops out. How many drops stay in the sponge?",
-            "expression": "50 − 34",
-            "equation": "50 − 34 =",
-            "answer": 16,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "50 − 34 = 16. Take away the drops pushed out."
-          },
-          {
-            "plate": "return",
-            "prompt": "A table has 18 damp sponges and 25 dry sponges. How many sponges is that?",
+            "prompt": "A pretend lab tests 18 foods in one week and 25 the next. How many foods is that?",
             "expression": "18 + 25",
             "equation": "18 + 25 =",
             "answer": 43,
             "hint": "Add the ones, then the tens.",
-            "worked": "18 + 25 = 43. Add both kinds of sponges."
+            "worked": "18 + 25 = 43. Add both weeks of foods."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A pretend lab has 40 flasks. Scientists fill 23. How many are still empty?",
+            "expression": "40 − 23",
+            "equation": "40 − 23 =",
+            "answer": 17,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "40 − 23 = 17. Take away the filled flasks."
+          },
+          {
+            "plate": "change",
+            "prompt": "A ship loads 27 lemons and 19 oranges. How many fruits is that?",
+            "expression": "27 + 19",
+            "equation": "27 + 19 =",
+            "answer": 46,
+            "hint": "Add the ones, then the tens.",
+            "worked": "27 + 19 = 46. Add both kinds of fruit."
+          },
+          {
+            "plate": "change",
+            "prompt": "A crate holds 50 lemons. The sailors use 32. How many are left?",
+            "expression": "50 − 32",
+            "equation": "50 − 32 =",
+            "answer": 18,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "50 − 32 = 18. Take away the lemons used."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A helper cuts 16 apple slices on Monday and 18 on Tuesday. How many slices is that?",
+            "expression": "16 + 18",
+            "equation": "16 + 18 =",
+            "answer": 34,
+            "hint": "Add the ones, then the tens.",
+            "worked": "16 + 18 = 34. Add both days of slices."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A pretend race lasts 30 minutes, and 14 minutes have passed. How many minutes are left?",
+            "expression": "30 − 14",
+            "equation": "30 − 14 =",
+            "answer": 16,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "30 − 14 = 16. Take away the minutes that passed."
           },
           {
             "plate": "return",
-            "prompt": "A rack holds 36 sponges. A helper takes off 17. How many are left?",
-            "expression": "36 − 17",
-            "equation": "36 − 17 =",
-            "answer": 19,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "36 − 17 = 19. Take away the sponges taken off."
-          },
-          {
-            "plate": "keep",
-            "prompt": "A board has 28 big crystals and 15 tiny crystals. How many crystals is that?",
-            "expression": "28 + 15",
-            "equation": "28 + 15 =",
-            "answer": 43,
+            "prompt": "The model has 20 beads. A dish holds 25 spare beads. How many beads is that?",
+            "expression": "20 + 25",
+            "equation": "20 + 25 =",
+            "answer": 45,
             "hint": "Add the ones, then the tens.",
-            "worked": "28 + 15 = 43. Add both sizes of crystals."
+            "worked": "20 + 25 = 45. Add the model and the spare beads."
+          },
+          {
+            "plate": "return",
+            "prompt": "A bag holds 45 beads. Little Wonderer uses 20. How many are left?",
+            "expression": "45 − 20",
+            "equation": "45 − 20 =",
+            "answer": 25,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "45 − 20 = 25. Take away the beads used."
           },
           {
             "plate": "keep",
-            "prompt": "A dish holds 41 crystals. Warm water washes away 26. How many crystals are left?",
-            "expression": "41 − 26",
-            "equation": "41 − 26 =",
-            "answer": 15,
+            "prompt": "A market has 23 kiwis and 18 red peppers. How many is that?",
+            "expression": "23 + 18",
+            "equation": "23 + 18 =",
+            "answer": 41,
+            "hint": "Add the ones, then the tens.",
+            "worked": "23 + 18 = 41. Add the kiwis and the peppers."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A basket holds 36 strawberries. A family eats 19. How many are left?",
+            "expression": "36 − 19",
+            "equation": "36 − 19 =",
+            "answer": 17,
             "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "41 − 26 = 15. Take away the crystals washed away."
+            "worked": "36 − 19 = 17. Take away the strawberries eaten."
           }
         ]
       }
@@ -822,59 +850,63 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "At the kitchen sink, Big Wonderer hands the little one a brand-new sponge that feels stiff, light and completely dry. Little Wonderer lets a single drop of water fall on top. The drop does not soak in right away. It sits on the surface like a glassy bead, because a dry surface can be slow to wet. After a moment it sinks in, and a dark spot spreads. Where did the water go?",
-            "prompt": "Where did the drop go, and why did it wait?"
+            "passage": "At the kitchen table, Little Wonderer lays out the vitamin letter cards in a careful row, from the A card to the E card. The very next card in the row is the K card. The little one points at the empty gap after the E card. Where did F, G, H, I and J go? Big Wonderer says it is a story about letters that were only saving a place.",
+            "prompt": "Why does the row of letter cards jump from E to K?"
           },
           {
             "id": "reach",
-            "passage": "Look at the flat face of a sponge that has been cut in half. It is mostly holes, called pores, some wide and some tiny, with thin cellulose walls between them. The pores are not sealed boxes. Many of them open into their neighbors, like rooms with doorways. A sponge can absorb a lot of water because its pores are connected and it is mostly air. How can something so full of holes keep its shape?",
-            "prompt": "Why can water wander all the way through a sponge?"
+            "passage": "About a hundred years ago, scientists knew some foods held helpers the body needs, but nobody knew what the helpers were made of. So they saved a place for each one with a letter. A helper found in fat got the letter A, and one found in water got B as its letter. In 1919, the helper that stops scurvy was given C as its letter. The best reading of the history is that C was next. It is not a C for citrus.",
+            "prompt": "Why is C most likely not a C for citrus?"
           },
           {
             "id": "change",
-            "passage": "When a dry sponge stands on its end in a shallow dish of water, a dark wet patch creeps upward, even though gravity pulls water down. The walls of the narrow pores pull on the water, and the narrowest pores pull the hardest. This pull is called capillary action. Little Wonderer holds up a finger to measure the climb each minute, and the big one notices that the patch rises more slowly as it goes.",
-            "prompt": "Why does the water climb up the sponge?"
+            "passage": "Long ago, sailors on long voyages ate hard bread and salted meat for months. Many of them felt weak, and their gums grew sore. This sickness is called scurvy. In the mid-1700s, a ship's doctor named James Lind found that oranges and lemons helped. Vitamin C helps the body build collagen, a tough protein that holds skin and gums together. People can not make vitamin C themselves.",
+            "prompt": "Why must people get vitamin C from food?"
           },
           {
             "id": "notice",
-            "passage": "Now squeeze a full sponge over a bowl. The water in the big pores pours out more easily. The water in the tiniest pores hangs on, held by the same pull that drew it in. That is why a squeezed sponge is still damp. When Big Wonderer lets go, the sponge springs back to its shape and sucks air into its pores, or water, if it is sitting in a dish.",
-            "prompt": "Why is a squeezed sponge still damp?"
+            "passage": "A helper cuts an apple into three slices for a race. One slice gets lemon juice, one gets orange juice and the last one gets nothing at all. After about twenty minutes, the plain slice has turned brown, because oxygen in the air reacts with the cut fruit. Vitamin C is an antioxidant, so it takes part in that reaction first, and the juicy slices stay pale longer.",
+            "prompt": "Why do the juicy apple slices stay pale longer?"
           },
           {
             "id": "return",
-            "passage": "At the table, Little Wonderer is sure that a hard squeeze can empty a sponge completely. The big one soaks a dry sponge, then squeezes it over a bowl, once and then again, harder. The second squeeze gives a few more drops, yet the sponge still feels cool and damp. The guess changes: a squeeze moves most of the water out of the pores, but not all of it.",
-            "prompt": "Why does a hard squeeze not empty a sponge?"
+            "passage": "Back at the table, Big Wonderer pours out beads in three colors so the Wonderers can build one vitamin C molecule. The molecule is made of 20 atoms, so the little one counts out 6 grey beads for carbon, 8 white beads for hydrogen and 6 red beads for oxygen. Scientists write it C₆H₈O₆, and the small numbers tell how many atoms of each kind there are.",
+            "prompt": "What do the small numbers in C₆H₈O₆ tell you?"
           },
           {
             "id": "keep",
-            "passage": "The holes in many sponges are put there on purpose. A factory stirs a thick paste of plant fibers together with crystals of a special salt. When the paste is heated, it sets firm, and the crystals melt and are washed out. Each crystal leaves a hole about its own size, so bigger crystals generally make bigger pores and finer crystals make finer pores. What might you find inside a different kind of sponge?",
-            "prompt": "How did the holes get into many sponges?"
+            "passage": "For years, C was only a placeholder, until scientists found the real molecule hiding in foods like peppers and oranges. In 1933 it got a real name, ascorbic acid, which means no scurvy. Some other letters turned out to be helpers that were already on the list, so they got new names. Some letters just vanished, and that is why the row jumps straight to the K card.",
+            "prompt": "Why do some vitamin letters seem to be missing?"
           }
         ],
         "words": [
           {
-            "word": "pore",
-            "meaning": "a tiny hole in a material"
+            "word": "vitamin",
+            "meaning": "a tiny helper in food that the body needs to stay well"
           },
           {
-            "word": "cellulose",
-            "meaning": "the stringy plant fiber that many sponges are made of"
+            "word": "placeholder",
+            "meaning": "something that saves a spot until the real thing is known"
           },
           {
-            "word": "absorb",
-            "meaning": "to soak up a liquid"
+            "word": "scurvy",
+            "meaning": "a sickness from too little vitamin C that brings weakness and sore gums"
           },
           {
-            "word": "capillary action",
-            "meaning": "water being pulled into narrow gaps by the walls around it"
+            "word": "collagen",
+            "meaning": "a tough protein that holds skin and gums together"
           },
           {
-            "word": "damp",
-            "meaning": "a little bit wet"
+            "word": "antioxidant",
+            "meaning": "something that slows changes caused by oxygen"
           },
           {
-            "word": "crystal",
-            "meaning": "a solid whose tiny parts line up in a pattern, like a grain of salt"
+            "word": "molecule",
+            "meaning": "a tiny piece of something, made of atoms joined together"
+          },
+          {
+            "word": "ascorbic",
+            "meaning": "vitamin C's real name; it means no scurvy"
           }
         ]
       },
@@ -882,111 +914,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A store has 348 sponges in one aisle and 276 in another. How many sponges is that?",
-            "expression": "348 + 276",
-            "equation": "348 + 276 =",
-            "answer": 624,
-            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "348 + 276 = 624. Add both aisles of sponges."
+            "prompt": "Little Wonderer makes 6 rows of letter cards with 7 cards in each row. How many cards is that?",
+            "expression": "6 × 7",
+            "equation": "6 × 7 =",
+            "answer": 42,
+            "hint": "Use a times fact you know.",
+            "worked": "6 × 7 = 42. Six rows of seven cards."
           },
           {
             "plate": "wake",
-            "prompt": "A pack holds 8 sponges. How many sponges are in 7 packs?",
-            "expression": "8 × 7",
-            "equation": "8 × 7 =",
-            "answer": 56,
-            "hint": "Use the multiplication fact 8 × 7.",
-            "worked": "8 × 7 = 56. Seven packs of 8 sponges."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A big picture of a sponge face shows 612 pores. A sticker covers 237 of them. How many pores can still be seen?",
-            "expression": "612 − 237",
-            "equation": "612 − 237 =",
-            "answer": 375,
-            "hint": "Trade across the places one at a time.",
-            "worked": "612 − 237 = 375. Take away the covered pores."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A student divides 48 marks on a sponge picture equally into 8 groups. How many marks are in each group?",
-            "expression": "48 ÷ 8",
-            "equation": "48 ÷ 8 =",
-            "answer": 6,
-            "hint": "Eight times what number makes 48?",
-            "worked": "48 ÷ 8 = 6. Share 48 marks into 8 equal groups."
-          },
-          {
-            "plate": "change",
-            "prompt": "Pretend the wet patch climbs 9 millimeters every minute. How many millimeters is that in 6 minutes?",
-            "expression": "9 × 6",
-            "equation": "9 × 6 =",
-            "answer": 54,
-            "hint": "Use the multiplication fact 9 × 6.",
-            "worked": "9 × 6 = 54. Six minutes of 9 millimeters."
-          },
-          {
-            "plate": "change",
-            "prompt": "A sponge strip is 150 millimeters tall. The wet patch has climbed 87 millimeters. How many millimeters are still dry?",
-            "expression": "150 − 87",
-            "equation": "150 − 87 =",
-            "answer": 63,
-            "hint": "Trade across the places one at a time.",
-            "worked": "150 − 87 = 63. Take away the wet part."
-          },
-          {
-            "plate": "notice",
-            "prompt": "One bowl holds 275 drops of water and another holds 389 drops. How many drops is that in all?",
-            "expression": "275 + 389",
-            "equation": "275 + 389 =",
-            "answer": 664,
-            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "275 + 389 = 664. Add both bowls of drops."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A squeeze sends 35 drops into a bowl in 5 equal spurts. How many drops are in each spurt?",
-            "expression": "35 ÷ 5",
-            "equation": "35 ÷ 5 =",
+            "prompt": "A box holds 56 cards shared equally into 8 piles. How many cards are in each pile?",
+            "expression": "56 ÷ 8",
+            "equation": "56 ÷ 8 =",
             "answer": 7,
-            "hint": "Five times what number makes 35?",
-            "worked": "35 ÷ 5 = 7. Share 35 drops into 5 equal spurts."
+            "hint": "Think of the matching times fact.",
+            "worked": "56 ÷ 8 = 7. Each pile gets the same number."
           },
           {
-            "plate": "return",
-            "prompt": "A soaked sponge holds 500 drops of water. A hard squeeze pushes out 365. How many drops stay inside?",
-            "expression": "500 − 365",
-            "equation": "500 − 365 =",
-            "answer": 135,
-            "hint": "Trade across the places one at a time.",
-            "worked": "500 − 365 = 135. Take away the drops pushed out."
+            "plate": "reach",
+            "prompt": "A pretend lab tests 148 foods one month and 275 the next month. How many foods is that?",
+            "expression": "148 + 275",
+            "equation": "148 + 275 =",
+            "answer": 423,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "148 + 275 = 423. Add both months of foods."
           },
           {
-            "plate": "return",
-            "prompt": "A table has 9 trays of damp sponges, with 8 sponges on each tray. How many sponges is that?",
+            "plate": "reach",
+            "prompt": "A pretend lab has 500 flasks and fills 236. How many flasks are still empty?",
+            "expression": "500 − 236",
+            "equation": "500 − 236 =",
+            "answer": 264,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "500 − 236 = 264. Take away the filled flasks."
+          },
+          {
+            "plate": "change",
+            "prompt": "A ship loads 8 baskets with 9 lemons in each basket. How many lemons is that?",
             "expression": "8 × 9",
             "equation": "8 × 9 =",
             "answer": 72,
-            "hint": "Use the multiplication fact 8 × 9.",
-            "worked": "8 × 9 = 72. Nine trays of 8 sponges."
+            "hint": "Use a times fact you know.",
+            "worked": "8 × 9 = 72. Eight baskets of nine lemons."
+          },
+          {
+            "plate": "change",
+            "prompt": "A crate of 63 oranges is shared equally among 9 sailors' tables. How many oranges go to each table?",
+            "expression": "63 ÷ 9",
+            "equation": "63 ÷ 9 =",
+            "answer": 7,
+            "hint": "Think of the matching times fact.",
+            "worked": "63 ÷ 9 = 7. Each table gets the same number."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A helper cuts 7 apples into 8 slices each. How many slices is that?",
+            "expression": "7 × 8",
+            "equation": "7 × 8 =",
+            "answer": 56,
+            "hint": "Use a times fact you know.",
+            "worked": "7 × 8 = 56. Seven apples of eight slices."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A pretend apple race lasts 180 minutes in all, and 95 minutes have passed. How many minutes are left?",
+            "expression": "180 − 95",
+            "equation": "180 − 95 =",
+            "answer": 85,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "180 − 95 = 85. Take away the minutes that passed."
+          },
+          {
+            "plate": "return",
+            "prompt": "The Wonderers build 4 molecules with 6 grey beads in each. How many grey beads is that?",
+            "expression": "4 × 6",
+            "equation": "4 × 6 =",
+            "answer": 24,
+            "hint": "Use a times fact you know.",
+            "worked": "4 × 6 = 24. Four molecules of six grey beads."
+          },
+          {
+            "plate": "return",
+            "prompt": "A dish holds 48 white beads, and each molecule needs 8 of them. How many molecules can they build?",
+            "expression": "48 ÷ 8",
+            "equation": "48 ÷ 8 =",
+            "answer": 6,
+            "hint": "Think of the matching times fact.",
+            "worked": "48 ÷ 8 = 6. Each molecule needs eight white beads."
           },
           {
             "plate": "keep",
-            "prompt": "A factory mixes 235 big crystals and 468 fine crystals into one batch. How many crystals is that?",
-            "expression": "235 + 468",
-            "equation": "235 + 468 =",
-            "answer": 703,
-            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "235 + 468 = 703. Add both sizes of crystals."
+            "prompt": "A market sells 356 kiwis and 287 strawberries. How many fruits is that?",
+            "expression": "356 + 287",
+            "equation": "356 + 287 =",
+            "answer": 643,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "356 + 287 = 643. Add both kinds of fruit."
           },
           {
             "plate": "keep",
-            "prompt": "A tray holds 72 crystals shared equally among 9 molds. How many crystals go in each mold?",
-            "expression": "72 ÷ 9",
-            "equation": "72 ÷ 9 =",
-            "answer": 8,
-            "hint": "Nine times what number makes 72?",
-            "worked": "72 ÷ 9 = 8. Share 72 crystals into 9 equal molds."
+            "prompt": "A market has 640 red peppers and sells 378. How many peppers are left?",
+            "expression": "640 − 378",
+            "equation": "640 − 378 =",
+            "answer": 262,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "640 − 378 = 262. Take away the peppers sold."
           }
         ]
       }
@@ -996,63 +1028,67 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "In a quiet kitchen, Big Wonderer passes the little one a brand-new, bone-dry sponge that feels stiff and surprisingly light, almost like a crust of bread. Little Wonderer lets a single drop of water fall on top, and instead of vanishing, the drop sits on the surface like a glassy bead, because a dry surface can be slow to wet and the surface tension of the water holds it together. After a moment the bead sinks in, and a dark spot begins to spread. Where did the water go, and why did it wait?",
-            "prompt": "Where did the drop go, and why did it wait?"
+            "passage": "At the kitchen table, Little Wonderer lays out the vitamin letter cards in a careful row, reading each one aloud, from the A card to the E card. The very next card is K, so the little one stops and points at the empty stretch of table where five letters ought to be. Where did F, G, H, I and J go? Big Wonderer explains that it is a story about letters that were only ever meant to save a place.",
+            "prompt": "What does the gap in the row of letter cards make you wonder?"
           },
           {
             "id": "reach",
-            "passage": "On a sponge that has been cut in half, the flat face looks like a crowded city of holes. These pores range from wide caverns to tiny chambers, with walls of thin cellulose fiber between them. Because many pores open into their neighbors, like rooms joined by doorways, the whole sponge is one connected network, a porous structure that is mostly air. That network is what lets a sponge absorb so much water while it still holds its shape. How is that possible?",
-            "prompt": "Why can water wander all the way through a sponge?"
+            "passage": "In 1912, a scientist named Casimir Funk called the unknown food helpers vitamines. Other scientists soon gave them letters, because nobody knew what the helpers were made of. A helper found in fat became the A helper, and one found in water became the B helper. In 1919, the water helper that stops scurvy was given C as its letter. The best reading of the history is that C was simply the next letter in line, so it does not stand for citrus.",
+            "prompt": "Why were letters a good way to name helpers nobody had identified yet?"
           },
           {
             "id": "change",
-            "passage": "Stand a dry sponge on its end in a shallow dish of water, and a dark patch begins to climb, even though gravity is pulling the water down. Water clings to the walls of the pores and also pulls on itself at its surface, so a thin thread of water is dragged up along each narrow pore. This effect is called capillary action, and the narrowest pores pull the hardest. Little Wonderer measures the climb in finger-widths each minute, and the big one notices that it slows as the water rises.",
-            "prompt": "Why does the water climb up the sponge?"
+            "passage": "Long ago, sailors on long voyages lived for months on hard bread and salted meat. Many of them felt weak, and their gums grew sore. That sickness is called scurvy, and in the mid-1700s a ship's doctor named James Lind found that oranges and lemons helped. We now know that vitamin C helps the body build collagen, a tough rope-like protein in skin and gums. People can not make vitamin C for themselves.",
+            "prompt": "How does vitamin C help explain what happened to the sailors?"
           },
           {
             "id": "notice",
-            "passage": "Now squeeze a soaked sponge over a bowl. Squeezing tries to compress the pores and pushes water out through the open ones, so the water in the big pores pours out more easily. The water in the tiniest pores holds on tightly, because it is held by the same pull that drew it in, which is why a squeezed sponge is still damp. When Big Wonderer lets go, the sponge springs back to its shape and sucks air into its pores, or water, if it is sitting in a dish.",
-            "prompt": "Why is a squeezed sponge still damp?"
+            "passage": "For the apple race, a helper cuts three slices. One gets a brush of lemon juice, one gets orange juice and the last one gets nothing. After fifteen to thirty minutes, the plain slice has turned brown, because oxygen in the air reacts with the cut fruit. Vitamin C is an antioxidant, which means it takes part in that reaction first, so the juicy slices stay pale for longer.",
+            "prompt": "Why might the lemon slice and the orange slice brown at different speeds?"
           },
           {
             "id": "return",
-            "passage": "At the kitchen table, Little Wonderer is certain that a hard squeeze can empty a sponge completely. The big one soaks a dry sponge in a bowl, lifts it out, and squeezes it over the water once, then again, harder. The second squeeze gives only a few more drops, and the sponge still feels cool and damp. The guess changes: squeezing moves most of the water out of the pores, but the tiniest pores keep their share.",
-            "prompt": "Why does a hard squeeze not empty a sponge?"
+            "passage": "Back at the table, Big Wonderer pours out beads in three colors so the Wonderers can build a single vitamin C molecule. The little one counts 6 grey beads for carbon, 8 white beads for hydrogen and 6 red beads for oxygen, which makes 20 atoms in all. Scientists write the molecule as C₆H₈O₆, using the small numbers to show how many atoms of each kind are joined together.",
+            "prompt": "How does the bead model match the formula C₆H₈O₆?"
           },
           {
             "id": "keep",
-            "passage": "The holes inside many sponges are made on purpose. To make a cellulose sponge, a factory stirs a thick paste of plant fibers together with crystals of a special salt, pours the mixture into a mold and heats it until the paste sets firm. The crystals then melt and are washed out, and each one leaves behind a hole about its own size. Bigger crystals generally leave bigger pores, and smaller crystals leave smaller pores. What would you find inside a different kind of sponge?",
-            "prompt": "How did the holes get into many sponges?"
+            "passage": "In 1928, a scientist named Albert Szent-Györgyi found a strange acid. By 1932, he and other scientists had shown that it was the missing vitamin. In 1933 it received a real name, ascorbic acid, which means no scurvy, and its placeholder letter was no longer a mystery. Some other letters turned out to be helpers already on the list and were renamed. Some letters just vanished, which is why the row jumps straight to the K card.",
+            "prompt": "Why does the vitamin alphabet have gaps in it today?"
           }
         ],
         "words": [
           {
-            "word": "porous",
-            "meaning": "full of tiny holes or spaces"
+            "word": "vitamin",
+            "meaning": "a tiny helper in food that the body needs to stay well"
           },
           {
-            "word": "cellulose",
-            "meaning": "the stringy plant fiber that many sponges are made of"
+            "word": "placeholder",
+            "meaning": "something that saves a spot until the real thing is known"
           },
           {
-            "word": "absorb",
-            "meaning": "to soak up a liquid"
+            "word": "scurvy",
+            "meaning": "a sickness from too little vitamin C that brings weakness and sore gums"
           },
           {
-            "word": "capillary action",
-            "meaning": "water being pulled along narrow gaps by the walls around it"
+            "word": "collagen",
+            "meaning": "a tough rope-like protein that holds skin and gums together"
           },
           {
-            "word": "surface tension",
-            "meaning": "the pull that makes the surface of water hold together like a thin skin"
+            "word": "antioxidant",
+            "meaning": "something that slows changes caused by oxygen by reacting first"
           },
           {
-            "word": "compress",
-            "meaning": "to squeeze into less space"
+            "word": "molecule",
+            "meaning": "a tiny piece of something, made of atoms joined together"
           },
           {
-            "word": "crystal",
-            "meaning": "a solid whose tiny parts line up in a pattern, like a grain of salt"
+            "word": "formula",
+            "meaning": "letters and small numbers that show which atoms are in a molecule"
+          },
+          {
+            "word": "ascorbic",
+            "meaning": "vitamin C's real name; it means no scurvy"
           }
         ]
       },
@@ -1060,207 +1096,194 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A warehouse stores 3485 sponges in one room and 2759 in another. How many sponges is that?",
-            "expression": "3485 + 2759",
-            "equation": "3485 + 2759 =",
-            "answer": 6244,
-            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "3485 + 2759 = 6244. Add both rooms of sponges."
+            "prompt": "A school prints 8 boxes of letter cards with 275 cards in each box. How many cards is that?",
+            "expression": "8 × 275",
+            "equation": "8 × 275 =",
+            "answer": 2200,
+            "hint": "Use a times fact you know.",
+            "worked": "8 × 275 = 2200. Eight boxes of 275 cards."
           },
           {
             "plate": "wake",
-            "prompt": "A pallet holds 850 sponges. How many sponges are on 9 pallets?",
-            "expression": "850 × 9",
-            "equation": "850 × 9 =",
-            "answer": 7650,
-            "hint": "Think 800 times 9 plus 50 times 9.",
-            "worked": "850 × 9 = 7650. Nine pallets of 850 sponges."
+            "prompt": "A printer makes 1540 letter cards and packs them equally into 7 boxes. How many cards go in each box?",
+            "expression": "1540 ÷ 7",
+            "equation": "1540 ÷ 7 =",
+            "answer": 220,
+            "hint": "Think of the matching times fact.",
+            "worked": "1540 ÷ 7 = 220. Each box gets the same number."
           },
           {
             "plate": "reach",
-            "prompt": "A scan of a sponge face shows 8200 pores. Software marks 3475 of them. How many pores are not marked yet?",
-            "expression": "8200 − 3475",
-            "equation": "8200 − 3475 =",
-            "answer": 4725,
-            "hint": "Trade across the zeros one place at a time.",
-            "worked": "8200 − 3475 = 4725. Take away the marked pores."
+            "prompt": "A pretend lab tests 2380 foods one month and 1945 the next month. How many foods is that?",
+            "expression": "2380 + 1945",
+            "equation": "2380 + 1945 =",
+            "answer": 4325,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "2380 + 1945 = 4325. Add both months of foods."
           },
           {
             "plate": "reach",
-            "prompt": "A student divides 6400 marks on a sponge picture equally into 8 groups. How many marks are in each group?",
-            "expression": "6400 ÷ 8",
-            "equation": "6400 ÷ 8 =",
-            "answer": 800,
-            "hint": "Use the fact 64 ÷ 8 = 8, then fit in the zeros.",
-            "worked": "6400 ÷ 8 = 800. Share 6400 marks into 8 equal groups."
+            "prompt": "A pretend lab orders 5000 flasks and fills 3268. How many flasks are still empty?",
+            "expression": "5000 − 3268",
+            "equation": "5000 − 3268 =",
+            "answer": 1732,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "5000 − 3268 = 1732. Take away the filled flasks."
           },
           {
             "plate": "change",
-            "prompt": "A pretend wet patch passes 625 pores each minute. How many pores does it pass in 8 minutes?",
-            "expression": "625 × 8",
-            "equation": "625 × 8 =",
-            "answer": 5000,
-            "hint": "Think 600 times 8 plus 25 times 8.",
-            "worked": "625 × 8 = 5000. Eight minutes of 625 pores."
+            "prompt": "A navy loads 9 ships with 840 lemons each. How many lemons is that?",
+            "expression": "9 × 840",
+            "equation": "9 × 840 =",
+            "answer": 7560,
+            "hint": "Use a times fact you know.",
+            "worked": "9 × 840 = 7560. Nine ships of 840 lemons."
           },
           {
             "plate": "change",
-            "prompt": "A tall sponge wall has 4260 pores on the left and 3875 on the right. How many pores is that in all?",
-            "expression": "4260 + 3875",
-            "equation": "4260 + 3875 =",
-            "answer": 8135,
-            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "4260 + 3875 = 8135. Add both sides of pores."
+            "prompt": "A store of 3600 oranges is shared equally among 6 ships. How many oranges does each ship get?",
+            "expression": "3600 ÷ 6",
+            "equation": "3600 ÷ 6 =",
+            "answer": 600,
+            "hint": "Think of the matching times fact.",
+            "worked": "3600 ÷ 6 = 600. Each ship gets the same number."
           },
           {
             "plate": "notice",
-            "prompt": "A soaked sponge holds 9000 drops of water. A squeeze pushes out 6348. How many drops stay inside?",
-            "expression": "9000 − 6348",
-            "equation": "9000 − 6348 =",
-            "answer": 2652,
-            "hint": "Trade across the zeros one place at a time.",
-            "worked": "9000 − 6348 = 2652. Take away the drops pushed out."
+            "prompt": "A juice stand cuts 1250 apple slices in the morning and 1875 in the afternoon. How many slices is that?",
+            "expression": "1250 + 1875",
+            "equation": "1250 + 1875 =",
+            "answer": 3125,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "1250 + 1875 = 3125. Add both parts of the day."
           },
           {
             "plate": "notice",
-            "prompt": "A squeeze sends 5400 drops out in 6 equal spurts. How many drops are in each spurt?",
-            "expression": "5400 ÷ 6",
-            "equation": "5400 ÷ 6 =",
-            "answer": 900,
-            "hint": "Use the fact 54 ÷ 6 = 9, then fit in the zeros.",
-            "worked": "5400 ÷ 6 = 900. Share 5400 drops into 6 equal spurts."
+            "prompt": "A pretend race runs 6000 seconds, and 2745 seconds have passed. How many seconds are left?",
+            "expression": "6000 − 2745",
+            "equation": "6000 − 2745 =",
+            "answer": 3255,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "6000 − 2745 = 3255. Take away the seconds that passed."
           },
           {
             "plate": "return",
-            "prompt": "A bowl holds 2468 drops and a cup holds 3759 drops. How many drops do they hold altogether?",
-            "expression": "2468 + 3759",
-            "equation": "2468 + 3759 =",
-            "answer": 6227,
-            "hint": "Add the ones, then the tens. Carry to the next place when a column adds past nine.",
-            "worked": "2468 + 3759 = 6227. Add both containers of drops."
+            "prompt": "Each of 8 classes builds molecules with 180 beads. How many beads is that?",
+            "expression": "8 × 180",
+            "equation": "8 × 180 =",
+            "answer": 1440,
+            "hint": "Use a times fact you know.",
+            "worked": "8 × 180 = 1440. Eight classes of 180 beads."
           },
           {
             "plate": "return",
-            "prompt": "A drying shelf has 9 racks with 745 damp sponges on each. How many damp sponges is that?",
-            "expression": "745 × 9",
-            "equation": "745 × 9 =",
-            "answer": 6705,
-            "hint": "Think 700 times 9 plus 45 times 9.",
-            "worked": "745 × 9 = 6705. Nine racks of 745 sponges."
+            "prompt": "A kit holds 1600 white beads, and each molecule needs 8 white beads for hydrogen. How many molecules can the kit make?",
+            "expression": "1600 ÷ 8",
+            "equation": "1600 ÷ 8 =",
+            "answer": 200,
+            "hint": "Think of the matching times fact.",
+            "worked": "1600 ÷ 8 = 200. Each molecule needs eight white beads."
           },
           {
             "plate": "keep",
-            "prompt": "A batch begins with 7003 crystals. Hot water washes out 3548 of them. How many crystals are left?",
-            "expression": "7003 − 3548",
-            "equation": "7003 − 3548 =",
-            "answer": 3455,
-            "hint": "Trade across the zeros one place at a time.",
-            "worked": "7003 − 3548 = 3455. Take away the crystals washed out."
+            "prompt": "A market sells 4625 kiwis and 3780 strawberries. How many fruits is that?",
+            "expression": "4625 + 3780",
+            "equation": "4625 + 3780 =",
+            "answer": 8405,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "4625 + 3780 = 8405. Add both kinds of fruit."
           },
           {
             "plate": "keep",
-            "prompt": "A factory shares 6300 crystals equally among 7 molds. How many crystals go in each mold?",
-            "expression": "6300 ÷ 7",
-            "equation": "6300 ÷ 7 =",
-            "answer": 900,
-            "hint": "Use the fact 63 ÷ 7 = 9, then fit in the zeros.",
-            "worked": "6300 ÷ 7 = 900. Share 6300 crystals into 7 equal molds."
+            "prompt": "A farm grows 9000 red peppers and sells 6485. How many peppers are left?",
+            "expression": "9000 − 6485",
+            "equation": "9000 − 6485 =",
+            "answer": 2515,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "9000 − 6485 = 2515. Take away the peppers sold."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "lab-page"
+    "quiz-cards"
   ],
   "quiz": {
-    "title": "Four looks at a sponge",
-    "intro": "Follow the water from the first drop to the last.",
+    "title": "Four looks at vitamin C",
+    "intro": "Follow C from a saved place to its real name.",
     "questions": [
       {
-        "id": "rooms",
-        "prompt": "What fills a dry sponge?",
+        "id": "letters",
+        "prompt": "Why is it called C?",
         "choices": [
-          "Solid rock",
-          "Air in the pores",
-          "Sticky glue"
+          "Citrus starts with C",
+          "It likely came third",
+          "C is for circle"
         ],
         "answerIndex": 1,
-        "answer": "Air in the pores, with thin walls between them."
+        "answer": "Most likely it was just the third letter. C is not for citrus."
       },
       {
-        "id": "climb",
-        "prompt": "What pulls water upward?",
+        "id": "sailors",
+        "prompt": "What helped the sailors?",
         "choices": [
-          "A hidden pump",
-          "Tiny hole walls",
-          "A magnet"
-        ],
-        "answerIndex": 1,
-        "answer": "Narrow holes pull water along their walls."
-      },
-      {
-        "id": "squeeze",
-        "prompt": "Why is it still damp?",
-        "choices": [
-          "It never dries",
-          "Soap stays in",
-          "Tiny holes hold on"
-        ],
-        "answerIndex": 2,
-        "answer": "The tiniest holes keep some water."
-      },
-      {
-        "id": "made",
-        "prompt": "What left many holes?",
-        "choices": [
-          "Melted crystals",
-          "Tiny drills",
-          "Hungry worms"
+          "Oranges and lemons",
+          "Salty meat",
+          "Hard bread"
         ],
         "answerIndex": 0,
-        "answer": "Crystals melted and washed out."
+        "answer": "Oranges and lemons, which have vitamin C."
+      },
+      {
+        "id": "apple",
+        "prompt": "Which slice browns most?",
+        "choices": [
+          "The lemon slice",
+          "The orange slice",
+          "The plain slice"
+        ],
+        "answerIndex": 2,
+        "answer": "Usually the plain slice, with no juice to slow it."
+      },
+      {
+        "id": "atoms",
+        "prompt": "How many atoms in all?",
+        "choices": [
+          "6 atoms",
+          "20 atoms",
+          "100 atoms"
+        ],
+        "answerIndex": 1,
+        "answer": "20 atoms: 6 carbon, 8 hydrogen and 6 oxygen."
       }
-    ]
-  },
-  "labPage": {
-    "materials": [
-      "a new, clean, dry cellulose sponge",
-      "a shallow dish and a big bowl",
-      "room-temperature water",
-      "a small clear cup",
-      "a spoon and a towel",
-      "a magnifying glass",
-      "blunt scissors (helper only)",
-      "a pinch of table salt, a dark plate",
-      "a helper"
     ]
   },
   "titleCard": {
     "eyebrow": "Wonder Daily",
-    "title": "The Secret Rooms of a Sponge",
-    "line": "A bead of water, a maze of holes and a squeeze.",
+    "title": "The Missing Letters of the Vitamin Alphabet",
+    "line": "A jump from E to K, sore gums at sea and 20 beads.",
     "plate": "wake"
   },
   "poem": {
-    "title": "The Ghosts in the Dishpan",
+    "title": "The AM Special",
     "lines": [
-      "The ghosts in this sponge never rattle a chain.",
-      "Each one is the shape of a long-vanished grain.",
-      "Big Wonderer plugs one ghost’s room with a thumb.",
-      "Next door there’s a pinhole too small for a crumb.",
+      "“Our menu jumps from E to K",
+      "the way the vitamins do.”",
+      "Big Wonderer chalks up BACON first.",
+      "The bacon makes it through.",
       "",
-      "Salt crystals lay snug in the sponge-maker’s paste.",
-      "It set round each elbow, each knee and each waist.",
-      "A rinse washed them out. Now the water can wear",
-      "the shapes of the crystals that used to live there.",
+      "One soft-boiled E, still in its shell.",
+      "One S on toast. A fishy smell.",
       "",
-      "“Do ghosts,” Little Wonderer whispers, “say BOO?”",
-      "One squeeze. Something cold wriggles into a shoe."
+      "Little Wonderer orders AM.",
+      "The cook asks, “Lean or fat?”",
+      "“I like my jam with bits of peach.",
+      "Which part of the pig is that?”"
     ],
     "drawing": {
-      "src": "assets/a-kitchen-sponge-2026-12-08/poem.jpg",
-      "alt": "A black ink outline drawing of a sponge on a dishpan with round and cube-shaped holes, a small one pointing and a big one leaning in, and a drop falling toward a shoe."
+      "src": "assets/vitamin-c/poem.jpg",
+      "alt": "A black ink outline drawing of a tiny diner counter with a blank board, a big one leaning in like a cook and a small one on a stool, with bacon, an egg, toast and jam."
     }
   }
 }

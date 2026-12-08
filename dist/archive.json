@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:10:57.324Z",
-  "latest": "a-kitchen-sponge-2026-12-08",
+  "generatedAt": "2026-12-08T17:46:10.616Z",
+  "latest": "vitamin-c",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "vitamin-c",
+      "date": "2026-12-09",
+      "topic": "vitamin C",
+      "title": "The Missing Letters of the Vitamin Alphabet",
+      "teaser": "Why do vitamins jump from E to K? Follow C from a saved-place letter to sailors, an apple race, a 20-bead molecule and its real name.",
+      "href": "./days/vitamin-c/",
+      "latest": true
+    },
     {
       "slug": "a-kitchen-sponge-2026-12-08",
       "date": "2026-12-08",
@@ -11,7 +20,7 @@
       "title": "The Secret Rooms of a Sponge",
       "teaser": "Peek into a kitchen sponge's hidden rooms, watch water climb uphill, squeeze out only some of it and meet the crystals that made the holes.",
       "href": "./days/a-kitchen-sponge-2026-12-08/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "inside-the-atomic-nucleus",

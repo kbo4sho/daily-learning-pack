@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "vitamin-c",
+      "band": "6-8",
+      "topic": "vitamin C",
+      "why": "Following one vitamin's letter from a placeholder to a real name shows your child how science names things before it understands them.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "compare",
+        "round-ten"
+      ],
+      "date": "2026-12-09",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "a-kitchen-sponge-2026-12-08",
       "band": "6-8",
       "topic": "inside a kitchen sponge",
