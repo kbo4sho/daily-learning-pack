@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "vitamin C",
-        "why": "Following one vitamin's letter from a placeholder to a real name shows your child how science names things before it understands them.",
-        "date": "2026-12-09",
+        "topic": "why wool shrinks in the dryer",
+        "why": "Following one shrunken sweater down to the tiny scales on each fiber shows your child how a hidden shape can explain an everyday surprise.",
+        "date": "2026-12-10",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/quiz-cards.pdf",
-            "label": "Quiz cards"
+            "href": "./today/pdf/lab-page.pdf",
+            "label": "Table-top lab"
           },
           {
-            "href": "./today/pdf/quiz-cards-key.pdf",
-            "label": "Grown-ups: quiz cards answer key"
+            "href": "./today/pdf/lab-page-key.pdf",
+            "label": "Grown-ups: table-top lab guide"
           }
         ]
       }
