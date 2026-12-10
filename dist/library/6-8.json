@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "why-wool-shrinks-in-the-dryer",
+      "band": "6-8",
+      "topic": "why wool shrinks in the dryer",
+      "why": "Following one shrunken sweater down to the tiny scales on each fiber shows your child how a hidden shape can explain an everyday surprise.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "addition-regrouping",
+        "subtraction-regrouping"
+      ],
+      "date": "2026-12-10",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "vitamin-c",
       "band": "6-8",
       "topic": "vitamin C",
