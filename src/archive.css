@@ -101,6 +101,9 @@ img {
   border-bottom: 1px solid var(--line);
   padding: 32px 0 24px;
 }
+.archive-header .small-note {
+  flex: 1 0 100%;
+}
 .brand {
   font: 1.85rem/1.1 var(--font-story);
 }
