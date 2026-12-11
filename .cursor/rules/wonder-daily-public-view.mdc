@@ -10,25 +10,26 @@ Everything in this repository is public. This repo is display-only: generators, 
 ## Privacy (hard rule, never weakened)
 - No child's name or identifying detail (names, age, grade, band, birthday, learner config) in any file, image, PDF, commit message or PR body. `/little/` has a stricter ban list.
 - Never add hostnames, home paths, or process or model names to any file in this repo.
-- Gates that run on every build: the text-layer scan in `npm run archive`, `node scripts/privacy-check.mjs dist`, the output guard in `npm test`, and the weekly OCR sweep `npm run privacy:ocr`. Fail closed. Never skip, weaken or allowlist a privacy check to get a green. Changing a privacy gate needs the owner's explicit word.
-- The names list comes only from the `WD_PRIVATE_NAMES` environment variable. Never commit it.
+- Gates that run on every build: the text-layer scan in `npm run archive`, `node scripts/privacy-check.mjs dist`, and the output guard in `npm test`. Fail closed. Never skip, weaken or allowlist a privacy check to get a green. Changing a privacy gate needs the owner's explicit word.
+- `npm run privacy:ocr` is a weekly OCR sweep that runs outside CI. A green CI run does not clear OCR.
+- Text scanners take plaintext names only from `WD_PRIVATE_NAMES`. The OCR gate also uses the committed salted hash list `scripts/private-name-hashes.json`. Never commit plaintext names.
 
 ## What may be edited here
-- Archive chrome (`src/archive-render.mjs`, `src/archive.css`, `src/archive.js`, `scripts/render-archive.mjs`, app icons) and tests.
-- Do not hand-edit published day content in `dist/`. It arrives through the sync PR from the private repo.
+- Public chrome and tooling this repo owns, for example archive chrome (`src/archive-render.mjs`, `src/archive.css`, `src/archive.js`, `scripts/render-archive.mjs`, app icons), the welcome page (`src/welcome-render.mjs`, `src/welcome.css`, `src/welcome-assets/`), `src/app-icons.mjs`, `src/library*.mjs`, `src/family-contract.mjs`, `src/html.mjs`, the gate and preview scripts under `scripts/`, and tests.
+- Do not change content or topic picks here. Do not hand-edit published day content in `dist/`. It arrives through the sync PR from the private repo.
 - Archive retention: every previously published slug and date must stay. Do not weaken `tests/archive-retention.test.mjs` or the release-tree check.
 
 ## Verification
-- `npm ci`, then `npm run format:check`, then `WD_ARCHIVE_BASE_REF=<previous release commit> npm test`, then `npm run archive`, then `npm run verify:print` (skill: `verify-wonder-daily-print`). Browser checks: `npx playwright install chromium webkit`, then `npm run test:browser`.
+- `npm ci`, then `npm run format:check`, then `npm run archive`, then `WD_ARCHIVE_BASE_REF=<previous release commit> npm test`, then `npm run verify:print` (skill: `verify-wonder-daily-print`). Browser checks: `npx playwright install chromium webkit`, then `npm run test:browser`.
 - CI "Check public view artifacts" must be green on the exact head. Local runs do not replace it.
 - Do not edit `.github/workflows/*` from an agent. Pushing workflow files needs a `workflow`-scope token. Use the patches in `docs/workflow-patches/` and ask the owner.
 - Node 22+.
 
 ## Branches, previews and merges
-- One branch per task and one owner per open PR. Engineering branches are `samwise/<task-slug>`. Never push to `main`.
+- One branch per task, using the existing prefix conventions; never push to main.
 - Preview: `npm run preview` (http://127.0.0.1:4173/daily-learning-pack/).
 - Merge only on the owner's explicit word or inside an active "Full ahead" grant for the exact task id. Never on red checks. Squash with the head guard: `gh pr merge --squash --match-head-commit <sha>`. Sync PRs from the private repo are drafts; a human merges them and there is no auto-merge.
-- Wonder Daily, `/little/`, `/family/` and `/library/` stay out of public marketing navigation, `noindex`, until the owner unhides them.
+- Wonder Daily, `/little/`, `/family/` and `/library/` stay `noindex` unless Kevin explicitly says otherwise.
 - Making the repo or a page newly public, deploys and spending need the owner's explicit word.
 
 ## Lasting rules
