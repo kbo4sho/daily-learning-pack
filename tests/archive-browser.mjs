@@ -329,6 +329,8 @@ const caseKinds = {
 };
 
 const browserTypes = { chromium, webkit };
+// planArchiveCases opens a fixed sample. packets stays the full shelf so
+// link-count and layout assertions still see every rendered day.
 const plannedCases = planArchiveCases(packets.length);
 const selectedCases = selectShard(plannedCases, k, n);
 

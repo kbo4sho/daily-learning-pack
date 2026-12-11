@@ -84,35 +84,11 @@ jobs:
           ARCHIVE_SHARD: 1/1
           ARCHIVE_WATCHDOG_MS: 360000
         run: npm run test:archive
-      - name: Archive browser (webkit 1/4)
+      - name: Archive browser (webkit 1/1)
         if: ${{ !cancelled() }}
         timeout-minutes: 9
         env:
           ARCHIVE_ENGINE: webkit
-          ARCHIVE_SHARD: 1/4
-          ARCHIVE_WATCHDOG_MS: 480000
-        run: npm run test:archive
-      - name: Archive browser (webkit 2/4)
-        if: ${{ !cancelled() }}
-        timeout-minutes: 9
-        env:
-          ARCHIVE_ENGINE: webkit
-          ARCHIVE_SHARD: 2/4
-          ARCHIVE_WATCHDOG_MS: 480000
-        run: npm run test:archive
-      - name: Archive browser (webkit 3/4)
-        if: ${{ !cancelled() }}
-        timeout-minutes: 9
-        env:
-          ARCHIVE_ENGINE: webkit
-          ARCHIVE_SHARD: 3/4
-          ARCHIVE_WATCHDOG_MS: 480000
-        run: npm run test:archive
-      - name: Archive browser (webkit 4/4)
-        if: ${{ !cancelled() }}
-        timeout-minutes: 9
-        env:
-          ARCHIVE_ENGINE: webkit
-          ARCHIVE_SHARD: 4/4
+          ARCHIVE_SHARD: 1/1
           ARCHIVE_WATCHDOG_MS: 480000
         run: npm run test:archive

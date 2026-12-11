@@ -1,10 +1,32 @@
 export const ENGINES = ["chromium", "webkit"];
 
+// At most 6 packets, so nightly days do not grow this suite. Packets are
+// [door, ...shelf] with the shelf newest-first. Always keep the door
+// (index 0), the newest shelf day (index 1) and the oldest (last index).
+// Remaining slots are evenly spaced shelf indices (Math.round). Six or
+// fewer packets are kept whole.
+export const SAMPLE_PACKET_CAP = 6;
+
+export function samplePacketIndices(packetCount) {
+  if (packetCount <= SAMPLE_PACKET_CAP) {
+    return Array.from({ length: packetCount }, (_, index) => index);
+  }
+  const shelfCount = packetCount - 1;
+  const shelfSlots = SAMPLE_PACKET_CAP - 1;
+  const indices = new Set([0]);
+  for (let slot = 0; slot < shelfSlots; slot++) {
+    const shelfPos = Math.round((slot * (shelfCount - 1)) / (shelfSlots - 1));
+    indices.add(shelfPos + 1);
+  }
+  return [...indices].sort((a, b) => a - b);
+}
+
 export function planArchiveCases(packetCount) {
+  const sampled = samplePacketIndices(packetCount);
   const cases = [];
   for (const route of ["root", "archive"]) {
     for (const touch of [false, true]) {
-      for (let packetIndex = 0; packetIndex < packetCount; packetIndex++) {
+      for (const packetIndex of sampled) {
         cases.push({
           id: `${route}:open:${touch ? "tap" : "click"}:${packetIndex}`,
           route,
@@ -38,7 +60,7 @@ export function planArchiveCases(packetCount) {
       route,
       kind: "reduced-motion",
     });
-    for (let packetIndex = 0; packetIndex < packetCount; packetIndex++) {
+    for (const packetIndex of sampled) {
       cases.push({
         id: `${route}:no-js:${packetIndex}`,
         route,
