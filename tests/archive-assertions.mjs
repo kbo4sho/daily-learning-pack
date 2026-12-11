@@ -15,6 +15,51 @@ export const MORNING_PDFS = [
   "explainer-onepager-a4",
 ];
 
+/** The Wonder World invitation is one banner between the header and today's packet. */
+export function assertWonderWorldBanner(html, file) {
+  const header = html.slice(html.indexOf("<header"), html.indexOf("</header>"));
+  assert.doesNotMatch(
+    header,
+    /wonder-world-play|Play in Wonder World/,
+    `${file} removes the Play in Wonder World header link`,
+  );
+  assert.doesNotMatch(
+    html,
+    /<p class="small-note"><a href="https:\/\/kbo4sho\.github\.io\/wonder-world-play\//,
+    `${file} drops the old eyebrow link`,
+  );
+  const between = html.slice(html.indexOf("</header>"), html.indexOf("<main"));
+  const banner = between.match(
+    /<a class="world-banner" href="(https:\/\/kbo4sho\.github\.io\/wonder-world-play\/)" tabindex="0">([\s\S]*?)<\/a>/,
+  );
+  assert.ok(
+    banner,
+    `${file} places the Wonder World banner above today’s packet`,
+  );
+  assert.equal(
+    banner[1],
+    "https://kbo4sho.github.io/wonder-world-play/",
+    `${file} banner href is Wonder World`,
+  );
+  assert.match(banner[2], /Play in Wonder World/);
+  assert.equal((banner[2].match(/<a\b/g) || []).length, 0);
+  assert.doesNotMatch(banner[2], /<(button|input|select|textarea)\b/);
+  assert.equal(
+    [
+      ...html.matchAll(
+        /href="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/"/g,
+      ),
+    ].length,
+    1,
+    `${file} has one Wonder World link`,
+  );
+  assert.doesNotMatch(
+    html.slice(html.indexOf("<footer")),
+    /wonder-world-play/,
+    `${file} does not leave Play in Wonder World in the footer`,
+  );
+}
+
 export function assertRetainedMornings(archive, previousDays) {
   const dates = new Map(archive.days.map(({ slug, date }) => [slug, date]));
   for (const { slug, date } of previousDays)
@@ -72,25 +117,7 @@ export async function assertPublishedMornings(root, previousDays) {
       archive.days.map((day) => `${prefix}days/${day.slug}/`),
       `${file} shelf links to every approved morning in archive order`,
     );
-    const header = html.split("<main")[0];
-    assert.match(
-      header,
-      /<p class="small-note"><a href="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/" tabindex="0">Play in Wonder World →<\/a><\/p>/,
-      `${file} puts Play in Wonder World at the top of the page`,
-    );
-    assert.doesNotMatch(
-      html.slice(html.indexOf("<footer")),
-      /wonder-world-play/,
-      `${file} does not leave Play in Wonder World in the footer`,
-    );
-    assert.ok(
-      [...html.matchAll(/<a\b[^>]*>/g)].some((match) =>
-        /\bhref="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/"/.test(
-          match[0],
-        ),
-      ),
-      `${file} has an <a> whose href is exactly https://kbo4sho.github.io/wonder-world-play/`,
-    );
+    assertWonderWorldBanner(html, file);
   }
   return archive;
 }

@@ -23,6 +23,7 @@ import {
 import {
   assertPublishedMornings,
   assertRetainedMornings,
+  assertWonderWorldBanner,
   MORNING_PDFS,
 } from "./archive-assertions.mjs";
 import { dayPage } from "./fixtures/day-page.mjs";
@@ -57,7 +58,20 @@ async function walkJson(dir, acc = []) {
 
 test("committed archive landing and the child’s /today/ are present", async () => {
   for (const path of ["dist/index.html", "dist/archive/index.html"])
-    assert.match(await read(path), /href="\.\/archive\.css\?v=20261211-world"/);
+    assert.match(
+      await read(path),
+      /href="\.\/archive\.css\?v=20261211-banner"/,
+    );
+  for (const path of [
+    "src/archive.css",
+    "dist/archive.css",
+    "dist/archive/archive.css",
+  ])
+    assert.doesNotMatch(
+      await read(path),
+      /\.archive-header \.small-note/,
+      `${path} drops the header eyebrow rule`,
+    );
   const json = JSON.parse(await read("dist/archive.json"));
   const latest = json.days.find((day) => day.slug === json.latest);
   assert.ok(latest, "archive.json.latest must name a listed day");
@@ -460,27 +474,9 @@ test("every packet is one named native link without ritual chrome", async () => 
     assert.equal(
       (html.match(/<a /g) || []).length,
       days.length + 3,
-      "only the skip-to-content and Wonder World links are outside the packets",
+      "only the skip link and the Wonder World banner are outside the packets",
     );
-    const header = html.split("<main")[0];
-    assert.match(
-      header,
-      /<p class="small-note"><a href="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/" tabindex="0">Play in Wonder World →<\/a><\/p>/,
-      `${file} puts Play in Wonder World at the top of the page`,
-    );
-    assert.doesNotMatch(
-      html.slice(html.indexOf("<footer")),
-      /wonder-world-play/,
-      `${file} does not leave Play in Wonder World in the footer`,
-    );
-    assert.ok(
-      [...html.matchAll(/<a\b[^>]*>/g)].some((match) =>
-        /\bhref="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/"/.test(
-          match[0],
-        ),
-      ),
-      `${file} has an <a> whose href is exactly https://kbo4sho.github.io/wonder-world-play/`,
-    );
+    assertWonderWorldBanner(html, file);
     for (const [i, packet] of packets.entries()) {
       const day = ordered[i];
       const title = day.title.replace(/\.$/, "");
@@ -731,15 +727,7 @@ test("archivePage shelves today's own /days/ link beside the /today/ door", () =
   for (const entries of [[today], [today, earlier]]) {
     const html = archivePage(entries, { latest: today, homePrefix: "../" });
     const [door, shelf] = html.split('<ol class="packet-shelf">');
-    const header = html.split("<main")[0];
-    assert.match(
-      header,
-      /<p class="small-note"><a href="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/" tabindex="0">Play in Wonder World →<\/a><\/p>/,
-    );
-    assert.doesNotMatch(
-      html.slice(html.indexOf("<footer")),
-      /wonder-world-play/,
-    );
+    assertWonderWorldBanner(html, "archivePage");
     assert.match(door, /href="\.\.\/today\/"/);
     for (const entry of entries)
       assert.ok(shelf.includes(`href="../days/${entry.slug}/"`), entry.slug);
