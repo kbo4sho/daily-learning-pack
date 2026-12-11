@@ -109,13 +109,14 @@ export function archivePage(
 <meta name="theme-color" content="#f8f5ee">
 <title>Wonder Daily · Mornings</title>
 ${appHead("daily", homePrefix)}
-<link rel="stylesheet" href="${cssHref}?v=20261012-privacy">
+<link rel="stylesheet" href="${cssHref}?v=20261211-world">
 <script src="${jsHref}" defer></script>
 </head>
 <body data-kind="archive">
 <a class="skip" href="#mornings" tabindex="0">Skip to the mornings</a>
 <div class="archive-shell">
 <header class="archive-header">
+<p class="small-note"><a href="https://kbo4sho.github.io/wonder-world-play/" tabindex="0">Play in Wonder World →</a></p>
 <p class="brand">Wonder Together<span>WONDER DAILY</span></p>
 <p class="house-note">For this family.${today.band ? ` ${bandLabel(today.band)}.` : ""}</p>
 </header>
@@ -134,7 +135,6 @@ ${shelf}
 </main>
 <footer class="archive-footer">
 <p>Small discoveries. Time together.</p>
-<p class="small-note"><a href="https://kbo4sho.github.io/wonder-world-play/">Play in Wonder World →</a></p>
 <p class="small-note">Family dogfood surface. Not a Wonder Together marketing page.</p>
 </footer>
 </div>

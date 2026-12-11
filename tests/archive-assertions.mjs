@@ -72,6 +72,17 @@ export async function assertPublishedMornings(root, previousDays) {
       archive.days.map((day) => `${prefix}days/${day.slug}/`),
       `${file} shelf links to every approved morning in archive order`,
     );
+    const header = html.split("<main")[0];
+    assert.match(
+      header,
+      /<p class="small-note"><a href="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/" tabindex="0">Play in Wonder World →<\/a><\/p>/,
+      `${file} puts Play in Wonder World at the top of the page`,
+    );
+    assert.doesNotMatch(
+      html.slice(html.indexOf("<footer")),
+      /wonder-world-play/,
+      `${file} does not leave Play in Wonder World in the footer`,
+    );
     assert.ok(
       [...html.matchAll(/<a\b[^>]*>/g)].some((match) =>
         /\bhref="https:\/\/kbo4sho\.github\.io\/wonder-world-play\/"/.test(
