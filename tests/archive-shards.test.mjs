@@ -4,8 +4,10 @@ import { spawnSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import {
   ENGINES,
+  SAMPLE_PACKET_CAP,
   parseShard,
   planArchiveCases,
+  samplePacketIndices,
   selectShard,
   shardsFromWorkflow,
 } from "./archive-shards.mjs";
@@ -86,8 +88,68 @@ test("declared shards cover every planned archive case once", () => {
 });
 
 test("archive plan has the expected size and stable unique ids", () => {
-  assert.equal(planned.length, 6 * packetCount + 18);
+  const opened = samplePacketIndices(packetCount);
+  assert.equal(opened.length, SAMPLE_PACKET_CAP);
+  assert.equal(opened[0], 0);
+  assert.equal(opened[1], 1);
+  assert.equal(opened.at(-1), packetCount - 1);
+  assert.equal(planned.length, 6 * opened.length + 18);
   assert.equal(new Set(planned.map(({ id }) => id)).size, planned.length);
+});
+
+test("planned case count stays constant as the archive grows", () => {
+  const openedPackets = (packetCount, kind, touch = false) =>
+    planArchiveCases(packetCount)
+      .filter(
+        (entry) =>
+          entry.kind === kind &&
+          entry.route === "root" &&
+          (kind !== "open" || entry.touch === touch),
+      )
+      .map((entry) => entry.packetIndex);
+
+  for (const packetCount of [30, 300]) {
+    const indices = samplePacketIndices(packetCount);
+    assert.equal(indices.length, SAMPLE_PACKET_CAP);
+    assert.deepEqual(
+      indices,
+      [...new Set(indices)].sort((a, b) => a - b),
+    );
+    assert.equal(indices[0], 0);
+    assert.equal(indices[1], 1);
+    assert.equal(indices.at(-1), packetCount - 1);
+    assert.ok(indices.some((index) => index > 1 && index < packetCount - 1));
+    assert.deepEqual(openedPackets(packetCount, "open", false), indices);
+    assert.deepEqual(openedPackets(packetCount, "open", true), indices);
+    assert.deepEqual(openedPackets(packetCount, "no-js"), indices);
+    assert.equal(
+      planArchiveCases(packetCount).length,
+      6 * SAMPLE_PACKET_CAP + 18,
+    );
+  }
+  assert.equal(planArchiveCases(30).length, planArchiveCases(300).length);
+  assert.notDeepEqual(samplePacketIndices(30), samplePacketIndices(300));
+
+  const thirty = planArchiveCases(30);
+  const threeHundred = planArchiveCases(300);
+  for (const kind of ["tab", "layout", "reduced-motion"]) {
+    assert.deepEqual(
+      thirty.filter((entry) => entry.kind === kind),
+      threeHundred.filter((entry) => entry.kind === kind),
+    );
+  }
+  assert.deepEqual(
+    thirty.filter((entry) => entry.kind === "tab"),
+    planArchiveCases(2).filter((entry) => entry.kind === "tab"),
+  );
+
+  for (let packetCount = 1; packetCount <= SAMPLE_PACKET_CAP; packetCount++) {
+    assert.deepEqual(
+      samplePacketIndices(packetCount),
+      Array.from({ length: packetCount }, (_, index) => index),
+    );
+    assert.equal(planArchiveCases(packetCount).length, 6 * packetCount + 18);
+  }
 });
 
 test("invalid and empty shards are rejected", () => {
