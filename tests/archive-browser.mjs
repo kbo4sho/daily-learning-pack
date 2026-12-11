@@ -103,7 +103,7 @@ async function opensPack(page, packet, activate) {
 }
 
 async function tabToPacket(page, index) {
-  // Skip link, then the header Wonder World link, then the packets.
+  // Skip link, then the Wonder World banner, then the packets.
   for (let i = 0; i <= index + 2; i++) await page.keyboard.press("Tab");
   const link = page.getByRole("link", {
     name: packets[index].name,
