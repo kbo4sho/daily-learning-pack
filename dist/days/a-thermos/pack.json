@@ -1,0 +1,1284 @@
+{
+  "schemaVersion": 1,
+  "kind": "curiosity",
+  "slug": "a-thermos",
+  "topic": "a thermos",
+  "why": "Comparing a thermos with an open mug helps your child explain how an empty gap between two walls slows heat from escaping.",
+  "teaser": "Why does cocoa in a mug go cold in minutes while a thermos keeps it hot for hours? Meet the empty gap hiding between two walls.",
+  "aliases": [
+    "thermos",
+    "vacuum flask",
+    "vacuum bottle",
+    "Dewar flask",
+    "insulated bottle",
+    "keeping cocoa hot",
+    "heat transfer"
+  ],
+  "targetAge": 8,
+  "gradeLevel": 3,
+  "mathTemplate": "story-problems",
+  "tags": {
+    "band": "6-8",
+    "skills": [
+      "reading-comprehension",
+      "vocabulary-in-context",
+      "explain-with-words-and-pictures",
+      "one-step-add",
+      "one-step-subtract"
+    ],
+    "format": "curiosity-day"
+  },
+  "ageRange": [
+    7,
+    8
+  ],
+  "editionLabel": "Wonder Daily",
+  "wonderLabel": "Heat and the thermos",
+  "title": "The Cocoa That Stayed Hot",
+  "question": "Why does cocoa in a thermos stay hot for hours while cocoa in a mug goes cold in minutes?",
+  "idea": "Heat leaves a mug by soaking through its sides, riding away on rising warm air and glowing off as invisible light. A thermos has two walls with an almost empty gap between them, called a vacuum, so heat cannot soak or ride across. Shiny walls bounce the glow back.",
+  "curiosity": {
+    "intro": "Start with two cups of the same cocoa. Then follow the heat out of a mug, look inside a thermos and test one with your own hands.",
+    "carryForward": "Next time you open a thermos of soup or cocoa, think of the thin slice of nothing keeping it warm.",
+    "questions": [
+      {
+        "id": "heat",
+        "plate": "reach",
+        "question": "Where does the heat in a mug go?",
+        "notice": "Look at the mug. What is rising from the top? What might the spoon handle and the table feel like?",
+        "say": "Heat always moves from warm things to cooler things. It leaves a mug three ways. It soaks through the sides into whatever touches them, called conduction. It rides away on rising warm air and steam, called convection. And it glows away as invisible light, called radiation, the warmth you feel near a campfire.",
+        "try": "With your helper, put a metal spoon and a wooden spoon in a mug of warm cocoa. After two minutes, touch each handle. Which one carried the warmth up to your fingers?"
+      },
+      {
+        "id": "gap",
+        "plate": "change",
+        "question": "What is hiding inside a thermos?",
+        "notice": "Look at the cut-open thermos. How many walls do you see? What is between them, and where do they join?",
+        "say": "A thermos is two bottles, one inside the other, joined only at the neck. Between them is a thin gap with almost all the air pumped out. That nearly empty space is a vacuum. Heat cannot soak across nothing, and with no air, it cannot ride across either. Wool traps air to slow heat. A thermos takes the air away.",
+        "try": "Turn an empty thermos over with your helper. Some have a small round dot or cap on the bottom. That can be where the air was pumped out and the gap was sealed shut."
+      },
+      {
+        "id": "outside",
+        "plate": "notice",
+        "question": "Which one leaks heat?",
+        "notice": "Look at the little one's mitten hands. Which one is touching the mug, and which one is touching the thermos? Who brought the water?",
+        "say": "Warm water went into the mug and the thermos at the same time. After twenty minutes, the mug feels warm on the outside, because heat is leaking through its sides. The thermos feels cool, because its heat cannot get across the empty gap to reach your hand.",
+        "try": "Ask your helper to pour warm water, not boiling, into a thermos and an open mug, then cap the thermos. Wait 20 to 30 minutes. Feel the outside of each one. Then dip a finger in each. Which water stayed warmer?"
+      },
+      {
+        "id": "shiny",
+        "plate": "return",
+        "question": "Why is the inside so shiny?",
+        "notice": "Look at the glass bottle on the towel. What do you see on its surface? What is the cork for?",
+        "say": "The inner walls are coated to shine like a mirror, so the invisible glow of heat bounces back toward the drink. The stopper blocks steam and warm air at the top. The neck, where the two walls join, is the weak spot, so even a thermos cools down after many hours.",
+        "try": "Hold your palm near the side of a mug of warm water without touching it. Can you feel a little warmth? That is the invisible glow. A shiny wall would bounce it back."
+      }
+    ]
+  },
+  "plates": [
+    {
+      "id": "wake",
+      "src": "assets/a-thermos/01-wake.jpg",
+      "original": "assets/a-thermos/01-wake.png",
+      "foldSrc": "assets/a-thermos/01-wake-fold.jpg",
+      "title": "Cold in minutes",
+      "alt": "Two round cream Wonderers at a kitchen table: the little one holds an open mug of cocoa and looks into it, while the big one holds the cap of a tall steel thermos and a thin curl of steam rises from its open neck.",
+      "caption": "Same cocoa, same time. The mug went cold, but the thermos still steams."
+    },
+    {
+      "id": "reach",
+      "src": "assets/a-thermos/02-reach.jpg",
+      "original": "assets/a-thermos/02-reach.png",
+      "foldSrc": "assets/a-thermos/02-reach-fold.jpg",
+      "title": "Three ways out",
+      "alt": "An open mug of cocoa with wisps of steam rising from the top and a metal spoon in it, beside a closed steel thermos on a wooden table.",
+      "caption": "Heat leaves a mug through its sides, on rising steam and as an invisible glow."
+    },
+    {
+      "id": "change",
+      "src": "assets/a-thermos/03-change.jpg",
+      "original": "assets/a-thermos/03-change.png",
+      "foldSrc": "assets/a-thermos/03-change-fold.jpg",
+      "title": "Nothing in between",
+      "alt": "A thermos drawn with its front cut away, showing an inner bottle of cocoa inside an outer steel bottle, with a thin empty gap wrapping around the inner bottle and the two walls joined only at the neck.",
+      "caption": "Two walls and a thin, empty gap. Heat cannot soak or ride across nothing."
+    },
+    {
+      "id": "notice",
+      "src": "assets/a-thermos/04-notice.jpg",
+      "original": "assets/a-thermos/04-notice.png",
+      "foldSrc": "assets/a-thermos/04-notice-fold.jpg",
+      "title": "Feel the outside",
+      "alt": "The little Wonderer sits at a table with one mitten hand on an open mug of water and the other on a capped steel thermos, while the big Wonderer walks up carrying a plain jug.",
+      "caption": "Warm water in both. The mug feels warm outside; the thermos feels cool."
+    },
+    {
+      "id": "return",
+      "src": "assets/a-thermos/05-return.jpg",
+      "original": "assets/a-thermos/05-return.png",
+      "foldSrc": "assets/a-thermos/05-return-fold.jpg",
+      "title": "Shiny walls",
+      "alt": "A mirror-shiny silver inner bottle from a thermos lying on a folded towel beside a cork stopper and an empty steel thermos case.",
+      "caption": "Mirror-shiny walls bounce heat back, and the stopper blocks the top."
+    },
+    {
+      "id": "keep",
+      "src": "assets/a-thermos/06-keep.jpg",
+      "original": "assets/a-thermos/06-keep.png",
+      "foldSrc": "assets/a-thermos/06-keep-fold.jpg",
+      "title": "Cold stays cold",
+      "alt": "A round glass laboratory flask with a wisp of cold mist, a steel thermos and a glass of lemonade with ice cubes and a lemon slice on a plain picnic cloth.",
+      "caption": "Invented to keep things cold, a vacuum bottle keeps lemonade icy too."
+    }
+  ],
+  "reading": {
+    "title": "The cocoa that stayed hot",
+    "coverPlate": "wake",
+    "coverText": "Two cups of the same cocoa, an empty gap and a test you can feel with your hands. Find out how a thermos keeps heat in.",
+    "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
+    "foldableShape": "story",
+    "foldableTitle": "Cocoa at the Fort",
+    "beats": [
+      {
+        "id": "wake",
+        "plate": "wake",
+        "title": "Cold in minutes",
+        "passage": "On a snowy morning, Big Wonderer pours hot cocoa into an open mug and a tall thermos. Little Wonderer takes a sip from the mug, then goes out to build a snow fort. Half an hour later, the mug of cocoa is cold. But when the thermos cap comes off, a curl of steam rises. How did the thermos keep it hot?",
+        "prompt": "Which cocoa was still hot after half an hour?",
+        "foldable": {
+          "heading": "Up the hill",
+          "body": "Snow fell all morning. Little Wonderer built a fort at the top of the hill and wanted cocoa up there, warm and sweet."
+        }
+      },
+      {
+        "id": "reach",
+        "plate": "reach",
+        "title": "Three ways out",
+        "passage": "Heat always moves from warm things to cooler things. It can leave a mug in three ways. It soaks through the sides into your hands, and that is called conduction. It rides away on warm air and steam from the top, called convection. It also glows away as invisible light, called radiation.",
+        "prompt": "What are the three ways heat leaves a mug?",
+        "foldable": {
+          "heading": "Brrr",
+          "body": "Step by careful step, the little one carried a full mug up the hill. At the top, the cocoa was as cold as a puddle."
+        }
+      },
+      {
+        "id": "change",
+        "plate": "change",
+        "title": "Nothing in between",
+        "passage": "A thermos is really two bottles, one inside the other. Their walls touch only at the neck. Between them is a thin gap with almost all the air pumped out, called a vacuum. Heat cannot soak across empty space, because nothing is there to touch. Warm air cannot carry it across, because there is no air. So the heat stays in.",
+        "prompt": "Why can heat not cross the empty gap?",
+        "foldable": {
+          "heading": "A tall bottle",
+          "body": "Back in the kitchen, Big Wonderer held up a tall, shiny bottle. “Two walls,” the big one said, “and nothing in between.”"
+        }
+      },
+      {
+        "id": "notice",
+        "plate": "notice",
+        "title": "Feel the outside",
+        "passage": "Big Wonderer pours warm water, not boiling, into an open mug and into the thermos. Then the big one caps the thermos, so the little one never handles a hot kettle. After twenty minutes, the little one feels the outside of each one. The mug feels warm, because heat is leaking out. The thermos feels cool, because its heat is trapped inside.",
+        "prompt": "Which one felt warm on the outside, and why?",
+        "foldable": {
+          "heading": "Twist it tight",
+          "body": "They poured fresh cocoa inside and twisted the cap tight. The little one hugged the bottle. Its outside felt cool!"
+        }
+      },
+      {
+        "id": "return",
+        "plate": "return",
+        "title": "Shiny walls",
+        "passage": "A thermos has one more trick. Its inner walls are shiny like a mirror, so the invisible glow of heat bounces back. The stopper on top keeps warm steam from escaping. The weakest spot is the neck, where the two walls join. A little heat sneaks out there, so even a thermos cools down after many hours.",
+        "prompt": "Where does a little heat still sneak out?",
+        "foldable": {
+          "heading": "A curl of steam",
+          "body": "Up the hill they went again, slow and steady. Inside the fort, off came the cap. A curl of steam rose into the snow."
+        }
+      },
+      {
+        "id": "keep",
+        "plate": "keep",
+        "title": "Cold stays cold",
+        "passage": "A scientist named James Dewar built the first vacuum bottle in 1892. He wanted to keep very cold liquids cold, not keep soup hot! A vacuum works both ways, because it slows heat moving in as well as out. Later, glassblowers in Germany sold the bottles with the name Thermos, from a Greek word for heat.",
+        "prompt": "Why did James Dewar make the first vacuum bottle?",
+        "foldable": {
+          "heading": "Two warm cups",
+          "body": "Two cups, two sips, two warm tummies. Snow piled on the fort roof, and the cocoa stayed hot all afternoon."
+        }
+      }
+    ],
+    "words": [
+      {
+        "word": "conduction",
+        "meaning": "heat soaking through something it touches, like a mug wall"
+      },
+      {
+        "word": "convection",
+        "meaning": "heat riding away on moving warm air or water"
+      },
+      {
+        "word": "radiation",
+        "meaning": "heat glowing away as invisible light"
+      },
+      {
+        "word": "vacuum",
+        "meaning": "a space with almost nothing in it, not even air"
+      },
+      {
+        "word": "stopper",
+        "meaning": "a cap or cork that plugs the top of a bottle"
+      }
+    ],
+    "questions": [
+      "Which cocoa was still hot after half an hour?",
+      "What are the three ways heat leaves a mug?",
+      "Why can heat not cross the empty gap?",
+      "Which one felt warm on the outside, and why?"
+    ],
+    "yourTurn": {
+      "title": "Your turn",
+      "prompt": "Write or dictate three sentences: how heat leaves a mug, what is inside a thermos, and why the outside of the thermos stayed cool.",
+      "example": "Example: Heat leaks out of a mug. A thermos has an empty gap. Heat cannot cross the gap."
+    }
+  },
+  "math": {
+    "title": "Count the cups and bottles",
+    "plate": "notice",
+    "intro": "Add and subtract counts of cocoa cups, spoons, bottles and minutes. These numbers are made up for practice; the pictures are not a ruler.",
+    "tasks": [
+      {
+        "skill": "one-step-add",
+        "operands": [
+          38,
+          47
+        ],
+        "prompt": "A snowy-day stand fills 38 mugs and 47 thermoses with cocoa. How many drinks are filled?",
+        "equation": "38 + 47 =",
+        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
+        "answer": 85,
+        "worked": "38 + 47 = 85. Combine the mugs and thermoses, regrouping the ones and tens.",
+        "plate": "wake",
+        "label": "TASK 1"
+      },
+      {
+        "skill": "one-step-subtract",
+        "operands": [
+          72,
+          38
+        ],
+        "prompt": "The stand has 72 cups of cocoa, and 38 are sold before noon. How many cups are left?",
+        "equation": "72 − 38 =",
+        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
+        "answer": 34,
+        "worked": "72 − 38 = 34. Take away the cups sold, regrouping the ones and tens.",
+        "plate": "wake",
+        "label": "TASK 2"
+      },
+      {
+        "skill": "one-step-add",
+        "operands": [
+          26,
+          57
+        ],
+        "prompt": "In a spoon test, 26 metal spoons get warm and 57 wooden spoons stay cool. How many spoons were tested?",
+        "equation": "26 + 57 =",
+        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
+        "answer": 83,
+        "worked": "26 + 57 = 83. Combine the spoons, regrouping the ones and tens.",
+        "plate": "reach",
+        "label": "TASK 3"
+      },
+      {
+        "skill": "one-step-subtract",
+        "operands": [
+          63,
+          27
+        ],
+        "prompt": "A drawer holds 63 spoons, and 27 are metal. How many wooden spoons are there?",
+        "equation": "63 − 27 =",
+        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
+        "answer": 36,
+        "worked": "63 − 27 = 36. Take away the metal spoons, regrouping the ones and tens.",
+        "plate": "reach",
+        "label": "TASK 4"
+      },
+      {
+        "skill": "one-step-add",
+        "operands": [
+          34,
+          48
+        ],
+        "prompt": "A factory makes 34 inner bottles in the morning and 48 in the afternoon. How many inner bottles is that?",
+        "equation": "34 + 48 =",
+        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
+        "answer": 82,
+        "worked": "34 + 48 = 82. Combine the inner bottles, regrouping the ones and tens.",
+        "plate": "change",
+        "label": "TASK 5"
+      },
+      {
+        "skill": "one-step-subtract",
+        "operands": [
+          91,
+          56
+        ],
+        "prompt": "A factory has 91 thermoses, and 56 have their air pumped out. How many are still waiting?",
+        "equation": "91 − 56 =",
+        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
+        "answer": 35,
+        "worked": "91 − 56 = 35. Take away the finished thermoses, regrouping the ones and tens.",
+        "plate": "change",
+        "label": "TASK 6"
+      },
+      {
+        "skill": "one-step-add",
+        "operands": [
+          18,
+          25
+        ],
+        "prompt": "Little Wonderer waits 18 minutes, then 25 more minutes. How many minutes is that?",
+        "equation": "18 + 25 =",
+        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
+        "answer": 43,
+        "worked": "18 + 25 = 43. Combine the minutes, regrouping the ones and tens.",
+        "plate": "notice",
+        "label": "TASK 7"
+      },
+      {
+        "skill": "one-step-subtract",
+        "operands": [
+          50,
+          26
+        ],
+        "prompt": "The warm-water test lasts 50 minutes, and 26 minutes have passed. How many minutes are left?",
+        "equation": "50 − 26 =",
+        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
+        "answer": 24,
+        "worked": "50 − 26 = 24. Take away the minutes that passed, regrouping the ones and tens.",
+        "plate": "notice",
+        "label": "TASK 8"
+      },
+      {
+        "skill": "one-step-add",
+        "operands": [
+          46,
+          38
+        ],
+        "prompt": "A shop polishes 46 shiny inner walls on Monday and 38 on Tuesday. How many walls is that?",
+        "equation": "46 + 38 =",
+        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
+        "answer": 84,
+        "worked": "46 + 38 = 84. Combine the walls, regrouping the ones and tens.",
+        "plate": "return",
+        "label": "TASK 9"
+      },
+      {
+        "skill": "one-step-subtract",
+        "operands": [
+          84,
+          47
+        ],
+        "prompt": "A box holds 84 stoppers, and 47 go into thermoses. How many stoppers are left?",
+        "equation": "84 − 47 =",
+        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
+        "answer": 37,
+        "worked": "84 − 47 = 37. Take away the stoppers used, regrouping the ones and tens.",
+        "plate": "return",
+        "label": "TASK 10"
+      },
+      {
+        "skill": "one-step-add",
+        "operands": [
+          29,
+          54
+        ],
+        "prompt": "A lab keeps 29 cold flasks and 54 warm flasks. How many flasks is that?",
+        "equation": "29 + 54 =",
+        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
+        "answer": 83,
+        "worked": "29 + 54 = 83. Combine the flasks, regrouping the ones and tens.",
+        "plate": "keep",
+        "label": "TASK 11"
+      },
+      {
+        "skill": "one-step-subtract",
+        "operands": [
+          73,
+          48
+        ],
+        "prompt": "A picnic has 73 ice cubes, and 48 go into a thermos of lemonade. How many ice cubes are left?",
+        "equation": "73 − 48 =",
+        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
+        "answer": 25,
+        "worked": "73 − 48 = 25. Take away the ice cubes used, regrouping the ones and tens.",
+        "plate": "keep",
+        "label": "TASK 12"
+      }
+    ],
+    "extension": "Choose one problem and draw the tens as sticks and the ones as dots to check it.",
+    "parentNote": "About 15 min. Six additions and six subtractions, one step each. Numbers are made-up practice, not real counts.",
+    "answerKeyIntro": "Math answers:"
+  },
+  "writing": {
+    "title": "Explain a heat clue in your words",
+    "intro": "Choose one picture. Say your idea first, then draw or write it.",
+    "plateIds": [
+      "reach",
+      "change",
+      "return"
+    ],
+    "draw": "Draw a thermos cut in half: the inner wall, the outer wall and the empty gap between them.",
+    "starter": "My heat clue",
+    "frames": [
+      {
+        "plate": "reach",
+        "start": "Heat leaves a mug of cocoa when",
+        "hint": "where can the heat go?"
+      },
+      {
+        "plate": "change",
+        "start": "A thermos keeps cocoa hot because",
+        "hint": "what is in the gap?"
+      },
+      {
+        "plate": "return",
+        "start": "The shiny walls help because",
+        "hint": "what does a mirror do?"
+      }
+    ],
+    "words": [
+      "heat",
+      "vacuum",
+      "conduction",
+      "convection",
+      "because",
+      "maybe"
+    ],
+    "check": "Does your sentence tell what you noticed and use because or maybe to explain?",
+    "parentNote": "Offer dictation: let the child say a complete thought while you write it, then invite a picture or label."
+  },
+  "answers": [
+    {
+      "label": "Reading · 1",
+      "text": "The cocoa in the thermos."
+    },
+    {
+      "label": "Reading · 2",
+      "text": "It soaks through the sides, rides away on warm air and steam, and glows away as invisible light."
+    },
+    {
+      "label": "Reading · 3",
+      "text": "The gap is almost empty, so heat has nothing to soak through and no air to ride."
+    },
+    {
+      "label": "Reading · 4",
+      "text": "The mug, because heat was leaking out through its sides."
+    },
+    {
+      "label": "Talk · 5",
+      "text": "At the neck, where the two walls join."
+    },
+    {
+      "label": "Talk · 6",
+      "text": "To keep very cold liquids cold."
+    },
+    {
+      "label": "Math · all",
+      "text": "85, 34, 83, 36, 82, 35, 43, 24, 84, 37, 83, 25."
+    },
+    {
+      "label": "Screen-free",
+      "text": "Quiz: between two walls; heat can't cross it; the open mug; to bounce heat back."
+    }
+  ],
+  "parentGuidance": "A helper handles all hot liquids; warm tap water, not boiling, is enough for the try-it. Cap the thermos before the wait. Any vacuum-insulated bottle works; a plain plastic bottle is not a thermos.",
+  "sources": [
+    {
+      "label": "Wikipedia — Vacuum flask (two walls, vacuum gap, silvered walls, the neck)",
+      "url": "https://en.wikipedia.org/wiki/Vacuum_flask"
+    },
+    {
+      "label": "Wikipedia — James Dewar (first vacuum flask, 1892)",
+      "url": "https://en.wikipedia.org/wiki/James_Dewar"
+    },
+    {
+      "label": "Wikipedia — Heat transfer (conduction, convection, radiation)",
+      "url": "https://en.wikipedia.org/wiki/Heat_transfer"
+    },
+    {
+      "label": "Wikipedia — Thermal radiation",
+      "url": "https://en.wikipedia.org/wiki/Thermal_radiation"
+    },
+    {
+      "label": "Wikipedia — Vacuum",
+      "url": "https://en.wikipedia.org/wiki/Vacuum"
+    }
+  ],
+  "levels": {
+    "1": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "Big Wonderer pours hot cocoa. Some goes in a mug. Some goes in a thermos. Soon the mug is cold. The thermos cocoa is still hot! Why?",
+            "prompt": "Which cocoa stayed hot?"
+          },
+          {
+            "id": "reach",
+            "passage": "Heat moves from warm to cool. It leaks out the mug sides. It floats up with the steam. It glows away, too.",
+            "prompt": "How does heat leave a mug?"
+          },
+          {
+            "id": "change",
+            "passage": "A thermos has two walls. The space between is empty. That empty space is a vacuum. Heat cannot cross it. The cocoa stays hot.",
+            "prompt": "What is between the walls?"
+          },
+          {
+            "id": "notice",
+            "passage": "Big Wonderer pours warm water. Some goes in a mug. Some goes in a thermos. They wait a while. The little one feels each one. The mug feels warm. The thermos feels cool!",
+            "prompt": "Which one feels warm outside?"
+          },
+          {
+            "id": "return",
+            "passage": "The thermos walls are shiny. Shiny walls bounce heat back. The cap keeps the steam in. A little heat sneaks out the top.",
+            "prompt": "What do shiny walls do?"
+          },
+          {
+            "id": "keep",
+            "passage": "A scientist made the first one. He wanted cold things to stay cold. A thermos works both ways. Iced lemonade stays cold, too!",
+            "prompt": "What else can a thermos keep cold?"
+          }
+        ],
+        "words": [
+          {
+            "word": "heat",
+            "meaning": "the warmth that moves from hot things to cool things"
+          },
+          {
+            "word": "thermos",
+            "meaning": "a bottle with two walls that keeps drinks hot or cold"
+          },
+          {
+            "word": "vacuum",
+            "meaning": "a space with almost nothing in it"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A stand fills 8 mugs and 7 thermoses with cocoa. How many drinks is that?",
+            "expression": "8 + 7",
+            "equation": "8 + 7 =",
+            "answer": 15,
+            "hint": "Count on from the bigger number.",
+            "worked": "8 + 7 = 15. Add the mugs and thermoses."
+          },
+          {
+            "plate": "wake",
+            "prompt": "The stand has 16 cups of cocoa. Nine are sold. How many are left?",
+            "expression": "16 − 9",
+            "equation": "16 − 9 =",
+            "answer": 7,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "16 − 9 = 7. Take away the cups sold."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A test uses 6 metal spoons and 5 wooden spoons. How many spoons is that?",
+            "expression": "6 + 5",
+            "equation": "6 + 5 =",
+            "answer": 11,
+            "hint": "Count on from the bigger number.",
+            "worked": "6 + 5 = 11. Add both kinds of spoons."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A drawer has 14 spoons. Eight are metal. How many are wood?",
+            "expression": "14 − 8",
+            "equation": "14 − 8 =",
+            "answer": 6,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "14 − 8 = 6. Take away the metal spoons."
+          },
+          {
+            "plate": "change",
+            "prompt": "A factory makes 9 inner bottles, then 8 more. How many bottles is that?",
+            "expression": "9 + 8",
+            "equation": "9 + 8 =",
+            "answer": 17,
+            "hint": "Count on from the bigger number.",
+            "worked": "9 + 8 = 17. Add both sets of bottles."
+          },
+          {
+            "plate": "change",
+            "prompt": "A factory has 15 thermoses. Seven are finished. How many are still waiting?",
+            "expression": "15 − 7",
+            "equation": "15 − 7 =",
+            "answer": 8,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "15 − 7 = 8. Take away the finished thermoses."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Little Wonderer waits 10 minutes, then 10 more. How many minutes is that?",
+            "expression": "10 + 10",
+            "equation": "10 + 10 =",
+            "answer": 20,
+            "hint": "Count on from the bigger number.",
+            "worked": "10 + 10 = 20. Add both waits."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The test lasts 18 minutes. Nine have passed. How many minutes are left?",
+            "expression": "18 − 9",
+            "equation": "18 − 9 =",
+            "answer": 9,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "18 − 9 = 9. Take away the minutes that passed."
+          },
+          {
+            "plate": "return",
+            "prompt": "A shop shines 7 walls on Monday and 6 on Tuesday. How many walls is that?",
+            "expression": "7 + 6",
+            "equation": "7 + 6 =",
+            "answer": 13,
+            "hint": "Count on from the bigger number.",
+            "worked": "7 + 6 = 13. Add both days of walls."
+          },
+          {
+            "plate": "return",
+            "prompt": "A box holds 13 stoppers. Five go into bottles. How many are left?",
+            "expression": "13 − 5",
+            "equation": "13 − 5 =",
+            "answer": 8,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "13 − 5 = 8. Take away the stoppers used."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A lab keeps 4 cold flasks and 9 warm flasks. How many flasks is that?",
+            "expression": "4 + 9",
+            "equation": "4 + 9 =",
+            "answer": 13,
+            "hint": "Count on from the bigger number.",
+            "worked": "4 + 9 = 13. Add both kinds of flasks."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A picnic has 17 ice cubes. Eight go in the thermos. How many are left?",
+            "expression": "17 − 8",
+            "equation": "17 − 8 =",
+            "answer": 9,
+            "hint": "Count back, or think of an addition fact.",
+            "worked": "17 − 8 = 9. Take away the ice cubes used."
+          }
+        ]
+      }
+    },
+    "2": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "Big Wonderer fills a mug and a thermos with cocoa. The little one sips from the mug, then plays outside. Half an hour later, the mug is cold. But the thermos cocoa is still steaming. How did it stay hot?",
+            "prompt": "Which cocoa was still steaming?"
+          },
+          {
+            "id": "reach",
+            "passage": "Heat always moves from warm things to cool things. It soaks through the mug into your hands. It rides away on rising steam. It also glows away as invisible light. That is three ways out!",
+            "prompt": "What are the three ways out?"
+          },
+          {
+            "id": "change",
+            "passage": "A thermos is two bottles, one inside the other. Between them is a thin, empty gap. Almost all the air is pumped out. This empty space is called a vacuum. Heat cannot cross it easily. So the cocoa stays hot.",
+            "prompt": "What is the empty gap called?"
+          },
+          {
+            "id": "notice",
+            "passage": "Big Wonderer pours warm water, not boiling water. Some goes in a mug, and some in a thermos. After twenty minutes, the little one feels each one. The mug feels warm, because heat leaks out. The thermos feels cool, because the heat stays in.",
+            "prompt": "Why does the thermos feel cool?"
+          },
+          {
+            "id": "return",
+            "passage": "The inside walls of a thermos are shiny. They bounce the glow of heat back inside. The stopper keeps warm steam from escaping. A little heat still sneaks out at the neck. So even a thermos cools after many hours.",
+            "prompt": "Where does a little heat sneak out?"
+          },
+          {
+            "id": "keep",
+            "passage": "A scientist named James Dewar made the first one. He wanted to keep cold liquids very cold. A vacuum slows heat going in or out. So a thermos keeps lemonade icy, too. Its name comes from a Greek word for heat.",
+            "prompt": "Why did the scientist make it?"
+          }
+        ],
+        "words": [
+          {
+            "word": "heat",
+            "meaning": "the warmth that moves from hot things to cooler things"
+          },
+          {
+            "word": "vacuum",
+            "meaning": "a space with almost nothing in it, not even air"
+          },
+          {
+            "word": "steam",
+            "meaning": "hot water drifting up into the air"
+          },
+          {
+            "word": "stopper",
+            "meaning": "a cap that plugs the top of a bottle"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A stand fills 23 mugs and 18 thermoses with cocoa. How many drinks is that?",
+            "expression": "23 + 18",
+            "equation": "23 + 18 =",
+            "answer": 41,
+            "hint": "Add the ones, then the tens.",
+            "worked": "23 + 18 = 41. Add the mugs and thermoses."
+          },
+          {
+            "plate": "wake",
+            "prompt": "The stand has 42 cups of cocoa, and 25 are sold. How many cups are left?",
+            "expression": "42 − 25",
+            "equation": "42 − 25 =",
+            "answer": 17,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "42 − 25 = 17. Take away the cups sold."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A test uses 19 metal spoons and 24 wooden spoons. How many spoons is that?",
+            "expression": "19 + 24",
+            "equation": "19 + 24 =",
+            "answer": 43,
+            "hint": "Add the ones, then the tens.",
+            "worked": "19 + 24 = 43. Add both kinds of spoons."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A drawer holds 31 spoons, and 14 are metal. How many are wood?",
+            "expression": "31 − 14",
+            "equation": "31 − 14 =",
+            "answer": 17,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "31 − 14 = 17. Take away the metal spoons."
+          },
+          {
+            "plate": "change",
+            "prompt": "A factory makes 28 inner bottles, then 15 more. How many bottles is that?",
+            "expression": "28 + 15",
+            "equation": "28 + 15 =",
+            "answer": 43,
+            "hint": "Add the ones, then the tens.",
+            "worked": "28 + 15 = 43. Add both sets of bottles."
+          },
+          {
+            "plate": "change",
+            "prompt": "A factory has 45 thermoses, and 27 are finished. How many are still waiting?",
+            "expression": "45 − 27",
+            "equation": "45 − 27 =",
+            "answer": 18,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "45 − 27 = 18. Take away the finished thermoses."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The little one waits 16 minutes, then 18 more minutes. How many minutes is that?",
+            "expression": "16 + 18",
+            "equation": "16 + 18 =",
+            "answer": 34,
+            "hint": "Add the ones, then the tens.",
+            "worked": "16 + 18 = 34. Add both waits."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The test lasts 30 minutes, and 12 have passed. How many minutes are left?",
+            "expression": "30 − 12",
+            "equation": "30 − 12 =",
+            "answer": 18,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "30 − 12 = 18. Take away the minutes that passed."
+          },
+          {
+            "plate": "return",
+            "prompt": "A shop shines 23 walls on Monday and 19 on Tuesday. How many walls is that?",
+            "expression": "23 + 19",
+            "equation": "23 + 19 =",
+            "answer": 42,
+            "hint": "Add the ones, then the tens.",
+            "worked": "23 + 19 = 42. Add both days of walls."
+          },
+          {
+            "plate": "return",
+            "prompt": "A box holds 40 stoppers, and 23 go into bottles. How many are left?",
+            "expression": "40 − 23",
+            "equation": "40 − 23 =",
+            "answer": 17,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "40 − 23 = 17. Take away the stoppers used."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A lab keeps 18 cold flasks and 27 warm flasks. How many flasks is that?",
+            "expression": "18 + 27",
+            "equation": "18 + 27 =",
+            "answer": 45,
+            "hint": "Add the ones, then the tens.",
+            "worked": "18 + 27 = 45. Add both kinds of flasks."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A picnic has 50 ice cubes, and 36 go in a thermos. How many are left?",
+            "expression": "50 − 36",
+            "equation": "50 − 36 =",
+            "answer": 14,
+            "hint": "Trade 1 ten for 10 ones if needed.",
+            "worked": "50 − 36 = 14. Take away the ice cubes used."
+          }
+        ]
+      }
+    },
+    "4": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "On a snowy morning, Big Wonderer fills an open mug and a tall thermos with the same hot cocoa. Little Wonderer takes a sip from the mug and then heads outside to build a snow fort. Half an hour later, the cocoa in the mug has gone cold. But when the thermos cap comes off, a curl of steam still rises. How did the thermos keep the cocoa hot?",
+            "prompt": "How could the same cocoa end up so different?"
+          },
+          {
+            "id": "reach",
+            "passage": "Heat always flows from warmer things to cooler things, so hot cocoa keeps losing heat to the room. Some heat soaks through the sides of the mug into your hands, which is called conduction. Some rides away on warm air and steam from the open top, called convection. The rest glows away as invisible light called radiation. You can feel that glow near a campfire.",
+            "prompt": "Which way of losing heat can you feel near a campfire?"
+          },
+          {
+            "id": "change",
+            "passage": "A thermos is really two bottles, one tucked inside the other, joined only at the neck. Between them is a thin gap with almost all the air pumped out, called a vacuum. Heat cannot soak across empty space, because there is nothing there to touch. Warm air cannot carry it across either, because there is no air. So the heat stays in with the cocoa.",
+            "prompt": "Why can warm air not carry heat across the gap?"
+          },
+          {
+            "id": "notice",
+            "passage": "Big Wonderer pours warm water, not boiling, into an open mug and into the thermos, then twists the thermos cap on tight. The little one never handles the hot kettle. After twenty minutes, the little one wraps a mitten hand around each one. The mug feels warm, because heat is leaking out through its sides. The thermos feels almost as cool as the room, because its heat is trapped inside.",
+            "prompt": "What does the warm outside of the mug tell you?"
+          },
+          {
+            "id": "return",
+            "passage": "A thermos has one more trick. Its inner walls are coated to be shiny like a mirror, so the invisible glow of heat bounces back toward the cocoa. The stopper on top keeps warm steam from drifting away. The weakest spot is the neck, where the two walls join and heat can creep across. That is why even a thermos cools down after many hours.",
+            "prompt": "Why is the neck the weakest spot?"
+          },
+          {
+            "id": "keep",
+            "passage": "A Scottish scientist named James Dewar built the first vacuum bottle in 1892. He wanted to keep very cold liquids cold, not keep soup hot. A vacuum slows heat moving in just as well as it slows heat moving out. Later, glassblowers in Germany began selling the bottles under the name Thermos, from a Greek word for heat. Today the same trick keeps lemonade icy on a summer day.",
+            "prompt": "Why does a vacuum work both ways?"
+          }
+        ],
+        "words": [
+          {
+            "word": "conduction",
+            "meaning": "heat soaking through something it touches"
+          },
+          {
+            "word": "convection",
+            "meaning": "heat riding away on moving warm air or water"
+          },
+          {
+            "word": "radiation",
+            "meaning": "heat glowing away as invisible light"
+          },
+          {
+            "word": "vacuum",
+            "meaning": "a space with almost nothing in it, not even air"
+          },
+          {
+            "word": "stopper",
+            "meaning": "a cap or cork that plugs the top of a bottle"
+          },
+          {
+            "word": "glassblower",
+            "meaning": "a person who shapes hot, soft glass into bottles and other things"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A winter fair fills 365 mugs and 278 thermoses with cocoa. How many drinks is that?",
+            "expression": "365 + 278",
+            "equation": "365 + 278 =",
+            "answer": 643,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "365 + 278 = 643. Add the mugs and thermoses."
+          },
+          {
+            "plate": "wake",
+            "prompt": "The fair makes 900 cups of cocoa, and 457 are sold by noon. How many cups are left?",
+            "expression": "900 − 457",
+            "equation": "900 − 457 =",
+            "answer": 443,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "900 − 457 = 443. Take away the cups sold."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Each of 6 test tables holds 9 metal spoons. How many spoons is that?",
+            "expression": "6 × 9",
+            "equation": "6 × 9 =",
+            "answer": 54,
+            "hint": "Use a times fact you know.",
+            "worked": "6 × 9 = 54. Six tables of 9 spoons."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A box of 72 wooden spoons is shared equally among 8 tables. How many spoons does each table get?",
+            "expression": "72 ÷ 8",
+            "equation": "72 ÷ 8 =",
+            "answer": 9,
+            "hint": "Think of the matching times fact.",
+            "worked": "72 ÷ 8 = 9. Each table gets the same number."
+          },
+          {
+            "plate": "change",
+            "prompt": "A factory makes 7 thermoses each hour for 9 hours. How many thermoses is that?",
+            "expression": "9 × 7",
+            "equation": "9 × 7 =",
+            "answer": 63,
+            "hint": "Use a times fact you know.",
+            "worked": "9 × 7 = 63. Nine hours of 7 thermoses."
+          },
+          {
+            "plate": "change",
+            "prompt": "A factory has 720 bottles, and 385 have their air pumped out. How many are still waiting?",
+            "expression": "720 − 385",
+            "equation": "720 − 385 =",
+            "answer": 335,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "720 − 385 = 335. Take away the finished bottles."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A science club tests 248 mugs in the morning and 175 in the afternoon. How many mugs is that?",
+            "expression": "248 + 175",
+            "equation": "248 + 175 =",
+            "answer": 423,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "248 + 175 = 423. Add both parts of the day."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A 60-minute test is split into 6 equal parts. How many minutes long is each part?",
+            "expression": "60 ÷ 6",
+            "equation": "60 ÷ 6 =",
+            "answer": 10,
+            "hint": "Think of the matching times fact.",
+            "worked": "60 ÷ 6 = 10. Each part is the same length."
+          },
+          {
+            "plate": "return",
+            "prompt": "A box holds 512 stoppers, and 268 go into thermoses. How many are left?",
+            "expression": "512 − 268",
+            "equation": "512 − 268 =",
+            "answer": 244,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "512 − 268 = 244. Take away the stoppers used."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each of 4 shelves holds 9 shiny inner bottles. How many bottles is that?",
+            "expression": "4 × 9",
+            "equation": "4 × 9 =",
+            "answer": 36,
+            "hint": "Use a times fact you know.",
+            "worked": "4 × 9 = 36. Four shelves of 9 bottles."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A lab fills 7 cold flasks in each of 8 weeks. How many flasks is that?",
+            "expression": "8 × 7",
+            "equation": "8 × 7 =",
+            "answer": 56,
+            "hint": "Use a times fact you know.",
+            "worked": "8 × 7 = 56. Eight weeks of 7 flasks."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A picnic shares 63 ice cubes equally among 9 thermoses. How many ice cubes go in each?",
+            "expression": "63 ÷ 9",
+            "equation": "63 ÷ 9 =",
+            "answer": 7,
+            "hint": "Think of the matching times fact.",
+            "worked": "63 ÷ 9 = 7. Each thermos gets the same number."
+          }
+        ]
+      }
+    },
+    "5": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "On a snowy morning, Big Wonderer fills an open mug and a tall steel thermos with the very same hot cocoa from one pot. Little Wonderer takes a quick sip from the mug and then heads outside to build a snow fort beside the back steps. Half an hour later, the cocoa left in the mug has gone completely cold. But when the thermos cap comes off, a curl of steam still rises into the chilly kitchen air. How could two cups of the same cocoa end up so different?",
+            "prompt": "What was different about the two cups after half an hour?"
+          },
+          {
+            "id": "reach",
+            "passage": "Heat always flows from warmer things to cooler things, so a mug of hot cocoa is losing heat to the room from the moment it is poured. Some heat soaks straight through the sides of the mug into the table and your hands, and scientists call this conduction. Some rides away on warm air and steam rising from the open top, which is called convection. The rest glows away as invisible infrared light called radiation, the same warmth you feel on your face near a campfire.",
+            "prompt": "What is the difference between conduction and convection?"
+          },
+          {
+            "id": "change",
+            "passage": "A thermos is really two bottles, one tucked inside the other, with their walls joined only at the neck. Between them lies a thin gap from which almost all the air has been pumped out, and that nearly empty space is called a vacuum. Heat cannot soak across empty space, because there are no particles there to bump into and pass the warmth along. Warm air cannot carry it across either, because there is hardly any air. Wool and fur slow heat by trapping air, but a thermos does even better by taking the air away.",
+            "prompt": "How is a thermos different from a wool sweater?"
+          },
+          {
+            "id": "notice",
+            "passage": "Big Wonderer pours warm water, not boiling water, into an open mug and into the thermos, then twists the thermos cap on tight so nothing can escape from the top. The little one never handles the hot kettle, only the finished cups. After twenty minutes, the little one wraps a mitten hand around the outside of each one and compares. The mug feels warm, because heat is leaking out through its sides into the room. The thermos feels almost as cool as the table, because its heat is trapped inside the inner bottle.",
+            "prompt": "Where did the heat in the mug go?"
+          },
+          {
+            "id": "return",
+            "passage": "A thermos has one more trick hidden inside. Its inner walls are coated to be shiny like a mirror, so the invisible glow of heat bounces back toward the cocoa instead of escaping. The stopper on top keeps warm, steamy air from drifting away through the opening. The weakest spot is the neck, where the two walls join and a little heat can creep across the solid glass or steel. That is why even the best thermos slowly cools down after many hours.",
+            "prompt": "Why does even the best thermos cool down eventually?"
+          },
+          {
+            "id": "keep",
+            "passage": "A Scottish scientist named James Dewar built the first vacuum bottle in 1892, but he was not trying to keep soup hot. He wanted to keep extremely cold liquids from warming up and boiling away in his laboratory. A vacuum slows heat moving in just as well as it slows heat moving out, so it works both ways. Later, glassblowers in Germany began selling the bottles under the name Thermos, from a Greek word for heat. Today the same empty gap keeps lemonade icy on a hot summer day.",
+            "prompt": "Why can a thermos keep lemonade cold as well as cocoa hot?"
+          }
+        ],
+        "words": [
+          {
+            "word": "conduction",
+            "meaning": "heat soaking through something it touches"
+          },
+          {
+            "word": "convection",
+            "meaning": "heat riding away on moving warm air or water"
+          },
+          {
+            "word": "radiation",
+            "meaning": "heat glowing away as invisible light"
+          },
+          {
+            "word": "infrared",
+            "meaning": "a kind of light our eyes cannot see but our skin feels as warmth"
+          },
+          {
+            "word": "vacuum",
+            "meaning": "a space with almost nothing in it, not even air"
+          },
+          {
+            "word": "particle",
+            "meaning": "a tiny bit of matter, far too small to see"
+          },
+          {
+            "word": "stopper",
+            "meaning": "a cap or cork that plugs the top of a bottle"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A winter fair fills 3456 mugs and 2789 thermoses with cocoa in one season. How many drinks is that?",
+            "expression": "3456 + 2789",
+            "equation": "3456 + 2789 =",
+            "answer": 6245,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "3456 + 2789 = 6245. Add the mugs and thermoses."
+          },
+          {
+            "plate": "wake",
+            "prompt": "The fair makes 8000 cups of cocoa, and 4567 are sold. How many cups are left?",
+            "expression": "8000 − 4567",
+            "equation": "8000 − 4567 =",
+            "answer": 3433,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "8000 − 4567 = 3433. Take away the cups sold."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Each of 7 kitchens tests 1250 spoons. How many spoons is that?",
+            "expression": "7 × 1250",
+            "equation": "7 × 1250 =",
+            "answer": 8750,
+            "hint": "Use a times fact you know.",
+            "worked": "7 × 1250 = 8750. Seven kitchens of 1250 spoons."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A load of 9600 wooden spoons is shared equally among 8 shops. How many spoons does each shop get?",
+            "expression": "9600 ÷ 8",
+            "equation": "9600 ÷ 8 =",
+            "answer": 1200,
+            "hint": "Think of the matching times fact.",
+            "worked": "9600 ÷ 8 = 1200. Each shop gets the same number."
+          },
+          {
+            "plate": "change",
+            "prompt": "A factory makes 1440 thermoses a day. How many thermoses is that in 6 days?",
+            "expression": "6 × 1440",
+            "equation": "6 × 1440 =",
+            "answer": 8640,
+            "hint": "Use a times fact you know.",
+            "worked": "6 × 1440 = 8640. Six days of 1440 thermoses."
+          },
+          {
+            "plate": "change",
+            "prompt": "A factory has 7200 bottles, and 3685 have their air pumped out. How many are still waiting?",
+            "expression": "7200 − 3685",
+            "equation": "7200 − 3685 =",
+            "answer": 3515,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "7200 − 3685 = 3515. Take away the finished bottles."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A science club tests 2475 mugs one month and 3650 the next. How many mugs is that?",
+            "expression": "2475 + 3650",
+            "equation": "2475 + 3650 =",
+            "answer": 6125,
+            "hint": "Add each place, and regroup if needed.",
+            "worked": "2475 + 3650 = 6125. Add both months of mugs."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A 5400-second test is split into 9 equal parts. How many seconds long is each part?",
+            "expression": "5400 ÷ 9",
+            "equation": "5400 ÷ 9 =",
+            "answer": 600,
+            "hint": "Think of the matching times fact.",
+            "worked": "5400 ÷ 9 = 600. Each part is the same length."
+          },
+          {
+            "plate": "return",
+            "prompt": "A warehouse holds 9000 stoppers, and 6275 go into thermoses. How many are left?",
+            "expression": "9000 − 6275",
+            "equation": "9000 − 6275 =",
+            "answer": 2725,
+            "hint": "Subtract each place, and regroup if needed.",
+            "worked": "9000 − 6275 = 2725. Take away the stoppers used."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each of 4 shelves holds 1875 shiny inner bottles. How many bottles is that?",
+            "expression": "4 × 1875",
+            "equation": "4 × 1875 =",
+            "answer": 7500,
+            "hint": "Use a times fact you know.",
+            "worked": "4 × 1875 = 7500. Four shelves of 1875 bottles."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Each of 5 labs fills 1680 cold flasks. How many flasks is that?",
+            "expression": "5 × 1680",
+            "equation": "5 × 1680 =",
+            "answer": 8400,
+            "hint": "Use a times fact you know.",
+            "worked": "5 × 1680 = 8400. Five labs of 1680 flasks."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A picnic company shares 8100 ice cubes equally among 10 coolers. How many cubes go in each?",
+            "expression": "8100 ÷ 10",
+            "equation": "8100 ÷ 10 =",
+            "answer": 810,
+            "hint": "Think of the matching times fact.",
+            "worked": "8100 ÷ 10 = 810. Each cooler gets the same number."
+          }
+        ]
+      }
+    }
+  },
+  "screenFree": [
+    "quiz-cards"
+  ],
+  "quiz": {
+    "title": "Four looks at a thermos",
+    "intro": "Follow the heat from a mug to a thermos.",
+    "questions": [
+      {
+        "id": "gap",
+        "prompt": "Where is the vacuum?",
+        "choices": [
+          "Between two walls",
+          "Inside the cocoa",
+          "In the cap"
+        ],
+        "answerIndex": 0,
+        "answer": "In the thin gap between the inner and outer walls."
+      },
+      {
+        "id": "empty",
+        "prompt": "Why does the gap help?",
+        "choices": [
+          "It adds sugar",
+          "Heat can't cross it",
+          "It is heavy"
+        ],
+        "answerIndex": 1,
+        "answer": "With almost nothing in the gap, heat cannot soak or ride across."
+      },
+      {
+        "id": "outside",
+        "prompt": "Which felt warm outside?",
+        "choices": [
+          "The thermos",
+          "The open mug",
+          "Neither one"
+        ],
+        "answerIndex": 1,
+        "answer": "The open mug, because heat leaked out through its sides."
+      },
+      {
+        "id": "shiny",
+        "prompt": "Why are the walls shiny?",
+        "choices": [
+          "To look pretty",
+          "To bounce heat back",
+          "To stay clean"
+        ],
+        "answerIndex": 1,
+        "answer": "Shiny walls bounce the invisible glow of heat back inside."
+      }
+    ]
+  },
+  "titleCard": {
+    "eyebrow": "Wonder Daily",
+    "title": "The Cocoa That Stayed Hot",
+    "line": "Two cups of cocoa, two walls and a thin slice of nothing.",
+    "plate": "wake"
+  },
+  "poem": {
+    "title": "In Praise of Nothing",
+    "lines": [
+      "Some heroes swing a shining sword.",
+      "Some heroes wear a cape.",
+      "The hero in my thermos has",
+      "no color and no shape.",
+      "It isn’t air. It isn’t glass.",
+      "It isn’t cocoa steam.",
+      "It’s one thin slice of Nothing, slipped",
+      "inside a bottle’s seam.",
+      "",
+      "The heat inside keeps knocking, but",
+      "it gets no answer back,",
+      "since Nothing has no hands to pass",
+      "the warmth across the crack.",
+      "",
+      "At lunch I twist the cap and sip.",
+      "It’s hot! I yell, “Hooray!",
+      "Thank you, Nothing!” Nothing tries",
+      "to smile. (It can’t.) Okay."
+    ],
+    "drawing": {
+      "src": "assets/a-thermos/poem.jpg",
+      "alt": "A loose black-ink line drawing of a thermos standing in a drift of snow with its cap resting beside it, a thin curl of steam rising from the open neck and lots of white space."
+    }
+  }
+}

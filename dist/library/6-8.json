@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "a-thermos",
+      "band": "6-8",
+      "topic": "a thermos",
+      "why": "Comparing a thermos with an open mug helps your child explain how an empty gap between two walls slows heat from escaping.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "one-step-add",
+        "one-step-subtract"
+      ],
+      "date": "2026-12-14",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "why-wool-shrinks-in-the-dryer",
       "band": "6-8",
       "topic": "why wool shrinks in the dryer",

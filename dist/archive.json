@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T05:09:48.608Z",
-  "latest": "why-wool-shrinks-in-the-dryer",
+  "generatedAt": "2026-12-14T05:22:35.648Z",
+  "latest": "a-thermos",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "a-thermos",
+      "date": "2026-12-14",
+      "topic": "a thermos",
+      "title": "The Cocoa That Stayed Hot",
+      "teaser": "Why does cocoa in a mug go cold in minutes while a thermos keeps it hot for hours? Meet the empty gap hiding between two walls.",
+      "href": "./days/a-thermos/",
+      "latest": true
+    },
     {
       "slug": "why-wool-shrinks-in-the-dryer",
       "date": "2026-12-10",
@@ -11,7 +20,7 @@
       "title": "The Sweater That Shrank",
       "teaser": "Why does a wool sweater shrink in a hot dryer when a cotton T-shirt does not? Meet the tiny scales that lock wool into felt.",
       "href": "./days/why-wool-shrinks-in-the-dryer/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "vitamin-c",
