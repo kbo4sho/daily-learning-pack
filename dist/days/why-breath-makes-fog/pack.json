@@ -370,7 +370,7 @@
         ],
         "step": 5,
         "blankIndex": 4,
-        "prompt": "A pencil marks the engine’s place every 5 centimetres as it leaves the puff behind. Which mark is next?",
+        "prompt": "A pencil marks where the engine is every 5 centimetres as it leaves the puff behind. Which mark is next?",
         "equation": "20, 25, 30, 35, ___",
         "answer": 40,
         "hint": "Start at 35 and jump ahead by 5.",
