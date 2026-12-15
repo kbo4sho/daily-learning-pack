@@ -1,30 +1,29 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "a-thermos",
-  "topic": "a thermos",
-  "why": "Comparing a thermos with an open mug helps your child explain how an empty gap between two walls slows heat from escaping.",
-  "teaser": "Why does cocoa in a mug go cold in minutes while a thermos keeps it hot for hours? Meet the empty gap hiding between two walls.",
+  "slug": "why-breath-makes-fog",
+  "topic": "why breath makes fog",
+  "why": "A toy engine and a cold window give your child two ways to trace the water in a breath, from invisible gas to visible drops and back.",
+  "teaser": "A wooden train seems to puff on a wintry porch. Follow the little cloud to find out where its water came from.",
   "aliases": [
-    "thermos",
-    "vacuum flask",
-    "vacuum bottle",
-    "Dewar flask",
-    "insulated bottle",
-    "keeping cocoa hot",
-    "heat transfer"
+    "breath fog",
+    "visible breath",
+    "breath cloud",
+    "foggy breath",
+    "seeing your breath",
+    "breath on a cold window"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "story-problems",
+  "mathTemplate": "pattern-detective",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "one-step-add",
-      "one-step-subtract"
+      "skip-next",
+      "skip-missing"
     ],
     "format": "curiosity-day"
   },
@@ -33,484 +32,570 @@
     8
   ],
   "editionLabel": "Wonder Daily",
-  "wonderLabel": "Heat and the thermos",
-  "title": "The Cocoa That Stayed Hot",
-  "question": "Why does cocoa in a thermos stay hot for hours while cocoa in a mug goes cold in minutes?",
-  "idea": "Heat leaves a mug by soaking through its sides, riding away on rising warm air and glowing off as invisible light. A thermos has two walls with an almost empty gap between them, called a vacuum, so heat cannot soak or ride across. Shiny walls bounce the glow back.",
+  "wonderLabel": "A breath on a cold day",
+  "title": "A Puff for the Little Engine",
+  "question": "Whose water makes the little cloud above a wooden train?",
+  "idea": "Warm, damp breath mixes with cold air. As the mixture cools, some invisible water vapour condenses into tiny liquid drops. The drops scatter light and a pale cloud comes into view.",
   "curiosity": {
-    "intro": "Start with two cups of the same cocoa. Then follow the heat out of a mug, look inside a thermos and test one with your own hands.",
-    "carryForward": "Next time you open a thermos of soup or cocoa, think of the thin slice of nothing keeping it warm.",
+    "intro": "A little wooden engine seems to make its own weather. Follow the water from a breath, across the porch and onto a cold pane.",
+    "carryForward": "The next time a window clouds over, look for where the water could have come from and what cooled it.",
     "questions": [
       {
-        "id": "heat",
+        "id": "ride",
         "plate": "reach",
-        "question": "Where does the heat in a mug go?",
-        "notice": "Look at the mug. What is rising from the top? What might the spoon handle and the table feel like?",
-        "say": "Heat always moves from warm things to cooler things. It leaves a mug three ways. It soaks through the sides into whatever touches them, called conduction. It rides away on rising warm air and steam, called convection. And it glows away as invisible light, called radiation, the warmth you feel near a campfire.",
-        "try": "With your helper, put a metal spoon and a wooden spoon in a mug of warm cocoa. After two minutes, touch each handle. Which one carried the warmth up to your fingers?"
+        "question": "How did water get out onto the porch?",
+        "notice": "The porch rail is dark behind the pale puff. If the little train rolls away, which part of this picture can move with the breeze?",
+        "say": "Air picks up warmth and water as it passes through the damp passages in your body. The water that will make the cloud rides out in your breath as vapour. Water vapour is a gas you can see right through.",
+        "try": "On a cool day, watch one ordinary breath against something dark. Tell where you first see it and where you lose sight of it."
       },
       {
-        "id": "gap",
+        "id": "puff",
         "plate": "change",
-        "question": "What is hiding inside a thermos?",
-        "notice": "Look at the cut-open thermos. How many walls do you see? What is between them, and where do they join?",
-        "say": "A thermos is two bottles, one inside the other, joined only at the neck. Between them is a thin gap with almost all the air pumped out. That nearly empty space is a vacuum. Heat cannot soak across nothing, and with no air, it cannot ride across either. Wool traps air to slow heat. A thermos takes the air away.",
-        "try": "Turn an empty thermos over with your helper. Some have a small round dot or cap on the bottom. That can be where the air was pumped out and the gap was sealed shut."
+        "question": "What turns clear breath into a cloud?",
+        "notice": "Look in the space the train has left behind. Can you find the edge of the puff as easily as the edge of a wheel?",
+        "say": "Cold air mixes with warm breath. When the mixture cools enough, some vapour turns to liquid. This change is condensation. Tiny specks, such as dust, give drops a place to start. A crowd of drops scatters light in many directions. Some reaches your eyes, so the puff looks pale.",
+        "try": "Trace the puff in the air with a fingertip from a little way off. Where does the outline get hard to follow?"
       },
       {
-        "id": "outside",
+        "id": "pane",
         "plate": "notice",
-        "question": "Which one leaks heat?",
-        "notice": "Look at the little one's mitten hands. Which one is touching the mug, and which one is touching the thermos? Who brought the water?",
-        "say": "Warm water went into the mug and the thermos at the same time. After twenty minutes, the mug feels warm on the outside, because heat is leaking through its sides. The thermos feels cool, because its heat cannot get across the empty gap to reach your hand.",
-        "try": "Ask your helper to pour warm water, not boiling, into a thermos and an open mug, then cap the thermos. Wait 20 to 30 minutes. Feel the outside of each one. Then dip a finger in each. Which water stayed warmer?"
+        "question": "Can a breath leave a cloud in one place?",
+        "notice": "Find the small patch on the pane. Compare the view through its middle with the view through the clear glass beside it.",
+        "say": "A cold pane cools the thin layer of breath touching it. Some vapour condenses there. This time the drops cling to glass while the rest of the breath moves on. A cluster of tiny drops scatters the light and blurs the view.",
+        "try": "Give a cold window or cool mirror one gentle breath. Leave the patch untouched. Look from the side for tiny beads, using a magnifying glass if you like."
       },
       {
-        "id": "shiny",
+        "id": "clear",
         "plate": "return",
-        "question": "Why is the inside so shiny?",
-        "notice": "Look at the glass bottle on the towel. What do you see on its surface? What is the cork for?",
-        "say": "The inner walls are coated to shine like a mirror, so the invisible glow of heat bounces back toward the drink. The stopper blocks steam and warm air at the top. The neck, where the two walls join, is the weak spot, so even a thermos cools down after many hours.",
-        "try": "Hold your palm near the side of a mug of warm water without touching it. Can you feel a little warmth? That is the invisible glow. A shiny wall would bounce it back."
+        "question": "Where does the water go when the view comes back?",
+        "notice": "Find the glints on the glass above the wooden stack. What could you watch for as the pane begins to clear?",
+        "say": "As liquid drops evaporate, their water returns to the air as invisible vapour. Outdoors a puff also thins as its drops drift apart. On a warm day you still breathe out water, but often your breath stays warm enough to carry it as gas.",
+        "try": "Watch the same patch until the view sharpens. Sketch a little part of it twice. What detail in the second sketch shows that time passed?"
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/a-thermos/01-wake.jpg",
-      "original": "assets/a-thermos/01-wake.png",
-      "foldSrc": "assets/a-thermos/01-wake-fold.jpg",
-      "title": "Cold in minutes",
-      "alt": "Two round cream Wonderers at a kitchen table: the little one holds an open mug of cocoa and looks into it, while the big one holds the cap of a tall steel thermos and a thin curl of steam rises from its open neck.",
-      "caption": "Same cocoa, same time. The mug went cold, but the thermos still steams."
+      "src": "assets/why-breath-makes-fog/01-wake.jpg",
+      "original": "assets/why-breath-makes-fog/01-wake.png",
+      "title": "A puff on the porch",
+      "alt": "Two pebble-shaped Wonderers watch a little white puff beside an unpainted wooden train on a winter porch.",
+      "caption": "A real puff and a wooden engine. Which one made the other one look alive?",
+      "foldSrc": "assets/why-breath-makes-fog/01-wake-fold.jpg",
+      "wonderers": true,
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "ffc07b44a712557f96ab0668081d04f89bc1c1b88f2d271fa8953bbe4caa3d9b",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-14"
+      }
     },
     {
       "id": "reach",
-      "src": "assets/a-thermos/02-reach.jpg",
-      "original": "assets/a-thermos/02-reach.png",
-      "foldSrc": "assets/a-thermos/02-reach-fold.jpg",
-      "title": "Three ways out",
-      "alt": "An open mug of cocoa with wisps of steam rising from the top and a metal spoon in it, beside a closed steel thermos on a wooden table.",
-      "caption": "Heat leaves a mug through its sides, on rising steam and as an invisible glow."
+      "src": "assets/why-breath-makes-fog/02-reach.jpg",
+      "original": "assets/why-breath-makes-fog/02-reach.png",
+      "title": "Against the rail",
+      "alt": "A pale wisp hangs just above a wooden toy chimney against a dark outdoor rail.",
+      "caption": "The dark rail makes a pale cloud of breath easy to spot. The water came from inside a warm body.",
+      "foldSrc": "assets/why-breath-makes-fog/02-reach-fold.jpg",
+      "wonderers": false
     },
     {
       "id": "change",
-      "src": "assets/a-thermos/03-change.jpg",
-      "original": "assets/a-thermos/03-change.png",
-      "foldSrc": "assets/a-thermos/03-change-fold.jpg",
-      "title": "Nothing in between",
-      "alt": "A thermos drawn with its front cut away, showing an inner bottle of cocoa inside an outer steel bottle, with a thin empty gap wrapping around the inner bottle and the two walls joined only at the neck.",
-      "caption": "Two walls and a thin, empty gap. Heat cannot soak or ride across nothing."
+      "src": "assets/why-breath-makes-fog/03-change.jpg",
+      "original": "assets/why-breath-makes-fog/03-change.png",
+      "title": "Past the puff",
+      "alt": "A wooden locomotive sits on a snowy curve of track. Far behind it to the left, a faint breath cloud hangs against the hedge.",
+      "caption": "The train can leave the puff behind. Air carries the drops apart, and water can evaporate from them.",
+      "foldSrc": "assets/why-breath-makes-fog/03-change-fold.jpg",
+      "wonderers": false
     },
     {
       "id": "notice",
-      "src": "assets/a-thermos/04-notice.jpg",
-      "original": "assets/a-thermos/04-notice.png",
-      "foldSrc": "assets/a-thermos/04-notice-fold.jpg",
-      "title": "Feel the outside",
-      "alt": "The little Wonderer sits at a table with one mitten hand on an open mug of water and the other on a capped steel thermos, while the big Wonderer walks up carrying a plain jug.",
-      "caption": "Warm water in both. The mug feels warm outside; the thermos feels cool."
+      "src": "assets/why-breath-makes-fog/04-notice.jpg",
+      "original": "assets/why-breath-makes-fog/04-notice.png",
+      "title": "One gentle breath",
+      "alt": "Little Wonderer faces a small misted patch on a cold window as Big Wonderer brings the wooden locomotive to the sill.",
+      "caption": "A cold window gives the drops somewhere to cling after the breath moves on.",
+      "foldSrc": "assets/why-breath-makes-fog/04-notice-fold.jpg",
+      "wonderers": true,
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "563f767af3e8d20385343e9c0143e2d13da1781a161d57f6806c4371d2bc1dde",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-14"
+      }
     },
     {
       "id": "return",
-      "src": "assets/a-thermos/05-return.jpg",
-      "original": "assets/a-thermos/05-return.png",
-      "foldSrc": "assets/a-thermos/05-return-fold.jpg",
-      "title": "Shiny walls",
-      "alt": "A mirror-shiny silver inner bottle from a thermos lying on a folded towel beside a cork stopper and an empty steel thermos case.",
-      "caption": "Mirror-shiny walls bounce heat back, and the stopper blocks the top."
+      "src": "assets/why-breath-makes-fog/05-return.jpg",
+      "original": "assets/why-breath-makes-fog/05-return.png",
+      "title": "At wheel height",
+      "alt": "The wooden stack lines up with a patch of fog on a window. Tiny beads catch the light on the pane.",
+      "caption": "At wheel height the drops look like a puff from the toy. Look beside the patch to see through clear glass.",
+      "foldSrc": "assets/why-breath-makes-fog/05-return-fold.jpg",
+      "wonderers": false
     },
     {
       "id": "keep",
-      "src": "assets/a-thermos/06-keep.jpg",
-      "original": "assets/a-thermos/06-keep.png",
-      "foldSrc": "assets/a-thermos/06-keep-fold.jpg",
-      "title": "Cold stays cold",
-      "alt": "A round glass laboratory flask with a wisp of cold mist, a steel thermos and a glass of lemonade with ice cubes and a lemon slice on a plain picnic cloth.",
-      "caption": "Invented to keep things cold, a vacuum bottle keeps lemonade icy too."
+      "src": "assets/why-breath-makes-fog/06-keep.jpg",
+      "original": "assets/why-breath-makes-fog/06-keep.png",
+      "title": "Tickets, please",
+      "alt": "The two Wonderers reach across their toy engine at the sill as the patch of breath fog thins on the glass.",
+      "caption": "Soon the view comes back. Water from the little patch can ride away in the air again.",
+      "foldSrc": "assets/why-breath-makes-fog/06-keep-fold.jpg",
+      "wonderers": true,
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "fc7d3e312efd8200242443fb3f584f07f4472700cfb04ff06802643259ea17ef",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-14"
+      }
     }
   ],
   "reading": {
-    "title": "The cocoa that stayed hot",
+    "title": "A breath above the train",
     "coverPlate": "wake",
-    "coverText": "Two cups of the same cocoa, an empty gap and a test you can feel with your hands. Find out how a thermos keeps heat in.",
-    "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
+    "coverText": "A wooden engine blows a cloud from its stack. Or does it? Follow one little puff from a cold porch to a windowpane.",
+    "parentNote": "Invite pointing, spoken answers, sketching or dictation. Give the reader time to compare the branches outside through clear and misted glass.",
     "foldableShape": "story",
-    "foldableTitle": "Cocoa at the Fort",
+    "foldableTitle": "A Proper Puff",
     "beats": [
       {
         "id": "wake",
+        "passage": "On the cold porch, Little Wonderer sets down a wooden engine. A pale puff slips over its stack. The wheels have hardly turned. Big Wonderer spots the trick when the little one leans back and breathes out again. This cloud sails right past the train.",
+        "prompt": "What clue tells you the engine did not make the puff?",
+        "title": "A puff for the engine",
         "plate": "wake",
-        "title": "Cold in minutes",
-        "passage": "On a snowy morning, Big Wonderer pours hot cocoa into an open mug and a tall thermos. Little Wonderer takes a sip from the mug, then goes out to build a snow fort. Half an hour later, the mug of cocoa is cold. But when the thermos cap comes off, a curl of steam rises. How did the thermos keep it hot?",
-        "prompt": "Which cocoa was still hot after half an hour?",
         "foldable": {
-          "heading": "Up the hill",
-          "body": "Snow fell all morning. Little Wonderer built a fort at the top of the hill and wanted cocoa up there, warm and sweet."
+          "heading": "First run",
+          "body": "At dawn Little Wonderer took a wooden train out to the porch. “Its first run,” the little one said. “It needs a proper puff.”"
         }
       },
       {
         "id": "reach",
+        "passage": "Against the dark porch rail the next puff is easy to see. Its water came along for the ride inside a warm breath. The passages that carry air through the body are damp. Water from their lining enters the air as vapour, an invisible gas.",
+        "prompt": "How does invisible water get into a breath?",
+        "title": "Water on board",
         "plate": "reach",
-        "title": "Three ways out",
-        "passage": "Heat always moves from warm things to cooler things. It can leave a mug in three ways. It soaks through the sides into your hands, and that is called conduction. It rides away on warm air and steam from the top, called convection. It also glows away as invisible light, called radiation.",
-        "prompt": "What are the three ways heat leaves a mug?",
         "foldable": {
-          "heading": "Brrr",
-          "body": "Step by careful step, the little one carried a full mug up the hill. At the top, the cocoa was as cold as a puddle."
+          "heading": "Right on cue",
+          "body": "Big Wonderer bent low beside the bench. One soft chuff sent a splendid white puff sailing over the little wooden stack."
         }
       },
       {
         "id": "change",
+        "passage": "Cold air mixes with the warm breath and cools it. Some of the vapour condenses, turning into tiny liquid droplets. The droplets scatter daylight in many directions. Enough light reaches our eyes for the whole puff to look white. At the ragged edge, the droplets spread apart and some turn back into gas.",
+        "prompt": "Why can you see the puff when the vapour itself is invisible?",
+        "title": "A ragged edge",
         "plate": "change",
-        "title": "Nothing in between",
-        "passage": "A thermos is really two bottles, one inside the other. Their walls touch only at the neck. Between them is a thin gap with almost all the air pumped out, called a vacuum. Heat cannot soak across empty space, because nothing is there to touch. Warm air cannot carry it across, because there is no air. So the heat stays in.",
-        "prompt": "Why can heat not cross the empty gap?",
         "foldable": {
-          "heading": "A tall bottle",
-          "body": "Back in the kitchen, Big Wonderer held up a tall, shiny bottle. “Two walls,” the big one said, “and nothing in between.”"
+          "heading": "Left behind",
+          "body": "The wheels rolled one short turn. The puff stayed behind. By the time the engine backed up, even the tail of it was gone."
         }
       },
       {
         "id": "notice",
+        "passage": "Back indoors, Big Wonderer carries the engine toward a cold window. The little one gives the pane one gentle breath. A cloudy patch appears and stays in one spot. This time the glass cools the breath, and the droplets form right on its surface.",
+        "prompt": "What cooled the breath this time?",
+        "title": "A patch that stays put",
         "plate": "notice",
-        "title": "Feel the outside",
-        "passage": "Big Wonderer pours warm water, not boiling, into an open mug and into the thermos. Then the big one caps the thermos, so the little one never handles a hot kettle. After twenty minutes, the little one feels the outside of each one. The mug feels warm, because heat is leaking out. The thermos feels cool, because its heat is trapped inside.",
-        "prompt": "Which one felt warm on the outside, and why?",
         "foldable": {
-          "heading": "Twist it tight",
-          "body": "They poured fresh cocoa inside and twisted the cap tight. The little one hugged the bottle. Its outside felt cool!"
+          "heading": "A place to park",
+          "body": "Back inside, the little one sighed at the cold window. A pale oval bloomed on the pane and stayed put. “Park here!”"
         }
       },
       {
         "id": "return",
+        "passage": "From straight ahead the window patch looks milky. From the side a few beads catch the light. Big Wonderer can pick out their round edges. Even after the warm air moves on, the glass holds those bits of liquid water above the stack.",
+        "prompt": "Which detail is evidence that the foggy patch contains liquid?",
+        "title": "Light on the beads",
         "plate": "return",
-        "title": "Shiny walls",
-        "passage": "A thermos has one more trick. Its inner walls are shiny like a mirror, so the invisible glow of heat bounces back. The stopper on top keeps warm steam from escaping. The weakest spot is the neck, where the two walls join. A little heat sneaks out there, so even a thermos cools down after many hours.",
-        "prompt": "Where does a little heat still sneak out?",
         "foldable": {
-          "heading": "A curl of steam",
-          "body": "Up the hill they went again, slow and steady. Inside the fort, off came the cap. A curl of steam rose into the snow."
+          "heading": "Lined up",
+          "body": "The big one slid the engine along the sill. From down at wheel height, that silver patch sat right on top of the stack."
         }
       },
       {
         "id": "keep",
+        "passage": "Soon the view beyond the train comes back into focus. The drops evaporate as liquid water changes back into invisible vapour. Both friends can see through the pane again. On a warm day a breath often stays clear from the start. It did not cool enough for droplets to form.",
+        "prompt": "How can the glass dry even though nobody wiped it?",
+        "title": "The view comes back",
         "plate": "keep",
-        "title": "Cold stays cold",
-        "passage": "A scientist named James Dewar built the first vacuum bottle in 1892. He wanted to keep very cold liquids cold, not keep soup hot! A vacuum works both ways, because it slows heat moving in as well as out. Later, glassblowers in Germany sold the bottles with the name Thermos, from a Greek word for heat.",
-        "prompt": "Why did James Dewar make the first vacuum bottle?",
         "foldable": {
-          "heading": "Two warm cups",
-          "body": "Two cups, two sips, two warm tummies. Snow piled on the fort roof, and the cocoa stayed hot all afternoon."
+          "heading": "All aboard",
+          "body": "“Tickets, please!” Two mitten hands reached across the train. By the time the window cleared, they were miles away."
         }
       }
     ],
     "words": [
       {
-        "word": "conduction",
-        "meaning": "heat soaking through something it touches, like a mug wall"
+        "word": "airway",
+        "meaning": "a passage that carries air inside the body"
       },
       {
-        "word": "convection",
-        "meaning": "heat riding away on moving warm air or water"
+        "word": "vapour",
+        "meaning": "water in its invisible gas form"
       },
       {
-        "word": "radiation",
-        "meaning": "heat glowing away as invisible light"
+        "word": "condense",
+        "meaning": "change from gas into liquid"
       },
       {
-        "word": "vacuum",
-        "meaning": "a space with almost nothing in it, not even air"
+        "word": "scatter",
+        "meaning": "send light in many directions"
       },
       {
-        "word": "stopper",
-        "meaning": "a cap or cork that plugs the top of a bottle"
+        "word": "evaporate",
+        "meaning": "change from liquid into gas at the surface of a drop"
       }
     ],
     "questions": [
-      "Which cocoa was still hot after half an hour?",
-      "What are the three ways heat leaves a mug?",
-      "Why can heat not cross the empty gap?",
-      "Which one felt warm on the outside, and why?"
+      "Where did the water in the little cloud come from?",
+      "What does cold air do to the warm breath?",
+      "What clues show that liquid water has collected on the window?",
+      "Where can the water go as the glass clears?"
     ],
     "yourTurn": {
-      "title": "Your turn",
-      "prompt": "Write or dictate three sentences: how heat leaves a mug, what is inside a thermos, and why the outside of the thermos stayed cool.",
-      "example": "Example: Heat leaks out of a mug. A thermos has an empty gap. Heat cannot cross the gap."
+      "title": "Follow the water",
+      "prompt": "Describe the trip a bit of water takes from a warm breath to the window and back into the air. Tell it aloud or sketch the stops.",
+      "example": "Water rode out as gas in a warm breath. A drop formed on the cold glass. Later the water went back into the air as gas."
     }
   },
   "math": {
-    "title": "Count the cups and bottles",
-    "plate": "notice",
-    "intro": "Add and subtract counts of cocoa cups, spoons, bottles and minutes. These numbers are made up for practice; the pictures are not a ruler.",
+    "title": "At the Puff Railway",
+    "plate": "wake",
+    "intro": "The toy railway has tickets, track and a window to watch. The numbers are made up for practice. Work out each answer, one problem at a time.",
     "tasks": [
       {
-        "skill": "one-step-add",
-        "operands": [
-          38,
-          47
-        ],
-        "prompt": "A snowy-day stand fills 38 mugs and 47 thermoses with cocoa. How many drinks are filled?",
-        "equation": "38 + 47 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 85,
-        "worked": "38 + 47 = 85. Combine the mugs and thermoses, regrouping the ones and tens.",
+        "label": "TASK 1",
         "plate": "wake",
-        "label": "TASK 1"
+        "skill": "skip-next",
+        "sequence": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "step": 2,
+        "blankIndex": 3,
+        "prompt": "The little engine crosses track joints in pairs. What total comes next?",
+        "equation": "2, 4, 6, ___",
+        "answer": 8,
+        "hint": "Start at 6 and jump ahead by 2.",
+        "worked": "6 + 2 = 8. The equal jumps land on 8."
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
-          72,
-          38
-        ],
-        "prompt": "The stand has 72 cups of cocoa, and 38 are sold before noon. How many cups are left?",
-        "equation": "72 − 38 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 34,
-        "worked": "72 − 38 = 34. Take away the cups sold, regrouping the ones and tens.",
+        "label": "TASK 2",
         "plate": "wake",
-        "label": "TASK 2"
-      },
-      {
-        "skill": "one-step-add",
-        "operands": [
-          26,
-          57
-        ],
-        "prompt": "In a spoon test, 26 metal spoons get warm and 57 wooden spoons stay cool. How many spoons were tested?",
-        "equation": "26 + 57 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 83,
-        "worked": "26 + 57 = 83. Combine the spoons, regrouping the ones and tens.",
-        "plate": "reach",
-        "label": "TASK 3"
-      },
-      {
-        "skill": "one-step-subtract",
-        "operands": [
-          63,
-          27
-        ],
-        "prompt": "A drawer holds 63 spoons, and 27 are metal. How many wooden spoons are there?",
-        "equation": "63 − 27 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 36,
-        "worked": "63 − 27 = 36. Take away the metal spoons, regrouping the ones and tens.",
-        "plate": "reach",
-        "label": "TASK 4"
-      },
-      {
-        "skill": "one-step-add",
-        "operands": [
-          34,
-          48
-        ],
-        "prompt": "A factory makes 34 inner bottles in the morning and 48 in the afternoon. How many inner bottles is that?",
-        "equation": "34 + 48 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 82,
-        "worked": "34 + 48 = 82. Combine the inner bottles, regrouping the ones and tens.",
-        "plate": "change",
-        "label": "TASK 5"
-      },
-      {
-        "skill": "one-step-subtract",
-        "operands": [
-          91,
-          56
-        ],
-        "prompt": "A factory has 91 thermoses, and 56 have their air pumped out. How many are still waiting?",
-        "equation": "91 − 56 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 35,
-        "worked": "91 − 56 = 35. Take away the finished thermoses, regrouping the ones and tens.",
-        "plate": "change",
-        "label": "TASK 6"
-      },
-      {
-        "skill": "one-step-add",
-        "operands": [
-          18,
+        "skill": "skip-missing",
+        "sequence": [
+          5,
+          10,
+          15,
+          20,
           25
         ],
-        "prompt": "Little Wonderer waits 18 minutes, then 25 more minutes. How many minutes is that?",
-        "equation": "18 + 25 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 43,
-        "worked": "18 + 25 = 43. Combine the minutes, regrouping the ones and tens.",
-        "plate": "notice",
-        "label": "TASK 7"
+        "step": 5,
+        "blankIndex": 2,
+        "prompt": "Big Wonderer bundles tickets in groups of 5. Which total belongs in the gap?",
+        "equation": "5, 10, ___, 20, 25",
+        "answer": 15,
+        "hint": "Start at 10 and jump ahead by 5.",
+        "worked": "10 + 5 = 15. The equal jumps land on 15."
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
+        "label": "TASK 3",
+        "plate": "reach",
+        "skill": "skip-next",
+        "sequence": [
+          10,
+          20,
+          30,
+          40
+        ],
+        "step": 10,
+        "blankIndex": 3,
+        "prompt": "Track pieces each add 10 centimetres to the line beside the rail. How long will the next line be?",
+        "equation": "10, 20, 30, ___",
+        "answer": 40,
+        "hint": "Start at 30 and jump ahead by 10.",
+        "worked": "30 + 10 = 40. The equal jumps land on 40."
+      },
+      {
+        "label": "TASK 4",
+        "plate": "reach",
+        "skill": "skip-missing",
+        "sequence": [
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "step": 2,
+        "blankIndex": 1,
+        "prompt": "The engine passes pairs of fence posts behind a puff. Which post count was missed?",
+        "equation": "4, ___, 8, 10, 12",
+        "answer": 6,
+        "hint": "Start at 4 and jump ahead by 2.",
+        "worked": "4 + 2 = 6. The equal jumps land on 6."
+      },
+      {
+        "label": "TASK 5",
+        "plate": "change",
+        "skill": "skip-next",
+        "sequence": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "step": 5,
+        "blankIndex": 4,
+        "prompt": "A pencil marks the engine’s place every 5 centimetres as it leaves the puff behind. Which mark is next?",
+        "equation": "20, 25, 30, 35, ___",
+        "answer": 40,
+        "hint": "Start at 35 and jump ahead by 5.",
+        "worked": "35 + 5 = 40. The equal jumps land on 40."
+      },
+      {
+        "label": "TASK 6",
+        "plate": "change",
+        "skill": "skip-missing",
+        "sequence": [
+          30,
+          40,
           50,
-          26
+          60,
+          70
         ],
-        "prompt": "The warm-water test lasts 50 minutes, and 26 minutes have passed. How many minutes are left?",
-        "equation": "50 − 26 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 24,
-        "worked": "50 − 26 = 24. Take away the minutes that passed, regrouping the ones and tens.",
+        "step": 10,
+        "blankIndex": 2,
+        "prompt": "The station clock ticks past 10 seconds between sketches of the porch. Which time is missing?",
+        "equation": "30, 40, ___, 60, 70",
+        "answer": 50,
+        "hint": "Start at 40 and jump ahead by 10.",
+        "worked": "40 + 10 = 50. The equal jumps land on 50."
+      },
+      {
+        "label": "TASK 7",
         "plate": "notice",
-        "label": "TASK 8"
+        "skill": "skip-next",
+        "sequence": [
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "step": 2,
+        "blankIndex": 4,
+        "prompt": "Little Wonderer sketches the glass at intervals of 2 seconds. At what second is the next sketch due?",
+        "equation": "12, 14, 16, 18, ___",
+        "answer": 20,
+        "hint": "Start at 18 and jump ahead by 2.",
+        "worked": "18 + 2 = 20. The equal jumps land on 20."
       },
       {
-        "skill": "one-step-add",
-        "operands": [
-          46,
-          38
+        "label": "TASK 8",
+        "plate": "notice",
+        "skill": "skip-missing",
+        "sequence": [
+          15,
+          20,
+          25,
+          30
         ],
-        "prompt": "A shop polishes 46 shiny inner walls on Monday and 38 on Tuesday. How many walls is that?",
-        "equation": "46 + 38 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 84,
-        "worked": "46 + 38 = 84. Combine the walls, regrouping the ones and tens.",
+        "step": 5,
+        "blankIndex": 1,
+        "prompt": "The clock by the window chimes every 5 minutes. Which minute belongs between these chimes?",
+        "equation": "15, ___, 25, 30",
+        "answer": 20,
+        "hint": "Start at 15 and jump ahead by 5.",
+        "worked": "15 + 5 = 20. The equal jumps land on 20."
+      },
+      {
+        "label": "TASK 9",
         "plate": "return",
-        "label": "TASK 9"
+        "skill": "skip-next",
+        "sequence": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ],
+        "step": 10,
+        "blankIndex": 4,
+        "prompt": "Each strip on a drawing of the patch has 10 droplet dots. What total comes next?",
+        "equation": "40, 50, 60, 70, ___",
+        "answer": 80,
+        "hint": "Start at 70 and jump ahead by 10.",
+        "worked": "70 + 10 = 80. The equal jumps land on 80."
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
-          84,
-          47
-        ],
-        "prompt": "A box holds 84 stoppers, and 47 go into thermoses. How many stoppers are left?",
-        "equation": "84 − 47 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 37,
-        "worked": "84 − 47 = 37. Take away the stoppers used, regrouping the ones and tens.",
+        "label": "TASK 10",
         "plate": "return",
-        "label": "TASK 10"
+        "skill": "skip-missing",
+        "sequence": [
+          40,
+          42,
+          44,
+          46
+        ],
+        "step": 2,
+        "blankIndex": 2,
+        "prompt": "The big one circles pairs of beads in a window sketch. Which total goes in the empty spot?",
+        "equation": "40, 42, ___, 46",
+        "answer": 44,
+        "hint": "Start at 42 and jump ahead by 2.",
+        "worked": "42 + 2 = 44. The equal jumps land on 44."
       },
       {
-        "skill": "one-step-add",
-        "operands": [
-          29,
-          54
-        ],
-        "prompt": "A lab keeps 29 cold flasks and 54 warm flasks. How many flasks is that?",
-        "equation": "29 + 54 =",
-        "hint": "Add the ones, then the tens. Trade 10 ones for 1 ten if needed.",
-        "answer": 83,
-        "worked": "29 + 54 = 83. Combine the flasks, regrouping the ones and tens.",
+        "label": "TASK 11",
         "plate": "keep",
-        "label": "TASK 11"
+        "skill": "skip-next",
+        "sequence": [
+          75,
+          80,
+          85,
+          90,
+          95
+        ],
+        "step": 5,
+        "blankIndex": 4,
+        "prompt": "The fare box gets 5 counters at each stop. What total comes after the last stop shown?",
+        "equation": "75, 80, 85, 90, ___",
+        "answer": 95,
+        "hint": "Start at 90 and jump ahead by 5.",
+        "worked": "90 + 5 = 95. The equal jumps land on 95."
       },
       {
-        "skill": "one-step-subtract",
-        "operands": [
-          73,
-          48
-        ],
-        "prompt": "A picnic has 73 ice cubes, and 48 go into a thermos of lemonade. How many ice cubes are left?",
-        "equation": "73 − 48 =",
-        "hint": "Trade 1 ten for 10 ones if needed, then subtract the ones and tens.",
-        "answer": 25,
-        "worked": "73 − 48 = 25. Take away the ice cubes used, regrouping the ones and tens.",
+        "label": "TASK 12",
         "plate": "keep",
-        "label": "TASK 12"
+        "skill": "skip-missing",
+        "sequence": [
+          60,
+          70,
+          80,
+          90,
+          100
+        ],
+        "step": 10,
+        "blankIndex": 3,
+        "prompt": "Ticket bundles for the ride hold 10 each. Which ticket total belongs just before the last bundle is counted?",
+        "equation": "60, 70, 80, ___, 100",
+        "answer": 90,
+        "hint": "Start at 80 and jump ahead by 10.",
+        "worked": "80 + 10 = 90. The equal jumps land on 90."
       }
     ],
-    "extension": "Choose one problem and draw the tens as sticks and the ones as dots to check it.",
-    "parentNote": "About 15 min. Six additions and six subtractions, one step each. Numbers are made-up practice, not real counts.",
-    "answerKeyIntro": "Math answers:"
+    "extension": "Choose one problem and check your answer a different way.",
+    "parentNote": "Let the child say each step aloud and check the answer a different way.",
+    "eyebrow": "TWELVE RAILWAY PROBLEMS",
+    "actionLabel": "Find each answer",
+    "printNote": "The railway counts are made up for practice.",
+    "answerKeyIntro": "Missing railway counts in order"
   },
   "writing": {
-    "title": "Explain a heat clue in your words",
-    "intro": "Choose one picture. Say your idea first, then draw or write it.",
+    "title": "Leave a clue on the glass",
+    "intro": "Choose one moment from the railway. Say what you saw, then draw or write how the water changed.",
     "plateIds": [
       "reach",
-      "change",
+      "notice",
       "return"
     ],
-    "draw": "Draw a thermos cut in half: the inner wall, the outer wall and the empty gap between them.",
-    "starter": "My heat clue",
+    "draw": "Sketch the same small piece of window when the patch first appears and when it starts to clear.",
+    "starter": "I know the water changed because",
     "frames": [
       {
         "plate": "reach",
-        "start": "Heat leaves a mug of cocoa when",
-        "hint": "where can the heat go?"
+        "start": "The cloud above the train gets its water from",
+        "hint": "where was the water before the puff appeared?"
       },
       {
-        "plate": "change",
-        "start": "A thermos keeps cocoa hot because",
-        "hint": "what is in the gap?"
+        "plate": "notice",
+        "start": "The window grows cloudy when",
+        "hint": "what does the pane do to the breath?"
       },
       {
         "plate": "return",
-        "start": "The shiny walls help because",
-        "hint": "what does a mirror do?"
+        "start": "I could see through the pane again because",
+        "hint": "what happened to the tiny drops?"
       }
     ],
     "words": [
-      "heat",
-      "vacuum",
-      "conduction",
-      "convection",
-      "because",
-      "maybe"
+      "breath",
+      "vapour",
+      "droplets",
+      "condense",
+      "evaporate",
+      "because"
     ],
-    "check": "Does your sentence tell what you noticed and use because or maybe to explain?",
-    "parentNote": "Offer dictation: let the child say a complete thought while you write it, then invite a picture or label."
+    "check": "Does your drawing or sentence give a clue someone else could see?",
+    "parentNote": "Welcome a spoken sentence, a labelled sketch or dictation. Ask which part is an observation and which part explains it."
   },
   "answers": [
     {
       "label": "Reading · 1",
-      "text": "The cocoa in the thermos."
+      "text": "It came from the breath. Water from the damp airways travelled out as invisible vapour."
     },
     {
       "label": "Reading · 2",
-      "text": "It soaks through the sides, rides away on warm air and steam, and glows away as invisible light."
+      "text": "Mixing with the cold air cools the breath enough for some of its vapour to condense into tiny liquid droplets."
     },
     {
       "label": "Reading · 3",
-      "text": "The gap is almost empty, so heat has nothing to soak through and no air to ride."
+      "text": "A pale patch stays on the glass, and light from the side picks out small round beads of water."
     },
     {
       "label": "Reading · 4",
-      "text": "The mug, because heat was leaking out through its sides."
-    },
-    {
-      "label": "Talk · 5",
-      "text": "At the neck, where the two walls join."
-    },
-    {
-      "label": "Talk · 6",
-      "text": "To keep very cold liquids cold."
+      "text": "The liquid drops evaporate. Their water returns to the air as invisible vapour."
     },
     {
       "label": "Math · all",
-      "text": "85, 34, 83, 36, 82, 35, 43, 24, 84, 37, 83, 25."
+      "text": "8, 15, 40, 6, 40, 50, 20, 20, 80, 44, 95, 90."
     },
     {
-      "label": "Screen-free",
-      "text": "Quiz: between two walls; heat can't cross it; the open mug; to bounce heat back."
+      "label": "Lab page",
+      "text": "A gentle breath can leave a misty patch on cold glass. Tiny liquid drops scatter light, then evaporate. Accept sketches showing the view becoming clearer."
     }
   ],
-  "parentGuidance": "A helper handles all hot liquids; warm tap water, not boiling, is enough for the try-it. Cap the thermos before the wait. Any vacuum-insulated bottle works; a plain plastic bottle is not a thermos.",
+  "parentGuidance": "Start with what the child sees. If the patch fades quickly, repeat one gentle breath on the same spot. A cool pane helps. Welcome pointing, speech, sketching and dictation.",
   "sources": [
     {
-      "label": "Wikipedia — Vacuum flask (two walls, vacuum gap, silvered walls, the neck)",
-      "url": "https://en.wikipedia.org/wiki/Vacuum_flask"
+      "label": "Library of Congress · Why do I see my breath when it’s cold outside?",
+      "url": "https://www.loc.gov/everyday-mysteries/categories/meteorology-climatology/item/why-do-i-see-my-breath-when-its-cold-outside/"
     },
     {
-      "label": "Wikipedia — James Dewar (first vacuum flask, 1892)",
-      "url": "https://en.wikipedia.org/wiki/James_Dewar"
+      "label": "American Chemical Society · Changing State—Condensation",
+      "url": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson3.html"
     },
     {
-      "label": "Wikipedia — Heat transfer (conduction, convection, radiation)",
-      "url": "https://en.wikipedia.org/wiki/Heat_transfer"
+      "label": "US Geological Survey · Condensation and the Water Cycle",
+      "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle"
     },
     {
-      "label": "Wikipedia — Thermal radiation",
-      "url": "https://en.wikipedia.org/wiki/Thermal_radiation"
-    },
-    {
-      "label": "Wikipedia — Vacuum",
-      "url": "https://en.wikipedia.org/wiki/Vacuum"
+      "label": "NOAA JetStream · The Color of Clouds",
+      "url": "https://www.noaa.gov/jetstream/clouds/color-of-clouds"
     }
   ],
   "levels": {
@@ -519,47 +604,47 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Big Wonderer pours hot cocoa. Some goes in a mug. Some goes in a thermos. Soon the mug is cold. The thermos cocoa is still hot! Why?",
-            "prompt": "Which cocoa stayed hot?"
+            "passage": "A wooden engine sits on the porch. Little Wonderer looks up at Big Wonderer. One breath makes a pale puff. The wheels stay still.",
+            "prompt": "Where does the puff come from?"
           },
           {
             "id": "reach",
-            "passage": "Heat moves from warm to cool. It leaks out the mug sides. It floats up with the steam. It glows away, too.",
-            "prompt": "How does heat leave a mug?"
+            "passage": "Big Wonderer sees the puff drift past. The porch rail is dark. The puff looks white. Warm breath carries water. It leaves the mouth as gas.",
+            "prompt": "What does warm breath carry?"
           },
           {
             "id": "change",
-            "passage": "A thermos has two walls. The space between is empty. That empty space is a vacuum. Heat cannot cross it. The cocoa stays hot.",
-            "prompt": "What is between the walls?"
+            "passage": "Cold air mixes with the breath. Tiny drops form. Light hits the drops. The cloud shows up! Its thin edge soon fades.",
+            "prompt": "What makes the cloud show up?"
           },
           {
             "id": "notice",
-            "passage": "Big Wonderer pours warm water. Some goes in a mug. Some goes in a thermos. They wait a while. The little one feels each one. The mug feels warm. The thermos feels cool!",
-            "prompt": "Which one feels warm outside?"
+            "passage": "Inside, the engine comes along too. Little Wonderer breathes on the cold glass. A foggy patch covers the view.",
+            "prompt": "What shows up on the glass?"
           },
           {
             "id": "return",
-            "passage": "The thermos walls are shiny. Shiny walls bounce heat back. The cap keeps the steam in. A little heat sneaks out the top.",
-            "prompt": "What do shiny walls do?"
+            "passage": "Light shines across the foggy patch. Tiny drops sit on the glass. They stay above the wooden stack. The breath has moved on.",
+            "prompt": "Where do the drops stay?"
           },
           {
             "id": "keep",
-            "passage": "A scientist made the first one. He wanted cold things to stay cold. A thermos works both ways. Iced lemonade stays cold, too!",
-            "prompt": "What else can a thermos keep cold?"
+            "passage": "The glass starts to clear. The drops turn back into gas. Both friends can see outside again. Water as gas is invisible.",
+            "prompt": "What happens to the drops?"
           }
         ],
         "words": [
           {
-            "word": "heat",
-            "meaning": "the warmth that moves from hot things to cool things"
+            "word": "puff",
+            "meaning": "a small cloud that comes out in one breath"
           },
           {
-            "word": "thermos",
-            "meaning": "a bottle with two walls that keeps drinks hot or cold"
+            "word": "drop",
+            "meaning": "a tiny bit of liquid water"
           },
           {
-            "word": "vacuum",
-            "meaning": "a space with almost nothing in it"
+            "word": "invisible",
+            "meaning": "there even though you cannot see it"
           }
         ]
       },
@@ -567,111 +652,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A stand fills 8 mugs and 7 thermoses with cocoa. How many drinks is that?",
-            "expression": "8 + 7",
-            "equation": "8 + 7 =",
-            "answer": 15,
-            "hint": "Count on from the bigger number.",
-            "worked": "8 + 7 = 15. Add the mugs and thermoses."
+            "prompt": "The wooden engine passes 4 posts, then 3 more. How many posts has it passed?",
+            "expression": "4 + 3",
+            "equation": "4 + 3 =",
+            "answer": 7,
+            "hint": "Add both stretches of track.",
+            "worked": "4 + 3 = 7. That gives 7 posts."
           },
           {
             "plate": "wake",
-            "prompt": "The stand has 16 cups of cocoa. Nine are sold. How many are left?",
-            "expression": "16 − 9",
-            "equation": "16 − 9 =",
-            "answer": 7,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "16 − 9 = 7. Take away the cups sold."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A test uses 6 metal spoons and 5 wooden spoons. How many spoons is that?",
-            "expression": "6 + 5",
-            "equation": "6 + 5 =",
-            "answer": 11,
-            "hint": "Count on from the bigger number.",
-            "worked": "6 + 5 = 11. Add both kinds of spoons."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A drawer has 14 spoons. Eight are metal. How many are wood?",
-            "expression": "14 − 8",
-            "equation": "14 − 8 =",
+            "prompt": "Little Wonderer cuts 10 tickets and gives away 4. How many tickets are left?",
+            "expression": "10 − 4",
+            "equation": "10 − 4 =",
             "answer": 6,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "14 − 8 = 6. Take away the metal spoons."
+            "hint": "Subtract the tickets given away.",
+            "worked": "10 − 4 = 6. That gives 6 tickets."
+          },
+          {
+            "plate": "reach",
+            "prompt": "There are 8 track pieces by the rail and 5 by the door. How many pieces are there altogether?",
+            "expression": "8 + 5",
+            "equation": "8 + 5 =",
+            "answer": 13,
+            "hint": "Add both piles.",
+            "worked": "8 + 5 = 13. That gives 13 pieces."
+          },
+          {
+            "plate": "reach",
+            "prompt": "The puff hides 3 of the 11 marks on the rail. How many marks can the little one still see?",
+            "expression": "11 − 3",
+            "equation": "11 − 3 =",
+            "answer": 8,
+            "hint": "Subtract the hidden marks.",
+            "worked": "11 − 3 = 8. That gives 8 marks."
           },
           {
             "plate": "change",
-            "prompt": "A factory makes 9 inner bottles, then 8 more. How many bottles is that?",
-            "expression": "9 + 8",
-            "equation": "9 + 8 =",
-            "answer": 17,
-            "hint": "Count on from the bigger number.",
-            "worked": "9 + 8 = 17. Add both sets of bottles."
+            "prompt": "A sketch shows 6 dots in the thick part of the cloud and 6 in the tail. How many dots show the whole cloud?",
+            "expression": "6 + 6",
+            "equation": "6 + 6 =",
+            "answer": 12,
+            "hint": "Add the centre and the tail.",
+            "worked": "6 + 6 = 12. That gives 12 dots."
           },
           {
             "plate": "change",
-            "prompt": "A factory has 15 thermoses. Seven are finished. How many are still waiting?",
+            "prompt": "Of 14 dots in the first cloud sketch, 5 disappear in the next. How many dots remain?",
+            "expression": "14 − 5",
+            "equation": "14 − 5 =",
+            "answer": 9,
+            "hint": "Subtract the disappeared dots.",
+            "worked": "14 − 5 = 9. That gives 9 dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The window train waits 7 seconds for passengers and 9 more for tickets. How long does it wait?",
+            "expression": "7 + 9",
+            "equation": "7 + 9 =",
+            "answer": 16,
+            "hint": "Add both waits.",
+            "worked": "7 + 9 = 16. That gives 16 seconds."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Big Wonderer watches the patch for 18 seconds. After 8 seconds, how many seconds of watching remain?",
+            "expression": "18 − 8",
+            "equation": "18 − 8 =",
+            "answer": 10,
+            "hint": "Subtract the seconds already passed.",
+            "worked": "18 − 8 = 10. That gives 10 seconds."
+          },
+          {
+            "plate": "return",
+            "prompt": "The little one draws 5 beads at the top of a patch and 8 near the sill. How many beads are in the drawing?",
+            "expression": "5 + 8",
+            "equation": "5 + 8 =",
+            "answer": 13,
+            "hint": "Add both parts of the drawing.",
+            "worked": "5 + 8 = 13. That gives 13 beads."
+          },
+          {
+            "plate": "return",
+            "prompt": "Of 15 beads on the pane, 7 dry up. How many are left on the glass?",
             "expression": "15 − 7",
             "equation": "15 − 7 =",
             "answer": 8,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "15 − 7 = 8. Take away the finished thermoses."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Little Wonderer waits 10 minutes, then 10 more. How many minutes is that?",
-            "expression": "10 + 10",
-            "equation": "10 + 10 =",
-            "answer": 20,
-            "hint": "Count on from the bigger number.",
-            "worked": "10 + 10 = 20. Add both waits."
-          },
-          {
-            "plate": "notice",
-            "prompt": "The test lasts 18 minutes. Nine have passed. How many minutes are left?",
-            "expression": "18 − 9",
-            "equation": "18 − 9 =",
-            "answer": 9,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "18 − 9 = 9. Take away the minutes that passed."
-          },
-          {
-            "plate": "return",
-            "prompt": "A shop shines 7 walls on Monday and 6 on Tuesday. How many walls is that?",
-            "expression": "7 + 6",
-            "equation": "7 + 6 =",
-            "answer": 13,
-            "hint": "Count on from the bigger number.",
-            "worked": "7 + 6 = 13. Add both days of walls."
-          },
-          {
-            "plate": "return",
-            "prompt": "A box holds 13 stoppers. Five go into bottles. How many are left?",
-            "expression": "13 − 5",
-            "equation": "13 − 5 =",
-            "answer": 8,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "13 − 5 = 8. Take away the stoppers used."
+            "hint": "Subtract the beads that dry up.",
+            "worked": "15 − 7 = 8. That gives 8 beads."
           },
           {
             "plate": "keep",
-            "prompt": "A lab keeps 4 cold flasks and 9 warm flasks. How many flasks is that?",
-            "expression": "4 + 9",
-            "equation": "4 + 9 =",
+            "prompt": "The toy train brings 9 buttons as passengers. At the last stop 4 more board. How many ride now?",
+            "expression": "9 + 4",
+            "equation": "9 + 4 =",
             "answer": 13,
-            "hint": "Count on from the bigger number.",
-            "worked": "4 + 9 = 13. Add both kinds of flasks."
+            "hint": "Add both groups of passengers.",
+            "worked": "9 + 4 = 13. That gives 13 buttons."
           },
           {
             "plate": "keep",
-            "prompt": "A picnic has 17 ice cubes. Eight go in the thermos. How many are left?",
-            "expression": "17 − 8",
-            "equation": "17 − 8 =",
-            "answer": 9,
-            "hint": "Count back, or think of an addition fact.",
-            "worked": "17 − 8 = 9. Take away the ice cubes used."
+            "prompt": "The railway has 20 seats and sells 6 tickets. How many seats are empty?",
+            "expression": "20 − 6",
+            "equation": "20 − 6 =",
+            "answer": 14,
+            "hint": "Subtract the sold seats.",
+            "worked": "20 − 6 = 14. That gives 14 seats."
           }
         ]
       }
@@ -681,51 +766,47 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Big Wonderer fills a mug and a thermos with cocoa. The little one sips from the mug, then plays outside. Half an hour later, the mug is cold. But the thermos cocoa is still steaming. How did it stay hot?",
-            "prompt": "Which cocoa was still steaming?"
+            "passage": "Little Wonderer rolls a wooden engine onto the cold porch. One breath sends a little cloud over its stack. Big Wonderer sees the puff sail past. The engine cannot do that by itself.",
+            "prompt": "Who made the cloud over the train?"
           },
           {
             "id": "reach",
-            "passage": "Heat always moves from warm things to cool things. It soaks through the mug into your hands. It rides away on rising steam. It also glows away as invisible light. That is three ways out!",
-            "prompt": "What are the three ways out?"
+            "passage": "The puff is easy to see against the dark rail. Water travels out of the mouth with warm breath. At first that water is an invisible gas called vapour.",
+            "prompt": "Where was the water before the puff formed?"
           },
           {
             "id": "change",
-            "passage": "A thermos is two bottles, one inside the other. Between them is a thin, empty gap. Almost all the air is pumped out. This empty space is called a vacuum. Heat cannot cross it easily. So the cocoa stays hot.",
-            "prompt": "What is the empty gap called?"
+            "passage": "Cold porch air mixes with the breath and cools it. Some vapour turns into tiny water drops. Those drops scatter light and make the cloud look white. Its thin, ragged edge soon breaks up.",
+            "prompt": "What catches the light in a puff?"
           },
           {
             "id": "notice",
-            "passage": "Big Wonderer pours warm water, not boiling water. Some goes in a mug, and some in a thermos. After twenty minutes, the little one feels each one. The mug feels warm, because heat leaks out. The thermos feels cool, because the heat stays in.",
-            "prompt": "Why does the thermos feel cool?"
+            "passage": "Big Wonderer brings the wooden engine inside. At the window the little one breathes on cold glass. A pale patch forms just above the sill. This puff stays in one place.",
+            "prompt": "What holds the pale patch in place?"
           },
           {
             "id": "return",
-            "passage": "The inside walls of a thermos are shiny. They bounce the glow of heat back inside. The stopper keeps warm steam from escaping. A little heat still sneaks out at the neck. So even a thermos cools after many hours.",
-            "prompt": "Where does a little heat sneak out?"
+            "passage": "Light from the side catches beads on the window. Big Wonderer looks closely at the patch. The air moves on. Its water drops still cling to the glass.",
+            "prompt": "What can the little beads tell you?"
           },
           {
             "id": "keep",
-            "passage": "A scientist named James Dewar made the first one. He wanted to keep cold liquids very cold. A vacuum slows heat going in or out. So a thermos keeps lemonade icy, too. Its name comes from a Greek word for heat.",
-            "prompt": "Why did the scientist make it?"
+            "passage": "Slowly the patch clears above the wooden engine. Drops change into water vapour, which is invisible. Both friends can see through the window again. On warm days, breath often stays clear too.",
+            "prompt": "What form is the water in after the glass clears?"
           }
         ],
         "words": [
           {
-            "word": "heat",
-            "meaning": "the warmth that moves from hot things to cooler things"
+            "word": "vapour",
+            "meaning": "water in the form of an invisible gas"
           },
           {
-            "word": "vacuum",
-            "meaning": "a space with almost nothing in it, not even air"
+            "word": "scatter",
+            "meaning": "send light off in different directions"
           },
           {
-            "word": "steam",
-            "meaning": "hot water drifting up into the air"
-          },
-          {
-            "word": "stopper",
-            "meaning": "a cap that plugs the top of a bottle"
+            "word": "bead",
+            "meaning": "a little rounded drop of liquid on a surface"
           }
         ]
       },
@@ -733,111 +814,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A stand fills 23 mugs and 18 thermoses with cocoa. How many drinks is that?",
-            "expression": "23 + 18",
-            "equation": "23 + 18 =",
-            "answer": 41,
-            "hint": "Add the ones, then the tens.",
-            "worked": "23 + 18 = 41. Add the mugs and thermoses."
+            "prompt": "The wooden engine passes 17 posts, then 8 more. How many posts has it passed?",
+            "expression": "17 + 8",
+            "equation": "17 + 8 =",
+            "answer": 25,
+            "hint": "Add both stretches of track.",
+            "worked": "17 + 8 = 25. That gives 25 posts."
           },
           {
             "plate": "wake",
-            "prompt": "The stand has 42 cups of cocoa, and 25 are sold. How many cups are left?",
-            "expression": "42 − 25",
-            "equation": "42 − 25 =",
-            "answer": 17,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "42 − 25 = 17. Take away the cups sold."
+            "prompt": "Little Wonderer cuts 34 tickets and gives away 9. How many tickets are left?",
+            "expression": "34 − 9",
+            "equation": "34 − 9 =",
+            "answer": 25,
+            "hint": "Subtract the tickets given away.",
+            "worked": "34 − 9 = 25. That gives 25 tickets."
           },
           {
             "plate": "reach",
-            "prompt": "A test uses 19 metal spoons and 24 wooden spoons. How many spoons is that?",
+            "prompt": "There are 18 track pieces by the rail and 16 by the door. How many pieces are there altogether?",
+            "expression": "18 + 16",
+            "equation": "18 + 16 =",
+            "answer": 34,
+            "hint": "Add both piles.",
+            "worked": "18 + 16 = 34. That gives 34 pieces."
+          },
+          {
+            "plate": "reach",
+            "prompt": "The puff hides 13 of the 42 marks on the rail. How many marks can the little one still see?",
+            "expression": "42 − 13",
+            "equation": "42 − 13 =",
+            "answer": 29,
+            "hint": "Subtract the hidden marks.",
+            "worked": "42 − 13 = 29. That gives 29 marks."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sketch shows 23 dots in the thick part of the cloud and 12 in the tail. How many dots show the whole cloud?",
+            "expression": "23 + 12",
+            "equation": "23 + 12 =",
+            "answer": 35,
+            "hint": "Add the centre and the tail.",
+            "worked": "23 + 12 = 35. That gives 35 dots."
+          },
+          {
+            "plate": "change",
+            "prompt": "Of 31 dots in the first cloud sketch, 15 disappear in the next. How many dots remain?",
+            "expression": "31 − 15",
+            "equation": "31 − 15 =",
+            "answer": 16,
+            "hint": "Subtract the disappeared dots.",
+            "worked": "31 − 15 = 16. That gives 16 dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The window train waits 19 seconds for passengers and 24 more for tickets. How long does it wait?",
             "expression": "19 + 24",
             "equation": "19 + 24 =",
             "answer": 43,
-            "hint": "Add the ones, then the tens.",
-            "worked": "19 + 24 = 43. Add both kinds of spoons."
+            "hint": "Add both waits.",
+            "worked": "19 + 24 = 43. That gives 43 seconds."
           },
           {
-            "plate": "reach",
-            "prompt": "A drawer holds 31 spoons, and 14 are metal. How many are wood?",
-            "expression": "31 − 14",
-            "equation": "31 − 14 =",
-            "answer": 17,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "31 − 14 = 17. Take away the metal spoons."
+            "plate": "notice",
+            "prompt": "Big Wonderer watches the patch for 50 seconds. After 17 seconds, how many seconds of watching remain?",
+            "expression": "50 − 17",
+            "equation": "50 − 17 =",
+            "answer": 33,
+            "hint": "Subtract the seconds already passed.",
+            "worked": "50 − 17 = 33. That gives 33 seconds."
           },
           {
-            "plate": "change",
-            "prompt": "A factory makes 28 inner bottles, then 15 more. How many bottles is that?",
-            "expression": "28 + 15",
-            "equation": "28 + 15 =",
+            "plate": "return",
+            "prompt": "The little one draws 16 beads at the top of a patch and 27 near the sill. How many beads are in the drawing?",
+            "expression": "16 + 27",
+            "equation": "16 + 27 =",
             "answer": 43,
-            "hint": "Add the ones, then the tens.",
-            "worked": "28 + 15 = 43. Add both sets of bottles."
-          },
-          {
-            "plate": "change",
-            "prompt": "A factory has 45 thermoses, and 27 are finished. How many are still waiting?",
-            "expression": "45 − 27",
-            "equation": "45 − 27 =",
-            "answer": 18,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "45 − 27 = 18. Take away the finished thermoses."
-          },
-          {
-            "plate": "notice",
-            "prompt": "The little one waits 16 minutes, then 18 more minutes. How many minutes is that?",
-            "expression": "16 + 18",
-            "equation": "16 + 18 =",
-            "answer": 34,
-            "hint": "Add the ones, then the tens.",
-            "worked": "16 + 18 = 34. Add both waits."
-          },
-          {
-            "plate": "notice",
-            "prompt": "The test lasts 30 minutes, and 12 have passed. How many minutes are left?",
-            "expression": "30 − 12",
-            "equation": "30 − 12 =",
-            "answer": 18,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "30 − 12 = 18. Take away the minutes that passed."
+            "hint": "Add both parts of the drawing.",
+            "worked": "16 + 27 = 43. That gives 43 beads."
           },
           {
             "plate": "return",
-            "prompt": "A shop shines 23 walls on Monday and 19 on Tuesday. How many walls is that?",
-            "expression": "23 + 19",
-            "equation": "23 + 19 =",
-            "answer": 42,
-            "hint": "Add the ones, then the tens.",
-            "worked": "23 + 19 = 42. Add both days of walls."
-          },
-          {
-            "plate": "return",
-            "prompt": "A box holds 40 stoppers, and 23 go into bottles. How many are left?",
-            "expression": "40 − 23",
-            "equation": "40 − 23 =",
-            "answer": 17,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "40 − 23 = 17. Take away the stoppers used."
+            "prompt": "Of 38 beads on the pane, 19 dry up. How many are left on the glass?",
+            "expression": "38 − 19",
+            "equation": "38 − 19 =",
+            "answer": 19,
+            "hint": "Subtract the beads that dry up.",
+            "worked": "38 − 19 = 19. That gives 19 beads."
           },
           {
             "plate": "keep",
-            "prompt": "A lab keeps 18 cold flasks and 27 warm flasks. How many flasks is that?",
-            "expression": "18 + 27",
-            "equation": "18 + 27 =",
-            "answer": 45,
-            "hint": "Add the ones, then the tens.",
-            "worked": "18 + 27 = 45. Add both kinds of flasks."
+            "prompt": "The toy train brings 29 buttons as passengers. At the last stop 14 more board. How many ride now?",
+            "expression": "29 + 14",
+            "equation": "29 + 14 =",
+            "answer": 43,
+            "hint": "Add both groups of passengers.",
+            "worked": "29 + 14 = 43. That gives 43 buttons."
           },
           {
             "plate": "keep",
-            "prompt": "A picnic has 50 ice cubes, and 36 go in a thermos. How many are left?",
-            "expression": "50 − 36",
-            "equation": "50 − 36 =",
-            "answer": 14,
-            "hint": "Trade 1 ten for 10 ones if needed.",
-            "worked": "50 − 36 = 14. Take away the ice cubes used."
+            "prompt": "The railway has 46 seats and sells 18 tickets. How many seats are empty?",
+            "expression": "46 − 18",
+            "equation": "46 − 18 =",
+            "answer": 28,
+            "hint": "Subtract the sold seats.",
+            "worked": "46 − 18 = 28. That gives 28 seats."
           }
         ]
       }
@@ -847,59 +928,59 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "On a snowy morning, Big Wonderer fills an open mug and a tall thermos with the same hot cocoa. Little Wonderer takes a sip from the mug and then heads outside to build a snow fort. Half an hour later, the cocoa in the mug has gone cold. But when the thermos cap comes off, a curl of steam still rises. How did the thermos keep the cocoa hot?",
-            "prompt": "How could the same cocoa end up so different?"
+            "passage": "On a cold morning, Little Wonderer parks a wooden engine on the porch and bends over its stack. For an instant the little locomotive wears a splendid white plume. Big Wonderer watches another puff drift sideways as the little one turns away from the train. The cloud follows the direction of the breath, wherever the stack happens to be.",
+            "prompt": "What changed between the first puff and the second?"
           },
           {
             "id": "reach",
-            "passage": "Heat always flows from warmer things to cooler things, so hot cocoa keeps losing heat to the room. Some heat soaks through the sides of the mug into your hands, which is called conduction. Some rides away on warm air and steam from the open top, called convection. The rest glows away as invisible light called radiation. You can feel that glow near a campfire.",
-            "prompt": "Which way of losing heat can you feel near a campfire?"
+            "passage": "Outlined against the dark rail, a puff shows where a breath has just been. To find its water, Big Wonderer traces the breath backward into the body. The airways are warm passages with a damp lining, and some water leaves that lining as vapour. This water travels outward as an invisible gas in air warmed by the body.",
+            "prompt": "How did water get into the warm breath?"
           },
           {
             "id": "change",
-            "passage": "A thermos is really two bottles, one tucked inside the other, joined only at the neck. Between them is a thin gap with almost all the air pumped out, called a vacuum. Heat cannot soak across empty space, because there is nothing there to touch. Warm air cannot carry it across either, because there is no air. So the heat stays in with the cocoa.",
-            "prompt": "Why can warm air not carry heat across the gap?"
+            "passage": "Where the breath mixes with cold air, the mixture can cool enough for vapour to condense. Tiny liquid droplets grow on specks already floating in the air. Together the droplets scatter enough daylight toward the porch for a white puff to appear. Along its ragged edge, air currents pull the droplets apart, and water evaporates into the surrounding air.",
+            "prompt": "How do tiny droplets make the whole puff visible?"
           },
           {
             "id": "notice",
-            "passage": "Big Wonderer pours warm water, not boiling, into an open mug and into the thermos, then twists the thermos cap on tight. The little one never handles the hot kettle. After twenty minutes, the little one wraps a mitten hand around each one. The mug feels warm, because heat is leaking out through its sides. The thermos feels almost as cool as the room, because its heat is trapped inside.",
-            "prompt": "What does the warm outside of the mug tell you?"
+            "passage": "Back inside, Big Wonderer brings the engine while the little one sends a gentle breath toward the cold pane. A foggy patch settles just above the sill without drifting across the room. Cooling produces liquid droplets here too, although this time they collect on glass. The air of the breath can travel onward while the water stays behind.",
+            "prompt": "What holds this patch in place while the outdoor puff can drift?"
           },
           {
             "id": "return",
-            "passage": "A thermos has one more trick. Its inner walls are coated to be shiny like a mirror, so the invisible glow of heat bounces back toward the cocoa. The stopper on top keeps warm steam from drifting away. The weakest spot is the neck, where the two walls join and heat can creep across. That is why even a thermos cools down after many hours.",
-            "prompt": "Why is the neck the weakest spot?"
+            "passage": "Big Wonderer shifts to one side, where daylight picks out beads above the wooden stack. Some droplets on the window are large enough to see one at a time. A crowd of smaller ones makes the space around them look milky. Behind the clear glass beside the patch, the tree branches outside still have sharp outlines.",
+            "prompt": "What evidence on the glass might persuade someone that the patch contains water?"
           },
           {
             "id": "keep",
-            "passage": "A Scottish scientist named James Dewar built the first vacuum bottle in 1892. He wanted to keep very cold liquids cold, not keep soup hot. A vacuum slows heat moving in just as well as it slows heat moving out. Later, glassblowers in Germany began selling the bottles under the name Thermos, from a Greek word for heat. Today the same trick keeps lemonade icy on a summer day.",
-            "prompt": "Why does a vacuum work both ways?"
+            "passage": "The patch grows thinner, and soon both friends can see the snowy garden through the window above the engine. Water leaves the surface of each drop as invisible vapour, a change called evaporation. A gentle current of air can carry that vapour away. On a warm day, breath may mix with the air without cooling enough to make droplets at all.",
+            "prompt": "How is a clearing patch different from a breath that never shows up?"
           }
         ],
         "words": [
           {
-            "word": "conduction",
-            "meaning": "heat soaking through something it touches"
+            "word": "airway",
+            "meaning": "one of the passages through which air enters or leaves the body"
           },
           {
-            "word": "convection",
-            "meaning": "heat riding away on moving warm air or water"
+            "word": "vapour",
+            "meaning": "water spread through the air as a gas"
           },
           {
-            "word": "radiation",
-            "meaning": "heat glowing away as invisible light"
+            "word": "condense",
+            "meaning": "change from gas into liquid, as water does when moist air cools enough"
           },
           {
-            "word": "vacuum",
-            "meaning": "a space with almost nothing in it, not even air"
+            "word": "scatter",
+            "meaning": "redirect light in many directions"
           },
           {
-            "word": "stopper",
-            "meaning": "a cap or cork that plugs the top of a bottle"
+            "word": "current",
+            "meaning": "air or water moving together in a particular direction"
           },
           {
-            "word": "glassblower",
-            "meaning": "a person who shapes hot, soft glass into bottles and other things"
+            "word": "evaporation",
+            "meaning": "the change that happens when liquid water becomes vapour at a surface"
           }
         ]
       },
@@ -907,111 +988,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A winter fair fills 365 mugs and 278 thermoses with cocoa. How many drinks is that?",
-            "expression": "365 + 278",
-            "equation": "365 + 278 =",
-            "answer": 643,
-            "hint": "Add each place, and regroup if needed.",
-            "worked": "365 + 278 = 643. Add the mugs and thermoses."
+            "prompt": "The station has 6 envelopes holding 8 tickets each. How many tickets are ready?",
+            "expression": "6 × 8",
+            "equation": "6 × 8 =",
+            "answer": 48,
+            "hint": "Count equal groups to find the total.",
+            "worked": "6 × 8 = 48. That gives 48 tickets."
           },
           {
             "plate": "wake",
-            "prompt": "The fair makes 900 cups of cocoa, and 457 are sold by noon. How many cups are left?",
-            "expression": "900 − 457",
-            "equation": "900 − 457 =",
-            "answer": 443,
-            "hint": "Subtract each place, and regroup if needed.",
-            "worked": "900 − 457 = 443. Take away the cups sold."
+            "prompt": "Big Wonderer shares 56 lengths of track equally among 7 routes. How many lengths go on each route?",
+            "expression": "56 ÷ 7",
+            "equation": "56 ÷ 7 =",
+            "answer": 8,
+            "hint": "Share the total into equal groups.",
+            "worked": "56 ÷ 7 = 8. That gives 8 lengths."
           },
           {
             "plate": "reach",
-            "prompt": "Each of 6 test tables holds 9 metal spoons. How many spoons is that?",
-            "expression": "6 × 9",
-            "equation": "6 × 9 =",
-            "answer": 54,
-            "hint": "Use a times fact you know.",
-            "worked": "6 × 9 = 54. Six tables of 9 spoons."
+            "prompt": "The route beside the rail is 185 centimetres long and the return route adds 76 centimetres. How long is the whole trip?",
+            "expression": "185 + 76",
+            "equation": "185 + 76 =",
+            "answer": 261,
+            "hint": "Combine the amounts from both parts.",
+            "worked": "185 + 76 = 261. That gives 261 centimetres."
           },
           {
             "plate": "reach",
-            "prompt": "A box of 72 wooden spoons is shared equally among 8 tables. How many spoons does each table get?",
+            "prompt": "Of 240 painted station tiles, the porch rail hides 95. How many are visible?",
+            "expression": "240 − 95",
+            "equation": "240 − 95 =",
+            "answer": 145,
+            "hint": "Take the smaller amount away from the total.",
+            "worked": "240 − 95 = 145. That gives 145 tiles."
+          },
+          {
+            "plate": "change",
+            "prompt": "The little one makes 7 sketches as the puff fades and uses 9 dots in each sketch. How many dots are there altogether?",
+            "expression": "7 × 9",
+            "equation": "7 × 9 =",
+            "answer": 63,
+            "hint": "Count equal groups to find the total.",
+            "worked": "7 × 9 = 63. That gives 63 dots."
+          },
+          {
+            "plate": "change",
+            "prompt": "There are 72 observation cards sorted equally into 8 stacks. How many cards are in each stack?",
             "expression": "72 ÷ 8",
             "equation": "72 ÷ 8 =",
             "answer": 9,
-            "hint": "Think of the matching times fact.",
-            "worked": "72 ÷ 8 = 9. Each table gets the same number."
-          },
-          {
-            "plate": "change",
-            "prompt": "A factory makes 7 thermoses each hour for 9 hours. How many thermoses is that?",
-            "expression": "9 × 7",
-            "equation": "9 × 7 =",
-            "answer": 63,
-            "hint": "Use a times fact you know.",
-            "worked": "9 × 7 = 63. Nine hours of 7 thermoses."
-          },
-          {
-            "plate": "change",
-            "prompt": "A factory has 720 bottles, and 385 have their air pumped out. How many are still waiting?",
-            "expression": "720 − 385",
-            "equation": "720 − 385 =",
-            "answer": 335,
-            "hint": "Subtract each place, and regroup if needed.",
-            "worked": "720 − 385 = 335. Take away the finished bottles."
+            "hint": "Share the total into equal groups.",
+            "worked": "72 ÷ 8 = 9. That gives 9 cards."
           },
           {
             "plate": "notice",
-            "prompt": "A science club tests 248 mugs in the morning and 175 in the afternoon. How many mugs is that?",
-            "expression": "248 + 175",
-            "equation": "248 + 175 =",
-            "answer": 423,
-            "hint": "Add each place, and regroup if needed.",
-            "worked": "248 + 175 = 423. Add both parts of the day."
+            "prompt": "The window station gets 268 ticket stubs in the morning and 135 in the afternoon. How many stubs does it get?",
+            "expression": "268 + 135",
+            "equation": "268 + 135 =",
+            "answer": 403,
+            "hint": "Combine the amounts from both parts.",
+            "worked": "268 + 135 = 403. That gives 403 stubs."
           },
           {
             "plate": "notice",
-            "prompt": "A 60-minute test is split into 6 equal parts. How many minutes long is each part?",
-            "expression": "60 ÷ 6",
-            "equation": "60 ÷ 6 =",
-            "answer": 10,
-            "hint": "Think of the matching times fact.",
-            "worked": "60 ÷ 6 = 10. Each part is the same length."
+            "prompt": "A roll has 500 paper tickets for the window train. If the big one tears off 168, how many remain?",
+            "expression": "500 − 168",
+            "equation": "500 − 168 =",
+            "answer": 332,
+            "hint": "Take the smaller amount away from the total.",
+            "worked": "500 − 168 = 332. That gives 332 tickets."
           },
           {
             "plate": "return",
-            "prompt": "A box holds 512 stoppers, and 268 go into thermoses. How many are left?",
-            "expression": "512 − 268",
-            "equation": "512 − 268 =",
-            "answer": 244,
-            "hint": "Subtract each place, and regroup if needed.",
-            "worked": "512 − 268 = 244. Take away the stoppers used."
+            "prompt": "In a drawing of the glass, 5 small squares each contain 8 beads. How many beads are in those squares?",
+            "expression": "5 × 8",
+            "equation": "5 × 8 =",
+            "answer": 40,
+            "hint": "Count equal groups to find the total.",
+            "worked": "5 × 8 = 40. That gives 40 beads."
           },
           {
             "plate": "return",
-            "prompt": "Each of 4 shelves holds 9 shiny inner bottles. How many bottles is that?",
-            "expression": "4 × 9",
-            "equation": "4 × 9 =",
-            "answer": 36,
-            "hint": "Use a times fact you know.",
-            "worked": "4 × 9 = 36. Four shelves of 9 bottles."
+            "prompt": "The little one sorts 54 bead sketches equally onto 6 pages. How many sketches fit on each page?",
+            "expression": "54 ÷ 6",
+            "equation": "54 ÷ 6 =",
+            "answer": 9,
+            "hint": "Share the total into equal groups.",
+            "worked": "54 ÷ 6 = 9. That gives 9 sketches."
           },
           {
             "plate": "keep",
-            "prompt": "A lab fills 7 cold flasks in each of 8 weeks. How many flasks is that?",
-            "expression": "8 × 7",
-            "equation": "8 × 7 =",
-            "answer": 56,
-            "hint": "Use a times fact you know.",
-            "worked": "8 × 7 = 56. Eight weeks of 7 flasks."
+            "prompt": "The two ends of the toy railway collect 389 and 104 fares. How many fares do the ends collect together?",
+            "expression": "389 + 104",
+            "equation": "389 + 104 =",
+            "answer": 493,
+            "hint": "Combine the amounts from both parts.",
+            "worked": "389 + 104 = 493. That gives 493 fares."
           },
           {
             "plate": "keep",
-            "prompt": "A picnic shares 63 ice cubes equally among 9 thermoses. How many ice cubes go in each?",
-            "expression": "63 ÷ 9",
-            "equation": "63 ÷ 9 =",
-            "answer": 7,
-            "hint": "Think of the matching times fact.",
-            "worked": "63 ÷ 9 = 7. Each thermos gets the same number."
+            "prompt": "The station printer makes 624 tickets for the toy train. If 249 sell, how many are still available?",
+            "expression": "624 − 249",
+            "equation": "624 − 249 =",
+            "answer": 375,
+            "hint": "Take the smaller amount away from the total.",
+            "worked": "624 − 249 = 375. That gives 375 tickets."
           }
         ]
       }
@@ -1021,63 +1102,67 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "On a snowy morning, Big Wonderer fills an open mug and a tall steel thermos with the very same hot cocoa from one pot. Little Wonderer takes a quick sip from the mug and then heads outside to build a snow fort beside the back steps. Half an hour later, the cocoa left in the mug has gone completely cold. But when the thermos cap comes off, a curl of steam still rises into the chilly kitchen air. How could two cups of the same cocoa end up so different?",
-            "prompt": "What was different about the two cups after half an hour?"
+            "passage": "A little wooden locomotive seems to be running under its own power when a white puff slides across its stack. Big Wonderer looks past the motionless wheels to Little Wonderer, who has just breathed out on the cold porch. On the next breath, the little one turns slightly and the cloud misses the engine altogether. The wooden stack points straight up, yet this puff travels sideways past the rail.",
+            "prompt": "Which observation helps you decide whether the puff came from the engine or its owner?"
           },
           {
             "id": "reach",
-            "passage": "Heat always flows from warmer things to cooler things, so a mug of hot cocoa is losing heat to the room from the moment it is poured. Some heat soaks straight through the sides of the mug into the table and your hands, and scientists call this conduction. Some rides away on warm air and steam rising from the open top, which is called convection. The rest glows away as invisible infrared light called radiation, the same warmth you feel on your face near a campfire.",
-            "prompt": "What is the difference between conduction and convection?"
+            "passage": "Against the shadow of the rail, a passing puff stands out so well that it seems to begin there. Yet the water has already travelled through airways lined with a thin layer of moisture. As the body warms incoming air, water from the lining evaporates into it and later rides out with the breath. The rail provides a dark background for the cloud without supplying any of its water.",
+            "prompt": "How does an invisible part of a warm breath get there in the first place?"
           },
           {
             "id": "change",
-            "passage": "A thermos is really two bottles, one tucked inside the other, with their walls joined only at the neck. Between them lies a thin gap from which almost all the air has been pumped out, and that nearly empty space is called a vacuum. Heat cannot soak across empty space, because there are no particles there to bump into and pass the warmth along. Warm air cannot carry it across either, because there is hardly any air. Wool and fur slow heat by trapping air, but a thermos does even better by taking the air away.",
-            "prompt": "How is a thermos different from a wool sweater?"
+            "passage": "Cold porch air mixes into the warm breath, and the mixture can briefly contain more vapour than can remain gas at its new temperature. Some water condenses on tiny airborne particles, including specks of dust, and grows into liquid droplets. A crowd of droplets scatters daylight in all directions, sending some toward watching eyes. The ragged edge marks a changing boundary as droplets spread apart or evaporate in the surrounding air.",
+            "prompt": "What makes the boundary of the puff so much less steady than the edge of the rail?"
           },
           {
             "id": "notice",
-            "passage": "Big Wonderer pours warm water, not boiling water, into an open mug and into the thermos, then twists the thermos cap on tight so nothing can escape from the top. The little one never handles the hot kettle, only the finished cups. After twenty minutes, the little one wraps a mitten hand around the outside of each one and compares. The mug feels warm, because heat is leaking out through its sides into the room. The thermos feels almost as cool as the table, because its heat is trapped inside the inner bottle.",
-            "prompt": "Where did the heat in the mug go?"
+            "passage": "Indoors, Little Wonderer breathes gently toward the cold window while the big one carries the locomotive over to watch. A pale patch stays almost exactly where the breath first met the glass, although the moving air has already passed. The pane draws heat from that thin layer of moist air until some of its water vapour condenses directly on the surface. This gives the tiny droplets somewhere to cling.",
+            "prompt": "How can a patch stay on the window after the warm breath has moved away?"
           },
           {
             "id": "return",
-            "passage": "A thermos has one more trick hidden inside. Its inner walls are coated to be shiny like a mirror, so the invisible glow of heat bounces back toward the cocoa instead of escaping. The stopper on top keeps warm, steamy air from drifting away through the opening. The weakest spot is the neck, where the two walls join and a little heat can creep across the solid glass or steel. That is why even the best thermos slowly cools down after many hours.",
-            "prompt": "Why does even the best thermos cool down eventually?"
+            "passage": "When Big Wonderer looks across the foggy glass from one side, slanting daylight picks out a cluster of round beads. Each bright rim belongs to liquid water resting on the window above the wooden stack. The small droplets scattered between the larger beads also redirect light, blurring the view of the branches beyond them. A little farther along the pane, the branches still look sharp through clear glass.",
+            "prompt": "What difference would you expect between the view through bare glass and the view through a patch of drops?"
           },
           {
             "id": "keep",
-            "passage": "A Scottish scientist named James Dewar built the first vacuum bottle in 1892, but he was not trying to keep soup hot. He wanted to keep extremely cold liquids from warming up and boiling away in his laboratory. A vacuum slows heat moving in just as well as it slows heat moving out, so it works both ways. Later, glassblowers in Germany began selling the bottles under the name Thermos, from a Greek word for heat. Today the same empty gap keeps lemonade icy on a hot summer day.",
-            "prompt": "Why can a thermos keep lemonade cold as well as cocoa hot?"
+            "passage": "As both friends watch the glass clear over the engine, the distant branches gradually come back into focus. Water molecules, the tiny pieces that make up each drop, leave its surface and spread through the air as vapour. The drop shrinks whenever more molecules leave than return, until the last trace of liquid is gone. On a warm day the same moist breath can stay invisible throughout its journey because it never cools enough for droplets to form.",
+            "prompt": "How can water from a breath still be present even after the branches come back into focus?"
           }
         ],
         "words": [
           {
-            "word": "conduction",
-            "meaning": "heat soaking through something it touches"
+            "word": "airway",
+            "meaning": "a passage with a moist lining that conducts air through the body"
           },
           {
-            "word": "convection",
-            "meaning": "heat riding away on moving warm air or water"
+            "word": "vapour",
+            "meaning": "water in its gaseous state, invisible even in bright light"
           },
           {
-            "word": "radiation",
-            "meaning": "heat glowing away as invisible light"
-          },
-          {
-            "word": "infrared",
-            "meaning": "a kind of light our eyes cannot see but our skin feels as warmth"
-          },
-          {
-            "word": "vacuum",
-            "meaning": "a space with almost nothing in it, not even air"
+            "word": "condense",
+            "meaning": "change from a gas to a liquid"
           },
           {
             "word": "particle",
-            "meaning": "a tiny bit of matter, far too small to see"
+            "meaning": "a small piece of material, such as a speck of dust floating in the air"
           },
           {
-            "word": "stopper",
-            "meaning": "a cap or cork that plugs the top of a bottle"
+            "word": "scatter",
+            "meaning": "redirect incoming light in different directions"
+          },
+          {
+            "word": "boundary",
+            "meaning": "the region where one thing meets another, such as a puff meeting clearer air"
+          },
+          {
+            "word": "molecule",
+            "meaning": "one of the tiny units of a substance such as water"
+          },
+          {
+            "word": "evaporate",
+            "meaning": "leave a liquid at its surface and enter the surrounding air as a gas"
           }
         ]
       },
@@ -1085,200 +1170,206 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A winter fair fills 3456 mugs and 2789 thermoses with cocoa in one season. How many drinks is that?",
-            "expression": "3456 + 2789",
-            "equation": "3456 + 2789 =",
-            "answer": 6245,
-            "hint": "Add each place, and regroup if needed.",
-            "worked": "3456 + 2789 = 6245. Add the mugs and thermoses."
+            "prompt": "The station has 9 envelopes holding 8 tickets each. How many tickets are ready?",
+            "expression": "9 × 8",
+            "equation": "9 × 8 =",
+            "answer": 72,
+            "hint": "Count equal groups to find the total.",
+            "worked": "9 × 8 = 72. That gives 72 tickets."
           },
           {
             "plate": "wake",
-            "prompt": "The fair makes 8000 cups of cocoa, and 4567 are sold. How many cups are left?",
-            "expression": "8000 − 4567",
-            "equation": "8000 − 4567 =",
-            "answer": 3433,
-            "hint": "Subtract each place, and regroup if needed.",
-            "worked": "8000 − 4567 = 3433. Take away the cups sold."
+            "prompt": "Big Wonderer shares 90 lengths of track equally among 9 routes. How many lengths go on each route?",
+            "expression": "90 ÷ 9",
+            "equation": "90 ÷ 9 =",
+            "answer": 10,
+            "hint": "Share the total into equal groups.",
+            "worked": "90 ÷ 9 = 10. That gives 10 lengths."
           },
           {
             "plate": "reach",
-            "prompt": "Each of 7 kitchens tests 1250 spoons. How many spoons is that?",
-            "expression": "7 × 1250",
-            "equation": "7 × 1250 =",
-            "answer": 8750,
-            "hint": "Use a times fact you know.",
-            "worked": "7 × 1250 = 8750. Seven kitchens of 1250 spoons."
+            "prompt": "The route beside the rail is 1480 centimetres long and the return route adds 935 centimetres. How long is the whole trip?",
+            "expression": "1480 + 935",
+            "equation": "1480 + 935 =",
+            "answer": 2415,
+            "hint": "Combine the amounts from both parts.",
+            "worked": "1480 + 935 = 2415. That gives 2415 centimetres."
           },
           {
             "plate": "reach",
-            "prompt": "A load of 9600 wooden spoons is shared equally among 8 shops. How many spoons does each shop get?",
-            "expression": "9600 ÷ 8",
-            "equation": "9600 ÷ 8 =",
-            "answer": 1200,
-            "hint": "Think of the matching times fact.",
-            "worked": "9600 ÷ 8 = 1200. Each shop gets the same number."
+            "prompt": "Of 1250 painted station tiles, the porch rail hides 468. How many are visible?",
+            "expression": "1250 − 468",
+            "equation": "1250 − 468 =",
+            "answer": 782,
+            "hint": "Take the smaller amount away from the total.",
+            "worked": "1250 − 468 = 782. That gives 782 tiles."
           },
           {
             "plate": "change",
-            "prompt": "A factory makes 1440 thermoses a day. How many thermoses is that in 6 days?",
-            "expression": "6 × 1440",
-            "equation": "6 × 1440 =",
-            "answer": 8640,
-            "hint": "Use a times fact you know.",
-            "worked": "6 × 1440 = 8640. Six days of 1440 thermoses."
+            "prompt": "The little one makes 8 sketches as the puff fades and uses 7 dots in each sketch. How many dots are there altogether?",
+            "expression": "8 × 7",
+            "equation": "8 × 7 =",
+            "answer": 56,
+            "hint": "Count equal groups to find the total.",
+            "worked": "8 × 7 = 56. That gives 56 dots."
           },
           {
             "plate": "change",
-            "prompt": "A factory has 7200 bottles, and 3685 have their air pumped out. How many are still waiting?",
-            "expression": "7200 − 3685",
-            "equation": "7200 − 3685 =",
-            "answer": 3515,
-            "hint": "Subtract each place, and regroup if needed.",
-            "worked": "7200 − 3685 = 3515. Take away the finished bottles."
+            "prompt": "There are 84 observation cards sorted equally into 7 stacks. How many cards are in each stack?",
+            "expression": "84 ÷ 7",
+            "equation": "84 ÷ 7 =",
+            "answer": 12,
+            "hint": "Share the total into equal groups.",
+            "worked": "84 ÷ 7 = 12. That gives 12 cards."
           },
           {
             "plate": "notice",
-            "prompt": "A science club tests 2475 mugs one month and 3650 the next. How many mugs is that?",
-            "expression": "2475 + 3650",
-            "equation": "2475 + 3650 =",
-            "answer": 6125,
-            "hint": "Add each place, and regroup if needed.",
-            "worked": "2475 + 3650 = 6125. Add both months of mugs."
+            "prompt": "The window station gets 1856 ticket stubs in the morning and 1329 in the afternoon. How many stubs does it get?",
+            "expression": "1856 + 1329",
+            "equation": "1856 + 1329 =",
+            "answer": 3185,
+            "hint": "Combine the amounts from both parts.",
+            "worked": "1856 + 1329 = 3185. That gives 3185 stubs."
           },
           {
             "plate": "notice",
-            "prompt": "A 5400-second test is split into 9 equal parts. How many seconds long is each part?",
-            "expression": "5400 ÷ 9",
-            "equation": "5400 ÷ 9 =",
-            "answer": 600,
-            "hint": "Think of the matching times fact.",
-            "worked": "5400 ÷ 9 = 600. Each part is the same length."
+            "prompt": "A roll has 4000 paper tickets for the window train. If the big one tears off 1874, how many remain?",
+            "expression": "4000 − 1874",
+            "equation": "4000 − 1874 =",
+            "answer": 2126,
+            "hint": "Take the smaller amount away from the total.",
+            "worked": "4000 − 1874 = 2126. That gives 2126 tickets."
           },
           {
             "plate": "return",
-            "prompt": "A warehouse holds 9000 stoppers, and 6275 go into thermoses. How many are left?",
-            "expression": "9000 − 6275",
-            "equation": "9000 − 6275 =",
-            "answer": 2725,
-            "hint": "Subtract each place, and regroup if needed.",
-            "worked": "9000 − 6275 = 2725. Take away the stoppers used."
+            "prompt": "In a drawing of the glass, 9 small squares each contain 9 beads. How many beads are in those squares?",
+            "expression": "9 × 9",
+            "equation": "9 × 9 =",
+            "answer": 81,
+            "hint": "Count equal groups to find the total.",
+            "worked": "9 × 9 = 81. That gives 81 beads."
           },
           {
             "plate": "return",
-            "prompt": "Each of 4 shelves holds 1875 shiny inner bottles. How many bottles is that?",
-            "expression": "4 × 1875",
-            "equation": "4 × 1875 =",
-            "answer": 7500,
-            "hint": "Use a times fact you know.",
-            "worked": "4 × 1875 = 7500. Four shelves of 1875 bottles."
+            "prompt": "The little one sorts 96 bead sketches equally onto 8 pages. How many sketches fit on each page?",
+            "expression": "96 ÷ 8",
+            "equation": "96 ÷ 8 =",
+            "answer": 12,
+            "hint": "Share the total into equal groups.",
+            "worked": "96 ÷ 8 = 12. That gives 12 sketches."
           },
           {
             "plate": "keep",
-            "prompt": "Each of 5 labs fills 1680 cold flasks. How many flasks is that?",
-            "expression": "5 × 1680",
-            "equation": "5 × 1680 =",
-            "answer": 8400,
-            "hint": "Use a times fact you know.",
-            "worked": "5 × 1680 = 8400. Five labs of 1680 flasks."
+            "prompt": "The two ends of the toy railway collect 2375 and 1286 fares. How many fares do the ends collect together?",
+            "expression": "2375 + 1286",
+            "equation": "2375 + 1286 =",
+            "answer": 3661,
+            "hint": "Combine the amounts from both parts.",
+            "worked": "2375 + 1286 = 3661. That gives 3661 fares."
           },
           {
             "plate": "keep",
-            "prompt": "A picnic company shares 8100 ice cubes equally among 10 coolers. How many cubes go in each?",
-            "expression": "8100 ÷ 10",
-            "equation": "8100 ÷ 10 =",
-            "answer": 810,
-            "hint": "Think of the matching times fact.",
-            "worked": "8100 ÷ 10 = 810. Each cooler gets the same number."
+            "prompt": "The station printer makes 5600 tickets for the toy train. If 2487 sell, how many are still available?",
+            "expression": "5600 − 2487",
+            "equation": "5600 − 2487 =",
+            "answer": 3113,
+            "hint": "Take the smaller amount away from the total.",
+            "worked": "5600 − 2487 = 3113. That gives 3113 tickets."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "quiz-cards"
+    "lab-page"
   ],
+  "labPage": {
+    "materials": [
+      "a cold window or a cool mirror",
+      "a pencil",
+      "paper for two quick sketches",
+      "a magnifying glass, if available"
+    ]
+  },
+  "poem": {
+    "title": "The Half-Inch Express",
+    "lines": [
+      "The puff pulled out at half past eight",
+      "and sailed across the hedge.",
+      "The wooden train had traveled half",
+      "an inch along the ledge.",
+      "",
+      "Big Wonderer huffed against the glass.",
+      "Warm breath met cold. A crowd",
+      "of tiny beads of water made",
+      "one engine-sized white cloud.",
+      "Little Wonderer eased the stack",
+      "beneath a bulging bead.",
+      "It wobbled, slipped. The engine drank",
+      "its cloud. “Hop in! Full speed!”",
+      "",
+      "Then off they rode along the track—",
+      "HIC-kety HIC-kety HIC-kety CLACK!"
+    ],
+    "drawing": {
+      "src": "assets/why-breath-makes-fog/poem.jpg",
+      "alt": "A loose black-ink sketch of the Wonderers watching a big drop slip down a window toward the chimney of a little wooden train."
+    }
+  },
   "quiz": {
-    "title": "Four looks at a thermos",
-    "intro": "Follow the heat from a mug to a thermos.",
+    "title": "Catch the cloud",
+    "intro": "Follow the water from the porch to the pane.",
     "questions": [
       {
-        "id": "gap",
-        "prompt": "Where is the vacuum?",
+        "id": "source",
+        "prompt": "What supplied the water in the puff?",
         "choices": [
-          "Between two walls",
-          "Inside the cocoa",
-          "In the cap"
+          "A warm breath",
+          "The wooden stack",
+          "The porch rail"
         ],
         "answerIndex": 0,
-        "answer": "In the thin gap between the inner and outer walls."
+        "answer": "Water from damp airways left the body with the breath."
       },
       {
-        "id": "empty",
-        "prompt": "Why does the gap help?",
+        "id": "light",
+        "prompt": "What scatters the light in the puff?",
         "choices": [
-          "It adds sugar",
-          "Heat can't cross it",
-          "It is heavy"
+          "The clear rail",
+          "Invisible water vapour",
+          "Tiny liquid droplets"
         ],
-        "answerIndex": 1,
-        "answer": "With almost nothing in the gap, heat cannot soak or ride across."
+        "answerIndex": 2,
+        "answer": "Tiny liquid drops scatter light in many directions, including toward your eyes."
       },
       {
-        "id": "outside",
-        "prompt": "Which felt warm outside?",
+        "id": "glass",
+        "prompt": "Why does the misty patch stay put?",
         "choices": [
-          "The thermos",
-          "The open mug",
-          "Neither one"
+          "The air stops moving",
+          "Drops cling to glass",
+          "The glass makes light"
         ],
         "answerIndex": 1,
-        "answer": "The open mug, because heat leaked out through its sides."
+        "answer": "The cool glass gives the drops a surface to cling to while the air moves on."
       },
       {
-        "id": "shiny",
-        "prompt": "Why are the walls shiny?",
+        "id": "clear",
+        "prompt": "Where does the water go as the pane dries?",
         "choices": [
-          "To look pretty",
-          "To bounce heat back",
-          "To stay clean"
+          "Into the wooden train",
+          "Back into the air",
+          "Inside the glass"
         ],
         "answerIndex": 1,
-        "answer": "Shiny walls bounce the invisible glow of heat back inside."
+        "answer": "As the drops evaporate, their water goes back into the air as vapour."
       }
     ]
   },
   "titleCard": {
     "eyebrow": "Wonder Daily",
-    "title": "The Cocoa That Stayed Hot",
-    "line": "Two cups of cocoa, two walls and a thin slice of nothing.",
+    "title": "A Puff for the Little Engine",
+    "line": "A wooden stack, a wandering puff and a window that catches a cloud.",
     "plate": "wake"
-  },
-  "poem": {
-    "title": "In Praise of Nothing",
-    "lines": [
-      "Some heroes swing a shining sword.",
-      "Some heroes wear a cape.",
-      "The hero in my thermos has",
-      "no color and no shape.",
-      "It isn’t air. It isn’t glass.",
-      "It isn’t cocoa steam.",
-      "It’s one thin slice of Nothing, slipped",
-      "inside a bottle’s seam.",
-      "",
-      "The heat inside keeps knocking, but",
-      "it gets no answer back,",
-      "since Nothing has no hands to pass",
-      "the warmth across the crack.",
-      "",
-      "At lunch I twist the cap and sip.",
-      "It’s hot! I yell, “Hooray!",
-      "Thank you, Nothing!” Nothing tries",
-      "to smile. (It can’t.) Okay."
-    ],
-    "drawing": {
-      "src": "assets/a-thermos/poem.jpg",
-      "alt": "A loose black-ink line drawing of a thermos standing in a drift of snow with its cap resting beside it, a thin curl of steam rising from the open neck and lots of white space."
-    }
   }
 }
