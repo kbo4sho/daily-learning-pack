@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T08:01:54.253Z",
-  "latest": "why-breath-makes-fog",
+  "generatedAt": "2026-12-15T17:40:25.891Z",
+  "latest": "how-walkie-talkies-work",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "how-walkie-talkies-work",
+      "date": "2026-12-15",
+      "topic": "how walkie talkies work",
+      "title": "How Does a Walkie Talkie Carry a Voice?",
+      "teaser": "One short hoot and one long one. How can a walkie talkie across the yard make the very same sounds?",
+      "href": "./days/how-walkie-talkies-work/",
+      "latest": true
+    },
     {
       "slug": "why-breath-makes-fog",
       "date": "2026-12-15",
@@ -11,7 +20,7 @@
       "title": "A Puff for the Little Engine",
       "teaser": "A wooden train seems to puff on a wintry porch. Follow the little cloud to find out where its water came from.",
       "href": "./days/why-breath-makes-fog/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "a-thermos",
