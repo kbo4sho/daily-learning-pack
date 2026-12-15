@@ -8,8 +8,8 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "why breath makes fog",
-        "why": "A toy engine and a cold window give your child two ways to trace the water in a breath, from invisible gas to visible drops and back.",
+        "topic": "how walkie talkies work",
+        "why": "Following a soft owl call from a tent to a porch helps your child tell sound waves from radio waves and figure out why a talk button needs a rest.",
         "date": "2026-12-15",
         "pdfs": [
           {
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/lab-page.pdf",
-            "label": "Table-top lab"
+            "href": "./today/pdf/quiz-cards.pdf",
+            "label": "Quiz cards"
           },
           {
-            "href": "./today/pdf/lab-page-key.pdf",
-            "label": "Grown-ups: table-top lab guide"
+            "href": "./today/pdf/quiz-cards-key.pdf",
+            "label": "Grown-ups: quiz cards answer key"
           }
         ]
       }

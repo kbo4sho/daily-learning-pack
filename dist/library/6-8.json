@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "how-walkie-talkies-work",
+      "band": "6-8",
+      "topic": "how walkie talkies work",
+      "why": "Following a soft owl call from a tent to a porch helps your child tell sound waves from radio waves and figure out why a talk button needs a rest.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "equal-groups",
+        "array"
+      ],
+      "date": "2026-12-15",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "why-breath-makes-fog",
       "band": "6-8",
       "topic": "why breath makes fog",
