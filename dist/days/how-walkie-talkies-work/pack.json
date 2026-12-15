@@ -1250,7 +1250,7 @@
       },
       {
         "id": "reply",
-        "prompt": "You finish a call but keep the talk button down. Why is the reply missing?",
+        "prompt": "Why is the reply missing while the talk button stays down?",
         "choices": [
           "The speaker needs light",
           "The radio is still sending",
