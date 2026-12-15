@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "a thermos",
-        "why": "Comparing a thermos with an open mug helps your child explain how an empty gap between two walls slows heat from escaping.",
-        "date": "2026-12-14",
+        "topic": "why breath makes fog",
+        "why": "A toy engine and a cold window give your child two ways to trace the water in a breath, from invisible gas to visible drops and back.",
+        "date": "2026-12-15",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/quiz-cards.pdf",
-            "label": "Quiz cards"
+            "href": "./today/pdf/lab-page.pdf",
+            "label": "Table-top lab"
           },
           {
-            "href": "./today/pdf/quiz-cards-key.pdf",
-            "label": "Grown-ups: quiz cards answer key"
+            "href": "./today/pdf/lab-page-key.pdf",
+            "label": "Grown-ups: table-top lab guide"
           }
         ]
       }

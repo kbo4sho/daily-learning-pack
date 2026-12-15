@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T05:22:35.648Z",
-  "latest": "a-thermos",
+  "generatedAt": "2026-12-15T08:01:54.253Z",
+  "latest": "why-breath-makes-fog",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "why-breath-makes-fog",
+      "date": "2026-12-15",
+      "topic": "why breath makes fog",
+      "title": "A Puff for the Little Engine",
+      "teaser": "A wooden train seems to puff on a wintry porch. Follow the little cloud to find out where its water came from.",
+      "href": "./days/why-breath-makes-fog/",
+      "latest": true
+    },
     {
       "slug": "a-thermos",
       "date": "2026-12-14",
@@ -11,7 +20,7 @@
       "title": "The Cocoa That Stayed Hot",
       "teaser": "Why does cocoa in a mug go cold in minutes while a thermos keeps it hot for hours? Meet the empty gap hiding between two walls.",
       "href": "./days/a-thermos/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "why-wool-shrinks-in-the-dryer",
