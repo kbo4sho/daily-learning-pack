@@ -1,30 +1,28 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "how-walkie-talkies-work",
-  "topic": "how walkie talkies work",
-  "why": "Following a soft owl call from a tent to a porch helps your child tell sound waves from radio waves and figure out why a talk button needs a rest.",
-  "teaser": "One short hoot and one long one. How can a walkie talkie across the yard make the very same sounds?",
+  "slug": "how-steam-engines-turn-wheels",
+  "topic": "how steam engines turn wheels",
+  "why": "Follow the energy from the firebox to the crank pin.",
+  "teaser": "One end of a metal bar travels in a straight line. The other goes in a circle. What gives both ends their push?",
   "aliases": [
-    "walkie talkie",
-    "walkie-talkies",
-    "two-way radios",
-    "radio waves",
-    "push to talk",
-    "FM radio",
-    "radio signals"
+    "steam locomotive",
+    "connecting rod",
+    "crank pin",
+    "piston",
+    "driving wheels"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "groups-and-arrays",
+  "mathTemplate": "compare-and-round",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "equal-groups",
-      "array"
+      "compare",
+      "round-ten"
     ],
     "format": "curiosity-day"
   },
@@ -33,60 +31,61 @@
     8
   ],
   "editionLabel": "Wonder Daily",
-  "wonderLabel": "From tent to porch",
-  "title": "How Does a Walkie Talkie Carry a Voice?",
-  "question": "How does a tiny speaker across the yard know just when to hoot?",
-  "idea": "A microphone turns sound into a changing electric signal. A radio wave carries the pattern across the yard. The other radio picks out that pattern and uses it to make fresh sound.",
+  "wonderLabel": "Inside the roundhouse",
+  "title": "How Does Coal Turn a Wheel?",
+  "question": "How can a shovel of coal turn a wheel, and what does the long bar do?",
+  "idea": "Heat from coal makes steam. Steam pushes a piston back and forth. A hinged bar carries each stroke to a pin set away from the middle of a wheel.",
   "curiosity": {
-    "intro": "A little owl call starts in a tent and comes out on a porch. What happens in the quiet space between two hoots?",
-    "carryForward": "Next time a message cuts out, think about the channel, the path between the radios and the thumb on the button.",
+    "intro": "A piston can only slide. A driving wheel must turn. Meet the bar with a different job at each end.",
+    "carryForward": "At the next railway crossing, picture the path of a pin near the edge of a wheel.",
     "questions": [
       {
-        "id": "wiggle",
+        "id": "heat",
         "plate": "reach",
-        "question": "How does a hoot get inside a walkie talkie?",
-        "notice": "Compare the holes on the radio beside the dry leaf. Which one sits all by itself?",
-        "say": "A hoot makes waves of little pushes and pulls in the air. They reach a thin, flexible part of the microphone and shake it back and forth. The microphone turns that motion into a changing electric signal. A tiny pause between hoots leaves a quiet spot in the signal, too.",
-        "try": "Rest two fingertips lightly on your throat. Hum once, pause, then hum longer. When do you feel a buzz? The air carries vibrations from your voice to a microphone."
+        "question": "How does heat get from coal to water?",
+        "notice": "Find the coal shovel.",
+        "say": "In your model, the plate spins freely on its center brad, the axle. The fireman shovels coal onto a grate. Air feeds the fire. Hot gases flow through boiler tubes and heat the water around them until it boils. Steam needs far more room than liquid water. Trapped steam presses on every surface.",
+        "try": "An adult makes all holes and fits all brads. Pin a paper plate loosely at its center to the right side of a wide card base."
       },
       {
-        "id": "ride",
+        "id": "stroke",
         "plate": "change",
-        "question": "How can a wave carry a pause?",
-        "notice": "Find the antenna against the sky. Follow the gap from its tip to the porch. What can you see crossing that gap?",
-        "say": "In this kind of radio, the transmitter makes a steady electrical wave, the carrier. Its frequency is how many times it repeats each second. The voice signal shifts that frequency a little above and below its usual rate. This is frequency modulation, or FM. In a quiet pause it settles near its usual rate. Keep the button down and the antenna keeps sending. The radio wave travels at the speed of light, even during the pause.",
-        "try": "Tap a steady beat. Speed up a bit, slow down a bit, then return to steady taps. Which part could stand for the pause? Your tapping models the changing rhythm of the carrier."
+        "question": "What pushes the piston back?",
+        "notice": "Find the space on each side.",
+        "say": "The model strip swings on both brads. Only the axle pierces the base. Start with a long, untrimmed slider. The throttle admits steam. A valve feeds one piston side and vents the other, then swaps sides. Exhaust chuffs up the chimney, drawing air through the fire.",
+        "try": "Space strip holes farther apart than center and rim pins. Pin one near the rim and one to the stiff card slider tip."
       },
       {
-        "id": "tune",
+        "id": "crank",
         "plate": "notice",
-        "question": "What if other waves reach the porch, too?",
-        "notice": "Look back toward the tent from the porch. Is there a wire to guide the right message into this radio?",
-        "say": "The antenna picks up a little energy from many radio waves. A channel sets a small range of frequencies. Inside, the receiver tunes in to that range. It follows the little shifts in frequency to recover the voice signal. Engineers call this step demodulation. A thick wall or a hill can weaken a signal until the receiver has trouble picking it out.",
-        "try": "Sketch the two radios. Draw a hill between them on a second sketch. On which trip might the call break up? Mark a spot where you could move one radio to give it a clearer path."
+        "question": "What does the connecting bar do?",
+        "notice": "Find the crank pin.",
+        "say": "The piston rod slides a block called the crosshead along guides. The connecting rod hinges on that block and on a crank pin set away from the axle. Like your foot on a bike pedal, the rod can give the wheel a twist. One end slides while the other circles. Coupling rods join matching pins on the driving wheels.",
+        "try": "Aim the slider through the axle. Hold two paper loops over it for a full turn. Tape them down if both guide it throughout."
       },
       {
-        "id": "listen",
+        "id": "start",
         "plate": "return",
-        "question": "Why does a thumb matter so much?",
-        "notice": "Find the round cluster of holes and the button on the right. Which could keep a reply from getting through?",
-        "say": "The recovered signal makes the speaker vibrate, setting up fresh sound waves in the air. These walkie talkies work one way at a time. That is called half-duplex. Holding the talk button keeps your radio sending, even when you stop talking. Saying \"over\" gives your friend a cue. Releasing the button lets your radio listen.",
-        "try": "With a partner, hold the button and send a short hoot, then a long one. Say \"over\" and let go. Can your partner send them back in reverse order? Without radios, use a closed fist for sending and an open hand for listening."
+        "question": "What if the push points at the axle?",
+        "notice": "Find the center pin and rim pin.",
+        "say": "Turn until the tail sticks out least. Mark and trim just past the far loop. When the rod points through the axle, a push there gives no twist. That spot is dead center. A two-cylinder locomotive has its cranks set a quarter turn apart. If one side stops at dead center, its partner still has a good angle to start the wheel.",
+        "try": "Turn until the rim pin is between the slider and the center pin. Push the slider gently. Nudge the rim and push again."
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/how-walkie-talkies-work/01-wake.jpg",
-      "original": "assets/how-walkie-talkies-work/01-wake.png",
-      "title": "Two radios at dusk",
-      "alt": "Big Wonderer crouches as Little Wonderer kneels and reaches for one of two blue-grey walkie talkies on a striped blanket at the tent opening.",
-      "caption": "Two radios on a striped blanket. One will stay at the tent and the other will go to the porch across the yard.",
-      "foldSrc": "assets/how-walkie-talkies-work/01-wake-fold.jpg",
+      "src": "assets/how-steam-engines-turn-wheels/01-wake.jpg",
+      "original": "assets/how-steam-engines-turn-wheels/01-wake.png",
+      "title": "The silent engine",
+      "alt": "Little Wonderer points at coal on a bench while Big Wonderer crouches nearby. The round front of the locomotive rises behind them.",
+      "caption": "A coal-fired locomotive gets a turn from a part that travels straight.",
+      "foldSrc": "assets/how-steam-engines-turn-wheels/01-wake-fold.jpg",
+      "wonderers": true,
       "characterReview": {
         "reference": "07-characters.png",
-        "sha256": "e06ab9c1b932d778cfccd2995a3da13613b84a0e53b2fbd07ecf90ef703d8b33",
+        "sha256": "14aabde7a9095bcfdcca827a7d850d558058e7b97bb6992f832e3e580ef2a60f",
         "warmCream": true,
         "noMouthOrBlush": true,
         "flushEarNubs": true,
@@ -98,59 +97,56 @@
     },
     {
       "id": "reach",
-      "src": "assets/how-walkie-talkies-work/02-reach.jpg",
-      "original": "assets/how-walkie-talkies-work/02-reach.png",
-      "title": "Close to the microphone",
-      "alt": "A blue-grey walkie talkie leans on a striped blanket beside a dry leaf. One small hole sits below a cluster of holes.",
-      "caption": "On this radio the single hole below the cluster lets sound reach the microphone. The cluster is over the speaker.",
-      "foldSrc": "assets/how-walkie-talkies-work/02-reach-fold.jpg"
+      "src": "assets/how-steam-engines-turn-wheels/02-reach.jpg",
+      "original": "assets/how-steam-engines-turn-wheels/02-reach.png",
+      "title": "A shovel of coal",
+      "alt": "A steel shovel and pieces of coal rest beside the open firehole. The iron firebox door is swung aside.",
+      "caption": "The shovel feeds the fire. Heat crosses metal tube walls on its way to the water.",
+      "foldSrc": "assets/how-steam-engines-turn-wheels/02-reach-fold.jpg",
+      "wonderers": false
     },
     {
       "id": "change",
-      "src": "assets/how-walkie-talkies-work/03-change.jpg",
-      "original": "assets/how-walkie-talkies-work/03-change.png",
-      "title": "Across the gap",
-      "alt": "A dark antenna rises at the left edge of the tent opening. A lit window looks out over the porch across the lawn.",
-      "caption": "The antenna sends out radio waves. The pattern of a voice can travel on them even when the voice itself is too soft to hear across the yard.",
-      "foldSrc": "assets/how-walkie-talkies-work/03-change-fold.jpg",
-      "video": {
-        "focus": {
-          "x": 0.4,
-          "y": 0.48,
-          "w": 0.5,
-          "h": 0.5
-        }
-      }
+      "src": "assets/how-steam-engines-turn-wheels/03-change.jpg",
+      "original": "assets/how-steam-engines-turn-wheels/03-change.png",
+      "title": "A push on each face",
+      "alt": "A cutaway cylinder on a shelf shows the two sides of a snug disk. Its piston rod runs straight out through the right end cover.",
+      "caption": "The piston divides the cylinder into two spaces. Steam pushes each face in turn.",
+      "foldSrc": "assets/how-steam-engines-turn-wheels/03-change-fold.jpg",
+      "wonderers": false
     },
     {
       "id": "notice",
-      "src": "assets/how-walkie-talkies-work/04-notice.jpg",
-      "original": "assets/how-walkie-talkies-work/04-notice.png",
-      "title": "Looking back",
-      "alt": "A walkie talkie stands between fallen leaves on the wooden porch rail. Across the grass, a striped blanket peeks out of the tent.",
-      "caption": "The porch radio picks out the channel the friends chose. Other people using that channel may hear the hoots, too.",
-      "foldSrc": "assets/how-walkie-talkies-work/04-notice-fold.jpg"
+      "src": "assets/how-steam-engines-turn-wheels/04-notice.jpg",
+      "original": "assets/how-steam-engines-turn-wheels/04-notice.png",
+      "title": "A pin away from home",
+      "alt": "The connecting rod rises from a guided block to a pin above the first axle. A level coupling rod joins that pin to a matching pin on the next wheel.",
+      "caption": "One end of the long bar slides straight. Its other end rides around with the wheel.",
+      "foldSrc": "assets/how-steam-engines-turn-wheels/04-notice-fold.jpg",
+      "wonderers": false
     },
     {
       "id": "return",
-      "src": "assets/how-walkie-talkies-work/05-return.jpg",
-      "original": "assets/how-walkie-talkies-work/05-return.png",
-      "title": "Behind the grille",
-      "alt": "A walkie talkie stands on a wooden rail. Its round group of speaker holes and gold button on the right are in focus, with the tent and porch beyond.",
-      "caption": "Behind the grille, a speaker moves the air to make new sound. The talk button lets the friends swap jobs.",
-      "foldSrc": "assets/how-walkie-talkies-work/05-return-fold.jpg"
+      "src": "assets/how-steam-engines-turn-wheels/05-return.jpg",
+      "original": "assets/how-steam-engines-turn-wheels/05-return.png",
+      "title": "The stubborn spot",
+      "alt": "Two paper loops guide a blue-gray slider. An ivory strip joins its tip to the upper pin of a white paper plate. The center pin is bare.",
+      "caption": "The blue slider travels straight while the rim pin circles the axle.",
+      "foldSrc": "assets/how-steam-engines-turn-wheels/05-return-fold.jpg",
+      "wonderers": false
     },
     {
       "id": "keep",
-      "src": "assets/how-walkie-talkies-work/06-keep.jpg",
-      "original": "assets/how-walkie-talkies-work/06-keep.png",
-      "title": "Under one roof",
-      "alt": "The Wonderers lean together on the striped blanket inside the tent. The two walkie talkies rest side by side on the right.",
-      "caption": "From here each friend can hear the other directly. No need to take turns with the button now.",
-      "foldSrc": "assets/how-walkie-talkies-work/06-keep-fold.jpg",
+      "src": "assets/how-steam-engines-turn-wheels/06-keep.jpg",
+      "original": "assets/how-steam-engines-turn-wheels/06-keep.png",
+      "title": "A turn to spare",
+      "alt": "Both friends share a low wooden bench. The little one holds a small blank ticket, ready for the ride.",
+      "caption": "A straight stroke and a turn make a good clue for a silent guessing game.",
+      "foldSrc": "assets/how-steam-engines-turn-wheels/06-keep-fold.jpg",
+      "wonderers": true,
       "characterReview": {
         "reference": "07-characters.png",
-        "sha256": "b26ef7a4acda7c7c9637e6501fbd96877a32bd2dc5a727e39c44616931a18495",
+        "sha256": "b5b421a4622638f1039cd8883eb1c891c4b7bbf17a6fb706f64a8d00f6f8b72e",
         "warmCream": true,
         "noMouthOrBlush": true,
         "flushEarNubs": true,
@@ -162,360 +158,380 @@
     }
   ],
   "reading": {
-    "title": "Where the Hoot Goes",
+    "title": "Two ends of one bar",
     "coverPlate": "wake",
-    "coverText": "A short hoot. A long hoot. Follow the quietest owl in the yard.",
-    "parentNote": "Invite a soft owl call, then follow its pattern from one radio to the other. Pointing, speech and dictation all count.",
+    "coverText": "Follow the heat until you find a straight push. Then follow the push around a bend.",
+    "parentNote": "Use a finger for the straight stroke and another for the circle. Welcome pointing, speech and dictation.",
     "foldableShape": "story",
-    "foldableTitle": "Knock, Knock. Over!",
+    "foldableTitle": "No Words, Just Wheels",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "A call at dusk",
-        "passage": "Beside the tent, Little Wonderer tries an owl call. One short hoot, a pause, then a long one. Can Big Wonderer hear that pattern from the porch even if the call is very soft? Each friend takes a walkie talkie.",
-        "prompt": "What would count as a perfect copy of the call?",
+        "title": "The silent engine",
+        "passage": "At the roundhouse, Little Wonderer points a mitten toward a lump of coal. Big Wonderer crouches beside the bench. Somewhere between this black lump and the wheels of the locomotive, a straight push becomes a turn. Where could that happen?",
+        "prompt": "Where would you look for a straight push?",
         "foldable": {
-          "heading": "A long knock",
-          "body": "At dusk, Little Wonderer wanted to make Big Wonderer laugh all the way across the yard. A knock-knock joke by radio might do it."
+          "heading": "No words allowed",
+          "body": "That morning at the roundhouse, Little Wonderer had a game for Big Wonderer. Guess the machine! Only the guesser could talk."
         }
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "A shake inside the case",
-        "passage": "The little one holds down the talk button and hoots softly. Sound waves in the air wiggle a thin part inside the microphone. The microphone turns those wiggles into a changing electric signal. It has a short burst, a pause and a longer burst.",
-        "prompt": "How does the signal show the gap between hoots?",
+        "title": "A shovel of coal",
+        "passage": "The fireman shovels coal onto a grate inside the firebox. Air slips up through the grate to feed the fire. Hot gases rush down tubes through a tank called the boiler. Water around the tubes takes in heat through the metal walls and starts to boil.",
+        "prompt": "What flows inside the boiler tubes?",
         "foldable": {
-          "heading": "Two stations",
-          "body": "Off went the big one to the porch. The little one nestled into the blanket, pressed the radio button and called, \"Knock, knock. Over!\""
+          "heading": "A scoop of trouble",
+          "body": "The little one dug an invisible shovel into a heap and tossed a load over one shoulder. A gardener? Oh dear."
         }
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "A ride on a wave",
-        "passage": "Inside this walkie talkie, the transmitter makes a steady wave called a carrier. The voice signal nudges its rhythm a little faster and slower. The antenna sends out an invisible radio wave with those changes. It crosses the yard at the speed of light.",
-        "prompt": "What carries the pattern across the yard?",
+        "title": "A push on each face",
+        "passage": "Water takes up far more room as steam than as liquid. Trapped in the boiler, steam presses hard in every direction. The driver opens the throttle to let steam reach the cylinder. A sliding valve sends it to one face of the piston, then the other. Even the trip back gets a push.",
+        "prompt": "What sends steam to the other face?",
         "foldable": {
-          "heading": "Anybody home?",
-          "body": "No answer. Still squeezing the button, the little one tried two louder knocks. Then a whole woodpeckerful."
+          "heading": "A second guess",
+          "body": "Arms tucked in, one elbow went out and came back in. The big one gave it some thought. A very small saw?"
         }
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "The porch end",
-        "passage": "The porch antenna picks up a tiny part of the wave. Lots of radio waves can reach it at once. The receiver inside selects a narrow range of frequencies, or rates of vibration. Both friends chose the same channel, so the receiver knows where to listen.",
-        "prompt": "Why did the friends choose the same channel?",
+        "title": "A pin away from home",
+        "passage": "The piston rod slides a block called a crosshead along guides. A longer bar, the connecting rod, can swing at both ends. It joins the crosshead to a crank pin set away from the axle. As one end slides straight, the pin at the other end circles the axle. A coupling rod links the driving wheels so they turn in step.",
+        "prompt": "Which end of the bar goes in a circle?",
         "foldable": {
-          "heading": "A small mutter",
-          "body": "On the porch, the big one heard every last peck. Then the radio carried a tiny mutter. \"Oh! My thumb!\""
+          "heading": "Around the bend",
+          "body": "One fist slid out again. This time the other hand followed a wide circle, as if the two hands had a secret between them."
         }
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "A second pair of hoots",
-        "passage": "The receiver follows the changes in the wave to get the voice signal back. With power from the battery, the radio makes that signal strong enough to move a little speaker. The speaker pushes and pulls the air. A short hoot and a long one sound on the porch!",
-        "prompt": "Where does the air start moving to make the new hoots?",
+        "title": "The stubborn spot",
+        "passage": "The paper wheel from the lab can get stuck in a surprising spot. Turn until the rim pin is between the slider and the center pin. Push the slider. The push aims straight through the axle, with no twist to start the turn. This spot is called dead center. Give the rim a nudge and try the slider again.",
+        "prompt": "When does a push give the wheel no twist?",
         "foldable": {
-          "heading": "At last",
-          "body": "The little one let go of the button. Back came a voice. \"Who's there? Over.\" They took turns. \"Owl. Over.\" \"Owl who? Over.\""
+          "heading": "One more clue",
+          "body": "At the worktable the little one gave the card slider a shove. The paper wheel spun. The big one sat up very straight."
         }
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "A pause for a friend",
-        "passage": "To get an answer, the little one says \"over\" and lets go of the button. Saying the word tells a friend to take a turn. Letting go switches the radio from sending to listening. Before the two meet back at the tent, the reply arrives. A long hoot, then a short one!",
-        "prompt": "What did the big one change about the order of the hoots?",
+        "title": "A turn to spare",
+        "passage": "A locomotive with two cylinders has a helper on its far side. Its two crank pins sit a quarter turn apart. If one side stops at dead center, the other can still give a turning push. Each time used steam blasts up the chimney, it makes a chuff and draws fresh air through the fire.",
+        "prompt": "Why can the far side help at a stop?",
         "foldable": {
-          "heading": "Room for two",
-          "body": "\"Owl scoot over!\" A laugh came through the radio. Then it came through the tent flap. Half the blanket was warm and waiting."
+          "heading": "Ticket, please",
+          "body": "Chuff! The guesser had become a whole locomotive. One small ticket, one long bench, and two friends on the loudest quiet ride in town."
         }
       }
     ],
     "words": [
       {
-        "word": "microphone",
-        "meaning": "a part that changes sound into an electric signal"
+        "word": "boiler",
+        "meaning": "a closed tank where heat turns water into steam"
       },
       {
-        "word": "signal",
-        "meaning": "a changing pattern that carries a message"
+        "word": "pressure",
+        "meaning": "how hard something pushes on each bit of a surface"
       },
       {
-        "word": "carrier",
-        "meaning": "a wave that can be changed to carry a signal"
+        "word": "piston",
+        "meaning": "a snug sliding part that steam can push"
       },
       {
-        "word": "antenna",
-        "meaning": "the part that sends out or picks up radio waves"
+        "word": "crosshead",
+        "meaning": "a guided block joining the piston rod to the connecting rod"
       },
       {
-        "word": "channel",
-        "meaning": "a setting that tells a radio which frequencies to use"
+        "word": "crank pin",
+        "meaning": "a pin away from the axle where a rod can turn the wheel"
       },
       {
-        "word": "receiver",
-        "meaning": "the part that selects a radio signal and gets the message out"
+        "word": "coupling rod",
+        "meaning": "a bar that links driving wheels to turn in step"
       }
     ],
     "questions": [
-      "What does the microphone change sound into?",
-      "What kind of wave travels from antenna to antenna?",
-      "Which part makes new sound on the porch?",
-      "Why must the little one let go to hear a reply?"
+      "Where does the water touch the hot tubes?",
+      "Why does the piston get a push on its way back?",
+      "What path does the crank pin take?",
+      "What gives a stopped engine a second chance to turn?"
     ],
     "yourTurn": {
-      "title": "Send a different call",
-      "prompt": "Make up a call with a pause. Sketch or tell what happens at each end of its trip.",
-      "example": "Two quick chirps shake the microphone. A radio wave carries the pattern. The speaker makes two quick chirps."
+      "title": "One bar, two paths",
+      "prompt": "Trace the path of each end of the bar.",
+      "example": "One end slides straight. The wheel end makes a circle."
     }
   },
   "math": {
-    "title": "The radio camp count",
+    "title": "Counts in the roundhouse",
     "plate": "wake",
-    "intro": "Use the made-up counts for a radio game at camp. Draw marks or move counters to help.",
-    "eyebrow": "TWELVE CAMP COUNTS",
-    "actionLabel": "Find each count",
+    "intro": "These railway counts are made up for practice. For a comparison, choose the sign and record the greater count, or the shared count for a tie.",
+    "eyebrow": "ROUNDHOUSE COUNTS",
+    "actionLabel": "Compare or round",
     "tasks": [
       {
-        "skill": "equal-groups",
-        "rows": 2,
-        "columns": 3,
-        "prompt": "Each of 2 owl calls has 3 hoots. How many hoots sound in all?",
-        "equation": "3 + 3 =",
-        "hint": "Add 3 for each call. Try 3 + 3.",
-        "answer": 6,
-        "worked": "3 + 3 = 6. Count 3 hoots per call.",
+        "skill": "compare",
+        "operands": [
+          37,
+          73
+        ],
+        "symbol": "<",
+        "prompt": "One window sold 37 tickets. One sold 73. Which sign fits?",
+        "equation": "37 ○ 73",
+        "hint": "Look at the tens before the ones.",
+        "answer": 73,
+        "worked": "37 < 73. The greater count is 73.",
         "plate": "wake",
         "label": "TASK 1"
       },
       {
-        "skill": "array",
-        "rows": 3,
-        "columns": 2,
-        "prompt": "The camp shelf has 3 rows of radios, 2 in each row. How many radios are there?",
-        "equation": "2 + 2 + 2 =",
-        "hint": "Add 2 for each row. Try 2 + 2 + 2.",
-        "answer": 6,
-        "worked": "2 + 2 + 2 = 6. Count 2 radios per row.",
+        "skill": "round-ten",
+        "operands": [
+          46
+        ],
+        "prompt": "A drawer holds 46 tickets. About how many to the nearest ten?",
+        "equation": "46 → nearest ten: ___",
+        "hint": "Place 46 between 40 and 50. A halfway count rounds up.",
+        "answer": 50,
+        "worked": "46 rounds to 50. The closest ten is 50.",
         "plate": "wake",
         "label": "TASK 2"
       },
       {
-        "skill": "equal-groups",
-        "rows": 4,
-        "columns": 2,
-        "prompt": "On each of 4 turns the caller makes 2 taps. How many taps in all?",
-        "equation": "2 + 2 + 2 + 2 =",
-        "hint": "Add 2 for each turn. Try 2 + 2 + 2 + 2.",
-        "answer": 8,
-        "worked": "2 + 2 + 2 + 2 = 8. Count 2 taps per turn.",
+        "skill": "compare",
+        "operands": [
+          52,
+          49
+        ],
+        "symbol": ">",
+        "prompt": "Two shifts log 52 and 49 scoops of coal. Which sign fits?",
+        "equation": "52 ○ 49",
+        "hint": "Look at the tens before the ones.",
+        "answer": 52,
+        "worked": "52 > 49. The greater count is 52.",
         "plate": "reach",
         "label": "TASK 3"
       },
       {
-        "skill": "array",
-        "rows": 2,
-        "columns": 5,
-        "prompt": "A sketch of a speaker grille has 2 rows of 5 holes each. How many holes are drawn?",
-        "equation": "5 + 5 =",
-        "hint": "Add 5 for each row. Try 5 + 5.",
-        "answer": 10,
-        "worked": "5 + 5 = 10. Count 5 holes per row.",
+        "skill": "round-ten",
+        "operands": [
+          65
+        ],
+        "prompt": "A tally shows 65 scoops. What is that to the nearest ten?",
+        "equation": "65 → nearest ten: ___",
+        "hint": "Place 65 between 60 and 70. A halfway count rounds up.",
+        "answer": 70,
+        "worked": "65 rounds to 70. It is halfway, so use the higher ten.",
         "plate": "reach",
         "label": "TASK 4"
       },
       {
-        "skill": "equal-groups",
-        "rows": 3,
-        "columns": 4,
-        "prompt": "Each of 3 radio messages has 4 words. How many words go across the yard?",
-        "equation": "4 + 4 + 4 =",
-        "hint": "Add 4 for each message. Try 4 + 4 + 4.",
-        "answer": 12,
-        "worked": "4 + 4 + 4 = 12. Count 4 words per message.",
+        "skill": "compare",
+        "operands": [
+          68,
+          68
+        ],
+        "symbol": "=",
+        "prompt": "Both sound clips have 68 chuffs. Which sign goes between the counts?",
+        "equation": "68 ○ 68",
+        "hint": "Both counts have the same tens. Compare the ones.",
+        "answer": 68,
+        "worked": "68 = 68. Both counts are 68.",
         "plate": "change",
         "label": "TASK 5"
       },
       {
-        "skill": "array",
-        "rows": 5,
-        "columns": 3,
-        "prompt": "A camp map shows 5 rows of tents with 3 tents in each row. How many tents are marked?",
-        "equation": "3 + 3 + 3 + 3 + 3 =",
-        "hint": "Add 3 for each row. Try 3 + 3 + 3 + 3 + 3.",
-        "answer": 15,
-        "worked": "3 + 3 + 3 + 3 + 3 = 15. Count 3 tents per row.",
+        "skill": "round-ten",
+        "operands": [
+          82
+        ],
+        "prompt": "You tally 82 chuffs. What is the count to the nearest ten?",
+        "equation": "82 → nearest ten: ___",
+        "hint": "Place 82 between 80 and 90. A halfway count rounds up.",
+        "answer": 80,
+        "worked": "82 rounds to 80. The closest ten is 80.",
         "plate": "change",
         "label": "TASK 6"
       },
       {
-        "skill": "equal-groups",
-        "rows": 2,
-        "columns": 4,
-        "prompt": "Each of 2 porch teams sends 4 replies. How many replies do they send in all?",
-        "equation": "4 + 4 =",
-        "hint": "Add 4 for each team. Try 4 + 4.",
-        "answer": 8,
-        "worked": "4 + 4 = 8. Count 4 replies per team.",
+        "skill": "compare",
+        "operands": [
+          74,
+          71
+        ],
+        "symbol": ">",
+        "prompt": "Two test wheels turn 74 and 71 times. Which sign compares them?",
+        "equation": "74 ○ 71",
+        "hint": "Both counts have the same tens. Compare the ones.",
+        "answer": 74,
+        "worked": "74 > 71. The greater count is 74.",
         "plate": "notice",
         "label": "TASK 7"
       },
       {
-        "skill": "array",
-        "rows": 4,
-        "columns": 4,
-        "prompt": "A game board has 4 rows of 4 channel cards each. How many cards are on the board?",
-        "equation": "4 + 4 + 4 + 4 =",
-        "hint": "Add 4 for each row. Try 4 + 4 + 4 + 4.",
-        "answer": 16,
-        "worked": "4 + 4 + 4 + 4 = 16. Count 4 cards per row.",
+        "skill": "round-ten",
+        "operands": [
+          98
+        ],
+        "prompt": "A wheel makes 98 turns. About how many to the nearest ten?",
+        "equation": "98 → nearest ten: ___",
+        "hint": "Place 98 between 90 and 100. A halfway count rounds up.",
+        "answer": 100,
+        "worked": "98 rounds to 100. The closest ten is 100.",
         "plate": "notice",
         "label": "TASK 8"
       },
       {
-        "skill": "equal-groups",
-        "rows": 5,
-        "columns": 2,
-        "prompt": "In each of 5 rounds the speaker plays 2 chirps. How many chirps play?",
-        "equation": "2 + 2 + 2 + 2 + 2 =",
-        "hint": "Add 2 for each round. Try 2 + 2 + 2 + 2 + 2.",
-        "answer": 10,
-        "worked": "2 + 2 + 2 + 2 + 2 = 10. Count 2 chirps per round.",
+        "skill": "compare",
+        "operands": [
+          29,
+          32
+        ],
+        "symbol": "<",
+        "prompt": "Two bins hold 29 and 32 paper wheels. Which sign fits?",
+        "equation": "29 ○ 32",
+        "hint": "Look at the tens before the ones.",
+        "answer": 32,
+        "worked": "29 < 32. The greater count is 32.",
         "plate": "return",
         "label": "TASK 9"
       },
       {
-        "skill": "array",
-        "rows": 3,
-        "columns": 5,
-        "prompt": "The listener draws 3 rows of 5 dots each to record calls. How many dots are there?",
-        "equation": "5 + 5 + 5 =",
-        "hint": "Add 5 for each row. Try 5 + 5 + 5.",
-        "answer": 15,
-        "worked": "5 + 5 + 5 = 15. Count 5 dots per row.",
+        "skill": "round-ten",
+        "operands": [
+          34
+        ],
+        "prompt": "The craft table has 34 paper wheels. What is that to the nearest ten?",
+        "equation": "34 → nearest ten: ___",
+        "hint": "Place 34 between 30 and 40. A halfway count rounds up.",
+        "answer": 30,
+        "worked": "34 rounds to 30. The closest ten is 30.",
         "plate": "return",
         "label": "TASK 10"
       },
       {
-        "skill": "equal-groups",
-        "rows": 4,
-        "columns": 5,
-        "prompt": "Each of 4 radio jokes gets 5 giggles. How many giggles in all?",
-        "equation": "5 + 5 + 5 + 5 =",
-        "hint": "Add 5 for each joke. Try 5 + 5 + 5 + 5.",
-        "answer": 20,
-        "worked": "5 + 5 + 5 + 5 = 20. Count 5 giggles per joke.",
+        "skill": "compare",
+        "operands": [
+          90,
+          89
+        ],
+        "symbol": ">",
+        "prompt": "Two rows of benches seat 90 and 89 riders. Which sign fits?",
+        "equation": "90 ○ 89",
+        "hint": "Look at the tens before the ones.",
+        "answer": 90,
+        "worked": "90 > 89. The greater count is 90.",
         "plate": "keep",
         "label": "TASK 11"
       },
       {
-        "skill": "array",
-        "rows": 5,
-        "columns": 5,
-        "prompt": "A new blanket design has 5 rows of 5 patches each. How many patches are in the design?",
-        "equation": "5 + 5 + 5 + 5 + 5 =",
-        "hint": "Add 5 for each row. Try 5 + 5 + 5 + 5 + 5.",
-        "answer": 25,
-        "worked": "5 + 5 + 5 + 5 + 5 = 25. Count 5 patches per row.",
+        "skill": "round-ten",
+        "operands": [
+          51
+        ],
+        "prompt": "A coach has 51 seats. About how many to the nearest ten?",
+        "equation": "51 → nearest ten: ___",
+        "hint": "Place 51 between 50 and 60. A halfway count rounds up.",
+        "answer": 50,
+        "worked": "51 rounds to 50. The closest ten is 50.",
         "plate": "keep",
         "label": "TASK 12"
       }
     ],
-    "extension": "Choose a call and tap out its groups. Where would you pause?",
-    "printNote": "The game counts are made up. Use the numbers in each question.",
-    "parentNote": "Make equal groups with counters or sketch rows. Invite a spoken explanation before writing a sum.",
-    "answerKeyIntro": "Count once for each group or row."
+    "extension": "Find a count halfway between two tens. Which ten wins?",
+    "printNote": "Write the completed comparison in the work box. Give the greater count, or the shared count for a tie. The counts are made up for practice.",
+    "parentNote": "Invite the child to mark two nearby tens on a number line.",
+    "answerKeyIntro": "Railway counts in order"
   },
   "writing": {
-    "title": "Give a hoot a way home",
-    "intro": "A hoot reaches the porch. Send a reply to the tent. Say it, draw it or write it.",
+    "title": "Give the bar a voice",
+    "intro": "Tell a wheel what each end of its bar does.",
     "plateIds": [
-      "return",
       "change",
-      "wake"
+      "notice",
+      "return"
     ],
-    "draw": "Draw a radio at each end of the yard. Add an arrow for the reply and label what crosses the gap.",
-    "starter": "The reply starts on the porch when",
+    "draw": "Draw a line for one end and a loop for the other.",
+    "starter": "At one end I",
     "frames": [
       {
-        "plate": "return",
-        "start": "To send a reply, I",
-        "hint": "what does your thumb do first?"
-      },
-      {
         "plate": "change",
-        "start": "Between the two antennas",
-        "hint": "what kind of wave carries the call?"
+        "start": "Inside the cylinder",
+        "hint": "What pushes the piston?"
       },
       {
-        "plate": "wake",
-        "start": "Back at the tent I hear",
-        "hint": "which part makes the sound?"
+        "plate": "notice",
+        "start": "At my wheel end",
+        "hint": "Where does the pin go?"
+      },
+      {
+        "plate": "return",
+        "start": "I get stuck when",
+        "hint": "Which way does the push point?"
       }
     ],
     "words": [
-      "microphone",
-      "signal",
-      "antenna",
-      "radio wave",
-      "speaker",
+      "slide",
+      "swing",
+      "axle",
+      "pin",
+      "circle",
       "because"
     ],
-    "check": "Does your reply travel from the porch back to the tent?",
-    "parentNote": "Accept speech, a labelled sketch or dictation. Ask which radio is listening when the other sends."
+    "check": "Could someone trace both paths from your words?",
+    "parentNote": "A spoken answer or a sketch with two arrows can tell the whole story."
   },
   "answers": [
     {
       "label": "Reading 1",
-      "text": "A changing electric signal that follows the sound."
+      "text": "Water touches the outside walls of the hot tubes."
     },
     {
       "label": "Reading 2",
-      "text": "A radio wave carries the pattern."
+      "text": "The valve admits fresh steam at the opposite face."
     },
     {
       "label": "Reading 3",
-      "text": "The speaker moves air to make new sound."
+      "text": "The crank pin circles the axle."
     },
     {
       "label": "Reading 4",
-      "text": "While the button is down the radio sends. Releasing it lets the radio listen."
+      "text": "The two sides are a quarter turn apart. One can turn the wheel when the other is at dead center."
     },
     {
       "label": "Math - all",
-      "text": "6, 6, 8, 10, 12, 15, 8, 16, 10, 15, 20, 25."
+      "text": "73, 50, 52, 70, 68, 80, 74, 100, 32, 30, 90, 50."
     },
     {
       "label": "Writing",
-      "text": "A radio wave carries the reply from the porch. The tent radio listens. Its speaker makes sound."
+      "text": "The crosshead end slides straight. The wheel end circles the axle."
     }
   ],
-  "parentGuidance": "A closed fist and an open hand can stand in for the talk button. With real radios, help match channels and any codes, follow the manual and use only made-up calls. Others may hear them. Welcome drawing, speech or dictation.",
+  "parentGuidance": "A grown-up makes the holes and fits the brads. Pin the plate loosely at its center to the right side of a wide base. Mark a rim pin a little in from the edge. Space the two strip holes farther apart than the center and rim pins. Start with a long, untrimmed stiff card slider. Pin the strip to the plate alone at the rim mark and to the slider tip at its other end. Leave both joints free to pivot and clear of the base. Aim the slider straight through the center pin. With the rim pin nearest the slider, hold two paper arches just beyond the slider joint. Turn the plate once by hand. Shift the arches if a joint catches. If the slider slips out, lengthen it or move the rim pin inward. Retest. Tape the feet to the base only when both arches guide the slider for a whole turn and the joint clears them. Turn until the tail sticks out least. Mark and trim it a little past the far arch. Turn until the rim pin is between the slider and the center pin. Push the slider gently, nudge the rim, then push again.",
   "sources": [
     {
-      "label": "NASA Science - Radio Waves",
-      "url": "https://science.nasa.gov/ems/05_radiowaves/"
+      "label": "Smithsonian - Trains and Railroads",
+      "url": "https://smithsonianeducation.org/educators/lesson_plans/trains/ATZ_Trains_Sep1984.pdf"
     },
     {
-      "label": "NASA Goddard - How a carrier wave carries a voice",
-      "url": "https://cdaweb.gsfc.nasa.gov/pub/documents/archived_websites/pwg.gsfc.nasa.gov/stargaze/StarFAQ11.htm"
+      "label": "German Museum of Technology - Inside a steam engine",
+      "url": "https://artsandculture.google.com/story/what-s-a-steam-engine-deutsches-technikmuseum/OQWx9RekSvVUJQ?hl=en"
     },
     {
-      "label": "NASA JPL - Speaking in Phases",
-      "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/speaking-in-phases/"
+      "label": "Bathurst Rail Museum - How a steam engine works",
+      "url": "https://museumsbathurst.com.au/wp-content/uploads/2020/05/How-a-steam-engine-works-worksheet.pdf"
     },
     {
-      "label": "Motorola Solutions - Talkabout T11X Series manual",
-      "url": "https://www.motorolasolutions.com/content/dam/msi/docs/products/two-way-radios/consumer/t110/talkabout-two-way-radio-t110-user-guide.pdf"
-    },
-    {
-      "label": "Explain that Stuff - How walkie-talkies work",
-      "url": "https://www.explainthatstuff.com/walkie-talkies.html"
+      "label": "Explorehall - The two sides of a steam locomotive",
+      "url": "https://explorehall.com/en/collection/steam-locomotive/"
     }
   ],
   "levels": {
@@ -524,47 +540,41 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Little Wonderer makes two owl sounds. First comes a short hoot. Then a long one. Can Big Wonderer hear both? They each take a radio.",
-            "prompt": "Which hoot comes first?"
+            "passage": "A coal engine rests inside. One friend points at some coal. Will this lump help turn wheels? The friends have a game to play."
           },
           {
             "id": "reach",
-            "passage": "Down goes the talk button. A soft hoot shakes the air. Part of the microphone shakes too. It makes an electric signal.",
-            "prompt": "What makes the signal?"
+            "passage": "Coal burns in the firebox. Air feeds the fire. Hot gas goes through tubes. Water outside the tubes gets hot."
           },
           {
             "id": "change",
-            "passage": "The signal changes a radio wave. The antenna sends the wave out. It races across the yard. It carries both hoots in order.",
-            "prompt": "What does the antenna send out?"
+            "passage": "Water boils into steam. Steam fills a small space. Steam pushes the piston one way. A valve switches the steam over. Now steam pushes on the other side."
           },
           {
             "id": "notice",
-            "passage": "At the porch, an antenna catches waves. Both radios use the same channel. That helps this radio find the call.",
-            "prompt": "What setting must match?"
+            "passage": "A block slides along a guide. The bar swings on the block. Its wheel pin goes around. The middle stays put."
           },
           {
             "id": "return",
-            "passage": "The radio gets the signal back. A small speaker shakes the air. Out come two hoots! The long one comes last.",
-            "prompt": "Which part shakes the air here?"
+            "passage": "Use the lab wheel. Find the slider and the center pin. Turn the wheel. Stop with the rim pin between them. Push the slider. No twist! Nudge the rim. Now push again."
           },
           {
             "id": "keep",
-            "passage": "Hold the button to send. Let go to listen. A long hoot comes back first. Soon both friends share the tent.",
-            "prompt": "How does the new call start?"
+            "passage": "The far side has another crank. Its pin can still turn. One side helps the other start. Chuff goes the engine."
           }
         ],
         "words": [
           {
-            "word": "signal",
-            "meaning": "a pattern that carries a message"
+            "word": "coal",
+            "meaning": "a black rock that can burn and give off heat"
           },
           {
-            "word": "channel",
-            "meaning": "a place to listen for a call on a radio"
+            "word": "steam",
+            "meaning": "water in the form of a gas"
           },
           {
-            "word": "speaker",
-            "meaning": "the part that makes sound"
+            "word": "piston",
+            "meaning": "a snug part that slides inside a cylinder"
           }
         ]
       },
@@ -572,111 +582,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "We pack 5 radios. We add 3 more. How many radios now?",
-            "expression": "5 + 3",
-            "equation": "5 + 3 =",
-            "hint": "Join both loads.",
-            "answer": 8,
-            "worked": "5 + 3 = 8. Add to get 8 radios."
+            "prompt": "4 tickets are sold, then 5 more. How many tickets sell?",
+            "expression": "4 + 5",
+            "equation": "4 + 5 =",
+            "hint": "Join the two counts.",
+            "answer": 9,
+            "worked": "4 + 5 = 9. The count is 9 tickets."
           },
           {
             "plate": "wake",
-            "prompt": "Camp has 9 tents. Only 4 are empty. How many tents are in use?",
-            "expression": "9 - 4",
-            "equation": "9 - 4 =",
-            "hint": "Take away the empty tents.",
-            "answer": 5,
-            "worked": "9 - 4 = 5. Subtract to get 5 tents in use."
+            "prompt": "We print 9 passes and use 3. How many are left?",
+            "expression": "9 - 3",
+            "equation": "9 - 3 =",
+            "hint": "Subtract the passes already used.",
+            "answer": 6,
+            "worked": "9 - 3 = 6. The count is 6 passes."
           },
           {
             "plate": "reach",
-            "prompt": "I hoot 7 times. You hoot 6 times. How many hoots in all?",
-            "expression": "7 + 6",
-            "equation": "7 + 6 =",
-            "hint": "Put our calls together.",
-            "answer": 13,
-            "worked": "7 + 6 = 13. Add to get 13 hoots."
+            "prompt": "The fireman counts 6 scoops, then 6 more. How many scoops?",
+            "expression": "6 + 6",
+            "equation": "6 + 6 =",
+            "hint": "Join the two counts.",
+            "answer": 12,
+            "worked": "6 + 6 = 12. The count is 12 coal scoops."
           },
           {
             "plate": "reach",
-            "prompt": "We plan 12 taps. We make 5 taps. How many taps are left?",
-            "expression": "12 - 5",
-            "equation": "12 - 5 =",
-            "hint": "Cross off the taps we made.",
+            "prompt": "Of 13 coal carts, 4 are empty. How many have coal?",
+            "expression": "13 - 4",
+            "equation": "13 - 4 =",
+            "hint": "Subtract the empty carts from all the carts.",
+            "answer": 9,
+            "worked": "13 - 4 = 9. The count is 9 coal carts."
+          },
+          {
+            "plate": "change",
+            "prompt": "One engine chuffs 7 times and one 9 times. How many chuffs?",
+            "expression": "7 + 9",
+            "equation": "7 + 9 =",
+            "hint": "Join the two counts.",
+            "answer": 16,
+            "worked": "7 + 9 = 16. The count is 16 chuffs."
+          },
+          {
+            "plate": "change",
+            "prompt": "The chart has 14 strokes. We mark 7. How many still need marks?",
+            "expression": "14 - 7",
+            "equation": "14 - 7 =",
+            "hint": "Subtract the strokes already marked.",
             "answer": 7,
-            "worked": "12 - 5 = 7. Subtract to get 7 taps left."
-          },
-          {
-            "plate": "change",
-            "prompt": "We send 8 short calls and 2 long calls. How many calls in all?",
-            "expression": "8 + 2",
-            "equation": "8 + 2 =",
-            "hint": "Count both kinds of calls.",
-            "answer": 10,
-            "worked": "8 + 2 = 10. Add to get 10 calls."
-          },
-          {
-            "plate": "change",
-            "prompt": "The porch gets 14 calls. Just 6 are jokes. How many are not jokes?",
-            "expression": "14 - 6",
-            "equation": "14 - 6 =",
-            "hint": "Set the jokes aside.",
-            "answer": 8,
-            "worked": "14 - 6 = 8. Subtract to get 8 other calls."
+            "worked": "14 - 7 = 7. The count is 7 strokes."
           },
           {
             "plate": "notice",
-            "prompt": "9 calls reach the porch at dusk. Another 5 come later. How many calls arrive?",
-            "expression": "9 + 5",
-            "equation": "9 + 5 =",
-            "hint": "Count both times together.",
-            "answer": 14,
-            "worked": "9 + 5 = 14. Add to get 14 calls."
+            "prompt": "One tray has 8 pins. Add 5 spares. How many pins now?",
+            "expression": "8 + 5",
+            "equation": "8 + 5 =",
+            "hint": "Join the two counts.",
+            "answer": 13,
+            "worked": "8 + 5 = 13. The count is 13 pins."
           },
           {
             "plate": "notice",
-            "prompt": "We deal 7 of our 15 radio cards. How many cards are left?",
-            "expression": "15 - 7",
-            "equation": "15 - 7 =",
-            "hint": "Take away the cards we dealt.",
-            "answer": 8,
-            "worked": "15 - 7 = 8. Subtract to get 8 cards left."
-          },
-          {
-            "plate": "return",
-            "prompt": "The speaker plays 6 hoots and 5 chirps. How many sounds play?",
-            "expression": "6 + 5",
-            "equation": "6 + 5 =",
-            "hint": "Join the hoots and chirps.",
-            "answer": 11,
-            "worked": "6 + 5 = 11. Add to get 11 sounds."
-          },
-          {
-            "plate": "return",
-            "prompt": "I hear 17 taps. Only 8 are loud. The rest are soft. How many are soft?",
+            "prompt": "Our wheel needs 17 turns. It makes 8. How many to go?",
             "expression": "17 - 8",
             "equation": "17 - 8 =",
-            "hint": "Remove the loud taps.",
+            "hint": "Subtract the turns already made.",
             "answer": 9,
-            "worked": "17 - 8 = 9. Subtract to get 9 soft taps."
+            "worked": "17 - 8 = 9. The count is 9 wheel turns."
+          },
+          {
+            "plate": "return",
+            "prompt": "One tin has 9 brads and one has 6. How many in all?",
+            "expression": "9 + 6",
+            "equation": "9 + 6 =",
+            "hint": "Join the two counts.",
+            "answer": 15,
+            "worked": "9 + 6 = 15. The count is 15 brads."
+          },
+          {
+            "plate": "return",
+            "prompt": "We make 19 wheels and hang 6. How many are left?",
+            "expression": "19 - 6",
+            "equation": "19 - 6 =",
+            "hint": "Subtract the wheels already hung up.",
+            "answer": 13,
+            "worked": "19 - 6 = 13. The count is 13 paper wheels."
           },
           {
             "plate": "keep",
-            "prompt": "The tent has 11 joke cards. We bring 6 more. How many cards now?",
-            "expression": "11 + 6",
-            "equation": "11 + 6 =",
-            "hint": "Add the new cards.",
-            "answer": 17,
-            "worked": "11 + 6 = 17. Add to get 17 joke cards."
+            "prompt": "One coach seats 8 riders and one seats 8. How many seats?",
+            "expression": "8 + 8",
+            "equation": "8 + 8 =",
+            "hint": "Join the two counts.",
+            "answer": 16,
+            "worked": "8 + 8 = 16. The count is 16 seats."
           },
           {
             "plate": "keep",
-            "prompt": "We plan 20 blanket patches. Only 9 are blue. How many are not blue?",
+            "prompt": "Of 20 rides today, 9 are over. How many remain?",
             "expression": "20 - 9",
             "equation": "20 - 9 =",
-            "hint": "Leave out the blue ones.",
+            "hint": "Subtract the rides that are over.",
             "answer": 11,
-            "worked": "20 - 9 = 11. Subtract to get 11 other patches."
+            "worked": "20 - 9 = 11. The count is 11 rides."
           }
         ]
       }
@@ -686,51 +696,45 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Little Wonderer hoots softly by the tent. First comes a short hoot, then a long one. Will Big Wonderer hear both from the porch? They pick up a pair of walkie talkies.",
-            "prompt": "How are the two hoots different?"
+            "passage": "Inside the roundhouse, two friends play a guessing game. A black lump of coal sits on the bench. The engine behind them has big round wheels. What gives those wheels their first push?"
           },
           {
             "id": "reach",
-            "passage": "The little one holds the talk button down. The hoots make sound waves in the air. A thin part of the microphone begins to shake. The microphone changes sound into an electric signal.",
-            "prompt": "What moves when sound reaches the microphone?"
+            "passage": "A coal shovel carries fuel to the firebox. Air rises through gaps under the coal. Hot gas races through tubes in the boiler. Water touches the outsides of those tubes."
           },
           {
             "id": "change",
-            "passage": "A part called the transmitter makes a steady wave. The electric signal changes its rhythm. Now the antenna sends a radio wave across the yard. It carries the pattern of the call.",
-            "prompt": "How does the signal affect the steady wave?"
+            "passage": "The water boils and turns to steam. Trapped steam pushes hard against the walls. The throttle lets steam travel to a cylinder. A valve sends steam to each piston face in turn."
           },
           {
             "id": "notice",
-            "passage": "Many radio waves reach the antenna on the porch. Which one carries the hoots? The friends set both radios to the same channel. That tells the porch radio where to listen.",
-            "prompt": "Why do both friends pick the same channel?"
+            "passage": "The piston rod moves a block along straight guides. A long bar joins that block to a wheel pin. The pin sits away from the axle. Now each stroke can help turn the wheel."
           },
           {
             "id": "return",
-            "passage": "The porch radio gets the electric signal back. The signal makes a little speaker move. It sets the air moving in the same pattern. One short hoot and one long hoot come out.",
-            "prompt": "What makes new sound waves at the porch?"
+            "passage": "A strip links the lab wheel to the slider. Sight along the slider toward the center pin. Turn until the rim pin sits between them. Push the slider gently. The wheel gets a push but no twist. Nudge the rim and push again."
           },
           {
             "id": "keep",
-            "passage": "Over is a short way to invite an answer. The little one says it and releases the button. Now the radio can listen. Back comes a long hoot, then a short one. The friends meet up again in the tent.",
-            "prompt": "Which hoot comes first on the way back?"
+            "passage": "This engine has a cylinder on each side. Its crank pins sit a quarter turn apart. One side has a good push when the other sticks. Used steam leaves the chimney with a chuff."
           }
         ],
         "words": [
           {
-            "word": "microphone",
-            "meaning": "a part that turns sound into an electric signal"
+            "word": "coal",
+            "meaning": "a black rock that can burn and give off heat"
           },
           {
-            "word": "transmitter",
-            "meaning": "the part that prepares a signal to send"
+            "word": "steam",
+            "meaning": "water in the form of a gas"
           },
           {
-            "word": "antenna",
-            "meaning": "the part that sends or catches radio waves"
+            "word": "piston",
+            "meaning": "a snug part that slides inside a cylinder"
           },
           {
-            "word": "channel",
-            "meaning": "a radio setting that tells where to listen"
+            "word": "axle",
+            "meaning": "the shaft at the middle of a wheel"
           }
         ]
       },
@@ -738,111 +742,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "The radio tent has 16 red cases and 8 blue ones. How many cases are there?",
-            "expression": "16 + 8",
-            "equation": "16 + 8 =",
-            "hint": "Combine the two case colors.",
-            "answer": 24,
-            "worked": "16 + 8 = 24. Add to get 24 cases."
+            "prompt": "14 tickets are sold, then 8 more. How many tickets sell?",
+            "expression": "14 + 8",
+            "equation": "14 + 8 =",
+            "hint": "Join the two counts.",
+            "answer": 22,
+            "worked": "14 + 8 = 22. The count is 22 tickets."
           },
           {
             "plate": "wake",
-            "prompt": "There are 28 tents at camp. So far 9 have radios. How many still need one?",
-            "expression": "28 - 9",
-            "equation": "28 - 9 =",
-            "hint": "Subtract the tents with radios.",
-            "answer": 19,
-            "worked": "28 - 9 = 19. Subtract to get 19 tents without radios."
-          },
-          {
-            "plate": "reach",
-            "prompt": "The first team sends 17 short hoots. The next sends 15 long ones. How many hoots in all?",
-            "expression": "17 + 15",
-            "equation": "17 + 15 =",
-            "hint": "Put both teams together.",
-            "answer": 32,
-            "worked": "17 + 15 = 32. Add to get 32 hoots."
-          },
-          {
-            "plate": "reach",
-            "prompt": "The caller plans 31 soft taps. The porch has heard the first 13. How many taps still need to sound?",
-            "expression": "31 - 13",
-            "equation": "31 - 13 =",
-            "hint": "Take away the taps already heard.",
-            "answer": 18,
-            "worked": "31 - 13 = 18. Subtract to get 18 taps left."
-          },
-          {
-            "plate": "change",
-            "prompt": "We send 26 calls before lunch and 14 after lunch. How many calls do we send?",
-            "expression": "26 + 14",
-            "equation": "26 + 14 =",
-            "hint": "Add the two parts of the day.",
-            "answer": 40,
-            "worked": "26 + 14 = 40. Add to get 40 calls."
-          },
-          {
-            "plate": "change",
-            "prompt": "Out of 43 calls to the porch, 17 ask for a joke. How many calls do not ask for a joke?",
-            "expression": "43 - 17",
-            "equation": "43 - 17 =",
-            "hint": "Leave out the joke requests.",
-            "answer": 26,
-            "worked": "43 - 17 = 26. Subtract to get 26 other calls."
-          },
-          {
-            "plate": "notice",
-            "prompt": "The porch team counts 19 questions and 23 replies. How many messages is that?",
-            "expression": "19 + 23",
-            "equation": "19 + 23 =",
-            "hint": "Count both kinds of messages.",
-            "answer": 42,
-            "worked": "19 + 23 = 42. Add to get 42 messages."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Of 35 channel cards, 18 are in use. How many are free?",
-            "expression": "35 - 18",
-            "equation": "35 - 18 =",
-            "hint": "Set aside the cards in use.",
+            "prompt": "We print 24 passes and use 7. How many are left?",
+            "expression": "24 - 7",
+            "equation": "24 - 7 =",
+            "hint": "Subtract the passes already used.",
             "answer": 17,
-            "worked": "35 - 18 = 17. Subtract to get 17 free cards."
+            "worked": "24 - 7 = 17. The count is 17 passes."
           },
           {
-            "plate": "return",
-            "prompt": "The speaker plays 28 bird calls and 16 other sounds. How many sounds play altogether?",
-            "expression": "28 + 16",
-            "equation": "28 + 16 =",
-            "hint": "Combine both kinds of sounds.",
-            "answer": 44,
-            "worked": "28 + 16 = 44. Add to get 44 sounds."
+            "plate": "reach",
+            "prompt": "The fireman counts 18 scoops, then 14 more. How many scoops?",
+            "expression": "18 + 14",
+            "equation": "18 + 14 =",
+            "hint": "Join the two counts.",
+            "answer": 32,
+            "worked": "18 + 14 = 32. The count is 32 coal scoops."
           },
           {
-            "plate": "return",
-            "prompt": "The speaker plays 42 beeps. The first 24 are short and the rest are long. How many are long?",
-            "expression": "42 - 24",
-            "equation": "42 - 24 =",
-            "hint": "Subtract the short beeps.",
-            "answer": 18,
-            "worked": "42 - 24 = 18. Subtract to get 18 long beeps."
+            "plate": "reach",
+            "prompt": "Of 35 coal carts, 16 are empty. How many have coal?",
+            "expression": "35 - 16",
+            "equation": "35 - 16 =",
+            "hint": "Subtract the empty carts from all the carts.",
+            "answer": 19,
+            "worked": "35 - 16 = 19. The count is 19 coal carts."
           },
           {
-            "plate": "keep",
-            "prompt": "We write 24 jokes at the tent and 25 on the porch. How many jokes can we trade?",
-            "expression": "24 + 25",
-            "equation": "24 + 25 =",
-            "hint": "Combine the jokes from both places.",
-            "answer": 49,
-            "worked": "24 + 25 = 49. Add to get 49 jokes."
+            "plate": "change",
+            "prompt": "One engine chuffs 19 times and one 28 times. How many chuffs?",
+            "expression": "19 + 28",
+            "equation": "19 + 28 =",
+            "hint": "Join the two counts.",
+            "answer": 47,
+            "worked": "19 + 28 = 47. The count is 47 chuffs."
           },
           {
-            "plate": "keep",
-            "prompt": "We plan 50 stripes on a blanket. The first 28 are blue and the rest are grey. How many are grey?",
-            "expression": "50 - 28",
-            "equation": "50 - 28 =",
-            "hint": "Remove the blue stripes.",
+            "plate": "change",
+            "prompt": "The chart has 37 strokes. We mark 8. How many still need marks?",
+            "expression": "37 - 8",
+            "equation": "37 - 8 =",
+            "hint": "Subtract the strokes already marked.",
+            "answer": 29,
+            "worked": "37 - 8 = 29. The count is 29 strokes."
+          },
+          {
+            "plate": "notice",
+            "prompt": "One tray has 24 pins. Add 17 spares. How many pins now?",
+            "expression": "24 + 17",
+            "equation": "24 + 17 =",
+            "hint": "Join the two counts.",
+            "answer": 41,
+            "worked": "24 + 17 = 41. The count is 41 pins."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Our wheel needs 41 turns. It makes 19. How many to go?",
+            "expression": "41 - 19",
+            "equation": "41 - 19 =",
+            "hint": "Subtract the turns already made.",
             "answer": 22,
-            "worked": "50 - 28 = 22. Subtract to get 22 grey stripes."
+            "worked": "41 - 19 = 22. The count is 22 wheel turns."
+          },
+          {
+            "plate": "return",
+            "prompt": "One tin has 13 brads and one has 26. How many in all?",
+            "expression": "13 + 26",
+            "equation": "13 + 26 =",
+            "hint": "Join the two counts.",
+            "answer": 39,
+            "worked": "13 + 26 = 39. The count is 39 brads."
+          },
+          {
+            "plate": "return",
+            "prompt": "We make 50 wheels and hang 21. How many are left?",
+            "expression": "50 - 21",
+            "equation": "50 - 21 =",
+            "hint": "Subtract the wheels already hung up.",
+            "answer": 29,
+            "worked": "50 - 21 = 29. The count is 29 paper wheels."
+          },
+          {
+            "plate": "keep",
+            "prompt": "One coach seats 23 riders and one seats 19. How many seats?",
+            "expression": "23 + 19",
+            "equation": "23 + 19 =",
+            "hint": "Join the two counts.",
+            "answer": 42,
+            "worked": "23 + 19 = 42. The count is 42 seats."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Of 49 rides today, 14 are over. How many remain?",
+            "expression": "49 - 14",
+            "equation": "49 - 14 =",
+            "hint": "Subtract the rides that are over.",
+            "answer": 35,
+            "worked": "49 - 14 = 35. The count is 35 rides."
           }
         ]
       }
@@ -852,63 +856,57 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Beside the tent, Little Wonderer gives a soft owl call with a very particular rhythm. A quick hoot comes first, followed by a pause and a much longer hoot. From the porch, Big Wonderer might miss such a quiet sound entirely. With a pair of walkie talkies, the friends can test whether even the pause survives the trip.",
-            "prompt": "How could a listener show that the whole pattern arrived?"
+            "passage": "At the roundhouse, Little Wonderer points out a piece of coal on a bench. Big Wonderer has to guess a machine from the way its pieces move. A coal shovel takes a load into the engine, then comes right back out. Somewhere along the way, that load gives a wheel enough energy to carry a whole train past the roundhouse."
           },
           {
             "id": "reach",
-            "passage": "With the talk button down, the little one hoots near the microphone. Each sound wave presses on a thin sheet inside it, then eases off again. As the sheet vibrates, the microphone produces an electric signal that follows its motion. During the pause, even a faint rustle of the blanket can leave a trace in that signal.",
-            "prompt": "Why might the pause contain a tiny sound?"
+            "passage": "At the firebox door, a shovel delivers the fuel for the next stretch of track. Air moves up through spaces in the grate beneath the burning coal. Hot gases from the fire travel through many narrow tubes inside the boiler. Each metal tube gives heat a way to reach the water touching its outer wall."
           },
           {
             "id": "change",
-            "passage": "The transmitter starts with a rapidly repeating electrical wave called a carrier. Frequency tells how many times a wave repeats in a second. In these radios, the voice signal shifts the frequency a little higher and lower. The antenna sends out the resulting radio wave at the speed of light. Even in a silent pause, the steady carrier can still reach the porch.",
-            "prompt": "What happens to the carrier during a silent pause?"
+            "passage": "As the boiler makes steam, a large amount of gas must share a limited space. Its pressure acts on every surface it touches, including the walls of the boiler. Opening the throttle lets steam travel along a pipe to the cylinder. A sliding valve gives one piston face fresh steam and opens the other side to exhaust. When the passages switch, the piston gets a powered return stroke."
           },
           {
             "id": "notice",
-            "passage": "The antenna on the porch picks up a small share of the energy spreading across the yard. It may also pick up waves from other radios nearby. Choosing a channel tunes the receiver to a narrow range of frequencies. Since the friends matched their channels, the receiver can pick out the transmission from the tent.",
-            "prompt": "What job does the receiver do that the antenna cannot do alone?"
+            "passage": "A block called the crosshead travels between guides that keep the piston rod moving straight. The connecting rod swings on the block as its other end follows the wheel. That end fits over a crank pin some distance away from the axle. The offset gives the push a turning effect, much like a foot on a bicycle pedal. A coupling rod joins matching pins on neighboring driving wheels."
           },
           {
             "id": "return",
-            "passage": "By tracking the small shifts in frequency, the receiver recovers the electric signal for the call. A circuit called an amplifier uses battery power to strengthen that signal. It drives the speaker back and forth, sending sound waves into the air near the porch. There is the short hoot, followed by a pause exactly where the listener expected it, then the long hoot.",
-            "prompt": "Where does the energy to move the speaker come from?"
+            "passage": "The model has one fastener at the center to hold the wheel to its base. A different fastener near the rim joins the moving strip to the wheel alone. Turn until the rim pin is between the slider and the center pin. Push the slider gently and the force points right through the axle. Nudge the rim and push the slider again to turn the wheel."
           },
           {
             "id": "keep",
-            "passage": "The little one finishes with a familiar radio word, over, and releases the talk button. The word invites a reply, but the switch actually puts the radio into listening mode. These walkie talkies are half-duplex, so each can send or listen at any one time. A long hoot followed by a short one comes back before the friends settle in the tent.",
-            "prompt": "How can the little one tell this is a reply instead of an echo?"
+            "passage": "The cranks on the two sides of this engine are set a quarter turn apart. If one side stops with its push aimed through the axle, the other can start the turn. Used steam shoots up a pipe beneath the chimney, carrying the gases in the smokebox along with it. More air then flows through the grate to feed the coal fire."
           }
         ],
         "words": [
           {
-            "word": "vibrate",
-            "meaning": "move quickly back and forth"
+            "word": "coal",
+            "meaning": "a black rock that can burn and give off heat"
           },
           {
-            "word": "carrier",
-            "meaning": "a steady wave that can be varied to carry a message"
+            "word": "steam",
+            "meaning": "water in the form of a gas"
           },
           {
-            "word": "frequency",
-            "meaning": "the number of cycles in a second"
+            "word": "piston",
+            "meaning": "a snug part that slides inside a cylinder"
           },
           {
-            "word": "channel",
-            "meaning": "a selection of frequencies around a chosen center"
+            "word": "axle",
+            "meaning": "the shaft at the middle of a wheel"
           },
           {
-            "word": "receiver",
-            "meaning": "the part that selects a signal and recovers the message"
+            "word": "crosshead",
+            "meaning": "a guided sliding joint linking two rods"
           },
           {
-            "word": "amplifier",
-            "meaning": "a circuit that uses power to strengthen a signal"
+            "word": "crank pin",
+            "meaning": "a joint away from the axle that travels in a circle"
           },
           {
-            "word": "half-duplex",
-            "meaning": "able to send and receive in separate turns"
+            "word": "pressure",
+            "meaning": "force on each unit of surface area"
           }
         ]
       },
@@ -916,111 +914,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "The radio factory stores 168 radios in one hall and 257 in another. How many are stored in all?",
-            "expression": "168 + 257",
-            "equation": "168 + 257 =",
-            "hint": "Combine the storage counts by place value.",
-            "answer": 425,
-            "worked": "168 + 257 = 425. Add to get 425 radios."
+            "prompt": "One booth sells 146 tickets and one sells 82. How many tickets sell?",
+            "expression": "146 + 82",
+            "equation": "146 + 82 =",
+            "hint": "Join the two counts.",
+            "answer": 228,
+            "worked": "146 + 82 = 228. The count is 228 tickets."
           },
           {
             "plate": "wake",
-            "prompt": "Each tent gets 8 radio cards. How many cards do 7 tents need?",
+            "prompt": "The desk starts with 320 passes and hands out 84. How many remain?",
+            "expression": "320 - 84",
+            "equation": "320 - 84 =",
+            "hint": "Subtract the passes handed out.",
+            "answer": 236,
+            "worked": "320 - 84 = 236. The count is 236 passes."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Each of 7 piles takes 8 scoops of coal. How many scoops in all?",
             "expression": "7 x 8",
             "equation": "7 x 8 =",
-            "hint": "Count one equal group for each tent. Try 7 groups of 8.",
+            "hint": "Count 8 scoops for each pile.",
             "answer": 56,
-            "worked": "7 x 8 = 56. Equal groups give 56 cards."
+            "worked": "7 x 8 = 56. The count is 56 coal scoops."
           },
           {
             "plate": "reach",
-            "prompt": "54 hoots are split equally among 6 recordings. How many hoots go in each recording?",
-            "expression": "54 / 6",
-            "equation": "54 / 6 =",
-            "hint": "Find the count that gives the total in equal groups. What times 6 makes 54?",
-            "answer": 9,
-            "worked": "54 / 6 = 9. Sharing gives 9 hoots per recording."
-          },
-          {
-            "plate": "reach",
-            "prompt": "The club prints 502 call sheets and hands out 175. How many sheets remain?",
-            "expression": "502 - 175",
-            "equation": "502 - 175 =",
-            "hint": "Subtract the sheets already in use.",
-            "answer": 327,
-            "worked": "502 - 175 = 327. Subtract to get 327 sheets left."
+            "prompt": "Split 72 coal carts into 9 equal trains. How many carts per train?",
+            "expression": "72 / 9",
+            "equation": "72 / 9 =",
+            "hint": "Split the total into equal groups.",
+            "answer": 8,
+            "worked": "72 / 9 = 8. The count is 8 coal carts."
           },
           {
             "plate": "change",
-            "prompt": "9 teams each send 6 practice calls during camp. How many calls do they send altogether?",
-            "expression": "9 x 6",
-            "equation": "9 x 6 =",
-            "hint": "Multiply the calls per team by the team count. Try 9 groups of 6.",
+            "prompt": "One run has 238 chuffs and one has 69. How many chuffs in all?",
+            "expression": "238 + 69",
+            "equation": "238 + 69 =",
+            "hint": "Join the two counts.",
+            "answer": 307,
+            "worked": "238 + 69 = 307. The count is 307 chuffs."
+          },
+          {
+            "plate": "change",
+            "prompt": "The team logs 542 strokes, then erases 78. How many stay on the log?",
+            "expression": "542 - 78",
+            "equation": "542 - 78 =",
+            "hint": "Subtract the strokes erased from the log.",
+            "answer": 464,
+            "worked": "542 - 78 = 464. The count is 464 strokes."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Each of 6 trays holds 9 pins. How many pins fill the trays?",
+            "expression": "6 x 9",
+            "equation": "6 x 9 =",
+            "hint": "Make one group of 9 pins for each tray.",
             "answer": 54,
-            "worked": "9 x 6 = 54. Equal groups give 54 calls."
-          },
-          {
-            "plate": "change",
-            "prompt": "The tent station logs 325 calls in spring and 286 in fall. How many calls does it log?",
-            "expression": "325 + 286",
-            "equation": "325 + 286 =",
-            "hint": "Add the counts from both seasons.",
-            "answer": 611,
-            "worked": "325 + 286 = 611. Add to get 611 calls logged."
+            "worked": "6 x 9 = 54. The count is 54 pins."
           },
           {
             "plate": "notice",
-            "prompt": "The porch crew sorts 72 message slips equally into 8 boxes. How many slips go in each box?",
-            "expression": "72 / 8",
-            "equation": "72 / 8 =",
-            "hint": "Divide the slip count by the box count. What times 8 makes 72?",
-            "answer": 9,
-            "worked": "72 / 8 = 9. Sharing gives 9 slips per box."
-          },
-          {
-            "plate": "notice",
-            "prompt": "840 calls reached the porch this season. Of these, 367 came from the tent. How many came from elsewhere?",
-            "expression": "840 - 367",
-            "equation": "840 - 367 =",
-            "hint": "Remove the tent calls from the total.",
-            "answer": 473,
-            "worked": "840 - 367 = 473. Subtract to get 473 other calls."
+            "prompt": "Split 64 wheel turns into 8 equal runs. How many turns per run?",
+            "expression": "64 / 8",
+            "equation": "64 / 8 =",
+            "hint": "Split the total into equal groups.",
+            "answer": 8,
+            "worked": "64 / 8 = 8. The count is 8 wheel turns."
           },
           {
             "plate": "return",
-            "prompt": "Each of 8 audio tracks holds 4 chirps. How many chirps play if each track plays once?",
-            "expression": "8 x 4",
-            "equation": "8 x 4 =",
-            "hint": "Count the same number of chirps for each track. Try 8 groups of 4.",
-            "answer": 32,
-            "worked": "8 x 4 = 32. Equal groups give 32 chirps."
+            "prompt": "Two boxes hold 152 and 238 brads. How many brads are there?",
+            "expression": "152 + 238",
+            "equation": "152 + 238 =",
+            "hint": "Join the two counts.",
+            "answer": 390,
+            "worked": "152 + 238 = 390. The count is 390 brads."
           },
           {
             "plate": "return",
-            "prompt": "One speaker plays 408 short tones and 396 long tones. How many tones does it play altogether?",
-            "expression": "408 + 396",
-            "equation": "408 + 396 =",
-            "hint": "Combine the short and long counts.",
-            "answer": 804,
-            "worked": "408 + 396 = 804. Add to get 804 tones."
+            "prompt": "The shop stocks 670 card wheels and ships 95. How many remain?",
+            "expression": "670 - 95",
+            "equation": "670 - 95 =",
+            "hint": "Subtract the wheels already shipped.",
+            "answer": 575,
+            "worked": "670 - 95 = 575. The count is 575 paper wheels."
           },
           {
             "plate": "keep",
-            "prompt": "63 joke cards go into 7 equal stacks at the tent. How many cards are in each stack?",
-            "expression": "63 / 7",
-            "equation": "63 / 7 =",
-            "hint": "Divide the cards evenly among the stacks. What times 7 makes 63?",
+            "prompt": "Each of 9 benches seats 8 riders. How many seats in all?",
+            "expression": "9 x 8",
+            "equation": "9 x 8 =",
+            "hint": "Count 8 seats for each bench.",
+            "answer": 72,
+            "worked": "9 x 8 = 72. The count is 72 seats."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Share 90 rides equally over 10 days. How many rides per day?",
+            "expression": "90 / 10",
+            "equation": "90 / 10 =",
+            "hint": "Split the total into equal groups.",
             "answer": 9,
-            "worked": "63 / 7 = 9. Sharing gives 9 cards per stack."
-          },
-          {
-            "plate": "keep",
-            "prompt": "The new blanket design needs 1000 stitches. So far 458 stitches are done. How many stitches are still needed?",
-            "expression": "1000 - 458",
-            "equation": "1000 - 458 =",
-            "hint": "Subtract the completed stitches.",
-            "answer": 542,
-            "worked": "1000 - 458 = 542. Subtract to get 542 stitches left."
+            "worked": "90 / 10 = 9. The count is 9 rides."
           }
         ]
       }
@@ -1030,67 +1028,61 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "At the entrance to the tent, Little Wonderer tries an owl call so soft it might vanish into the ordinary sounds of the yard. The call has a signature that Big Wonderer could recognize from the porch even without seeing who made it. A short hoot comes first, then a deliberate gap, then a long hoot. The friends take a walkie talkie each to find out how accurately a pair of radios can reproduce that pattern.",
-            "prompt": "Why is a pair of unequal hoots a better test than one steady note?"
+            "passage": "The piece of coal that Little Wonderer points out on the bench could feed any number of fires. To give Big Wonderer a better clue, the little one needs a movement that belongs to the steam locomotive in particular. The shovel delivers coal in one place while the wheels turn well out of reach in another. Between those two places, energy changes hands several times, leaving a trail that the friends can follow."
           },
           {
             "id": "reach",
-            "passage": "Holding down the talk button switches the radio to transmit while the little one hoots near the microphone. The changing pressure of each sound wave flexes a thin sheet called a diaphragm inside the microphone. Its tiny movements become a changing electrical signal whose pattern follows the vibrations of the voice. A rustle in the gap between hoots also moves the diaphragm, so the listener may hear more than the caller intended.",
-            "prompt": "Why might a radio transmit the sound of a blanket shifting between hoots?"
+            "passage": "Under the coal in the firebox, slots in a metal grate admit the air that keeps the fuel burning. Hot gases sweep forward from the fire through a bundle of hollow tubes surrounded by water in the boiler. The tube walls keep water and gas apart while letting heat pass from one to the other. A bundle of small tubes gives the water much more hot metal to touch than one wide passage would."
           },
           {
             "id": "change",
-            "passage": "The transmitter produces a rapidly repeating electrical wave called a carrier, whose frequency counts complete cycles per second. In these FM radios, the microphone signal shifts that frequency slightly above and below its resting value, a process called frequency modulation. During a perfectly quiet gap the carrier returns to its usual rhythm while the button stays down. The antenna radiates a changing electromagnetic field, a radio wave that crosses the yard at the speed of light.",
-            "prompt": "How can a radio still be transmitting when its microphone picks up silence?"
+            "passage": "When water boils in a closed boiler, the steam it makes would occupy much more space if it were free to expand. The confined steam exerts pressure in all directions, ready to do work once the driver opens the throttle. A sliding valve directs fresh steam into one cylinder space while the other space opens to the exhaust. The difference in pressure across the piston drives it along the cylinder, and switching the passages drives it back."
           },
           {
             "id": "notice",
-            "passage": "The porch antenna catches a small share of the energy radiating from the tent. It produces a weak electrical signal in the metal inside. Many transmissions can reach that antenna, so the receiver must select a narrow range of frequencies around the chosen channel center. Matching channels puts the two friends in touch, though anyone nearby with a compatible radio could listen in. The distance a clear call can travel depends on transmitter power, the antennas and obstacles such as hills or thick walls.",
-            "prompt": "Why might matching the channel still fail to produce a clear call behind a hill?"
+            "passage": "The crosshead travels between fixed guides, which keep the piston rod in line even while the connecting rod tilts. One joint lets the connecting rod swing on the crosshead while another lets it pivot on a wheel pin. Because the crank pin sits away from the axle, a force through that pin usually gives the wheel a twist. Coupling rods link corresponding pins on the other driving wheels, letting several wheels share the work at the rail."
           },
           {
             "id": "return",
-            "passage": "The receiver tracks how far the frequency swings above or below its usual value from instant to instant. Recovering the voice signal from those changes is called demodulation, the reverse of what happened in the transmitter. An amplifier uses energy from the battery to boost that weak signal enough to drive the speaker. Its vibrating surface creates new pressure waves in the porch air, preserving the brief hoot, the gap and the longer hoot.",
-            "prompt": "How can such a tiny amount of energy at the antenna lead to an easily heard sound?"
+            "passage": "At the worktable, the center brad fastens a paper wheel to its backing while still letting the wheel spin. The rim brad passes through the strip and wheel alone, so it can travel freely around the fixed axle. Turn until the rim pin is between the slider and the center pin. Even a strong push on the slider has no turning effect. Nudge the rim and push the slider again to start the turn. An engine already rolling can carry its wheel past that stubborn spot."
           },
           {
             "id": "keep",
-            "passage": "The last word of the call, \"over,\" tells the other caller that a reply is welcome, but the switch works by touch. Only when the little one releases the talk button can this half-duplex radio listen for a reply. This time a long hoot arrives before a short one, evidence that somebody on the porch has deliberately reversed the pattern. Back at the tent, the friends can hoot together, a trick these radios cannot manage in both directions at once.",
-            "prompt": "What would happen if both friends pressed their buttons to start a duet?"
+            "passage": "The two sides of a two-cylinder locomotive rarely have the same job at exactly the same moment. Setting their cranks a quarter turn apart gives one side leverage when the other has reached dead center. A second kind of teamwork takes place as exhaust steam shoots up the blastpipe under the chimney. That jet carries away hot gases from the smokebox, drawing more gases through the tubes and fresh air through the coal bed."
           }
         ],
         "words": [
           {
-            "word": "diaphragm",
-            "meaning": "a thin surface that vibrates in response to sound"
+            "word": "coal",
+            "meaning": "a black rock that can burn and give off heat"
           },
           {
-            "word": "carrier",
-            "meaning": "a wave that can be varied to carry information"
+            "word": "steam",
+            "meaning": "water in the form of a gas"
           },
           {
-            "word": "frequency",
-            "meaning": "the number of complete cycles per second"
+            "word": "piston",
+            "meaning": "a snug part that slides inside a cylinder"
           },
           {
-            "word": "modulation",
-            "meaning": "changing a carrier to represent a message"
+            "word": "axle",
+            "meaning": "the shaft at the middle of a wheel"
           },
           {
-            "word": "antenna",
-            "meaning": "a part that converts electrical signals to radio waves or the reverse"
+            "word": "crosshead",
+            "meaning": "a guided sliding joint linking two rods"
           },
           {
-            "word": "demodulation",
-            "meaning": "recovering the message from changes in a carrier"
+            "word": "crank pin",
+            "meaning": "a joint away from the axle that travels in a circle"
           },
           {
-            "word": "amplifier",
-            "meaning": "a circuit that draws power to make a signal stronger"
+            "word": "pressure",
+            "meaning": "force on each unit of surface area"
           },
           {
-            "word": "half-duplex",
-            "meaning": "able to communicate in both directions, one direction at a time"
+            "word": "dead center",
+            "meaning": "the position where the rod pushes directly through the axle"
           }
         ]
       },
@@ -1098,215 +1090,242 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "The radio factory stores 2865 radios in one hall and 3497 in another. How many are stored in all?",
-            "expression": "2865 + 3497",
-            "equation": "2865 + 3497 =",
-            "hint": "Combine the storage counts by place value.",
-            "answer": 6362,
-            "worked": "2865 + 3497 = 6362. Add to get 6362 radios."
+            "prompt": "One booth sells 1825 tickets and one sells 2360. How many tickets sell?",
+            "expression": "1825 + 2360",
+            "equation": "1825 + 2360 =",
+            "hint": "Join the two counts.",
+            "answer": 4185,
+            "worked": "1825 + 2360 = 4185. The count is 4185 tickets."
           },
           {
             "plate": "wake",
-            "prompt": "Each tent gets 125 radio cards. How many cards do 8 tents need?",
-            "expression": "8 x 125",
-            "equation": "8 x 125 =",
-            "hint": "Count one equal group for each tent. Try 8 groups of 125.",
-            "answer": 1000,
-            "worked": "8 x 125 = 1000. Equal groups give 1000 cards."
+            "prompt": "The desk starts with 6314 passes and hands out 928. How many remain?",
+            "expression": "6314 - 928",
+            "equation": "6314 - 928 =",
+            "hint": "Subtract the passes handed out.",
+            "answer": 5386,
+            "worked": "6314 - 928 = 5386. The count is 5386 passes."
           },
           {
             "plate": "reach",
-            "prompt": "720 hoots are split equally among 6 recordings. How many hoots go in each recording?",
-            "expression": "720 / 6",
-            "equation": "720 / 6 =",
-            "hint": "Find the count that gives the total in equal groups. What times 6 makes 720?",
-            "answer": 120,
-            "worked": "720 / 6 = 120. Sharing gives 120 hoots per recording."
+            "prompt": "Each of 9 piles takes 9 scoops of coal. How many scoops in all?",
+            "expression": "9 x 9",
+            "equation": "9 x 9 =",
+            "hint": "Count 9 scoops for each pile.",
+            "answer": 81,
+            "worked": "9 x 9 = 81. The count is 81 coal scoops."
           },
           {
             "plate": "reach",
-            "prompt": "The club prints 5000 call sheets and hands out 2683. How many sheets remain?",
-            "expression": "5000 - 2683",
-            "equation": "5000 - 2683 =",
-            "hint": "Subtract the sheets already in use.",
-            "answer": 2317,
-            "worked": "5000 - 2683 = 2317. Subtract to get 2317 sheets left."
+            "prompt": "Split 72 coal carts into 8 equal trains. How many carts per train?",
+            "expression": "72 / 8",
+            "equation": "72 / 8 =",
+            "hint": "Split the total into equal groups.",
+            "answer": 9,
+            "worked": "72 / 8 = 9. The count is 9 coal carts."
           },
           {
             "plate": "change",
-            "prompt": "9 teams each send 144 practice calls during camp. How many calls do they send altogether?",
-            "expression": "9 x 144",
-            "equation": "9 x 144 =",
-            "hint": "Multiply the calls per team by the team count. Try 9 groups of 144.",
-            "answer": 1296,
-            "worked": "9 x 144 = 1296. Equal groups give 1296 calls."
+            "prompt": "One run has 2675 chuffs and one has 3490. How many chuffs in all?",
+            "expression": "2675 + 3490",
+            "equation": "2675 + 3490 =",
+            "hint": "Join the two counts.",
+            "answer": 6165,
+            "worked": "2675 + 3490 = 6165. The count is 6165 chuffs."
           },
           {
             "plate": "change",
-            "prompt": "The tent station logs 1375 calls in spring and 2648 in fall. How many calls does it log?",
-            "expression": "1375 + 2648",
-            "equation": "1375 + 2648 =",
-            "hint": "Add the counts from both seasons.",
-            "answer": 4023,
-            "worked": "1375 + 2648 = 4023. Add to get 4023 calls logged."
+            "prompt": "The team logs 8132 strokes, then erases 2568. How many stay on the log?",
+            "expression": "8132 - 2568",
+            "equation": "8132 - 2568 =",
+            "hint": "Subtract the strokes erased from the log.",
+            "answer": 5564,
+            "worked": "8132 - 2568 = 5564. The count is 5564 strokes."
           },
           {
             "plate": "notice",
-            "prompt": "The porch crew sorts 3240 message slips equally into 8 boxes. How many slips go in each box?",
-            "expression": "3240 / 8",
-            "equation": "3240 / 8 =",
-            "hint": "Divide the slip count by the box count. What times 8 makes 3240?",
-            "answer": 405,
-            "worked": "3240 / 8 = 405. Sharing gives 405 slips per box."
+            "prompt": "Each of 8 trays holds 7 pins. How many pins fill the trays?",
+            "expression": "8 x 7",
+            "equation": "8 x 7 =",
+            "hint": "Make one group of 7 pins for each tray.",
+            "answer": 56,
+            "worked": "8 x 7 = 56. The count is 56 pins."
           },
           {
             "plate": "notice",
-            "prompt": "6802 calls reached the porch this season. Of these, 2976 came from the tent. How many came from elsewhere?",
-            "expression": "6802 - 2976",
-            "equation": "6802 - 2976 =",
-            "hint": "Remove the tent calls from the total.",
-            "answer": 3826,
-            "worked": "6802 - 2976 = 3826. Subtract to get 3826 other calls."
+            "prompt": "Split 81 wheel turns into 9 equal runs. How many turns per run?",
+            "expression": "81 / 9",
+            "equation": "81 / 9 =",
+            "hint": "Split the total into equal groups.",
+            "answer": 9,
+            "worked": "81 / 9 = 9. The count is 9 wheel turns."
           },
           {
             "plate": "return",
-            "prompt": "Each of 7 audio tracks holds 305 chirps. How many chirps play if each track plays once?",
-            "expression": "7 x 305",
-            "equation": "7 x 305 =",
-            "hint": "Count the same number of chirps for each track. Try 7 groups of 305.",
-            "answer": 2135,
-            "worked": "7 x 305 = 2135. Equal groups give 2135 chirps."
+            "prompt": "Two boxes hold 1456 and 3785 brads. How many brads are there?",
+            "expression": "1456 + 3785",
+            "equation": "1456 + 3785 =",
+            "hint": "Join the two counts.",
+            "answer": 5241,
+            "worked": "1456 + 3785 = 5241. The count is 5241 brads."
           },
           {
             "plate": "return",
-            "prompt": "One speaker plays 4568 short tones and 3817 long tones. How many tones does it play altogether?",
-            "expression": "4568 + 3817",
-            "equation": "4568 + 3817 =",
-            "hint": "Combine the short and long counts.",
-            "answer": 8385,
-            "worked": "4568 + 3817 = 8385. Add to get 8385 tones."
+            "prompt": "The shop stocks 7400 card wheels and ships 2856. How many remain?",
+            "expression": "7400 - 2856",
+            "equation": "7400 - 2856 =",
+            "hint": "Subtract the wheels already shipped.",
+            "answer": 4544,
+            "worked": "7400 - 2856 = 4544. The count is 4544 paper wheels."
           },
           {
             "plate": "keep",
-            "prompt": "1575 joke cards go into 9 equal stacks at the tent. How many cards are in each stack?",
-            "expression": "1575 / 9",
-            "equation": "1575 / 9 =",
-            "hint": "Divide the cards evenly among the stacks. What times 9 makes 1575?",
-            "answer": 175,
-            "worked": "1575 / 9 = 175. Sharing gives 175 cards per stack."
+            "prompt": "Each of 10 benches seats 9 riders. How many seats in all?",
+            "expression": "10 x 9",
+            "equation": "10 x 9 =",
+            "hint": "Count 9 seats for each bench.",
+            "answer": 90,
+            "worked": "10 x 9 = 90. The count is 90 seats."
           },
           {
             "plate": "keep",
-            "prompt": "The new blanket design needs 10000 stitches. So far 6784 stitches are done. How many stitches are still needed?",
-            "expression": "10000 - 6784",
-            "equation": "10000 - 6784 =",
-            "hint": "Subtract the completed stitches.",
-            "answer": 3216,
-            "worked": "10000 - 6784 = 3216. Subtract to get 3216 stitches left."
+            "prompt": "Share 96 rides equally over 8 days. How many rides per day?",
+            "expression": "96 / 8",
+            "equation": "96 / 8 =",
+            "hint": "Split the total into equal groups.",
+            "answer": 12,
+            "worked": "96 / 8 = 12. The count is 12 rides."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "quiz-cards"
+    "lab-page"
   ],
-  "quiz": {
-    "title": "Can you hear the hoots?",
-    "intro": "Trace a call from the tent to the porch.",
-    "questions": [
+  "titleCard": {
+    "eyebrow": "Wonder Daily",
+    "title": "Push to Turn",
+    "line": "One bar, two paths.",
+    "plate": "notice"
+  },
+  "labPage": {
+    "materials": [
+      "a paper plate",
+      "a wide, stiff cardboard base",
+      "three split-pin brads (center, rim, tip)",
+      "strip (hole gap exceeds wheel-pin gap)",
+      "long, stiff card for the slider",
+      "two strips of paper",
+      "tape"
+    ],
+    "activities": [
       {
-        "id": "start",
-        "prompt": "Which part first changes a hoot into an electric signal?",
-        "choices": [
-          "The antenna",
-          "The microphone",
-          "The talk button"
-        ],
-        "answerIndex": 1,
-        "answer": "Sound moves a thin part in the microphone. The microphone makes an electric signal."
+        "title": "Make the axle",
+        "steps": [
+          "An adult makes all holes and fits all brads. Pin the plate at its center to the right half of the base.",
+          "Let the plate spin freely. Mark a spot a little in from its rim for the rim pin."
+        ]
       },
       {
-        "id": "gap",
-        "prompt": "What crosses the yard from antenna to antenna?",
-        "choices": [
-          "A radio wave",
-          "A puff of breath",
-          "A moving wire"
-        ],
-        "answerIndex": 0,
-        "answer": "The radio wave carries the pattern of the hoots."
+        "title": "Join the moving parts",
+        "steps": [
+          "Make two holes in the card strip farther apart than the center pin and the rim mark. Pin one hole to the plate alone at the mark.",
+          "Use a long piece of stiff card for the slider. Leave the tail untrimmed.",
+          "Pin the other strip hole to the slider tip. Leave both joints loose enough to swing clear of the base."
+        ]
       },
       {
-        "id": "tuning",
-        "prompt": "Which setting tells the receiver where to listen?",
-        "choices": [
-          "The volume",
-          "The battery level",
-          "The channel"
-        ],
-        "answerIndex": 2,
-        "answer": "The channel tells the receiver which range of frequencies to select."
+        "title": "Guide the slider",
+        "steps": [
+          "Aim the slider at the center pin. Turn the rim pin toward the slider. Hold two paper loops over the slider just past its joint, feet on the base.",
+          "Turn by hand. If the slider slips out, lengthen it or move the rim pin inward. Shift any loop that catches the joint.",
+          "Test a whole turn. Tape the feet only if both loops guide the slider and clear its joint.",
+          "Turn until the tail sticks out least. Mark and trim just past the far loop.",
+          "With the rim pin above the axle, push and pull the slider to turn the plate."
+        ]
       },
       {
-        "id": "reply",
-        "prompt": "Why is the reply missing while the talk button stays down?",
-        "choices": [
-          "The speaker needs light",
-          "The radio is still sending",
-          "The channel has changed"
-        ],
-        "answerIndex": 1,
-        "answer": "Letting go switches this radio back to listening."
+        "title": "Find the stubborn spot",
+        "steps": [
+          "Turn until the rim pin is between the slider and the center pin. Gently push the slider.",
+          "Nudge the rim a little and push again. When does the wheel start easily?"
+        ]
       }
     ]
   },
-  "screenFreeCards": {
-    "challenge": [
+  "quiz": {
+    "title": "Follow the push",
+    "intro": "Follow heat, steam and the two ends of a rod.",
+    "questions": [
       {
-        "title": "The missing ending",
-        "text": "Make a fist while you send the first part of a knock-knock joke. What has to happen before you can hear the next line?",
-        "key": "Open the fist to show the button is released. The first radio can now listen."
+        "id": "boil",
+        "prompt": "What runs inside the fire tubes?",
+        "choices": [
+          "Boiler water",
+          "Hot gases",
+          "The piston rod"
+        ],
+        "answerIndex": 1,
+        "answer": "Hot gases heat the tube walls. Water boils outside the tubes."
       },
       {
-        "title": "Hoot by hand",
-        "text": "Draw a short mark and a long one with a gap between them. Have a partner hum that pattern. Swap the marks and try again.",
-        "key": "Listen for the pause in both versions and a change in the order of the short and long hums."
+        "id": "back",
+        "prompt": "What gives the piston its return push?",
+        "choices": [
+          "Steam on its other face",
+          "A spring in the chimney",
+          "The coal shovel"
+        ],
+        "answerIndex": 0,
+        "answer": "The sliding valve admits steam to the opposite face."
+      },
+      {
+        "id": "pin",
+        "prompt": "Where does the connecting rod meet the wheel?",
+        "choices": [
+          "At the axle",
+          "On the tire",
+          "At an off-center pin"
+        ],
+        "answerIndex": 2,
+        "answer": "The pin circles the axle and gives the push a way to turn the wheel."
+      },
+      {
+        "id": "help",
+        "prompt": "Why are the two cranks a quarter turn apart?",
+        "choices": [
+          "To cool the coal",
+          "To start from dead center",
+          "To slow the chuff"
+        ],
+        "answerIndex": 1,
+        "answer": "When one push points through the axle, the other can twist the wheel."
       }
     ]
   },
   "poem": {
-    "title": "The Speed of Waiting",
+    "title": "Four Nervous Knees",
     "lines": [
-      "\"Knock knock!\" the walkie-talkie chirped",
-      "beside the rocking chair.",
-      "Big Wonderer dug in both bare feet",
-      "and whispered back, \"Who's there?\"",
-      "\"KNOCK KNOCK!\"",
-      "\"WHO'S THERE?\"",
+      "Guess anything but \"Sawing wood!\"",
+      "I'd run away if benches could.",
       "",
-      "The tent could whisper. It could shout.",
-      "One thumb on TALK kept answers out.",
+      "Big Wonderer calls out, \"Making planks?\"",
+      "My four knees knock. I mutter, \"Thanks.\"",
       "",
-      "\"I'm WAITING!\" Little Wonderer yelled",
-      "from deep inside the tent.",
-      "And waiting was exactly what",
-      "the walkie-talkie sent.",
+      "Then Little Wonderer props a wheel",
+      "of paper up against my heel.",
+      "That saw's a skinny cardboard strip",
+      "pinned near the rim by just one tip.",
+      "One end slides straight along my grain.",
+      "The pinned end loops. \"A train! A TRAIN!\"",
       "",
-      "The hush shot out as fast as light.",
-      "The thumb stayed firmly put.",
-      "So halfway through the next \"Knock knock!\"",
-      "\"Who's there?\" arrived on foot."
+      "Two bottoms land upon my seat.",
+      "I'm doing sixty on four feet."
     ],
     "drawing": {
-      "src": "assets/how-walkie-talkies-work/poem.jpg",
-      "alt": "In black ink, Big Wonderer walks up to the tent carrying a walkie talkie. Little Wonderer waits with the other radio."
+      "src": "assets/how-steam-engines-turn-wheels/poem.jpg",
+      "alt": "A four-legged bench carries both Wonderers in a loose black-ink drawing."
     }
-  },
-  "titleCard": {
-    "eyebrow": "Wonder Daily",
-    "title": "How Walkie Talkies Work",
-    "line": "Two hoots, two radios and a talk button.",
-    "plate": "wake"
   }
 }

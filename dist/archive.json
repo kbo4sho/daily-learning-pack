@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T17:40:25.891Z",
-  "latest": "how-walkie-talkies-work",
+  "generatedAt": "2026-12-16T05:59:58.089Z",
+  "latest": "how-steam-engines-turn-wheels",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "how-steam-engines-turn-wheels",
+      "date": "2026-12-16",
+      "topic": "how steam engines turn wheels",
+      "title": "How Does Coal Turn a Wheel?",
+      "teaser": "One end of a metal bar travels in a straight line. The other goes in a circle. What gives both ends their push?",
+      "href": "./days/how-steam-engines-turn-wheels/",
+      "latest": true
+    },
     {
       "slug": "how-walkie-talkies-work",
       "date": "2026-12-15",
@@ -11,7 +20,7 @@
       "title": "How Does a Walkie Talkie Carry a Voice?",
       "teaser": "One short hoot and one long one. How can a walkie talkie across the yard make the very same sounds?",
       "href": "./days/how-walkie-talkies-work/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "why-breath-makes-fog",
