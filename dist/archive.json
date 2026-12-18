@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T05:59:58.089Z",
-  "latest": "how-steam-engines-turn-wheels",
+  "generatedAt": "2026-12-18T04:27:56.747Z",
+  "latest": "snowflakes",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "snowflakes",
+      "date": "2026-12-18",
+      "topic": "snowflakes",
+      "title": "Six Arms, One Ride",
+      "teaser": "Six arms, grown in a cloud. Count them.",
+      "href": "./days/snowflakes/",
+      "latest": true
+    },
     {
       "slug": "how-steam-engines-turn-wheels",
       "date": "2026-12-16",
@@ -11,7 +20,7 @@
       "title": "How Does Coal Turn a Wheel?",
       "teaser": "One end of a metal bar travels in a straight line. The other goes in a circle. What gives both ends their push?",
       "href": "./days/how-steam-engines-turn-wheels/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "how-walkie-talkies-work",

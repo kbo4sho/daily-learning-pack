@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "snowflakes",
+      "band": "6-8",
+      "topic": "snowflakes",
+      "why": "Counting the arms on snowflakes helps your child notice symmetry and connect a crystal's shape to how it grows.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "addition-regrouping",
+        "subtraction-regrouping"
+      ],
+      "date": "2026-12-18",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "how-steam-engines-turn-wheels",
       "band": "6-8",
       "topic": "how steam engines turn wheels",

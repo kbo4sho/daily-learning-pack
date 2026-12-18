@@ -1,0 +1,1233 @@
+{
+  "schemaVersion": 1,
+  "kind": "curiosity",
+  "slug": "snowflakes",
+  "topic": "snowflakes",
+  "why": "Counting the arms on snowflakes helps your child notice symmetry and connect a crystal's shape to how it grows.",
+  "teaser": "Six arms, grown in a cloud. Count them.",
+  "aliases": [],
+  "targetAge": 8,
+  "gradeLevel": 3,
+  "mathTemplate": "number-crunch",
+  "tags": {
+    "band": "6-8",
+    "skills": [
+      "reading-comprehension",
+      "vocabulary-in-context",
+      "explain-with-words-and-pictures",
+      "addition-regrouping",
+      "subtraction-regrouping"
+    ],
+    "format": "curiosity-day"
+  },
+  "ageRange": [
+    7,
+    8
+  ],
+  "editionLabel": "GRADE 3 · CURIOSITY",
+  "wonderLabel": "FOUR LITTLE WONDERS",
+  "title": "Six Arms, One Ride",
+  "question": "How can six arms grow alike in a cloud?",
+  "idea": "Each arm begins at a corner of the same ice crystal. All six travel together through changing cloud air.",
+  "curiosity": {
+    "intro": "Start in the cloud with one tiny piece of ice.",
+    "questions": [
+      {
+        "id": "wake",
+        "plate": "reach",
+        "question": "Where does the six begin?",
+        "notice": "Count the edges of the prism’s top.",
+        "say": "Water molecules attract one another at particular angles. When they settle into ice, their bonds make a repeating lattice with rings of six. That order shows up in the six side faces of a tiny ice prism.",
+        "try": "Trace the top edge all the way around."
+      },
+      {
+        "id": "reach",
+        "plate": "change",
+        "question": "Why do the corners sprout arms?",
+        "notice": "Find a tip and the hollow beside it.",
+        "say": "Water vapor can turn straight to ice on the crystal. A corner sticks out where more vapor can reach it. Each bit of new ice gives the tip an even bigger head start.",
+        "try": "Follow one tip back to the corner where it started."
+      },
+      {
+        "id": "change",
+        "plate": "notice",
+        "question": "How do all six get the same news?",
+        "notice": "Compare the twigs on two neighboring arms.",
+        "say": "The star tumbles through the cloud in one piece. A change in temperature or humidity reaches all six tips together. In vapor-rich air, little bumps can race ahead into side branches. A tree-like crystal is called a dendrite.",
+        "try": "Turn the picture one sixth of a turn in your mind. Which arm would take the first arm’s place?"
+      },
+      {
+        "id": "notice",
+        "plate": "return",
+        "question": "What shape was that drop?",
+        "notice": "A round bead hides the old outline.",
+        "say": "Near 23 degrees Fahrenheit in a cloud, ice often grows into long columns or needles. Near 5 degrees it can spread sideways into plates. With enough extra vapor a plate can sprout a lacy star. Once the ice melts, those edges disappear.",
+        "try": "Describe two different ice shapes that could leave a bead."
+      }
+    ]
+  },
+  "plates": [
+    {
+      "id": "wake",
+      "src": "assets/snowflakes/01-wake.jpg",
+      "original": "assets/snowflakes/01-wake.png",
+      "title": "A speck on the card",
+      "alt": "On the snowy step beside Big Wonderer, Little Wonderer holds up a dark card with one white speck.",
+      "caption": "A cold dark card catches a speck of snow.",
+      "wonderers": true,
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "59ee16d3d98846aa147eb75d9fe226eb561aae38bf58632e34d61a01d5c165e5",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-17"
+      }
+    },
+    {
+      "id": "reach",
+      "src": "assets/snowflakes/02-reach.jpg",
+      "original": "assets/snowflakes/02-reach.png",
+      "title": "The six-sided seed",
+      "alt": "Enlarged view of a shallow six-sided ice prism in cloud air.",
+      "caption": "A young ice crystal has six edges around its flat top.",
+      "wonderers": false
+    },
+    {
+      "id": "change",
+      "src": "assets/snowflakes/03-change.jpg",
+      "original": "assets/snowflakes/03-change.png",
+      "title": "Corners get ahead",
+      "alt": "A young star crystal seen face-on with six short, unbranched tips.",
+      "caption": "Six tips reach out from an icy center.",
+      "wonderers": false
+    },
+    {
+      "id": "notice",
+      "src": "assets/snowflakes/04-notice.jpg",
+      "original": "assets/snowflakes/04-notice.png",
+      "title": "Six arms in step",
+      "alt": "A single star seen face-on, with six feathery main arms.",
+      "caption": "Each main arm carries smaller side branches.",
+      "wonderers": false
+    },
+    {
+      "id": "return",
+      "src": "assets/snowflakes/05-return.jpg",
+      "original": "assets/snowflakes/05-return.png",
+      "title": "After the melt",
+      "alt": "A water bead on a dark card beside paper and a pencil.",
+      "caption": "A bead of water sits where a crystal rested.",
+      "wonderers": false
+    },
+    {
+      "id": "keep",
+      "src": "assets/snowflakes/06-keep.jpg",
+      "original": "assets/snowflakes/06-keep.png",
+      "title": "Snow that stays",
+      "alt": "Indoors by the window, the little one holds up a paper star with six penciled arms as the big one looks on.",
+      "caption": "A paper snow star keeps its shape indoors.",
+      "wonderers": true,
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "e3d1efcc0c6a760efa829b121743999a33ad7cf52c838c3644e7b94c3ad1a296",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-17"
+      }
+    }
+  ],
+  "reading": {
+    "title": "Where the six comes from",
+    "coverPlate": "wake",
+    "coverText": "Follow a snow star from a cold cloud to a warm sill.",
+    "parentNote": "Read together or look at one plate at a time. Invite a spoken answer or a drawing.",
+    "foldableShape": "story",
+    "foldableTitle": "Pocket Change",
+    "beats": [
+      {
+        "id": "wake",
+        "plate": "wake",
+        "title": "A speck on the card",
+        "passage": "Little Wonderer holds a dark card outside with Big Wonderer. A white speck stands out against it. A whole snowflake can be a clump of ice crystals stuck together. This morning they want to follow just one crystal back to its beginning in a cloud.",
+        "foldable": {
+          "heading": "A pocketful",
+          "body": "One snowy morning Little Wonderer took a black card to the step. “I want some snow for my pocket.”"
+        },
+        "prompt": "Why use a dark card to catch snow?"
+      },
+      {
+        "id": "reach",
+        "plate": "reach",
+        "title": "The six-sided seed",
+        "passage": "Long before the card, there was a tiny seed of ice. Each water molecule fit against its neighbors at certain angles. Together they made a repeating pattern called a lattice. Rings of six in that lattice gave the little ice prism its six-sided top.",
+        "foldable": {
+          "heading": "Small change",
+          "body": "In the middle of one speck sat a shape like a tiny coin. Would it buy anything in a shop for mice?"
+        },
+        "prompt": "What repeats inside the ice?"
+      },
+      {
+        "id": "change",
+        "plate": "change",
+        "title": "Corners get ahead",
+        "passage": "Water vapor is water moving through air as a gas. Some of it sticks to cold ice and becomes solid. A corner pokes into air that still has plenty of vapor. As it gains ice, it pokes out farther and catches still more. Six corners can grow six arms.",
+        "foldable": {
+          "heading": "Prickly money",
+          "body": "The little one counted six points sticking out. “Ouch. I hope the mouse who gets this coin has a thick pocket.”"
+        },
+        "prompt": "Why can a tip pull ahead of a flat edge?"
+      },
+      {
+        "id": "notice",
+        "plate": "notice",
+        "title": "Six arms in step",
+        "passage": "One arm has little branches like twigs on a tree. The next arm has much the same pattern. As the crystal tumbles, all six cross into wetter or colder air together. Each tip grows on its own, yet the same change can set all six branching at once.",
+        "foldable": {
+          "heading": "One good look",
+          "body": "“Which bit would you miss most?” asked Big Wonderer. The little one picked an arm like a tiny fir tree."
+        },
+        "prompt": "Why do the arms branch in similar places?"
+      },
+      {
+        "id": "return",
+        "plate": "return",
+        "title": "After the melt",
+        "passage": "On the warm sill the star becomes a bead of water. Nobody could tell by looking at that bead whether the ice was flat or long. Back in the cloud, temperature helped decide whether a crystal spread into a plate or stretched into a column or a thin needle.",
+        "foldable": {
+          "heading": "A soggy fortune",
+          "body": "On the warm sill the little coin went round and wet. But that fir tree was still fresh in the little one’s mind."
+        },
+        "prompt": "Which ice shapes could leave a round bead?"
+      },
+      {
+        "id": "keep",
+        "plate": "keep",
+        "title": "Snow that stays",
+        "passage": "The paper star can stay in a pocket without melting. Its repeating arms show symmetry. In a cloud the arms on a single star travel together, but two separate stars take different routes. One might get a burst of extra vapor while the other is still growing plain tips.",
+        "foldable": {
+          "heading": "Pocket snow",
+          "body": "One pencil tree, then five more. The little one held up a pocketful of snow that would stay dry. “Keep the change!”"
+        },
+        "prompt": "Why might two stars have different branches?"
+      }
+    ],
+    "words": [
+      {
+        "word": "crystal",
+        "meaning": "a solid whose tiny parts fit in a repeating pattern"
+      },
+      {
+        "word": "vapor",
+        "meaning": "water in the form of a gas"
+      },
+      {
+        "word": "lattice",
+        "meaning": "the repeating arrangement of molecules in a crystal"
+      },
+      {
+        "word": "prism",
+        "meaning": "a solid with matching ends and flat sides"
+      },
+      {
+        "word": "symmetry",
+        "meaning": "a pattern that matches after a turn or a flip"
+      }
+    ],
+    "questions": [
+      "Why does a corner sometimes grow faster than a flat side?",
+      "Why can two arms on one star look more alike than arms on two separate stars?"
+    ],
+    "yourTurn": {
+      "title": "A cloud clue",
+      "prompt": "Draw or tell how one corner gets ahead.",
+      "example": "A tip sticks out into fresh vapor."
+    }
+  },
+  "math": {
+    "title": "Count the catch",
+    "plate": "wake",
+    "intro": "Use the numbers in each snow story.",
+    "tasks": [
+      {
+        "skill": "addition-regrouping",
+        "operands": [
+          38,
+          47
+        ],
+        "prompt": "A card catches 38 flakes, then 47 more. How many flakes has it caught?",
+        "equation": "38 + 47 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 85,
+        "worked": "38 + 47 = 85. The ones add to 15. Combine all the places to get 85 flakes.",
+        "plate": "wake",
+        "label": "TASK 1"
+      },
+      {
+        "skill": "subtraction-regrouping",
+        "operands": [
+          72,
+          38
+        ],
+        "prompt": "A folder has 72 snow sketches. Take out 38. How many snow sketches stay in the folder?",
+        "equation": "72 − 38 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 34,
+        "worked": "72 − 38 = 34. After the trade, subtract 8 from 12 to leave 4 ones. The total left is 34.",
+        "plate": "reach",
+        "label": "TASK 2"
+      },
+      {
+        "skill": "addition-regrouping",
+        "operands": [
+          26,
+          35
+        ],
+        "prompt": "A tray holds 26 ice plates. Another tray holds 35. How many ice plates are on the trays altogether?",
+        "equation": "26 + 35 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 61,
+        "worked": "26 + 35 = 61. The ones add to 11. Combine all the places to get 61 ice plates.",
+        "plate": "change",
+        "label": "TASK 3"
+      },
+      {
+        "skill": "subtraction-regrouping",
+        "operands": [
+          61,
+          24
+        ],
+        "prompt": "A folder has 61 crystal photos. Take out 24. How many crystal photos stay in the folder?",
+        "equation": "61 − 24 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 37,
+        "worked": "61 − 24 = 37. After the trade, subtract 4 from 11 to leave 7 ones. The total left is 37.",
+        "plate": "notice",
+        "label": "TASK 4"
+      },
+      {
+        "skill": "addition-regrouping",
+        "operands": [
+          47,
+          18
+        ],
+        "prompt": "A photo shows 47 ice needles on a card and 18 on a sleeve. How many ice needles does it show?",
+        "equation": "47 + 18 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 65,
+        "worked": "47 + 18 = 65. The ones add to 15. Combine all the places to get 65 ice needles.",
+        "plate": "return",
+        "label": "TASK 5"
+      },
+      {
+        "skill": "subtraction-regrouping",
+        "operands": [
+          90,
+          56
+        ],
+        "prompt": "There are 90 paper stars in a stack. Give away 56. How many paper stars are left?",
+        "equation": "90 − 56 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 34,
+        "worked": "90 − 56 = 34. After the trade, subtract 6 from 10 to leave 4 ones. The total left is 34.",
+        "plate": "keep",
+        "label": "TASK 6"
+      },
+      {
+        "skill": "addition-regrouping",
+        "operands": [
+          54,
+          29
+        ],
+        "prompt": "A pile has 54 dark cards. A second pile has 29. How many dark cards are there altogether?",
+        "equation": "54 + 29 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 83,
+        "worked": "54 + 29 = 83. The ones add to 13. Combine all the places to get 83 dark cards.",
+        "plate": "wake",
+        "label": "TASK 7"
+      },
+      {
+        "skill": "subtraction-regrouping",
+        "operands": [
+          83,
+          47
+        ],
+        "prompt": "A folder has 83 crystal prints. Take out 47. How many crystal prints stay in the folder?",
+        "equation": "83 − 47 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 36,
+        "worked": "83 − 47 = 36. After the trade, subtract 7 from 13 to leave 6 ones. The total left is 36.",
+        "plate": "reach",
+        "label": "TASK 8"
+      },
+      {
+        "skill": "addition-regrouping",
+        "operands": [
+          36,
+          48
+        ],
+        "prompt": "A sketch has 36 snow dots. A pencil adds 48 more. How many dots are on the sketch now?",
+        "equation": "36 + 48 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 84,
+        "worked": "36 + 48 = 84. The ones add to 14. Combine all the places to get 84 snow dots.",
+        "plate": "change",
+        "label": "TASK 9"
+      },
+      {
+        "skill": "subtraction-regrouping",
+        "operands": [
+          74,
+          29
+        ],
+        "prompt": "There are 74 star cutouts in a stack. Give away 29. How many star cutouts are left?",
+        "equation": "74 − 29 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 45,
+        "worked": "74 − 29 = 45. After the trade, subtract 9 from 14 to leave 5 ones. The total left is 45.",
+        "plate": "notice",
+        "label": "TASK 10"
+      },
+      {
+        "skill": "addition-regrouping",
+        "operands": [
+          67,
+          25
+        ],
+        "prompt": "A pile has 67 ice columns. A second pile has 25. How many ice columns are there altogether?",
+        "equation": "67 + 25 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 92,
+        "worked": "67 + 25 = 92. The ones add to 12. Combine all the places to get 92 ice columns.",
+        "plate": "return",
+        "label": "TASK 11"
+      },
+      {
+        "skill": "subtraction-regrouping",
+        "operands": [
+          92,
+          58
+        ],
+        "prompt": "There are 92 snow cards in a stack. Give away 58. How many snow cards are left?",
+        "equation": "92 − 58 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 34,
+        "worked": "92 − 58 = 34. After the trade, subtract 8 from 12 to leave 4 ones. The total left is 34.",
+        "plate": "keep",
+        "label": "TASK 12"
+      }
+    ],
+    "extension": "Show a trade between tens and ones for a puzzle of your choice.",
+    "parentNote": "The counts in the problems are invented for number practice.",
+    "eyebrow": "NUMBER CRUNCH",
+    "actionLabel": "Solve",
+    "printNote": "Use the counts in the question.",
+    "answerKeyIntro": "Snow story answers"
+  },
+  "writing": {
+    "title": "A letter from one arm",
+    "intro": "Pick a scene. Tell what happens to one tiny piece of ice.",
+    "plateIds": [
+      "reach",
+      "change",
+      "notice"
+    ],
+    "draw": "Sketch one corner. Show where the next bit of ice could land.",
+    "starter": "From my corner of the cloud",
+    "frames": [
+      {
+        "plate": "reach",
+        "start": "My first edge",
+        "hint": "What shape is forming?"
+      },
+      {
+        "plate": "change",
+        "start": "I stretch out when",
+        "hint": "Where can vapor reach you?"
+      },
+      {
+        "plate": "notice",
+        "start": "My neighbors and I",
+        "hint": "What changes for all of you?"
+      }
+    ],
+    "words": [
+      "corner",
+      "vapor",
+      "arm",
+      "branch",
+      "because"
+    ],
+    "check": "Can someone follow the change from your first edge to your newest tip?",
+    "parentNote": "Welcome sketching, speech or dictation."
+  },
+  "answers": [
+    {
+      "label": "Reading · 1",
+      "text": "A corner reaches vapor beyond the flat edge. As it grows, the new tip reaches even farther."
+    },
+    {
+      "label": "Reading · 2",
+      "text": "Two arms on one crystal share the same air. Separate crystals drift along different routes."
+    },
+    {
+      "label": "Math",
+      "text": "85, 34, 61, 37, 65, 34, 83, 36, 84, 45, 92, 34"
+    },
+    {
+      "label": "Writing",
+      "text": "Accept a sketch, spoken idea or letter linking an ice shape to growth in a cloud."
+    }
+  ],
+  "parentGuidance": "Start at the middle of a single crystal and count only its main arms. A fluffy flake can be several crystals stuck together. Speech, drawing and dictation are welcome.",
+  "sources": [
+    {
+      "label": "NOAA • How do snowflakes form?",
+      "url": "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow"
+    },
+    {
+      "label": "SnowCrystals • Snowflake science",
+      "url": "https://www.snowcrystals.com/science/science.html"
+    },
+    {
+      "label": "SnowCrystals • Branching",
+      "url": "https://www.snowcrystals.com/branching/branching.html"
+    }
+  ],
+  "levels": {
+    "1": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "Outside, snow falls on a dark card. A white speck shows up. It came from a cold cloud."
+          },
+          {
+            "id": "reach",
+            "passage": "This ice seed has flat sides. The shape is called a prism. Count each edge once. There are six."
+          },
+          {
+            "id": "change",
+            "passage": "Six corners stick out into the air. More vapor can reach each tip. It sticks and turns to ice. The tips grow into arms."
+          },
+          {
+            "id": "notice",
+            "passage": "Follow an arm from the middle. Little twigs stick out. All six arms ride together. Wet air reaches them together."
+          },
+          {
+            "id": "return",
+            "passage": "The card is warm now. The ice has melted. A round water bead sits there. Its arms are gone."
+          },
+          {
+            "id": "keep",
+            "passage": "Find the middle of the paper star. Count its six long arms. Each looks like a tiny tree. Other stars took different cloud paths. Their twigs can look different."
+          }
+        ],
+        "words": [
+          {
+            "word": "arm",
+            "meaning": "a main ray growing out from the middle of a star"
+          },
+          {
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts fit in a repeating pattern"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A card catches 7 flakes, then 5 more. How many flakes has it caught?",
+            "expression": "7 + 5",
+            "equation": "7 + 5 =",
+            "hint": "Start with 7. Move 3 from 5 to make 10.",
+            "answer": 12,
+            "worked": "Make 10 and add the other 2 to get 12 flakes."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A folder has 15 snow sketches. Take out 6. How many snow sketches stay in the folder?",
+            "expression": "15 − 6",
+            "equation": "15 − 6 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 9,
+            "worked": "After the trade, subtract 6 from 15 to leave 9 ones. The total left is 9."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tray holds 9 ice plates. Another tray holds 8. How many ice plates are on the trays altogether?",
+            "expression": "9 + 8",
+            "equation": "9 + 8 =",
+            "hint": "Start with 9. Move 1 from 8 to make 10.",
+            "answer": 17,
+            "worked": "Make 10 and add the other 7 to get 17 ice plates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A folder has 18 crystal photos. Take out 9. How many crystal photos stay in the folder?",
+            "expression": "18 − 9",
+            "equation": "18 − 9 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 9,
+            "worked": "After the trade, subtract 9 from 18 to leave 9 ones. The total left is 9."
+          },
+          {
+            "plate": "return",
+            "prompt": "A photo shows 6 ice needles on a card and 6 on a sleeve. How many ice needles does it show?",
+            "expression": "6 + 6",
+            "equation": "6 + 6 =",
+            "hint": "Start with 6. Move 4 from 6 to make 10.",
+            "answer": 12,
+            "worked": "Make 10 and add the other 2 to get 12 ice needles."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 20 paper stars in a stack. Give away 7. How many paper stars are left?",
+            "expression": "20 − 7",
+            "equation": "20 − 7 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 13,
+            "worked": "After the trade, subtract 7 from 10 to leave 3 ones. The total left is 13."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A pile has 8 dark cards. A second pile has 7. How many dark cards are there altogether?",
+            "expression": "8 + 7",
+            "equation": "8 + 7 =",
+            "hint": "Start with 8. Move 2 from 7 to make 10.",
+            "answer": 15,
+            "worked": "Make 10 and add the other 5 to get 15 dark cards."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A folder has 14 crystal prints. Take out 5. How many crystal prints stay in the folder?",
+            "expression": "14 − 5",
+            "equation": "14 − 5 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 9,
+            "worked": "After the trade, subtract 5 from 14 to leave 9 ones. The total left is 9."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sketch has 4 snow dots. A pencil adds 9 more. How many dots are on the sketch now?",
+            "expression": "4 + 9",
+            "equation": "4 + 9 =",
+            "hint": "Start with 4. Move 6 from 9 to make 10.",
+            "answer": 13,
+            "worked": "Make 10 and add the other 3 to get 13 snow dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 17 star cutouts in a stack. Give away 8. How many star cutouts are left?",
+            "expression": "17 − 8",
+            "equation": "17 − 8 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 9,
+            "worked": "After the trade, subtract 8 from 17 to leave 9 ones. The total left is 9."
+          },
+          {
+            "plate": "return",
+            "prompt": "A pile has 3 ice columns. A second pile has 8. How many ice columns are there altogether?",
+            "expression": "3 + 8",
+            "equation": "3 + 8 =",
+            "hint": "Start with 3. Move 7 from 8 to make 10.",
+            "answer": 11,
+            "worked": "Make 10 and add the other 1 to get 11 ice columns."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 19 snow cards in a stack. Give away 6. How many snow cards are left?",
+            "expression": "19 − 6",
+            "equation": "19 − 6 =",
+            "hint": "Start at 19 and count back 6.",
+            "answer": 13,
+            "worked": "Taking 6 from 19 leaves 13 snow cards."
+          }
+        ]
+      }
+    },
+    "2": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "Little Wonderer watches for snow on a dark card. A white speck lands and stands out clearly. It began high in a cloud as ice."
+          },
+          {
+            "id": "reach",
+            "passage": "This tiny seed of ice has a flat top. Six sides fit around it like a little wall. Deep inside, tiny bits of water fit together in rings."
+          },
+          {
+            "id": "change",
+            "passage": "A corner reaches farther into the cloud air. Water vapor meets the corner and sticks as ice. The tip grows longer and reaches even more vapor."
+          },
+          {
+            "id": "notice",
+            "passage": "The arms carry little twigs of ice. Each arm gets the same cold air on the trip. A change in the air can make branches grow together."
+          },
+          {
+            "id": "return",
+            "passage": "A round bead sits on the warm card. The star has melted and lost its shape. Even a long ice needle could leave a bead."
+          },
+          {
+            "id": "keep",
+            "passage": "On paper the snow star can last all day. Its arms look like copies around a wheel. Real stars each ride through different patches of cloud."
+          }
+        ],
+        "words": [
+          {
+            "word": "arm",
+            "meaning": "a main ray growing out from the middle of a star"
+          },
+          {
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts fit in a repeating pattern"
+          },
+          {
+            "word": "vapor",
+            "meaning": "water in the form of a gas"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A card catches 23 flakes, then 14 more. How many flakes has it caught?",
+            "expression": "23 + 14",
+            "equation": "23 + 14 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 37,
+            "worked": "The ones add to 7. Combine all the places to get 37 flakes."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A folder has 45 snow sketches. Take out 12. How many snow sketches stay in the folder?",
+            "expression": "45 − 12",
+            "equation": "45 − 12 =",
+            "hint": "Start at 45 and count back 12.",
+            "answer": 33,
+            "worked": "Taking 12 from 45 leaves 33 snow sketches."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tray holds 18 ice plates. Another tray holds 27. How many ice plates are on the trays altogether?",
+            "expression": "18 + 27",
+            "equation": "18 + 27 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 45,
+            "worked": "The ones add to 15. Combine all the places to get 45 ice plates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A folder has 50 crystal photos. Take out 26. How many crystal photos stay in the folder?",
+            "expression": "50 − 26",
+            "equation": "50 − 26 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 24,
+            "worked": "After the trade, subtract 6 from 10 to leave 4 ones. The total left is 24."
+          },
+          {
+            "plate": "return",
+            "prompt": "A photo shows 31 ice needles on a card and 9 on a sleeve. How many ice needles does it show?",
+            "expression": "31 + 9",
+            "equation": "31 + 9 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 40,
+            "worked": "The ones add to 10. Combine all the places to get 40 ice needles."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 44 paper stars in a stack. Give away 18. How many paper stars are left?",
+            "expression": "44 − 18",
+            "equation": "44 − 18 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 26,
+            "worked": "After the trade, subtract 8 from 14 to leave 6 ones. The total left is 26."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A pile has 16 dark cards. A second pile has 25. How many dark cards are there altogether?",
+            "expression": "16 + 25",
+            "equation": "16 + 25 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 41,
+            "worked": "The ones add to 11. Combine all the places to get 41 dark cards."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A folder has 38 crystal prints. Take out 19. How many crystal prints stay in the folder?",
+            "expression": "38 − 19",
+            "equation": "38 − 19 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 19,
+            "worked": "After the trade, subtract 9 from 18 to leave 9 ones. The total left is 19."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sketch has 22 snow dots. A pencil adds 17 more. How many dots are on the sketch now?",
+            "expression": "22 + 17",
+            "equation": "22 + 17 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 39,
+            "worked": "The ones add to 9. Combine all the places to get 39 snow dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 47 star cutouts in a stack. Give away 23. How many star cutouts are left?",
+            "expression": "47 − 23",
+            "equation": "47 − 23 =",
+            "hint": "Start at 47 and count back 23.",
+            "answer": 24,
+            "worked": "Taking 23 from 47 leaves 24 star cutouts."
+          },
+          {
+            "plate": "return",
+            "prompt": "A pile has 29 ice columns. A second pile has 13. How many ice columns are there altogether?",
+            "expression": "29 + 13",
+            "equation": "29 + 13 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 42,
+            "worked": "The ones add to 12. Combine all the places to get 42 ice columns."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 40 snow cards in a stack. Give away 16. How many snow cards are left?",
+            "expression": "40 − 16",
+            "equation": "40 − 16 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 24,
+            "worked": "After the trade, subtract 6 from 10 to leave 4 ones. The total left is 24."
+          }
+        ]
+      }
+    },
+    "4": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "With a cold card held out on the step, Little Wonderer waits beside Big Wonderer. The first white speck shows up clearly against the dark surface. A falling puff of snow may hold many separate crystals that bumped together in the air. For a close look at how a star grows, it helps to follow a single crystal."
+          },
+          {
+            "id": "reach",
+            "passage": "A water molecule has places where it can bond to neighboring molecules. The angles of those bonds let frozen water form a lattice with open rings of six. As water vapor joins the lattice, the growing ice keeps that order. Even before a star has arms, a tiny hexagonal prism can show six edges around its end."
+          },
+          {
+            "id": "change",
+            "passage": "Vapor reaching a cold crystal becomes part of the ice, leaving less vapor nearby. A corner sticks beyond a flat side into air with more water to offer. When more molecules settle there, the tip reaches farther out and gains an even bigger advantage. Each corner of a flat crystal can become the start of a main arm."
+          },
+          {
+            "id": "notice",
+            "passage": "A branching arm resembles a twig with smaller shoots along its sides. From the cloud’s point of view, the whole little star occupies almost the same spot. When it tumbles into air rich in vapor, all six tips can change their growth together. This shared trip helps explain why branches appear at similar distances from the middle."
+          },
+          {
+            "id": "return",
+            "passage": "Now a bead sits on the card where the ice melted in the warmth. Its round outline tells little about which cloud layers the crystal visited. In some layers, ice grows faster at its ends and makes a column or needle. In others it spreads sideways, building a plate that may send out branches when vapor is plentiful."
+          },
+          {
+            "id": "keep",
+            "passage": "The paper star keeps a pattern that the warm sill could never hold. Each arm in the drawing echoes its neighbor after a turn of sixty degrees. The tips on real snow stars grow independently, so small differences are easy to find. A whole other star follows a different route and may have an entirely different set of branches."
+          }
+        ],
+        "words": [
+          {
+            "word": "vapor",
+            "meaning": "water in the form of a gas"
+          },
+          {
+            "word": "prism",
+            "meaning": "a solid with matching ends and flat sides"
+          },
+          {
+            "word": "lattice",
+            "meaning": "the repeating arrangement of molecules in a crystal"
+          },
+          {
+            "word": "symmetry",
+            "meaning": "a pattern that matches after a turn or a flip"
+          },
+          {
+            "word": "humidity",
+            "meaning": "a measure of water vapor in the air"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "Each card shows 6 flakes. How many flakes do 7 such cards show?",
+            "expression": "6 × 7",
+            "equation": "6 × 7 =",
+            "hint": "Count 7 equal groups of 6.",
+            "answer": 42,
+            "worked": "7 groups of 6 give 42 flakes altogether."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Share 56 snow sketches equally among 8 trays. How many snow sketches go on each tray?",
+            "expression": "56 ÷ 8",
+            "equation": "56 ÷ 8 =",
+            "hint": "Find a number that gives 56 when multiplied by 8.",
+            "answer": 7,
+            "worked": "8 trays with 7 snow sketches each account for all 56."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tray holds 245 ice plates. Another tray holds 368. How many ice plates are on the trays altogether?",
+            "expression": "245 + 368",
+            "equation": "245 + 368 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 613,
+            "worked": "The ones add to 13. Combine all the places to get 613 ice plates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A folder has 700 crystal photos. Take out 263. How many crystal photos stay in the folder?",
+            "expression": "700 − 263",
+            "equation": "700 − 263 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 437,
+            "worked": "After the trade, subtract 3 from 10 to leave 7 ones. The total left is 437."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each card shows 9 ice needles. How many ice needles do 4 such cards show?",
+            "expression": "9 × 4",
+            "equation": "9 × 4 =",
+            "hint": "Count 4 equal groups of 9.",
+            "answer": 36,
+            "worked": "4 groups of 9 give 36 ice needles altogether."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Share 72 paper stars equally among 9 trays. How many paper stars go on each tray?",
+            "expression": "72 ÷ 9",
+            "equation": "72 ÷ 9 =",
+            "hint": "Find a number that gives 72 when multiplied by 9.",
+            "answer": 8,
+            "worked": "9 trays with 8 paper stars each account for all 72."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A box holds 8 dark cards for catching snow. How many cards do 6 full boxes hold?",
+            "expression": "8 × 6",
+            "equation": "8 × 6 =",
+            "hint": "Count 6 equal groups of 8.",
+            "answer": 48,
+            "worked": "6 groups of 8 give 48 dark cards altogether."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Share 63 crystal prints equally among 7 trays. How many crystal prints go on each tray?",
+            "expression": "63 ÷ 7",
+            "equation": "63 ÷ 7 =",
+            "hint": "Find a number that gives 63 when multiplied by 7.",
+            "answer": 9,
+            "worked": "7 trays with 9 crystal prints each account for all 63."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sketch has 184 snow dots. A pencil adds 529 more. How many dots are on the sketch now?",
+            "expression": "184 + 529",
+            "equation": "184 + 529 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 713,
+            "worked": "The ones add to 13. Combine all the places to get 713 snow dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 900 star cutouts in a stack. Give away 347. How many star cutouts are left?",
+            "expression": "900 − 347",
+            "equation": "900 − 347 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 553,
+            "worked": "After the trade, subtract 7 from 10 to leave 3 ones. The total left is 553."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each card shows 7 ice columns. How many ice columns do 5 such cards show?",
+            "expression": "7 × 5",
+            "equation": "7 × 5 =",
+            "hint": "Count 5 equal groups of 7.",
+            "answer": 35,
+            "worked": "5 groups of 7 give 35 ice columns altogether."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Share 81 snow cards equally among 9 trays. How many snow cards go on each tray?",
+            "expression": "81 ÷ 9",
+            "equation": "81 ÷ 9 =",
+            "hint": "Find a number that gives 81 when multiplied by 9.",
+            "answer": 9,
+            "worked": "9 trays with 9 snow cards each account for all 81."
+          }
+        ]
+      }
+    },
+    "5": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "On the step, Little Wonderer and Big Wonderer use a cold dark card to pick out one white speck. Against a bank of snow the very same speck would be difficult to distinguish from its neighbors. Some falling flakes are loose clusters made when several crystals collide and stick together on their way down. To discover where the six directions come from, we can trace one crystal back through the cloud."
+          },
+          {
+            "id": "reach",
+            "passage": "The six-sided prism owes its shape to bonds much too small to see, even through a hand lens. A water molecule attracts neighboring molecules most strongly in particular directions, so the growing crystal has an orderly internal structure. Its molecules form a three-dimensional lattice containing rings of six, each ring joined to others around it. As molecules settle onto that framework, the hidden order becomes visible in the flat faces of the ice."
+          },
+          {
+            "id": "change",
+            "passage": "As water vapor joins an icy surface, the air immediately surrounding the crystal loses some of its vapor. A corner projecting past that surface has better access to molecules drifting in from the surrounding cloud. The more ice the projecting corner gathers, the farther it extends into that richer supply of vapor. This growing advantage can turn a small bump into a long arm and later produce side branches along that arm."
+          },
+          {
+            "id": "notice",
+            "passage": "Each main arm on a dendrite has a row of smaller branches, like a tree laid on its side. The resemblance between neighboring arms raises a puzzle because each tip gains its own water molecules independently. As the crystal tumbles, its tips remain close enough together to encounter nearly identical temperatures and humidity at each instant. A spell of faster branching can therefore leave a matching row on several arms without any signal between them."
+          },
+          {
+            "id": "return",
+            "passage": "The bead on the warm card gives no hint whether the crystal once spread sideways or stretched lengthwise. Temperature affects how readily vapor molecules join different faces of ice, favoring plates in some layers and columns in others. Around twenty-three degrees Fahrenheit, for example, slender needles can develop, while near five degrees broad plates often grow. If vapor is abundant there, projecting tips can gain enough ice to turn a plain plate into a lacy dendrite."
+          },
+          {
+            "id": "keep",
+            "passage": "A small turn about the center carries each arm of the paper star into the place of its neighbor. This rotational symmetry is easier to see in a drawing than in a crystal with a chipped or crooked tip. Neighboring arms share practically every change of cloud air while the crystal is growing, even if their details differ. Separate stars follow different routes, so the spacing of their branches can preserve different pieces of cloud history."
+          }
+        ],
+        "words": [
+          {
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts fit in a repeating pattern"
+          },
+          {
+            "word": "vapor",
+            "meaning": "water in the form of a gas"
+          },
+          {
+            "word": "prism",
+            "meaning": "a solid with matching ends and flat sides"
+          },
+          {
+            "word": "lattice",
+            "meaning": "the repeating arrangement of molecules in a crystal"
+          },
+          {
+            "word": "humidity",
+            "meaning": "a measure of water vapor in the air"
+          },
+          {
+            "word": "dendrite",
+            "meaning": "a crystal with branches that divide like tree limbs"
+          },
+          {
+            "word": "symmetry",
+            "meaning": "a pattern that matches after a turn or a flip"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "Each card shows 43 flakes. How many flakes do 6 such cards show?",
+            "expression": "43 × 6",
+            "equation": "43 × 6 =",
+            "hint": "Count 6 equal groups of 43.",
+            "answer": 258,
+            "worked": "6 groups of 43 give 258 flakes altogether."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Share 96 snow sketches equally among 8 trays. How many snow sketches go on each tray?",
+            "expression": "96 ÷ 8",
+            "equation": "96 ÷ 8 =",
+            "hint": "Find a number that gives 96 when multiplied by 8.",
+            "answer": 12,
+            "worked": "8 trays with 12 snow sketches each account for all 96."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tray holds 1250 ice plates. Another tray holds 2875. How many ice plates are on the trays altogether?",
+            "expression": "1250 + 2875",
+            "equation": "1250 + 2875 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 4125,
+            "worked": "The ones add to 5. Combine all the places to get 4125 ice plates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A folder has 5000 crystal photos. Take out 1764. How many crystal photos stay in the folder?",
+            "expression": "5000 − 1764",
+            "equation": "5000 − 1764 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 3236,
+            "worked": "After the trade, subtract 4 from 10 to leave 6 ones. The total left is 3236."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each card shows 125 ice needles. How many ice needles do 4 such cards show?",
+            "expression": "125 × 4",
+            "equation": "125 × 4 =",
+            "hint": "Count 4 equal groups of 125.",
+            "answer": 500,
+            "worked": "4 groups of 125 give 500 ice needles altogether."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Share 84 paper stars equally among 7 trays. How many paper stars go on each tray?",
+            "expression": "84 ÷ 7",
+            "equation": "84 ÷ 7 =",
+            "hint": "Find a number that gives 84 when multiplied by 7.",
+            "answer": 12,
+            "worked": "7 trays with 12 paper stars each account for all 84."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A box holds 57 dark cards for catching snow. How many cards do 8 full boxes hold?",
+            "expression": "57 × 8",
+            "equation": "57 × 8 =",
+            "hint": "Count 8 equal groups of 57.",
+            "answer": 456,
+            "worked": "8 groups of 57 give 456 dark cards altogether."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Share 144 crystal prints equally among 9 trays. How many crystal prints go on each tray?",
+            "expression": "144 ÷ 9",
+            "equation": "144 ÷ 9 =",
+            "hint": "Find a number that gives 144 when multiplied by 9.",
+            "answer": 16,
+            "worked": "9 trays with 16 crystal prints each account for all 144."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sketch has 2340 snow dots. A pencil adds 1560 more. How many dots are on the sketch now?",
+            "expression": "2340 + 1560",
+            "equation": "2340 + 1560 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 3900,
+            "worked": "The ones add to 0. Combine all the places to get 3900 snow dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 8000 star cutouts in a stack. Give away 2475. How many star cutouts are left?",
+            "expression": "8000 − 2475",
+            "equation": "8000 − 2475 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 5525,
+            "worked": "After the trade, subtract 5 from 10 to leave 5 ones. The total left is 5525."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each card shows 216 ice columns. How many ice columns do 3 such cards show?",
+            "expression": "216 × 3",
+            "equation": "216 × 3 =",
+            "hint": "Count 3 equal groups of 216.",
+            "answer": 648,
+            "worked": "3 groups of 216 give 648 ice columns altogether."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Share 630 snow cards equally among 7 trays. How many snow cards go on each tray?",
+            "expression": "630 ÷ 7",
+            "equation": "630 ÷ 7 =",
+            "hint": "Find a number that gives 630 when multiplied by 7.",
+            "answer": 90,
+            "worked": "7 trays with 90 snow cards each account for all 630."
+          }
+        ]
+      }
+    }
+  },
+  "screenFree": [
+    "quiz-cards"
+  ],
+  "titleCard": {
+    "title": "Six Arms, One Ride",
+    "line": "Count from the center.",
+    "plate": "wake",
+    "eyebrow": "Wonder Daily"
+  },
+  "quiz": {
+    "title": "A crystal in four questions",
+    "intro": "Pick one answer for each cloud clue.",
+    "questions": [
+      {
+        "id": "seed",
+        "prompt": "How many sides ring the seed?",
+        "choices": [
+          "Four",
+          "Six",
+          "Eight"
+        ],
+        "answerIndex": 1,
+        "answer": "Six sides ring the ice prism."
+      },
+      {
+        "id": "corner",
+        "prompt": "Where can an arm begin?",
+        "choices": [
+          "At a corner",
+          "In a hollow",
+          "At the center"
+        ],
+        "answerIndex": 0,
+        "answer": "A corner reaches fresh vapor."
+      },
+      {
+        "id": "ride",
+        "prompt": "Why do arms grow alike?",
+        "choices": [
+          "They swap ice",
+          "They hear wind",
+          "They travel together"
+        ],
+        "answerIndex": 2,
+        "answer": "All six share one cloud trip."
+      },
+      {
+        "id": "lace",
+        "prompt": "What is a dendrite?",
+        "choices": [
+          "A round drop",
+          "A branched crystal",
+          "A dust grain"
+        ],
+        "answerIndex": 1,
+        "answer": "Its branches split like twigs."
+      }
+    ]
+  },
+  "poem": {
+    "title": "The Six-Nosed Pocket Pet",
+    "lines": [
+      "Six noses on a speck of ice",
+      "poke out to sniff the weather.",
+      "They catch the vapor drifting by",
+      "and grow long snouts together.",
+      "",
+      "Big Wonderer lifts the pocket flap",
+      "to give the beast a place to nap.",
+      "When Little Wonderer peeks within,",
+      "one drop shines where the beast has been.",
+      "",
+      "“My pet is gone! My pocket’s wet!”",
+      "“I wouldn’t give up on it yet.”",
+      "The big one peers at soggy clothes.",
+      "“I think it simply blew its nose.”"
+    ],
+    "drawing": {
+      "src": "assets/snowflakes/poem.jpg",
+      "alt": "A pocket with one drip and a small handkerchief waiting below it, drawn in black ink."
+    }
+  }
+}

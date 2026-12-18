@@ -1,28 +1,22 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "how-steam-engines-turn-wheels",
-  "topic": "how steam engines turn wheels",
-  "why": "Follow the energy from the firebox to the crank pin.",
-  "teaser": "One end of a metal bar travels in a straight line. The other goes in a circle. What gives both ends their push?",
-  "aliases": [
-    "steam locomotive",
-    "connecting rod",
-    "crank pin",
-    "piston",
-    "driving wheels"
-  ],
+  "slug": "snowflakes",
+  "topic": "snowflakes",
+  "why": "Counting the arms on snowflakes helps your child notice symmetry and connect a crystal's shape to how it grows.",
+  "teaser": "Six arms, grown in a cloud. Count them.",
+  "aliases": [],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "compare-and-round",
+  "mathTemplate": "number-crunch",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "compare",
-      "round-ten"
+      "addition-regrouping",
+      "subtraction-regrouping"
     ],
     "format": "curiosity-day"
   },
@@ -30,508 +24,482 @@
     7,
     8
   ],
-  "editionLabel": "Wonder Daily",
-  "wonderLabel": "Inside the roundhouse",
-  "title": "How Does Coal Turn a Wheel?",
-  "question": "How can a shovel of coal turn a wheel, and what does the long bar do?",
-  "idea": "Heat from coal makes steam. Steam pushes a piston back and forth. A hinged bar carries each stroke to a pin set away from the middle of a wheel.",
+  "editionLabel": "GRADE 3 · CURIOSITY",
+  "wonderLabel": "FOUR LITTLE WONDERS",
+  "title": "Six Arms, One Ride",
+  "question": "How can six arms grow alike in a cloud?",
+  "idea": "Each arm begins at a corner of the same ice crystal. All six travel together through changing cloud air.",
   "curiosity": {
-    "intro": "A piston can only slide. A driving wheel must turn. Meet the bar with a different job at each end.",
-    "carryForward": "At the next railway crossing, picture the path of a pin near the edge of a wheel.",
+    "intro": "Start in the cloud with one tiny piece of ice.",
     "questions": [
       {
-        "id": "heat",
+        "id": "wake",
         "plate": "reach",
-        "question": "How does heat get from coal to water?",
-        "notice": "Find the coal shovel.",
-        "say": "In your model, the plate spins freely on its center brad, the axle. The fireman shovels coal onto a grate. Air feeds the fire. Hot gases flow through boiler tubes and heat the water around them until it boils. Steam needs far more room than liquid water. Trapped steam presses on every surface.",
-        "try": "An adult makes all holes and fits all brads. Pin a paper plate loosely at its center to the right side of a wide card base."
+        "question": "Where does the six begin?",
+        "notice": "Count the edges of the prism’s top.",
+        "say": "Water molecules attract one another at particular angles. When they settle into ice, their bonds make a repeating lattice with rings of six. That order shows up in the six side faces of a tiny ice prism.",
+        "try": "Trace the top edge all the way around."
       },
       {
-        "id": "stroke",
+        "id": "reach",
         "plate": "change",
-        "question": "What pushes the piston back?",
-        "notice": "Find the space on each side.",
-        "say": "The model strip swings on both brads. Only the axle pierces the base. Start with a long, untrimmed slider. The throttle admits steam. A valve feeds one piston side and vents the other, then swaps sides. Exhaust chuffs up the chimney, drawing air through the fire.",
-        "try": "Space strip holes farther apart than center and rim pins. Pin one near the rim and one to the stiff card slider tip."
+        "question": "Why do the corners sprout arms?",
+        "notice": "Find a tip and the hollow beside it.",
+        "say": "Water vapor can turn straight to ice on the crystal. A corner sticks out where more vapor can reach it. Each bit of new ice gives the tip an even bigger head start.",
+        "try": "Follow one tip back to the corner where it started."
       },
       {
-        "id": "crank",
+        "id": "change",
         "plate": "notice",
-        "question": "What does the connecting bar do?",
-        "notice": "Find the crank pin.",
-        "say": "The piston rod slides a block called the crosshead along guides. The connecting rod hinges on that block and on a crank pin set away from the axle. Like your foot on a bike pedal, the rod can give the wheel a twist. One end slides while the other circles. Coupling rods join matching pins on the driving wheels.",
-        "try": "Aim the slider through the axle. Hold two paper loops over it for a full turn. Tape them down if both guide it throughout."
+        "question": "How do all six get the same news?",
+        "notice": "Compare the twigs on two neighboring arms.",
+        "say": "The star tumbles through the cloud in one piece. A change in temperature or humidity reaches all six tips together. In vapor-rich air, little bumps can race ahead into side branches. A tree-like crystal is called a dendrite.",
+        "try": "Turn the picture one sixth of a turn in your mind. Which arm would take the first arm’s place?"
       },
       {
-        "id": "start",
+        "id": "notice",
         "plate": "return",
-        "question": "What if the push points at the axle?",
-        "notice": "Find the center pin and rim pin.",
-        "say": "Turn until the tail sticks out least. Mark and trim just past the far loop. When the rod points through the axle, a push there gives no twist. That spot is dead center. A two-cylinder locomotive has its cranks set a quarter turn apart. If one side stops at dead center, its partner still has a good angle to start the wheel.",
-        "try": "Turn until the rim pin is between the slider and the center pin. Push the slider gently. Nudge the rim and push again."
+        "question": "What shape was that drop?",
+        "notice": "A round bead hides the old outline.",
+        "say": "Near 23 degrees Fahrenheit in a cloud, ice often grows into long columns or needles. Near 5 degrees it can spread sideways into plates. With enough extra vapor a plate can sprout a lacy star. Once the ice melts, those edges disappear.",
+        "try": "Describe two different ice shapes that could leave a bead."
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/how-steam-engines-turn-wheels/01-wake.jpg",
-      "original": "assets/how-steam-engines-turn-wheels/01-wake.png",
-      "title": "The silent engine",
-      "alt": "Little Wonderer points at coal on a bench while Big Wonderer crouches nearby. The round front of the locomotive rises behind them.",
-      "caption": "A coal-fired locomotive gets a turn from a part that travels straight.",
-      "foldSrc": "assets/how-steam-engines-turn-wheels/01-wake-fold.jpg",
+      "src": "assets/snowflakes/01-wake.jpg",
+      "original": "assets/snowflakes/01-wake.png",
+      "title": "A speck on the card",
+      "alt": "On the snowy step beside Big Wonderer, Little Wonderer holds up a dark card with one white speck.",
+      "caption": "A cold dark card catches a speck of snow.",
       "wonderers": true,
       "characterReview": {
         "reference": "07-characters.png",
-        "sha256": "14aabde7a9095bcfdcca827a7d850d558058e7b97bb6992f832e3e580ef2a60f",
+        "sha256": "59ee16d3d98846aa147eb75d9fe226eb561aae38bf58632e34d61a01d5c165e5",
         "warmCream": true,
         "noMouthOrBlush": true,
         "flushEarNubs": true,
         "ratio": true,
         "notBears": true,
         "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
-        "reviewedAt": "2026-12-15"
+        "reviewedAt": "2026-12-17"
       }
     },
     {
       "id": "reach",
-      "src": "assets/how-steam-engines-turn-wheels/02-reach.jpg",
-      "original": "assets/how-steam-engines-turn-wheels/02-reach.png",
-      "title": "A shovel of coal",
-      "alt": "A steel shovel and pieces of coal rest beside the open firehole. The iron firebox door is swung aside.",
-      "caption": "The shovel feeds the fire. Heat crosses metal tube walls on its way to the water.",
-      "foldSrc": "assets/how-steam-engines-turn-wheels/02-reach-fold.jpg",
+      "src": "assets/snowflakes/02-reach.jpg",
+      "original": "assets/snowflakes/02-reach.png",
+      "title": "The six-sided seed",
+      "alt": "Enlarged view of a shallow six-sided ice prism in cloud air.",
+      "caption": "A young ice crystal has six edges around its flat top.",
       "wonderers": false
     },
     {
       "id": "change",
-      "src": "assets/how-steam-engines-turn-wheels/03-change.jpg",
-      "original": "assets/how-steam-engines-turn-wheels/03-change.png",
-      "title": "A push on each face",
-      "alt": "A cutaway cylinder on a shelf shows the two sides of a snug disk. Its piston rod runs straight out through the right end cover.",
-      "caption": "The piston divides the cylinder into two spaces. Steam pushes each face in turn.",
-      "foldSrc": "assets/how-steam-engines-turn-wheels/03-change-fold.jpg",
+      "src": "assets/snowflakes/03-change.jpg",
+      "original": "assets/snowflakes/03-change.png",
+      "title": "Corners get ahead",
+      "alt": "A young star crystal seen face-on with six short, unbranched tips.",
+      "caption": "Six tips reach out from an icy center.",
       "wonderers": false
     },
     {
       "id": "notice",
-      "src": "assets/how-steam-engines-turn-wheels/04-notice.jpg",
-      "original": "assets/how-steam-engines-turn-wheels/04-notice.png",
-      "title": "A pin away from home",
-      "alt": "The connecting rod rises from a guided block to a pin above the first axle. A level coupling rod joins that pin to a matching pin on the next wheel.",
-      "caption": "One end of the long bar slides straight. Its other end rides around with the wheel.",
-      "foldSrc": "assets/how-steam-engines-turn-wheels/04-notice-fold.jpg",
+      "src": "assets/snowflakes/04-notice.jpg",
+      "original": "assets/snowflakes/04-notice.png",
+      "title": "Six arms in step",
+      "alt": "A single star seen face-on, with six feathery main arms.",
+      "caption": "Each main arm carries smaller side branches.",
       "wonderers": false
     },
     {
       "id": "return",
-      "src": "assets/how-steam-engines-turn-wheels/05-return.jpg",
-      "original": "assets/how-steam-engines-turn-wheels/05-return.png",
-      "title": "The stubborn spot",
-      "alt": "Two paper loops guide a blue-gray slider. An ivory strip joins its tip to the upper pin of a white paper plate. The center pin is bare.",
-      "caption": "The blue slider travels straight while the rim pin circles the axle.",
-      "foldSrc": "assets/how-steam-engines-turn-wheels/05-return-fold.jpg",
+      "src": "assets/snowflakes/05-return.jpg",
+      "original": "assets/snowflakes/05-return.png",
+      "title": "After the melt",
+      "alt": "A water bead on a dark card beside paper and a pencil.",
+      "caption": "A bead of water sits where a crystal rested.",
       "wonderers": false
     },
     {
       "id": "keep",
-      "src": "assets/how-steam-engines-turn-wheels/06-keep.jpg",
-      "original": "assets/how-steam-engines-turn-wheels/06-keep.png",
-      "title": "A turn to spare",
-      "alt": "Both friends share a low wooden bench. The little one holds a small blank ticket, ready for the ride.",
-      "caption": "A straight stroke and a turn make a good clue for a silent guessing game.",
-      "foldSrc": "assets/how-steam-engines-turn-wheels/06-keep-fold.jpg",
+      "src": "assets/snowflakes/06-keep.jpg",
+      "original": "assets/snowflakes/06-keep.png",
+      "title": "Snow that stays",
+      "alt": "Indoors by the window, the little one holds up a paper star with six penciled arms as the big one looks on.",
+      "caption": "A paper snow star keeps its shape indoors.",
       "wonderers": true,
       "characterReview": {
         "reference": "07-characters.png",
-        "sha256": "b5b421a4622638f1039cd8883eb1c891c4b7bbf17a6fb706f64a8d00f6f8b72e",
+        "sha256": "e3d1efcc0c6a760efa829b121743999a33ad7cf52c838c3644e7b94c3ad1a296",
         "warmCream": true,
         "noMouthOrBlush": true,
         "flushEarNubs": true,
         "ratio": true,
         "notBears": true,
         "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
-        "reviewedAt": "2026-12-15"
+        "reviewedAt": "2026-12-17"
       }
     }
   ],
   "reading": {
-    "title": "Two ends of one bar",
+    "title": "Where the six comes from",
     "coverPlate": "wake",
-    "coverText": "Follow the heat until you find a straight push. Then follow the push around a bend.",
-    "parentNote": "Use a finger for the straight stroke and another for the circle. Welcome pointing, speech and dictation.",
+    "coverText": "Follow a snow star from a cold cloud to a warm sill.",
+    "parentNote": "Read together or look at one plate at a time. Invite a spoken answer or a drawing.",
     "foldableShape": "story",
-    "foldableTitle": "No Words, Just Wheels",
+    "foldableTitle": "Pocket Change",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "The silent engine",
-        "passage": "At the roundhouse, Little Wonderer points a mitten toward a lump of coal. Big Wonderer crouches beside the bench. Somewhere between this black lump and the wheels of the locomotive, a straight push becomes a turn. Where could that happen?",
-        "prompt": "Where would you look for a straight push?",
+        "title": "A speck on the card",
+        "passage": "Little Wonderer holds a dark card outside with Big Wonderer. A white speck stands out against it. A whole snowflake can be a clump of ice crystals stuck together. This morning they want to follow just one crystal back to its beginning in a cloud.",
         "foldable": {
-          "heading": "No words allowed",
-          "body": "That morning at the roundhouse, Little Wonderer had a game for Big Wonderer. Guess the machine! Only the guesser could talk."
-        }
+          "heading": "A pocketful",
+          "body": "One snowy morning Little Wonderer took a black card to the step. “I want some snow for my pocket.”"
+        },
+        "prompt": "Why use a dark card to catch snow?"
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "A shovel of coal",
-        "passage": "The fireman shovels coal onto a grate inside the firebox. Air slips up through the grate to feed the fire. Hot gases rush down tubes through a tank called the boiler. Water around the tubes takes in heat through the metal walls and starts to boil.",
-        "prompt": "What flows inside the boiler tubes?",
+        "title": "The six-sided seed",
+        "passage": "Long before the card, there was a tiny seed of ice. Each water molecule fit against its neighbors at certain angles. Together they made a repeating pattern called a lattice. Rings of six in that lattice gave the little ice prism its six-sided top.",
         "foldable": {
-          "heading": "A scoop of trouble",
-          "body": "The little one dug an invisible shovel into a heap and tossed a load over one shoulder. A gardener? Oh dear."
-        }
+          "heading": "Small change",
+          "body": "In the middle of one speck sat a shape like a tiny coin. Would it buy anything in a shop for mice?"
+        },
+        "prompt": "What repeats inside the ice?"
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "A push on each face",
-        "passage": "Water takes up far more room as steam than as liquid. Trapped in the boiler, steam presses hard in every direction. The driver opens the throttle to let steam reach the cylinder. A sliding valve sends it to one face of the piston, then the other. Even the trip back gets a push.",
-        "prompt": "What sends steam to the other face?",
+        "title": "Corners get ahead",
+        "passage": "Water vapor is water moving through air as a gas. Some of it sticks to cold ice and becomes solid. A corner pokes into air that still has plenty of vapor. As it gains ice, it pokes out farther and catches still more. Six corners can grow six arms.",
         "foldable": {
-          "heading": "A second guess",
-          "body": "Arms tucked in, one elbow went out and came back in. The big one gave it some thought. A very small saw?"
-        }
+          "heading": "Prickly money",
+          "body": "The little one counted six points sticking out. “Ouch. I hope the mouse who gets this coin has a thick pocket.”"
+        },
+        "prompt": "Why can a tip pull ahead of a flat edge?"
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "A pin away from home",
-        "passage": "The piston rod slides a block called a crosshead along guides. A longer bar, the connecting rod, can swing at both ends. It joins the crosshead to a crank pin set away from the axle. As one end slides straight, the pin at the other end circles the axle. A coupling rod links the driving wheels so they turn in step.",
-        "prompt": "Which end of the bar goes in a circle?",
+        "title": "Six arms in step",
+        "passage": "One arm has little branches like twigs on a tree. The next arm has much the same pattern. As the crystal tumbles, all six cross into wetter or colder air together. Each tip grows on its own, yet the same change can set all six branching at once.",
         "foldable": {
-          "heading": "Around the bend",
-          "body": "One fist slid out again. This time the other hand followed a wide circle, as if the two hands had a secret between them."
-        }
+          "heading": "One good look",
+          "body": "“Which bit would you miss most?” asked Big Wonderer. The little one picked an arm like a tiny fir tree."
+        },
+        "prompt": "Why do the arms branch in similar places?"
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "The stubborn spot",
-        "passage": "The paper wheel from the lab can get stuck in a surprising spot. Turn until the rim pin is between the slider and the center pin. Push the slider. The push aims straight through the axle, with no twist to start the turn. This spot is called dead center. Give the rim a nudge and try the slider again.",
-        "prompt": "When does a push give the wheel no twist?",
+        "title": "After the melt",
+        "passage": "On the warm sill the star becomes a bead of water. Nobody could tell by looking at that bead whether the ice was flat or long. Back in the cloud, temperature helped decide whether a crystal spread into a plate or stretched into a column or a thin needle.",
         "foldable": {
-          "heading": "One more clue",
-          "body": "At the worktable the little one gave the card slider a shove. The paper wheel spun. The big one sat up very straight."
-        }
+          "heading": "A soggy fortune",
+          "body": "On the warm sill the little coin went round and wet. But that fir tree was still fresh in the little one’s mind."
+        },
+        "prompt": "Which ice shapes could leave a round bead?"
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "A turn to spare",
-        "passage": "A locomotive with two cylinders has a helper on its far side. Its two crank pins sit a quarter turn apart. If one side stops at dead center, the other can still give a turning push. Each time used steam blasts up the chimney, it makes a chuff and draws fresh air through the fire.",
-        "prompt": "Why can the far side help at a stop?",
+        "title": "Snow that stays",
+        "passage": "The paper star can stay in a pocket without melting. Its repeating arms show symmetry. In a cloud the arms on a single star travel together, but two separate stars take different routes. One might get a burst of extra vapor while the other is still growing plain tips.",
         "foldable": {
-          "heading": "Ticket, please",
-          "body": "Chuff! The guesser had become a whole locomotive. One small ticket, one long bench, and two friends on the loudest quiet ride in town."
-        }
+          "heading": "Pocket snow",
+          "body": "One pencil tree, then five more. The little one held up a pocketful of snow that would stay dry. “Keep the change!”"
+        },
+        "prompt": "Why might two stars have different branches?"
       }
     ],
     "words": [
       {
-        "word": "boiler",
-        "meaning": "a closed tank where heat turns water into steam"
+        "word": "crystal",
+        "meaning": "a solid whose tiny parts fit in a repeating pattern"
       },
       {
-        "word": "pressure",
-        "meaning": "how hard something pushes on each bit of a surface"
+        "word": "vapor",
+        "meaning": "water in the form of a gas"
       },
       {
-        "word": "piston",
-        "meaning": "a snug sliding part that steam can push"
+        "word": "lattice",
+        "meaning": "the repeating arrangement of molecules in a crystal"
       },
       {
-        "word": "crosshead",
-        "meaning": "a guided block joining the piston rod to the connecting rod"
+        "word": "prism",
+        "meaning": "a solid with matching ends and flat sides"
       },
       {
-        "word": "crank pin",
-        "meaning": "a pin away from the axle where a rod can turn the wheel"
-      },
-      {
-        "word": "coupling rod",
-        "meaning": "a bar that links driving wheels to turn in step"
+        "word": "symmetry",
+        "meaning": "a pattern that matches after a turn or a flip"
       }
     ],
     "questions": [
-      "Where does the water touch the hot tubes?",
-      "Why does the piston get a push on its way back?",
-      "What path does the crank pin take?",
-      "What gives a stopped engine a second chance to turn?"
+      "Why does a corner sometimes grow faster than a flat side?",
+      "Why can two arms on one star look more alike than arms on two separate stars?"
     ],
     "yourTurn": {
-      "title": "One bar, two paths",
-      "prompt": "Trace the path of each end of the bar.",
-      "example": "One end slides straight. The wheel end makes a circle."
+      "title": "A cloud clue",
+      "prompt": "Draw or tell how one corner gets ahead.",
+      "example": "A tip sticks out into fresh vapor."
     }
   },
   "math": {
-    "title": "Counts in the roundhouse",
+    "title": "Count the catch",
     "plate": "wake",
-    "intro": "These railway counts are made up for practice. For a comparison, choose the sign and record the greater count, or the shared count for a tie.",
-    "eyebrow": "ROUNDHOUSE COUNTS",
-    "actionLabel": "Compare or round",
+    "intro": "Use the numbers in each snow story.",
     "tasks": [
       {
-        "skill": "compare",
+        "skill": "addition-regrouping",
         "operands": [
-          37,
-          73
+          38,
+          47
         ],
-        "symbol": "<",
-        "prompt": "One window sold 37 tickets. One sold 73. Which sign fits?",
-        "equation": "37 ○ 73",
-        "hint": "Look at the tens before the ones.",
-        "answer": 73,
-        "worked": "37 < 73. The greater count is 73.",
+        "prompt": "A card catches 38 flakes, then 47 more. How many flakes has it caught?",
+        "equation": "38 + 47 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 85,
+        "worked": "38 + 47 = 85. The ones add to 15. Combine all the places to get 85 flakes.",
         "plate": "wake",
         "label": "TASK 1"
       },
       {
-        "skill": "round-ten",
+        "skill": "subtraction-regrouping",
         "operands": [
-          46
+          72,
+          38
         ],
-        "prompt": "A drawer holds 46 tickets. About how many to the nearest ten?",
-        "equation": "46 → nearest ten: ___",
-        "hint": "Place 46 between 40 and 50. A halfway count rounds up.",
-        "answer": 50,
-        "worked": "46 rounds to 50. The closest ten is 50.",
-        "plate": "wake",
+        "prompt": "A folder has 72 snow sketches. Take out 38. How many snow sketches stay in the folder?",
+        "equation": "72 − 38 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 34,
+        "worked": "72 − 38 = 34. After the trade, subtract 8 from 12 to leave 4 ones. The total left is 34.",
+        "plate": "reach",
         "label": "TASK 2"
       },
       {
-        "skill": "compare",
+        "skill": "addition-regrouping",
         "operands": [
-          52,
-          49
+          26,
+          35
         ],
-        "symbol": ">",
-        "prompt": "Two shifts log 52 and 49 scoops of coal. Which sign fits?",
-        "equation": "52 ○ 49",
-        "hint": "Look at the tens before the ones.",
-        "answer": 52,
-        "worked": "52 > 49. The greater count is 52.",
-        "plate": "reach",
+        "prompt": "A tray holds 26 ice plates. Another tray holds 35. How many ice plates are on the trays altogether?",
+        "equation": "26 + 35 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 61,
+        "worked": "26 + 35 = 61. The ones add to 11. Combine all the places to get 61 ice plates.",
+        "plate": "change",
         "label": "TASK 3"
       },
       {
-        "skill": "round-ten",
+        "skill": "subtraction-regrouping",
         "operands": [
-          65
+          61,
+          24
         ],
-        "prompt": "A tally shows 65 scoops. What is that to the nearest ten?",
-        "equation": "65 → nearest ten: ___",
-        "hint": "Place 65 between 60 and 70. A halfway count rounds up.",
-        "answer": 70,
-        "worked": "65 rounds to 70. It is halfway, so use the higher ten.",
-        "plate": "reach",
+        "prompt": "A folder has 61 crystal photos. Take out 24. How many crystal photos stay in the folder?",
+        "equation": "61 − 24 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 37,
+        "worked": "61 − 24 = 37. After the trade, subtract 4 from 11 to leave 7 ones. The total left is 37.",
+        "plate": "notice",
         "label": "TASK 4"
       },
       {
-        "skill": "compare",
+        "skill": "addition-regrouping",
         "operands": [
-          68,
-          68
+          47,
+          18
         ],
-        "symbol": "=",
-        "prompt": "Both sound clips have 68 chuffs. Which sign goes between the counts?",
-        "equation": "68 ○ 68",
-        "hint": "Both counts have the same tens. Compare the ones.",
-        "answer": 68,
-        "worked": "68 = 68. Both counts are 68.",
-        "plate": "change",
+        "prompt": "A photo shows 47 ice needles on a card and 18 on a sleeve. How many ice needles does it show?",
+        "equation": "47 + 18 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 65,
+        "worked": "47 + 18 = 65. The ones add to 15. Combine all the places to get 65 ice needles.",
+        "plate": "return",
         "label": "TASK 5"
       },
       {
-        "skill": "round-ten",
+        "skill": "subtraction-regrouping",
         "operands": [
-          82
+          90,
+          56
         ],
-        "prompt": "You tally 82 chuffs. What is the count to the nearest ten?",
-        "equation": "82 → nearest ten: ___",
-        "hint": "Place 82 between 80 and 90. A halfway count rounds up.",
-        "answer": 80,
-        "worked": "82 rounds to 80. The closest ten is 80.",
-        "plate": "change",
+        "prompt": "There are 90 paper stars in a stack. Give away 56. How many paper stars are left?",
+        "equation": "90 − 56 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 34,
+        "worked": "90 − 56 = 34. After the trade, subtract 6 from 10 to leave 4 ones. The total left is 34.",
+        "plate": "keep",
         "label": "TASK 6"
       },
       {
-        "skill": "compare",
+        "skill": "addition-regrouping",
         "operands": [
-          74,
-          71
+          54,
+          29
         ],
-        "symbol": ">",
-        "prompt": "Two test wheels turn 74 and 71 times. Which sign compares them?",
-        "equation": "74 ○ 71",
-        "hint": "Both counts have the same tens. Compare the ones.",
-        "answer": 74,
-        "worked": "74 > 71. The greater count is 74.",
-        "plate": "notice",
+        "prompt": "A pile has 54 dark cards. A second pile has 29. How many dark cards are there altogether?",
+        "equation": "54 + 29 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 83,
+        "worked": "54 + 29 = 83. The ones add to 13. Combine all the places to get 83 dark cards.",
+        "plate": "wake",
         "label": "TASK 7"
       },
       {
-        "skill": "round-ten",
+        "skill": "subtraction-regrouping",
         "operands": [
-          98
+          83,
+          47
         ],
-        "prompt": "A wheel makes 98 turns. About how many to the nearest ten?",
-        "equation": "98 → nearest ten: ___",
-        "hint": "Place 98 between 90 and 100. A halfway count rounds up.",
-        "answer": 100,
-        "worked": "98 rounds to 100. The closest ten is 100.",
-        "plate": "notice",
+        "prompt": "A folder has 83 crystal prints. Take out 47. How many crystal prints stay in the folder?",
+        "equation": "83 − 47 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 36,
+        "worked": "83 − 47 = 36. After the trade, subtract 7 from 13 to leave 6 ones. The total left is 36.",
+        "plate": "reach",
         "label": "TASK 8"
       },
       {
-        "skill": "compare",
+        "skill": "addition-regrouping",
         "operands": [
-          29,
-          32
+          36,
+          48
         ],
-        "symbol": "<",
-        "prompt": "Two bins hold 29 and 32 paper wheels. Which sign fits?",
-        "equation": "29 ○ 32",
-        "hint": "Look at the tens before the ones.",
-        "answer": 32,
-        "worked": "29 < 32. The greater count is 32.",
-        "plate": "return",
+        "prompt": "A sketch has 36 snow dots. A pencil adds 48 more. How many dots are on the sketch now?",
+        "equation": "36 + 48 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 84,
+        "worked": "36 + 48 = 84. The ones add to 14. Combine all the places to get 84 snow dots.",
+        "plate": "change",
         "label": "TASK 9"
       },
       {
-        "skill": "round-ten",
+        "skill": "subtraction-regrouping",
         "operands": [
-          34
+          74,
+          29
         ],
-        "prompt": "The craft table has 34 paper wheels. What is that to the nearest ten?",
-        "equation": "34 → nearest ten: ___",
-        "hint": "Place 34 between 30 and 40. A halfway count rounds up.",
-        "answer": 30,
-        "worked": "34 rounds to 30. The closest ten is 30.",
-        "plate": "return",
+        "prompt": "There are 74 star cutouts in a stack. Give away 29. How many star cutouts are left?",
+        "equation": "74 − 29 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 45,
+        "worked": "74 − 29 = 45. After the trade, subtract 9 from 14 to leave 5 ones. The total left is 45.",
+        "plate": "notice",
         "label": "TASK 10"
       },
       {
-        "skill": "compare",
+        "skill": "addition-regrouping",
         "operands": [
-          90,
-          89
+          67,
+          25
         ],
-        "symbol": ">",
-        "prompt": "Two rows of benches seat 90 and 89 riders. Which sign fits?",
-        "equation": "90 ○ 89",
-        "hint": "Look at the tens before the ones.",
-        "answer": 90,
-        "worked": "90 > 89. The greater count is 90.",
-        "plate": "keep",
+        "prompt": "A pile has 67 ice columns. A second pile has 25. How many ice columns are there altogether?",
+        "equation": "67 + 25 =",
+        "hint": "Add each place, starting with the ones.",
+        "answer": 92,
+        "worked": "67 + 25 = 92. The ones add to 12. Combine all the places to get 92 ice columns.",
+        "plate": "return",
         "label": "TASK 11"
       },
       {
-        "skill": "round-ten",
+        "skill": "subtraction-regrouping",
         "operands": [
-          51
+          92,
+          58
         ],
-        "prompt": "A coach has 51 seats. About how many to the nearest ten?",
-        "equation": "51 → nearest ten: ___",
-        "hint": "Place 51 between 50 and 60. A halfway count rounds up.",
-        "answer": 50,
-        "worked": "51 rounds to 50. The closest ten is 50.",
+        "prompt": "There are 92 snow cards in a stack. Give away 58. How many snow cards are left?",
+        "equation": "92 − 58 =",
+        "hint": "Trade 1 ten for 10 ones before subtracting.",
+        "answer": 34,
+        "worked": "92 − 58 = 34. After the trade, subtract 8 from 12 to leave 4 ones. The total left is 34.",
         "plate": "keep",
         "label": "TASK 12"
       }
     ],
-    "extension": "Find a count halfway between two tens. Which ten wins?",
-    "printNote": "Write the completed comparison in the work box. Give the greater count, or the shared count for a tie. The counts are made up for practice.",
-    "parentNote": "Invite the child to mark two nearby tens on a number line.",
-    "answerKeyIntro": "Railway counts in order"
+    "extension": "Show a trade between tens and ones for a puzzle of your choice.",
+    "parentNote": "The counts in the problems are invented for number practice.",
+    "eyebrow": "NUMBER CRUNCH",
+    "actionLabel": "Solve",
+    "printNote": "Use the counts in the question.",
+    "answerKeyIntro": "Snow story answers"
   },
   "writing": {
-    "title": "Give the bar a voice",
-    "intro": "Tell a wheel what each end of its bar does.",
+    "title": "A letter from one arm",
+    "intro": "Pick a scene. Tell what happens to one tiny piece of ice.",
     "plateIds": [
+      "reach",
       "change",
-      "notice",
-      "return"
+      "notice"
     ],
-    "draw": "Draw a line for one end and a loop for the other.",
-    "starter": "At one end I",
+    "draw": "Sketch one corner. Show where the next bit of ice could land.",
+    "starter": "From my corner of the cloud",
     "frames": [
       {
+        "plate": "reach",
+        "start": "My first edge",
+        "hint": "What shape is forming?"
+      },
+      {
         "plate": "change",
-        "start": "Inside the cylinder",
-        "hint": "What pushes the piston?"
+        "start": "I stretch out when",
+        "hint": "Where can vapor reach you?"
       },
       {
         "plate": "notice",
-        "start": "At my wheel end",
-        "hint": "Where does the pin go?"
-      },
-      {
-        "plate": "return",
-        "start": "I get stuck when",
-        "hint": "Which way does the push point?"
+        "start": "My neighbors and I",
+        "hint": "What changes for all of you?"
       }
     ],
     "words": [
-      "slide",
-      "swing",
-      "axle",
-      "pin",
-      "circle",
+      "corner",
+      "vapor",
+      "arm",
+      "branch",
       "because"
     ],
-    "check": "Could someone trace both paths from your words?",
-    "parentNote": "A spoken answer or a sketch with two arrows can tell the whole story."
+    "check": "Can someone follow the change from your first edge to your newest tip?",
+    "parentNote": "Welcome sketching, speech or dictation."
   },
   "answers": [
     {
-      "label": "Reading 1",
-      "text": "Water touches the outside walls of the hot tubes."
+      "label": "Reading · 1",
+      "text": "A corner reaches vapor beyond the flat edge. As it grows, the new tip reaches even farther."
     },
     {
-      "label": "Reading 2",
-      "text": "The valve admits fresh steam at the opposite face."
+      "label": "Reading · 2",
+      "text": "Two arms on one crystal share the same air. Separate crystals drift along different routes."
     },
     {
-      "label": "Reading 3",
-      "text": "The crank pin circles the axle."
-    },
-    {
-      "label": "Reading 4",
-      "text": "The two sides are a quarter turn apart. One can turn the wheel when the other is at dead center."
-    },
-    {
-      "label": "Math - all",
-      "text": "73, 50, 52, 70, 68, 80, 74, 100, 32, 30, 90, 50."
+      "label": "Math",
+      "text": "85, 34, 61, 37, 65, 34, 83, 36, 84, 45, 92, 34"
     },
     {
       "label": "Writing",
-      "text": "The crosshead end slides straight. The wheel end circles the axle."
+      "text": "Accept a sketch, spoken idea or letter linking an ice shape to growth in a cloud."
     }
   ],
-  "parentGuidance": "A grown-up makes the holes and fits the brads. Pin the plate loosely at its center to the right side of a wide base. Mark a rim pin a little in from the edge. Space the two strip holes farther apart than the center and rim pins. Start with a long, untrimmed stiff card slider. Pin the strip to the plate alone at the rim mark and to the slider tip at its other end. Leave both joints free to pivot and clear of the base. Aim the slider straight through the center pin. With the rim pin nearest the slider, hold two paper arches just beyond the slider joint. Turn the plate once by hand. Shift the arches if a joint catches. If the slider slips out, lengthen it or move the rim pin inward. Retest. Tape the feet to the base only when both arches guide the slider for a whole turn and the joint clears them. Turn until the tail sticks out least. Mark and trim it a little past the far arch. Turn until the rim pin is between the slider and the center pin. Push the slider gently, nudge the rim, then push again.",
+  "parentGuidance": "Start at the middle of a single crystal and count only its main arms. A fluffy flake can be several crystals stuck together. Speech, drawing and dictation are welcome.",
   "sources": [
     {
-      "label": "Smithsonian - Trains and Railroads",
-      "url": "https://smithsonianeducation.org/educators/lesson_plans/trains/ATZ_Trains_Sep1984.pdf"
+      "label": "NOAA • How do snowflakes form?",
+      "url": "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow"
     },
     {
-      "label": "German Museum of Technology - Inside a steam engine",
-      "url": "https://artsandculture.google.com/story/what-s-a-steam-engine-deutsches-technikmuseum/OQWx9RekSvVUJQ?hl=en"
+      "label": "SnowCrystals • Snowflake science",
+      "url": "https://www.snowcrystals.com/science/science.html"
     },
     {
-      "label": "Bathurst Rail Museum - How a steam engine works",
-      "url": "https://museumsbathurst.com.au/wp-content/uploads/2020/05/How-a-steam-engine-works-worksheet.pdf"
-    },
-    {
-      "label": "Explorehall - The two sides of a steam locomotive",
-      "url": "https://explorehall.com/en/collection/steam-locomotive/"
+      "label": "SnowCrystals • Branching",
+      "url": "https://www.snowcrystals.com/branching/branching.html"
     }
   ],
   "levels": {
@@ -540,41 +508,37 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "A coal engine rests inside. One friend points at some coal. Will this lump help turn wheels? The friends have a game to play."
+            "passage": "Outside, snow falls on a dark card. A white speck shows up. It came from a cold cloud."
           },
           {
             "id": "reach",
-            "passage": "Coal burns in the firebox. Air feeds the fire. Hot gas goes through tubes. Water outside the tubes gets hot."
+            "passage": "This ice seed has flat sides. The shape is called a prism. Count each edge once. There are six."
           },
           {
             "id": "change",
-            "passage": "Water boils into steam. Steam fills a small space. Steam pushes the piston one way. A valve switches the steam over. Now steam pushes on the other side."
+            "passage": "Six corners stick out into the air. More vapor can reach each tip. It sticks and turns to ice. The tips grow into arms."
           },
           {
             "id": "notice",
-            "passage": "A block slides along a guide. The bar swings on the block. Its wheel pin goes around. The middle stays put."
+            "passage": "Follow an arm from the middle. Little twigs stick out. All six arms ride together. Wet air reaches them together."
           },
           {
             "id": "return",
-            "passage": "Use the lab wheel. Find the slider and the center pin. Turn the wheel. Stop with the rim pin between them. Push the slider. No twist! Nudge the rim. Now push again."
+            "passage": "The card is warm now. The ice has melted. A round water bead sits there. Its arms are gone."
           },
           {
             "id": "keep",
-            "passage": "The far side has another crank. Its pin can still turn. One side helps the other start. Chuff goes the engine."
+            "passage": "Find the middle of the paper star. Count its six long arms. Each looks like a tiny tree. Other stars took different cloud paths. Their twigs can look different."
           }
         ],
         "words": [
           {
-            "word": "coal",
-            "meaning": "a black rock that can burn and give off heat"
+            "word": "arm",
+            "meaning": "a main ray growing out from the middle of a star"
           },
           {
-            "word": "steam",
-            "meaning": "water in the form of a gas"
-          },
-          {
-            "word": "piston",
-            "meaning": "a snug part that slides inside a cylinder"
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts fit in a repeating pattern"
           }
         ]
       },
@@ -582,111 +546,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "4 tickets are sold, then 5 more. How many tickets sell?",
-            "expression": "4 + 5",
-            "equation": "4 + 5 =",
-            "hint": "Join the two counts.",
+            "prompt": "A card catches 7 flakes, then 5 more. How many flakes has it caught?",
+            "expression": "7 + 5",
+            "equation": "7 + 5 =",
+            "hint": "Start with 7. Move 3 from 5 to make 10.",
+            "answer": 12,
+            "worked": "Make 10 and add the other 2 to get 12 flakes."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A folder has 15 snow sketches. Take out 6. How many snow sketches stay in the folder?",
+            "expression": "15 − 6",
+            "equation": "15 − 6 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
             "answer": 9,
-            "worked": "4 + 5 = 9. The count is 9 tickets."
+            "worked": "After the trade, subtract 6 from 15 to leave 9 ones. The total left is 9."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tray holds 9 ice plates. Another tray holds 8. How many ice plates are on the trays altogether?",
+            "expression": "9 + 8",
+            "equation": "9 + 8 =",
+            "hint": "Start with 9. Move 1 from 8 to make 10.",
+            "answer": 17,
+            "worked": "Make 10 and add the other 7 to get 17 ice plates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A folder has 18 crystal photos. Take out 9. How many crystal photos stay in the folder?",
+            "expression": "18 − 9",
+            "equation": "18 − 9 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 9,
+            "worked": "After the trade, subtract 9 from 18 to leave 9 ones. The total left is 9."
+          },
+          {
+            "plate": "return",
+            "prompt": "A photo shows 6 ice needles on a card and 6 on a sleeve. How many ice needles does it show?",
+            "expression": "6 + 6",
+            "equation": "6 + 6 =",
+            "hint": "Start with 6. Move 4 from 6 to make 10.",
+            "answer": 12,
+            "worked": "Make 10 and add the other 2 to get 12 ice needles."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 20 paper stars in a stack. Give away 7. How many paper stars are left?",
+            "expression": "20 − 7",
+            "equation": "20 − 7 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 13,
+            "worked": "After the trade, subtract 7 from 10 to leave 3 ones. The total left is 13."
           },
           {
             "plate": "wake",
-            "prompt": "We print 9 passes and use 3. How many are left?",
-            "expression": "9 - 3",
-            "equation": "9 - 3 =",
-            "hint": "Subtract the passes already used.",
-            "answer": 6,
-            "worked": "9 - 3 = 6. The count is 6 passes."
-          },
-          {
-            "plate": "reach",
-            "prompt": "The fireman counts 6 scoops, then 6 more. How many scoops?",
-            "expression": "6 + 6",
-            "equation": "6 + 6 =",
-            "hint": "Join the two counts.",
-            "answer": 12,
-            "worked": "6 + 6 = 12. The count is 12 coal scoops."
-          },
-          {
-            "plate": "reach",
-            "prompt": "Of 13 coal carts, 4 are empty. How many have coal?",
-            "expression": "13 - 4",
-            "equation": "13 - 4 =",
-            "hint": "Subtract the empty carts from all the carts.",
-            "answer": 9,
-            "worked": "13 - 4 = 9. The count is 9 coal carts."
-          },
-          {
-            "plate": "change",
-            "prompt": "One engine chuffs 7 times and one 9 times. How many chuffs?",
-            "expression": "7 + 9",
-            "equation": "7 + 9 =",
-            "hint": "Join the two counts.",
-            "answer": 16,
-            "worked": "7 + 9 = 16. The count is 16 chuffs."
-          },
-          {
-            "plate": "change",
-            "prompt": "The chart has 14 strokes. We mark 7. How many still need marks?",
-            "expression": "14 - 7",
-            "equation": "14 - 7 =",
-            "hint": "Subtract the strokes already marked.",
-            "answer": 7,
-            "worked": "14 - 7 = 7. The count is 7 strokes."
-          },
-          {
-            "plate": "notice",
-            "prompt": "One tray has 8 pins. Add 5 spares. How many pins now?",
-            "expression": "8 + 5",
-            "equation": "8 + 5 =",
-            "hint": "Join the two counts.",
-            "answer": 13,
-            "worked": "8 + 5 = 13. The count is 13 pins."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Our wheel needs 17 turns. It makes 8. How many to go?",
-            "expression": "17 - 8",
-            "equation": "17 - 8 =",
-            "hint": "Subtract the turns already made.",
-            "answer": 9,
-            "worked": "17 - 8 = 9. The count is 9 wheel turns."
-          },
-          {
-            "plate": "return",
-            "prompt": "One tin has 9 brads and one has 6. How many in all?",
-            "expression": "9 + 6",
-            "equation": "9 + 6 =",
-            "hint": "Join the two counts.",
+            "prompt": "A pile has 8 dark cards. A second pile has 7. How many dark cards are there altogether?",
+            "expression": "8 + 7",
+            "equation": "8 + 7 =",
+            "hint": "Start with 8. Move 2 from 7 to make 10.",
             "answer": 15,
-            "worked": "9 + 6 = 15. The count is 15 brads."
+            "worked": "Make 10 and add the other 5 to get 15 dark cards."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A folder has 14 crystal prints. Take out 5. How many crystal prints stay in the folder?",
+            "expression": "14 − 5",
+            "equation": "14 − 5 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 9,
+            "worked": "After the trade, subtract 5 from 14 to leave 9 ones. The total left is 9."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sketch has 4 snow dots. A pencil adds 9 more. How many dots are on the sketch now?",
+            "expression": "4 + 9",
+            "equation": "4 + 9 =",
+            "hint": "Start with 4. Move 6 from 9 to make 10.",
+            "answer": 13,
+            "worked": "Make 10 and add the other 3 to get 13 snow dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 17 star cutouts in a stack. Give away 8. How many star cutouts are left?",
+            "expression": "17 − 8",
+            "equation": "17 − 8 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 9,
+            "worked": "After the trade, subtract 8 from 17 to leave 9 ones. The total left is 9."
           },
           {
             "plate": "return",
-            "prompt": "We make 19 wheels and hang 6. How many are left?",
-            "expression": "19 - 6",
-            "equation": "19 - 6 =",
-            "hint": "Subtract the wheels already hung up.",
-            "answer": 13,
-            "worked": "19 - 6 = 13. The count is 13 paper wheels."
-          },
-          {
-            "plate": "keep",
-            "prompt": "One coach seats 8 riders and one seats 8. How many seats?",
-            "expression": "8 + 8",
-            "equation": "8 + 8 =",
-            "hint": "Join the two counts.",
-            "answer": 16,
-            "worked": "8 + 8 = 16. The count is 16 seats."
-          },
-          {
-            "plate": "keep",
-            "prompt": "Of 20 rides today, 9 are over. How many remain?",
-            "expression": "20 - 9",
-            "equation": "20 - 9 =",
-            "hint": "Subtract the rides that are over.",
+            "prompt": "A pile has 3 ice columns. A second pile has 8. How many ice columns are there altogether?",
+            "expression": "3 + 8",
+            "equation": "3 + 8 =",
+            "hint": "Start with 3. Move 7 from 8 to make 10.",
             "answer": 11,
-            "worked": "20 - 9 = 11. The count is 11 rides."
+            "worked": "Make 10 and add the other 1 to get 11 ice columns."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 19 snow cards in a stack. Give away 6. How many snow cards are left?",
+            "expression": "19 − 6",
+            "equation": "19 − 6 =",
+            "hint": "Start at 19 and count back 6.",
+            "answer": 13,
+            "worked": "Taking 6 from 19 leaves 13 snow cards."
           }
         ]
       }
@@ -696,45 +660,41 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Inside the roundhouse, two friends play a guessing game. A black lump of coal sits on the bench. The engine behind them has big round wheels. What gives those wheels their first push?"
+            "passage": "Little Wonderer watches for snow on a dark card. A white speck lands and stands out clearly. It began high in a cloud as ice."
           },
           {
             "id": "reach",
-            "passage": "A coal shovel carries fuel to the firebox. Air rises through gaps under the coal. Hot gas races through tubes in the boiler. Water touches the outsides of those tubes."
+            "passage": "This tiny seed of ice has a flat top. Six sides fit around it like a little wall. Deep inside, tiny bits of water fit together in rings."
           },
           {
             "id": "change",
-            "passage": "The water boils and turns to steam. Trapped steam pushes hard against the walls. The throttle lets steam travel to a cylinder. A valve sends steam to each piston face in turn."
+            "passage": "A corner reaches farther into the cloud air. Water vapor meets the corner and sticks as ice. The tip grows longer and reaches even more vapor."
           },
           {
             "id": "notice",
-            "passage": "The piston rod moves a block along straight guides. A long bar joins that block to a wheel pin. The pin sits away from the axle. Now each stroke can help turn the wheel."
+            "passage": "The arms carry little twigs of ice. Each arm gets the same cold air on the trip. A change in the air can make branches grow together."
           },
           {
             "id": "return",
-            "passage": "A strip links the lab wheel to the slider. Sight along the slider toward the center pin. Turn until the rim pin sits between them. Push the slider gently. The wheel gets a push but no twist. Nudge the rim and push again."
+            "passage": "A round bead sits on the warm card. The star has melted and lost its shape. Even a long ice needle could leave a bead."
           },
           {
             "id": "keep",
-            "passage": "This engine has a cylinder on each side. Its crank pins sit a quarter turn apart. One side has a good push when the other sticks. Used steam leaves the chimney with a chuff."
+            "passage": "On paper the snow star can last all day. Its arms look like copies around a wheel. Real stars each ride through different patches of cloud."
           }
         ],
         "words": [
           {
-            "word": "coal",
-            "meaning": "a black rock that can burn and give off heat"
+            "word": "arm",
+            "meaning": "a main ray growing out from the middle of a star"
           },
           {
-            "word": "steam",
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts fit in a repeating pattern"
+          },
+          {
+            "word": "vapor",
             "meaning": "water in the form of a gas"
-          },
-          {
-            "word": "piston",
-            "meaning": "a snug part that slides inside a cylinder"
-          },
-          {
-            "word": "axle",
-            "meaning": "the shaft at the middle of a wheel"
           }
         ]
       },
@@ -742,111 +702,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "14 tickets are sold, then 8 more. How many tickets sell?",
-            "expression": "14 + 8",
-            "equation": "14 + 8 =",
-            "hint": "Join the two counts.",
-            "answer": 22,
-            "worked": "14 + 8 = 22. The count is 22 tickets."
+            "prompt": "A card catches 23 flakes, then 14 more. How many flakes has it caught?",
+            "expression": "23 + 14",
+            "equation": "23 + 14 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 37,
+            "worked": "The ones add to 7. Combine all the places to get 37 flakes."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A folder has 45 snow sketches. Take out 12. How many snow sketches stay in the folder?",
+            "expression": "45 − 12",
+            "equation": "45 − 12 =",
+            "hint": "Start at 45 and count back 12.",
+            "answer": 33,
+            "worked": "Taking 12 from 45 leaves 33 snow sketches."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tray holds 18 ice plates. Another tray holds 27. How many ice plates are on the trays altogether?",
+            "expression": "18 + 27",
+            "equation": "18 + 27 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 45,
+            "worked": "The ones add to 15. Combine all the places to get 45 ice plates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A folder has 50 crystal photos. Take out 26. How many crystal photos stay in the folder?",
+            "expression": "50 − 26",
+            "equation": "50 − 26 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 24,
+            "worked": "After the trade, subtract 6 from 10 to leave 4 ones. The total left is 24."
+          },
+          {
+            "plate": "return",
+            "prompt": "A photo shows 31 ice needles on a card and 9 on a sleeve. How many ice needles does it show?",
+            "expression": "31 + 9",
+            "equation": "31 + 9 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 40,
+            "worked": "The ones add to 10. Combine all the places to get 40 ice needles."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 44 paper stars in a stack. Give away 18. How many paper stars are left?",
+            "expression": "44 − 18",
+            "equation": "44 − 18 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 26,
+            "worked": "After the trade, subtract 8 from 14 to leave 6 ones. The total left is 26."
           },
           {
             "plate": "wake",
-            "prompt": "We print 24 passes and use 7. How many are left?",
-            "expression": "24 - 7",
-            "equation": "24 - 7 =",
-            "hint": "Subtract the passes already used.",
-            "answer": 17,
-            "worked": "24 - 7 = 17. The count is 17 passes."
-          },
-          {
-            "plate": "reach",
-            "prompt": "The fireman counts 18 scoops, then 14 more. How many scoops?",
-            "expression": "18 + 14",
-            "equation": "18 + 14 =",
-            "hint": "Join the two counts.",
-            "answer": 32,
-            "worked": "18 + 14 = 32. The count is 32 coal scoops."
-          },
-          {
-            "plate": "reach",
-            "prompt": "Of 35 coal carts, 16 are empty. How many have coal?",
-            "expression": "35 - 16",
-            "equation": "35 - 16 =",
-            "hint": "Subtract the empty carts from all the carts.",
-            "answer": 19,
-            "worked": "35 - 16 = 19. The count is 19 coal carts."
-          },
-          {
-            "plate": "change",
-            "prompt": "One engine chuffs 19 times and one 28 times. How many chuffs?",
-            "expression": "19 + 28",
-            "equation": "19 + 28 =",
-            "hint": "Join the two counts.",
-            "answer": 47,
-            "worked": "19 + 28 = 47. The count is 47 chuffs."
-          },
-          {
-            "plate": "change",
-            "prompt": "The chart has 37 strokes. We mark 8. How many still need marks?",
-            "expression": "37 - 8",
-            "equation": "37 - 8 =",
-            "hint": "Subtract the strokes already marked.",
-            "answer": 29,
-            "worked": "37 - 8 = 29. The count is 29 strokes."
-          },
-          {
-            "plate": "notice",
-            "prompt": "One tray has 24 pins. Add 17 spares. How many pins now?",
-            "expression": "24 + 17",
-            "equation": "24 + 17 =",
-            "hint": "Join the two counts.",
+            "prompt": "A pile has 16 dark cards. A second pile has 25. How many dark cards are there altogether?",
+            "expression": "16 + 25",
+            "equation": "16 + 25 =",
+            "hint": "Add each place, starting with the ones.",
             "answer": 41,
-            "worked": "24 + 17 = 41. The count is 41 pins."
+            "worked": "The ones add to 11. Combine all the places to get 41 dark cards."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A folder has 38 crystal prints. Take out 19. How many crystal prints stay in the folder?",
+            "expression": "38 − 19",
+            "equation": "38 − 19 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 19,
+            "worked": "After the trade, subtract 9 from 18 to leave 9 ones. The total left is 19."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sketch has 22 snow dots. A pencil adds 17 more. How many dots are on the sketch now?",
+            "expression": "22 + 17",
+            "equation": "22 + 17 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 39,
+            "worked": "The ones add to 9. Combine all the places to get 39 snow dots."
           },
           {
             "plate": "notice",
-            "prompt": "Our wheel needs 41 turns. It makes 19. How many to go?",
-            "expression": "41 - 19",
-            "equation": "41 - 19 =",
-            "hint": "Subtract the turns already made.",
-            "answer": 22,
-            "worked": "41 - 19 = 22. The count is 22 wheel turns."
+            "prompt": "There are 47 star cutouts in a stack. Give away 23. How many star cutouts are left?",
+            "expression": "47 − 23",
+            "equation": "47 − 23 =",
+            "hint": "Start at 47 and count back 23.",
+            "answer": 24,
+            "worked": "Taking 23 from 47 leaves 24 star cutouts."
           },
           {
             "plate": "return",
-            "prompt": "One tin has 13 brads and one has 26. How many in all?",
-            "expression": "13 + 26",
-            "equation": "13 + 26 =",
-            "hint": "Join the two counts.",
-            "answer": 39,
-            "worked": "13 + 26 = 39. The count is 39 brads."
-          },
-          {
-            "plate": "return",
-            "prompt": "We make 50 wheels and hang 21. How many are left?",
-            "expression": "50 - 21",
-            "equation": "50 - 21 =",
-            "hint": "Subtract the wheels already hung up.",
-            "answer": 29,
-            "worked": "50 - 21 = 29. The count is 29 paper wheels."
-          },
-          {
-            "plate": "keep",
-            "prompt": "One coach seats 23 riders and one seats 19. How many seats?",
-            "expression": "23 + 19",
-            "equation": "23 + 19 =",
-            "hint": "Join the two counts.",
+            "prompt": "A pile has 29 ice columns. A second pile has 13. How many ice columns are there altogether?",
+            "expression": "29 + 13",
+            "equation": "29 + 13 =",
+            "hint": "Add each place, starting with the ones.",
             "answer": 42,
-            "worked": "23 + 19 = 42. The count is 42 seats."
+            "worked": "The ones add to 12. Combine all the places to get 42 ice columns."
           },
           {
             "plate": "keep",
-            "prompt": "Of 49 rides today, 14 are over. How many remain?",
-            "expression": "49 - 14",
-            "equation": "49 - 14 =",
-            "hint": "Subtract the rides that are over.",
-            "answer": 35,
-            "worked": "49 - 14 = 35. The count is 35 rides."
+            "prompt": "There are 40 snow cards in a stack. Give away 16. How many snow cards are left?",
+            "expression": "40 − 16",
+            "equation": "40 − 16 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 24,
+            "worked": "After the trade, subtract 6 from 10 to leave 4 ones. The total left is 24."
           }
         ]
       }
@@ -856,57 +816,49 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "At the roundhouse, Little Wonderer points out a piece of coal on a bench. Big Wonderer has to guess a machine from the way its pieces move. A coal shovel takes a load into the engine, then comes right back out. Somewhere along the way, that load gives a wheel enough energy to carry a whole train past the roundhouse."
+            "passage": "With a cold card held out on the step, Little Wonderer waits beside Big Wonderer. The first white speck shows up clearly against the dark surface. A falling puff of snow may hold many separate crystals that bumped together in the air. For a close look at how a star grows, it helps to follow a single crystal."
           },
           {
             "id": "reach",
-            "passage": "At the firebox door, a shovel delivers the fuel for the next stretch of track. Air moves up through spaces in the grate beneath the burning coal. Hot gases from the fire travel through many narrow tubes inside the boiler. Each metal tube gives heat a way to reach the water touching its outer wall."
+            "passage": "A water molecule has places where it can bond to neighboring molecules. The angles of those bonds let frozen water form a lattice with open rings of six. As water vapor joins the lattice, the growing ice keeps that order. Even before a star has arms, a tiny hexagonal prism can show six edges around its end."
           },
           {
             "id": "change",
-            "passage": "As the boiler makes steam, a large amount of gas must share a limited space. Its pressure acts on every surface it touches, including the walls of the boiler. Opening the throttle lets steam travel along a pipe to the cylinder. A sliding valve gives one piston face fresh steam and opens the other side to exhaust. When the passages switch, the piston gets a powered return stroke."
+            "passage": "Vapor reaching a cold crystal becomes part of the ice, leaving less vapor nearby. A corner sticks beyond a flat side into air with more water to offer. When more molecules settle there, the tip reaches farther out and gains an even bigger advantage. Each corner of a flat crystal can become the start of a main arm."
           },
           {
             "id": "notice",
-            "passage": "A block called the crosshead travels between guides that keep the piston rod moving straight. The connecting rod swings on the block as its other end follows the wheel. That end fits over a crank pin some distance away from the axle. The offset gives the push a turning effect, much like a foot on a bicycle pedal. A coupling rod joins matching pins on neighboring driving wheels."
+            "passage": "A branching arm resembles a twig with smaller shoots along its sides. From the cloud’s point of view, the whole little star occupies almost the same spot. When it tumbles into air rich in vapor, all six tips can change their growth together. This shared trip helps explain why branches appear at similar distances from the middle."
           },
           {
             "id": "return",
-            "passage": "The model has one fastener at the center to hold the wheel to its base. A different fastener near the rim joins the moving strip to the wheel alone. Turn until the rim pin is between the slider and the center pin. Push the slider gently and the force points right through the axle. Nudge the rim and push the slider again to turn the wheel."
+            "passage": "Now a bead sits on the card where the ice melted in the warmth. Its round outline tells little about which cloud layers the crystal visited. In some layers, ice grows faster at its ends and makes a column or needle. In others it spreads sideways, building a plate that may send out branches when vapor is plentiful."
           },
           {
             "id": "keep",
-            "passage": "The cranks on the two sides of this engine are set a quarter turn apart. If one side stops with its push aimed through the axle, the other can start the turn. Used steam shoots up a pipe beneath the chimney, carrying the gases in the smokebox along with it. More air then flows through the grate to feed the coal fire."
+            "passage": "The paper star keeps a pattern that the warm sill could never hold. Each arm in the drawing echoes its neighbor after a turn of sixty degrees. The tips on real snow stars grow independently, so small differences are easy to find. A whole other star follows a different route and may have an entirely different set of branches."
           }
         ],
         "words": [
           {
-            "word": "coal",
-            "meaning": "a black rock that can burn and give off heat"
-          },
-          {
-            "word": "steam",
+            "word": "vapor",
             "meaning": "water in the form of a gas"
           },
           {
-            "word": "piston",
-            "meaning": "a snug part that slides inside a cylinder"
+            "word": "prism",
+            "meaning": "a solid with matching ends and flat sides"
           },
           {
-            "word": "axle",
-            "meaning": "the shaft at the middle of a wheel"
+            "word": "lattice",
+            "meaning": "the repeating arrangement of molecules in a crystal"
           },
           {
-            "word": "crosshead",
-            "meaning": "a guided sliding joint linking two rods"
+            "word": "symmetry",
+            "meaning": "a pattern that matches after a turn or a flip"
           },
           {
-            "word": "crank pin",
-            "meaning": "a joint away from the axle that travels in a circle"
-          },
-          {
-            "word": "pressure",
-            "meaning": "force on each unit of surface area"
+            "word": "humidity",
+            "meaning": "a measure of water vapor in the air"
           }
         ]
       },
@@ -914,111 +866,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "One booth sells 146 tickets and one sells 82. How many tickets sell?",
-            "expression": "146 + 82",
-            "equation": "146 + 82 =",
-            "hint": "Join the two counts.",
-            "answer": 228,
-            "worked": "146 + 82 = 228. The count is 228 tickets."
+            "prompt": "Each card shows 6 flakes. How many flakes do 7 such cards show?",
+            "expression": "6 × 7",
+            "equation": "6 × 7 =",
+            "hint": "Count 7 equal groups of 6.",
+            "answer": 42,
+            "worked": "7 groups of 6 give 42 flakes altogether."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Share 56 snow sketches equally among 8 trays. How many snow sketches go on each tray?",
+            "expression": "56 ÷ 8",
+            "equation": "56 ÷ 8 =",
+            "hint": "Find a number that gives 56 when multiplied by 8.",
+            "answer": 7,
+            "worked": "8 trays with 7 snow sketches each account for all 56."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tray holds 245 ice plates. Another tray holds 368. How many ice plates are on the trays altogether?",
+            "expression": "245 + 368",
+            "equation": "245 + 368 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 613,
+            "worked": "The ones add to 13. Combine all the places to get 613 ice plates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A folder has 700 crystal photos. Take out 263. How many crystal photos stay in the folder?",
+            "expression": "700 − 263",
+            "equation": "700 − 263 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 437,
+            "worked": "After the trade, subtract 3 from 10 to leave 7 ones. The total left is 437."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each card shows 9 ice needles. How many ice needles do 4 such cards show?",
+            "expression": "9 × 4",
+            "equation": "9 × 4 =",
+            "hint": "Count 4 equal groups of 9.",
+            "answer": 36,
+            "worked": "4 groups of 9 give 36 ice needles altogether."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Share 72 paper stars equally among 9 trays. How many paper stars go on each tray?",
+            "expression": "72 ÷ 9",
+            "equation": "72 ÷ 9 =",
+            "hint": "Find a number that gives 72 when multiplied by 9.",
+            "answer": 8,
+            "worked": "9 trays with 8 paper stars each account for all 72."
           },
           {
             "plate": "wake",
-            "prompt": "The desk starts with 320 passes and hands out 84. How many remain?",
-            "expression": "320 - 84",
-            "equation": "320 - 84 =",
-            "hint": "Subtract the passes handed out.",
-            "answer": 236,
-            "worked": "320 - 84 = 236. The count is 236 passes."
+            "prompt": "A box holds 8 dark cards for catching snow. How many cards do 6 full boxes hold?",
+            "expression": "8 × 6",
+            "equation": "8 × 6 =",
+            "hint": "Count 6 equal groups of 8.",
+            "answer": 48,
+            "worked": "6 groups of 8 give 48 dark cards altogether."
           },
           {
             "plate": "reach",
-            "prompt": "Each of 7 piles takes 8 scoops of coal. How many scoops in all?",
-            "expression": "7 x 8",
-            "equation": "7 x 8 =",
-            "hint": "Count 8 scoops for each pile.",
-            "answer": 56,
-            "worked": "7 x 8 = 56. The count is 56 coal scoops."
-          },
-          {
-            "plate": "reach",
-            "prompt": "Split 72 coal carts into 9 equal trains. How many carts per train?",
-            "expression": "72 / 9",
-            "equation": "72 / 9 =",
-            "hint": "Split the total into equal groups.",
-            "answer": 8,
-            "worked": "72 / 9 = 8. The count is 8 coal carts."
-          },
-          {
-            "plate": "change",
-            "prompt": "One run has 238 chuffs and one has 69. How many chuffs in all?",
-            "expression": "238 + 69",
-            "equation": "238 + 69 =",
-            "hint": "Join the two counts.",
-            "answer": 307,
-            "worked": "238 + 69 = 307. The count is 307 chuffs."
-          },
-          {
-            "plate": "change",
-            "prompt": "The team logs 542 strokes, then erases 78. How many stay on the log?",
-            "expression": "542 - 78",
-            "equation": "542 - 78 =",
-            "hint": "Subtract the strokes erased from the log.",
-            "answer": 464,
-            "worked": "542 - 78 = 464. The count is 464 strokes."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Each of 6 trays holds 9 pins. How many pins fill the trays?",
-            "expression": "6 x 9",
-            "equation": "6 x 9 =",
-            "hint": "Make one group of 9 pins for each tray.",
-            "answer": 54,
-            "worked": "6 x 9 = 54. The count is 54 pins."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Split 64 wheel turns into 8 equal runs. How many turns per run?",
-            "expression": "64 / 8",
-            "equation": "64 / 8 =",
-            "hint": "Split the total into equal groups.",
-            "answer": 8,
-            "worked": "64 / 8 = 8. The count is 8 wheel turns."
-          },
-          {
-            "plate": "return",
-            "prompt": "Two boxes hold 152 and 238 brads. How many brads are there?",
-            "expression": "152 + 238",
-            "equation": "152 + 238 =",
-            "hint": "Join the two counts.",
-            "answer": 390,
-            "worked": "152 + 238 = 390. The count is 390 brads."
-          },
-          {
-            "plate": "return",
-            "prompt": "The shop stocks 670 card wheels and ships 95. How many remain?",
-            "expression": "670 - 95",
-            "equation": "670 - 95 =",
-            "hint": "Subtract the wheels already shipped.",
-            "answer": 575,
-            "worked": "670 - 95 = 575. The count is 575 paper wheels."
-          },
-          {
-            "plate": "keep",
-            "prompt": "Each of 9 benches seats 8 riders. How many seats in all?",
-            "expression": "9 x 8",
-            "equation": "9 x 8 =",
-            "hint": "Count 8 seats for each bench.",
-            "answer": 72,
-            "worked": "9 x 8 = 72. The count is 72 seats."
-          },
-          {
-            "plate": "keep",
-            "prompt": "Share 90 rides equally over 10 days. How many rides per day?",
-            "expression": "90 / 10",
-            "equation": "90 / 10 =",
-            "hint": "Split the total into equal groups.",
+            "prompt": "Share 63 crystal prints equally among 7 trays. How many crystal prints go on each tray?",
+            "expression": "63 ÷ 7",
+            "equation": "63 ÷ 7 =",
+            "hint": "Find a number that gives 63 when multiplied by 7.",
             "answer": 9,
-            "worked": "90 / 10 = 9. The count is 9 rides."
+            "worked": "7 trays with 9 crystal prints each account for all 63."
+          },
+          {
+            "plate": "change",
+            "prompt": "A sketch has 184 snow dots. A pencil adds 529 more. How many dots are on the sketch now?",
+            "expression": "184 + 529",
+            "equation": "184 + 529 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 713,
+            "worked": "The ones add to 13. Combine all the places to get 713 snow dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "There are 900 star cutouts in a stack. Give away 347. How many star cutouts are left?",
+            "expression": "900 − 347",
+            "equation": "900 − 347 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 553,
+            "worked": "After the trade, subtract 7 from 10 to leave 3 ones. The total left is 553."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each card shows 7 ice columns. How many ice columns do 5 such cards show?",
+            "expression": "7 × 5",
+            "equation": "7 × 5 =",
+            "hint": "Count 5 equal groups of 7.",
+            "answer": 35,
+            "worked": "5 groups of 7 give 35 ice columns altogether."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Share 81 snow cards equally among 9 trays. How many snow cards go on each tray?",
+            "expression": "81 ÷ 9",
+            "equation": "81 ÷ 9 =",
+            "hint": "Find a number that gives 81 when multiplied by 9.",
+            "answer": 9,
+            "worked": "9 trays with 9 snow cards each account for all 81."
           }
         ]
       }
@@ -1028,61 +980,57 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "The piece of coal that Little Wonderer points out on the bench could feed any number of fires. To give Big Wonderer a better clue, the little one needs a movement that belongs to the steam locomotive in particular. The shovel delivers coal in one place while the wheels turn well out of reach in another. Between those two places, energy changes hands several times, leaving a trail that the friends can follow."
+            "passage": "On the step, Little Wonderer and Big Wonderer use a cold dark card to pick out one white speck. Against a bank of snow the very same speck would be difficult to distinguish from its neighbors. Some falling flakes are loose clusters made when several crystals collide and stick together on their way down. To discover where the six directions come from, we can trace one crystal back through the cloud."
           },
           {
             "id": "reach",
-            "passage": "Under the coal in the firebox, slots in a metal grate admit the air that keeps the fuel burning. Hot gases sweep forward from the fire through a bundle of hollow tubes surrounded by water in the boiler. The tube walls keep water and gas apart while letting heat pass from one to the other. A bundle of small tubes gives the water much more hot metal to touch than one wide passage would."
+            "passage": "The six-sided prism owes its shape to bonds much too small to see, even through a hand lens. A water molecule attracts neighboring molecules most strongly in particular directions, so the growing crystal has an orderly internal structure. Its molecules form a three-dimensional lattice containing rings of six, each ring joined to others around it. As molecules settle onto that framework, the hidden order becomes visible in the flat faces of the ice."
           },
           {
             "id": "change",
-            "passage": "When water boils in a closed boiler, the steam it makes would occupy much more space if it were free to expand. The confined steam exerts pressure in all directions, ready to do work once the driver opens the throttle. A sliding valve directs fresh steam into one cylinder space while the other space opens to the exhaust. The difference in pressure across the piston drives it along the cylinder, and switching the passages drives it back."
+            "passage": "As water vapor joins an icy surface, the air immediately surrounding the crystal loses some of its vapor. A corner projecting past that surface has better access to molecules drifting in from the surrounding cloud. The more ice the projecting corner gathers, the farther it extends into that richer supply of vapor. This growing advantage can turn a small bump into a long arm and later produce side branches along that arm."
           },
           {
             "id": "notice",
-            "passage": "The crosshead travels between fixed guides, which keep the piston rod in line even while the connecting rod tilts. One joint lets the connecting rod swing on the crosshead while another lets it pivot on a wheel pin. Because the crank pin sits away from the axle, a force through that pin usually gives the wheel a twist. Coupling rods link corresponding pins on the other driving wheels, letting several wheels share the work at the rail."
+            "passage": "Each main arm on a dendrite has a row of smaller branches, like a tree laid on its side. The resemblance between neighboring arms raises a puzzle because each tip gains its own water molecules independently. As the crystal tumbles, its tips remain close enough together to encounter nearly identical temperatures and humidity at each instant. A spell of faster branching can therefore leave a matching row on several arms without any signal between them."
           },
           {
             "id": "return",
-            "passage": "At the worktable, the center brad fastens a paper wheel to its backing while still letting the wheel spin. The rim brad passes through the strip and wheel alone, so it can travel freely around the fixed axle. Turn until the rim pin is between the slider and the center pin. Even a strong push on the slider has no turning effect. Nudge the rim and push the slider again to start the turn. An engine already rolling can carry its wheel past that stubborn spot."
+            "passage": "The bead on the warm card gives no hint whether the crystal once spread sideways or stretched lengthwise. Temperature affects how readily vapor molecules join different faces of ice, favoring plates in some layers and columns in others. Around twenty-three degrees Fahrenheit, for example, slender needles can develop, while near five degrees broad plates often grow. If vapor is abundant there, projecting tips can gain enough ice to turn a plain plate into a lacy dendrite."
           },
           {
             "id": "keep",
-            "passage": "The two sides of a two-cylinder locomotive rarely have the same job at exactly the same moment. Setting their cranks a quarter turn apart gives one side leverage when the other has reached dead center. A second kind of teamwork takes place as exhaust steam shoots up the blastpipe under the chimney. That jet carries away hot gases from the smokebox, drawing more gases through the tubes and fresh air through the coal bed."
+            "passage": "A small turn about the center carries each arm of the paper star into the place of its neighbor. This rotational symmetry is easier to see in a drawing than in a crystal with a chipped or crooked tip. Neighboring arms share practically every change of cloud air while the crystal is growing, even if their details differ. Separate stars follow different routes, so the spacing of their branches can preserve different pieces of cloud history."
           }
         ],
         "words": [
           {
-            "word": "coal",
-            "meaning": "a black rock that can burn and give off heat"
+            "word": "crystal",
+            "meaning": "a solid whose tiny parts fit in a repeating pattern"
           },
           {
-            "word": "steam",
+            "word": "vapor",
             "meaning": "water in the form of a gas"
           },
           {
-            "word": "piston",
-            "meaning": "a snug part that slides inside a cylinder"
+            "word": "prism",
+            "meaning": "a solid with matching ends and flat sides"
           },
           {
-            "word": "axle",
-            "meaning": "the shaft at the middle of a wheel"
+            "word": "lattice",
+            "meaning": "the repeating arrangement of molecules in a crystal"
           },
           {
-            "word": "crosshead",
-            "meaning": "a guided sliding joint linking two rods"
+            "word": "humidity",
+            "meaning": "a measure of water vapor in the air"
           },
           {
-            "word": "crank pin",
-            "meaning": "a joint away from the axle that travels in a circle"
+            "word": "dendrite",
+            "meaning": "a crystal with branches that divide like tree limbs"
           },
           {
-            "word": "pressure",
-            "meaning": "force on each unit of surface area"
-          },
-          {
-            "word": "dead center",
-            "meaning": "the position where the rod pushes directly through the axle"
+            "word": "symmetry",
+            "meaning": "a pattern that matches after a turn or a flip"
           }
         ]
       },
@@ -1090,242 +1038,196 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "One booth sells 1825 tickets and one sells 2360. How many tickets sell?",
-            "expression": "1825 + 2360",
-            "equation": "1825 + 2360 =",
-            "hint": "Join the two counts.",
-            "answer": 4185,
-            "worked": "1825 + 2360 = 4185. The count is 4185 tickets."
+            "prompt": "Each card shows 43 flakes. How many flakes do 6 such cards show?",
+            "expression": "43 × 6",
+            "equation": "43 × 6 =",
+            "hint": "Count 6 equal groups of 43.",
+            "answer": 258,
+            "worked": "6 groups of 43 give 258 flakes altogether."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Share 96 snow sketches equally among 8 trays. How many snow sketches go on each tray?",
+            "expression": "96 ÷ 8",
+            "equation": "96 ÷ 8 =",
+            "hint": "Find a number that gives 96 when multiplied by 8.",
+            "answer": 12,
+            "worked": "8 trays with 12 snow sketches each account for all 96."
+          },
+          {
+            "plate": "change",
+            "prompt": "A tray holds 1250 ice plates. Another tray holds 2875. How many ice plates are on the trays altogether?",
+            "expression": "1250 + 2875",
+            "equation": "1250 + 2875 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 4125,
+            "worked": "The ones add to 5. Combine all the places to get 4125 ice plates."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A folder has 5000 crystal photos. Take out 1764. How many crystal photos stay in the folder?",
+            "expression": "5000 − 1764",
+            "equation": "5000 − 1764 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 3236,
+            "worked": "After the trade, subtract 4 from 10 to leave 6 ones. The total left is 3236."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each card shows 125 ice needles. How many ice needles do 4 such cards show?",
+            "expression": "125 × 4",
+            "equation": "125 × 4 =",
+            "hint": "Count 4 equal groups of 125.",
+            "answer": 500,
+            "worked": "4 groups of 125 give 500 ice needles altogether."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Share 84 paper stars equally among 7 trays. How many paper stars go on each tray?",
+            "expression": "84 ÷ 7",
+            "equation": "84 ÷ 7 =",
+            "hint": "Find a number that gives 84 when multiplied by 7.",
+            "answer": 12,
+            "worked": "7 trays with 12 paper stars each account for all 84."
           },
           {
             "plate": "wake",
-            "prompt": "The desk starts with 6314 passes and hands out 928. How many remain?",
-            "expression": "6314 - 928",
-            "equation": "6314 - 928 =",
-            "hint": "Subtract the passes handed out.",
-            "answer": 5386,
-            "worked": "6314 - 928 = 5386. The count is 5386 passes."
+            "prompt": "A box holds 57 dark cards for catching snow. How many cards do 8 full boxes hold?",
+            "expression": "57 × 8",
+            "equation": "57 × 8 =",
+            "hint": "Count 8 equal groups of 57.",
+            "answer": 456,
+            "worked": "8 groups of 57 give 456 dark cards altogether."
           },
           {
             "plate": "reach",
-            "prompt": "Each of 9 piles takes 9 scoops of coal. How many scoops in all?",
-            "expression": "9 x 9",
-            "equation": "9 x 9 =",
-            "hint": "Count 9 scoops for each pile.",
-            "answer": 81,
-            "worked": "9 x 9 = 81. The count is 81 coal scoops."
-          },
-          {
-            "plate": "reach",
-            "prompt": "Split 72 coal carts into 8 equal trains. How many carts per train?",
-            "expression": "72 / 8",
-            "equation": "72 / 8 =",
-            "hint": "Split the total into equal groups.",
-            "answer": 9,
-            "worked": "72 / 8 = 9. The count is 9 coal carts."
+            "prompt": "Share 144 crystal prints equally among 9 trays. How many crystal prints go on each tray?",
+            "expression": "144 ÷ 9",
+            "equation": "144 ÷ 9 =",
+            "hint": "Find a number that gives 144 when multiplied by 9.",
+            "answer": 16,
+            "worked": "9 trays with 16 crystal prints each account for all 144."
           },
           {
             "plate": "change",
-            "prompt": "One run has 2675 chuffs and one has 3490. How many chuffs in all?",
-            "expression": "2675 + 3490",
-            "equation": "2675 + 3490 =",
-            "hint": "Join the two counts.",
-            "answer": 6165,
-            "worked": "2675 + 3490 = 6165. The count is 6165 chuffs."
-          },
-          {
-            "plate": "change",
-            "prompt": "The team logs 8132 strokes, then erases 2568. How many stay on the log?",
-            "expression": "8132 - 2568",
-            "equation": "8132 - 2568 =",
-            "hint": "Subtract the strokes erased from the log.",
-            "answer": 5564,
-            "worked": "8132 - 2568 = 5564. The count is 5564 strokes."
+            "prompt": "A sketch has 2340 snow dots. A pencil adds 1560 more. How many dots are on the sketch now?",
+            "expression": "2340 + 1560",
+            "equation": "2340 + 1560 =",
+            "hint": "Add each place, starting with the ones.",
+            "answer": 3900,
+            "worked": "The ones add to 0. Combine all the places to get 3900 snow dots."
           },
           {
             "plate": "notice",
-            "prompt": "Each of 8 trays holds 7 pins. How many pins fill the trays?",
-            "expression": "8 x 7",
-            "equation": "8 x 7 =",
-            "hint": "Make one group of 7 pins for each tray.",
-            "answer": 56,
-            "worked": "8 x 7 = 56. The count is 56 pins."
-          },
-          {
-            "plate": "notice",
-            "prompt": "Split 81 wheel turns into 9 equal runs. How many turns per run?",
-            "expression": "81 / 9",
-            "equation": "81 / 9 =",
-            "hint": "Split the total into equal groups.",
-            "answer": 9,
-            "worked": "81 / 9 = 9. The count is 9 wheel turns."
+            "prompt": "There are 8000 star cutouts in a stack. Give away 2475. How many star cutouts are left?",
+            "expression": "8000 − 2475",
+            "equation": "8000 − 2475 =",
+            "hint": "Trade 1 ten for 10 ones before subtracting.",
+            "answer": 5525,
+            "worked": "After the trade, subtract 5 from 10 to leave 5 ones. The total left is 5525."
           },
           {
             "plate": "return",
-            "prompt": "Two boxes hold 1456 and 3785 brads. How many brads are there?",
-            "expression": "1456 + 3785",
-            "equation": "1456 + 3785 =",
-            "hint": "Join the two counts.",
-            "answer": 5241,
-            "worked": "1456 + 3785 = 5241. The count is 5241 brads."
-          },
-          {
-            "plate": "return",
-            "prompt": "The shop stocks 7400 card wheels and ships 2856. How many remain?",
-            "expression": "7400 - 2856",
-            "equation": "7400 - 2856 =",
-            "hint": "Subtract the wheels already shipped.",
-            "answer": 4544,
-            "worked": "7400 - 2856 = 4544. The count is 4544 paper wheels."
+            "prompt": "Each card shows 216 ice columns. How many ice columns do 3 such cards show?",
+            "expression": "216 × 3",
+            "equation": "216 × 3 =",
+            "hint": "Count 3 equal groups of 216.",
+            "answer": 648,
+            "worked": "3 groups of 216 give 648 ice columns altogether."
           },
           {
             "plate": "keep",
-            "prompt": "Each of 10 benches seats 9 riders. How many seats in all?",
-            "expression": "10 x 9",
-            "equation": "10 x 9 =",
-            "hint": "Count 9 seats for each bench.",
+            "prompt": "Share 630 snow cards equally among 7 trays. How many snow cards go on each tray?",
+            "expression": "630 ÷ 7",
+            "equation": "630 ÷ 7 =",
+            "hint": "Find a number that gives 630 when multiplied by 7.",
             "answer": 90,
-            "worked": "10 x 9 = 90. The count is 90 seats."
-          },
-          {
-            "plate": "keep",
-            "prompt": "Share 96 rides equally over 8 days. How many rides per day?",
-            "expression": "96 / 8",
-            "equation": "96 / 8 =",
-            "hint": "Split the total into equal groups.",
-            "answer": 12,
-            "worked": "96 / 8 = 12. The count is 12 rides."
+            "worked": "7 trays with 90 snow cards each account for all 630."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "lab-page"
+    "quiz-cards"
   ],
   "titleCard": {
-    "eyebrow": "Wonder Daily",
-    "title": "Push to Turn",
-    "line": "One bar, two paths.",
-    "plate": "notice"
-  },
-  "labPage": {
-    "materials": [
-      "a paper plate",
-      "a wide, stiff cardboard base",
-      "three split-pin brads (center, rim, tip)",
-      "strip (hole gap exceeds wheel-pin gap)",
-      "long, stiff card for the slider",
-      "two strips of paper",
-      "tape"
-    ],
-    "activities": [
-      {
-        "title": "Make the axle",
-        "steps": [
-          "An adult makes all holes and fits all brads. Pin the plate at its center to the right half of the base.",
-          "Let the plate spin freely. Mark a spot a little in from its rim for the rim pin."
-        ]
-      },
-      {
-        "title": "Join the moving parts",
-        "steps": [
-          "Make two holes in the card strip farther apart than the center pin and the rim mark. Pin one hole to the plate alone at the mark.",
-          "Use a long piece of stiff card for the slider. Leave the tail untrimmed.",
-          "Pin the other strip hole to the slider tip. Leave both joints loose enough to swing clear of the base."
-        ]
-      },
-      {
-        "title": "Guide the slider",
-        "steps": [
-          "Aim the slider at the center pin. Turn the rim pin toward the slider. Hold two paper loops over the slider just past its joint, feet on the base.",
-          "Turn by hand. If the slider slips out, lengthen it or move the rim pin inward. Shift any loop that catches the joint.",
-          "Test a whole turn. Tape the feet only if both loops guide the slider and clear its joint.",
-          "Turn until the tail sticks out least. Mark and trim just past the far loop.",
-          "With the rim pin above the axle, push and pull the slider to turn the plate."
-        ]
-      },
-      {
-        "title": "Find the stubborn spot",
-        "steps": [
-          "Turn until the rim pin is between the slider and the center pin. Gently push the slider.",
-          "Nudge the rim a little and push again. When does the wheel start easily?"
-        ]
-      }
-    ]
+    "title": "Six Arms, One Ride",
+    "line": "Count from the center.",
+    "plate": "wake",
+    "eyebrow": "Wonder Daily"
   },
   "quiz": {
-    "title": "Follow the push",
-    "intro": "Follow heat, steam and the two ends of a rod.",
+    "title": "A crystal in four questions",
+    "intro": "Pick one answer for each cloud clue.",
     "questions": [
       {
-        "id": "boil",
-        "prompt": "What runs inside the fire tubes?",
+        "id": "seed",
+        "prompt": "How many sides ring the seed?",
         "choices": [
-          "Boiler water",
-          "Hot gases",
-          "The piston rod"
+          "Four",
+          "Six",
+          "Eight"
         ],
         "answerIndex": 1,
-        "answer": "Hot gases heat the tube walls. Water boils outside the tubes."
+        "answer": "Six sides ring the ice prism."
       },
       {
-        "id": "back",
-        "prompt": "What gives the piston its return push?",
+        "id": "corner",
+        "prompt": "Where can an arm begin?",
         "choices": [
-          "Steam on its other face",
-          "A spring in the chimney",
-          "The coal shovel"
+          "At a corner",
+          "In a hollow",
+          "At the center"
         ],
         "answerIndex": 0,
-        "answer": "The sliding valve admits steam to the opposite face."
+        "answer": "A corner reaches fresh vapor."
       },
       {
-        "id": "pin",
-        "prompt": "Where does the connecting rod meet the wheel?",
+        "id": "ride",
+        "prompt": "Why do arms grow alike?",
         "choices": [
-          "At the axle",
-          "On the tire",
-          "At an off-center pin"
+          "They swap ice",
+          "They hear wind",
+          "They travel together"
         ],
         "answerIndex": 2,
-        "answer": "The pin circles the axle and gives the push a way to turn the wheel."
+        "answer": "All six share one cloud trip."
       },
       {
-        "id": "help",
-        "prompt": "Why are the two cranks a quarter turn apart?",
+        "id": "lace",
+        "prompt": "What is a dendrite?",
         "choices": [
-          "To cool the coal",
-          "To start from dead center",
-          "To slow the chuff"
+          "A round drop",
+          "A branched crystal",
+          "A dust grain"
         ],
         "answerIndex": 1,
-        "answer": "When one push points through the axle, the other can twist the wheel."
+        "answer": "Its branches split like twigs."
       }
     ]
   },
   "poem": {
-    "title": "Four Nervous Knees",
+    "title": "The Six-Nosed Pocket Pet",
     "lines": [
-      "Guess anything but \"Sawing wood!\"",
-      "I'd run away if benches could.",
+      "Six noses on a speck of ice",
+      "poke out to sniff the weather.",
+      "They catch the vapor drifting by",
+      "and grow long snouts together.",
       "",
-      "Big Wonderer calls out, \"Making planks?\"",
-      "My four knees knock. I mutter, \"Thanks.\"",
+      "Big Wonderer lifts the pocket flap",
+      "to give the beast a place to nap.",
+      "When Little Wonderer peeks within,",
+      "one drop shines where the beast has been.",
       "",
-      "Then Little Wonderer props a wheel",
-      "of paper up against my heel.",
-      "That saw's a skinny cardboard strip",
-      "pinned near the rim by just one tip.",
-      "One end slides straight along my grain.",
-      "The pinned end loops. \"A train! A TRAIN!\"",
-      "",
-      "Two bottoms land upon my seat.",
-      "I'm doing sixty on four feet."
+      "“My pet is gone! My pocket’s wet!”",
+      "“I wouldn’t give up on it yet.”",
+      "The big one peers at soggy clothes.",
+      "“I think it simply blew its nose.”"
     ],
     "drawing": {
-      "src": "assets/how-steam-engines-turn-wheels/poem.jpg",
-      "alt": "A four-legged bench carries both Wonderers in a loose black-ink drawing."
+      "src": "assets/snowflakes/poem.jpg",
+      "alt": "A pocket with one drip and a small handkerchief waiting below it, drawn in black ink."
     }
   }
 }
