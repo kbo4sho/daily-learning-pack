@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T04:27:56.747Z",
-  "latest": "snowflakes",
+  "generatedAt": "2026-12-21T04:38:57.104Z",
+  "latest": "a-mirror",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "a-mirror",
+      "date": "2026-12-21",
+      "topic": "a mirror",
+      "title": "A Moon on the Wall",
+      "teaser": "One paper boat needs a moon. Can a mirror put it in the sky?",
+      "href": "./days/a-mirror/",
+      "latest": true
+    },
     {
       "slug": "snowflakes",
       "date": "2026-12-18",
@@ -11,7 +20,7 @@
       "title": "Six Arms, One Ride",
       "teaser": "Six arms, grown in a cloud. Count them.",
       "href": "./days/snowflakes/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "how-steam-engines-turn-wheels",
