@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T04:38:57.104Z",
-  "latest": "a-mirror",
+  "generatedAt": "2026-12-22T04:31:41.479Z",
+  "latest": "a-pencil-eraser",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "a-pencil-eraser",
+      "date": "2026-12-22",
+      "topic": "a pencil eraser",
+      "title": "The Rain Eraser",
+      "teaser": "One swipe stops the rain but takes the umbrella handle too. Can a blue pen save the next umbrella?",
+      "href": "./days/a-pencil-eraser/",
+      "latest": true
+    },
     {
       "slug": "a-mirror",
       "date": "2026-12-21",
@@ -11,7 +20,7 @@
       "title": "A Moon on the Wall",
       "teaser": "One paper boat needs a moon. Can a mirror put it in the sky?",
       "href": "./days/a-mirror/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "snowflakes",

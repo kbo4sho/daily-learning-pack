@@ -1,0 +1,1317 @@
+{
+  "schemaVersion": 1,
+  "kind": "curiosity",
+  "slug": "a-pencil-eraser",
+  "topic": "a pencil eraser",
+  "why": "Comparing pencil and pen marks after erasing helps your child explain how an eraser lifts graphite off paper.",
+  "teaser": "One swipe stops the rain but takes the umbrella handle too. Can a blue pen save the next umbrella?",
+  "aliases": [
+    "erasers",
+    "pencil marks",
+    "graphite"
+  ],
+  "targetAge": 8,
+  "gradeLevel": 3,
+  "mathTemplate": "pattern-detective",
+  "tags": {
+    "band": "6-8",
+    "skills": [
+      "reading-comprehension",
+      "vocabulary-in-context",
+      "explain-with-words-and-pictures",
+      "skip-next",
+      "skip-missing"
+    ],
+    "format": "curiosity-day"
+  },
+  "ageRange": [
+    7,
+    8
+  ],
+  "editionLabel": "GRADE 3 · CURIOSITY",
+  "wonderLabel": "FOUR LITTLE WONDERS",
+  "title": "The Rain Eraser",
+  "question": "Why does an eraser rub out pencil marks but leave pen marks behind?",
+  "idea": "A soft eraser picks up loose graphite. Ordinary pen ink soaks into the paper and dries out of reach.",
+  "curiosity": {
+    "intro": "Can you erase a shower without losing the umbrella?",
+    "questions": [
+      {
+        "id": "wake",
+        "plate": "reach",
+        "question": "Why try two lines first?",
+        "notice": "One line is gray. The other is blue.",
+        "say": "An umbrella takes time to draw. Two short lines let you test a pencil and a pen before you risk another handle. The trick is to change just the tool that makes the mark.",
+        "try": "On plain scrap paper, make a light pencil line and a matching line with an ordinary blue ballpoint pen. Let the ink dry. Guess which line will stay."
+      },
+      {
+        "id": "reach",
+        "plate": "change",
+        "question": "What rubs off the point?",
+        "notice": "Tiny gaps break up the gray trail.",
+        "say": "Pencil “lead” is graphite mixed with clay. Graphite is a stack of thin sheets of carbon atoms. The sheets slide past each other. As the point drags over the bumps in paper, tiny flakes rub off. A firmer push leaves a darker mark and can dent the paper.",
+        "try": "Elsewhere on the scrap, draw two more pencil lines. Press lightly for one and a little harder for the other. Compare the shades."
+      },
+      {
+        "id": "change",
+        "plate": "notice",
+        "question": "Where does the gray go?",
+        "notice": "The curls match the gray smudge on the eraser.",
+        "say": "A soft rubber or vinyl eraser is just sticky enough to grip loose graphite and lift it off the page. Bits of eraser roll into crumbs as you rub. The crumbs turn gray because they carry graphite away. Losing those bits wears the eraser down.",
+        "try": "Rub the two pencil lines from the last step with the same number of gentle strokes. Look for gray crumbs. A dark line can leave graphite tucked in a dent, so it may be harder to erase."
+      },
+      {
+        "id": "notice",
+        "plate": "return",
+        "question": "Why does the blue line stay?",
+        "notice": "The eraser has passed over the ink.",
+        "say": "Paper is made of tangled strands called fibers. Ordinary pen ink soaks in and dries among them. A pencil eraser can’t pick up that buried color. Rubbing fresh ink may smear it. Scrubbing hard can tear the page.",
+        "try": "Go back to your first pair. Give each dry line three gentle rubs with a clean edge of the eraser. Compare the marks. Try an ink umbrella with pencil rain once the ink dries."
+      }
+    ]
+  },
+  "plates": [
+    {
+      "id": "wake",
+      "src": "assets/a-pencil-eraser/01-wake.jpg",
+      "original": "assets/a-pencil-eraser/01-wake.png",
+      "title": "Where’s the handle?",
+      "alt": "The Wonderers study a pencil drawing of rain around an umbrella with its handle rubbed away.",
+      "caption": "A swipe through the rain took the handle too.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "3522f658674dc5dce8cb5f8baaa493c37f90460c2d1be7739cead66cd209e3c5",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-21"
+      }
+    },
+    {
+      "id": "reach",
+      "src": "assets/a-pencil-eraser/02-reach.jpg",
+      "original": "assets/a-pencil-eraser/02-reach.png",
+      "title": "Two test lines",
+      "alt": "A gray pencil line sits above a blue pen line on a scrap of paper. A pink eraser waits beside them.",
+      "caption": "Two lines wait for the same eraser."
+    },
+    {
+      "id": "change",
+      "src": "assets/a-pencil-eraser/03-change.jpg",
+      "original": "assets/a-pencil-eraser/03-change.png",
+      "title": "A trail of flakes",
+      "alt": "A sharpened wooden pencil touches the end of a grainy gray stroke on white paper.",
+      "caption": "The pencil point leaves a grainy trail."
+    },
+    {
+      "id": "notice",
+      "src": "assets/a-pencil-eraser/04-notice.jpg",
+      "original": "assets/a-pencil-eraser/04-notice.png",
+      "title": "The gray curls",
+      "alt": "Small gray eraser crumbs curl beside the worn corner of a pale pink eraser.",
+      "caption": "Gray curls lie beside a smudged corner."
+    },
+    {
+      "id": "return",
+      "src": "assets/a-pencil-eraser/05-return.jpg",
+      "original": "assets/a-pencil-eraser/05-return.png",
+      "title": "The line that stayed",
+      "alt": "A blue ink stroke remains on the paper beside the pink eraser.",
+      "caption": "The dry blue line survived a gentle rub."
+    },
+    {
+      "id": "keep",
+      "src": "assets/a-pencil-eraser/06-keep.jpg",
+      "original": "assets/a-pencil-eraser/06-keep.png",
+      "title": "An encore",
+      "alt": "The Wonderers look at a blue umbrella drawn on paper, with a curved handle and clear space around it.",
+      "caption": "The rain is gone. The hook is still there.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "b643ca270e71dd618cd4870e260f328c1938d3f0396ed322f2955c77696ab2c2",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-21"
+      }
+    }
+  ],
+  "reading": {
+    "title": "The Vanishing Handle",
+    "coverPlate": "wake",
+    "coverText": "The rain trick worked a little too well. What can the magician save on the second try?",
+    "parentNote": "Read together or listen. Pause at the scrap of paper for a prediction.",
+    "foldableShape": "story",
+    "foldableTitle": "A Handle to Hold",
+    "beats": [
+      {
+        "id": "wake",
+        "plate": "wake",
+        "title": "Where’s the handle?",
+        "prompt": "What did the first swipe take by mistake?",
+        "foldable": {
+          "heading": "A wet trick",
+          "body": "At the table after breakfast, Little Wonderer put on a magic show. “Rain, be gone!” Rub, rub. Oops. The umbrella lost its handle."
+        },
+        "passage": "At the breakfast table, Little Wonderer promised to stop the rain. A pink eraser swept across a pencil drawing. Sure enough, a patch of rain disappeared. So did the handle of the umbrella! How could a magician rub the whole page and keep every bit of the umbrella?"
+      },
+      {
+        "id": "reach",
+        "plate": "reach",
+        "title": "Two test lines",
+        "prompt": "How could you give both lines a fair test?",
+        "foldable": {
+          "heading": "One more show",
+          "body": "“I need a handle,” said Big Wonderer, sliding over a pen. The magician drew two lines on a scrap, one in pencil and one in ink."
+        },
+        "passage": "From across the table, Big Wonderer offered a blue ballpoint pen. Why risk a whole drawing to find out if a pen would help? On a scrap of paper the little one drew two short lines, one in pencil and one in pen. They waited for the blue ink to dry."
+      },
+      {
+        "id": "change",
+        "plate": "change",
+        "title": "A trail of flakes",
+        "prompt": "How does graphite get from the tip to the page?",
+        "foldable": {
+          "heading": "A dusty road",
+          "body": "The little magician bent low. Up close, the pencil line looked like a dusty road. “I bet I can sweep that one up.”"
+        },
+        "passage": "Up close, the gray line looked grainy. A pencil’s dark core, often called “lead,” is graphite mixed with clay. Graphite is made of thin sheets of carbon stacked together. The sheets can slide apart, so the rough paper rubs tiny flakes off the moving tip. Could those flakes come loose again?"
+      },
+      {
+        "id": "notice",
+        "plate": "notice",
+        "title": "The gray curls",
+        "prompt": "What do the crumbs tell you about the missing line?",
+        "foldable": {
+          "heading": "Tiny passengers",
+          "body": "Scritch! The road was gone. A few gray curls tumbled out. “There goes the whole road,” said the little one, “in bits!”"
+        },
+        "passage": "Scritch, scritch. The gray line faded under the eraser, but little gray curls rolled out. The soft rubber was just sticky enough to grip loose graphite and lift it off the page. Bits of rubber rolled up with the flakes inside. Each lost crumb made the eraser a little smaller."
+      },
+      {
+        "id": "return",
+        "plate": "return",
+        "title": "The line that stayed",
+        "prompt": "What keeps the ink out of reach?",
+        "foldable": {
+          "heading": "A good grip",
+          "body": "But the blue road held fast. “That’s the one!” The little one reached for the pen. “Your umbrella is coming right up.”"
+        },
+        "passage": "The little one gave the blue line the same gentle rub. It stayed blue. Paper is a tangle of tiny strands called fibers. Liquid ink had soaked in and dried among those fibers, too deep for the eraser to lift. The magician knew how to save the handle."
+      },
+      {
+        "id": "keep",
+        "plate": "keep",
+        "title": "An encore",
+        "prompt": "Which tool would you choose for the part you want to keep?",
+        "foldable": {
+          "heading": "For you",
+          "body": "A blue ink umbrella dried. Down came pencil rain. Rub! The big one clapped. “You swept away the shower and saved my handle!”"
+        },
+        "passage": "This time the little one drew the whole umbrella in blue ink. Once it dried, a light pencil shower fell across the page. A sweep of pink brought clear skies and a burst of applause. Even the hook was safe! An eraser lifts loose graphite, but dry ink holds fast inside the paper."
+      }
+    ],
+    "questions": [
+      "Where did the gray pencil mark go? What clue tells you?",
+      "Why did the new umbrella keep its handle when the rain came off?"
+    ],
+    "yourTurn": {
+      "title": "Plan a disappearing act",
+      "prompt": "Draw something with one part that can vanish. Tell which tool you would use for each part.",
+      "example": "I’d draw a tree in pen and add pencil leaves to blow away."
+    },
+    "words": [
+      {
+        "word": "graphite",
+        "meaning": "the gray form of carbon that makes a pencil mark"
+      },
+      {
+        "word": "flakes",
+        "meaning": "tiny thin pieces"
+      },
+      {
+        "word": "fibers",
+        "meaning": "little strands that tangle together to make paper"
+      },
+      {
+        "word": "core",
+        "meaning": "the center of a pencil, made of graphite and clay in a writing pencil"
+      },
+      {
+        "word": "carbon",
+        "meaning": "an element whose atoms form the sheets in graphite"
+      }
+    ]
+  },
+  "math": {
+    "title": "Count the rain",
+    "plate": "wake",
+    "intro": "The rain show needs pencils, paper and tickets. Find one answer at a time.",
+    "eyebrow": "PATTERN DETECTIVE",
+    "actionLabel": "Solve",
+    "tasks": [
+      {
+        "label": "TASK 1",
+        "plate": "wake",
+        "skill": "skip-next",
+        "sequence": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "step": 2,
+        "blankIndex": 3,
+        "prompt": "Count raindrops by 2s. What total comes next?",
+        "equation": "2, 4, 6, ___",
+        "hint": "Start at 6 and count on 2.",
+        "answer": 8,
+        "worked": "6 + 2 = 8. The next total is 8."
+      },
+      {
+        "label": "TASK 2",
+        "plate": "wake",
+        "skill": "skip-missing",
+        "sequence": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "step": 5,
+        "blankIndex": 2,
+        "prompt": "Count umbrellas by 5s. Which total is missing?",
+        "equation": "5, 10, ___, 20, 25",
+        "hint": "Start at 10 and count on 5.",
+        "answer": 15,
+        "worked": "10 + 5 = 15. One more jump of 5 gives 20."
+      },
+      {
+        "label": "TASK 3",
+        "plate": "reach",
+        "skill": "skip-next",
+        "sequence": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "step": 10,
+        "blankIndex": 4,
+        "prompt": "Count paper scraps by 10s. What total comes next?",
+        "equation": "10, 20, 30, 40, ___",
+        "hint": "Start at 40 and count on 10.",
+        "answer": 50,
+        "worked": "40 + 10 = 50. The next total is 50."
+      },
+      {
+        "label": "TASK 4",
+        "plate": "reach",
+        "skill": "skip-missing",
+        "sequence": [
+          12,
+          14,
+          16,
+          18
+        ],
+        "step": 2,
+        "blankIndex": 1,
+        "prompt": "Count blue lines by 2s. Which total is missing?",
+        "equation": "12, ___, 16, 18",
+        "hint": "Start at 12 and count on 2.",
+        "answer": 14,
+        "worked": "12 + 2 = 14. One more jump of 2 gives 16."
+      },
+      {
+        "label": "TASK 5",
+        "plate": "change",
+        "skill": "skip-next",
+        "sequence": [
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "step": 5,
+        "blankIndex": 4,
+        "prompt": "Count pencils by 5s. What total comes next?",
+        "equation": "15, 20, 25, 30, ___",
+        "hint": "Start at 30 and count on 5.",
+        "answer": 35,
+        "worked": "30 + 5 = 35. The next total is 35."
+      },
+      {
+        "label": "TASK 6",
+        "plate": "change",
+        "skill": "skip-missing",
+        "sequence": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "step": 10,
+        "blankIndex": 2,
+        "prompt": "Count gray marks by 10s. Which total is missing?",
+        "equation": "20, 30, ___, 50, 60",
+        "hint": "Start at 30 and count on 10.",
+        "answer": 40,
+        "worked": "30 + 10 = 40. One more jump of 10 gives 50."
+      },
+      {
+        "label": "TASK 7",
+        "plate": "notice",
+        "skill": "skip-missing",
+        "sequence": [
+          18,
+          20,
+          22,
+          24,
+          26
+        ],
+        "step": 2,
+        "blankIndex": 2,
+        "prompt": "Count eraser crumbs by 2s. Which total is missing?",
+        "equation": "18, 20, ___, 24, 26",
+        "hint": "Start at 20 and count on 2.",
+        "answer": 22,
+        "worked": "20 + 2 = 22. One more jump of 2 gives 24."
+      },
+      {
+        "label": "TASK 8",
+        "plate": "notice",
+        "skill": "skip-next",
+        "sequence": [
+          40,
+          45,
+          50,
+          55
+        ],
+        "step": 5,
+        "blankIndex": 3,
+        "prompt": "Count erasers by 5s. What total comes next?",
+        "equation": "40, 45, 50, ___",
+        "hint": "Start at 50 and count on 5.",
+        "answer": 55,
+        "worked": "50 + 5 = 55. The next total is 55."
+      },
+      {
+        "label": "TASK 9",
+        "plate": "return",
+        "skill": "skip-missing",
+        "sequence": [
+          50,
+          60,
+          70,
+          80,
+          90
+        ],
+        "step": 10,
+        "blankIndex": 1,
+        "prompt": "Count pen strokes by 10s. Which total is missing?",
+        "equation": "50, ___, 70, 80, 90",
+        "hint": "Start at 50 and count on 10.",
+        "answer": 60,
+        "worked": "50 + 10 = 60. One more jump of 10 gives 70."
+      },
+      {
+        "label": "TASK 10",
+        "plate": "return",
+        "skill": "skip-next",
+        "sequence": [
+          64,
+          66,
+          68,
+          70,
+          72
+        ],
+        "step": 2,
+        "blankIndex": 4,
+        "prompt": "Count dry lines by 2s. What total comes next?",
+        "equation": "64, 66, 68, 70, ___",
+        "hint": "Start at 70 and count on 2.",
+        "answer": 72,
+        "worked": "70 + 2 = 72. The next total is 72."
+      },
+      {
+        "label": "TASK 11",
+        "plate": "keep",
+        "skill": "skip-missing",
+        "sequence": [
+          65,
+          70,
+          75,
+          80,
+          85
+        ],
+        "step": 5,
+        "blankIndex": 2,
+        "prompt": "Count curved handles by 5s. Which total is missing?",
+        "equation": "65, 70, ___, 80, 85",
+        "hint": "Start at 70 and count on 5.",
+        "answer": 75,
+        "worked": "70 + 5 = 75. One more jump of 5 gives 80."
+      },
+      {
+        "label": "TASK 12",
+        "plate": "keep",
+        "skill": "skip-next",
+        "sequence": [
+          60,
+          70,
+          80,
+          90,
+          100
+        ],
+        "step": 10,
+        "blankIndex": 4,
+        "prompt": "Count show tickets by 10s. What total comes next?",
+        "equation": "60, 70, 80, 90, ___",
+        "hint": "Start at 90 and count on 10.",
+        "answer": 100,
+        "worked": "90 + 10 = 100. The next total is 100."
+      }
+    ],
+    "extension": "Draw a picture to check one answer.",
+    "printNote": "Count by equal steps.",
+    "answerKeyIntro": "Missing totals",
+    "parentNote": "Use the numbers in each pattern. The pictures set the scene."
+  },
+  "writing": {
+    "title": "Report a missing line",
+    "intro": "Tell the story of a gray line that vanished. Use a clue to explain where the gray went.",
+    "plateIds": [
+      "reach",
+      "change",
+      "notice"
+    ],
+    "draw": "Draw a pencil line before and after erasing. Show where the gray went.",
+    "starter": "I found a clue.",
+    "frames": [
+      {
+        "plate": "reach",
+        "start": "Before the test,",
+        "hint": "Which tools made the marks?"
+      },
+      {
+        "plate": "change",
+        "start": "The pencil left",
+        "hint": "What came off the point?"
+      },
+      {
+        "plate": "notice",
+        "start": "I found the gray in",
+        "hint": "What did the eraser pick up?"
+      }
+    ],
+    "words": [
+      "graphite",
+      "flakes",
+      "grip",
+      "crumbs",
+      "because"
+    ],
+    "check": "Can someone tell what carried the gray graphite away?",
+    "parentNote": "Invite a drawing, a spoken answer or dictation. A single clear sentence counts."
+  },
+  "answers": [
+    {
+      "label": "Reading · 1",
+      "text": "The gray crumbs are the clue. Bits of eraser picked up graphite and rolled away with it."
+    },
+    {
+      "label": "Reading · 2",
+      "text": "The new handle was dry ink inside the paper fibers. The eraser could lift the loose graphite in the rain."
+    },
+    {
+      "label": "Writing",
+      "text": "Look for a link between a fading pencil line and the gray graphite in eraser crumbs. Accept speech, drawing or dictation."
+    }
+  ],
+  "parentGuidance": "Set out plain scrap paper, a regular graphite pencil, a soft block eraser and a nonerasable blue ballpoint. Let the ink dry before rubbing. Compare marks gently and stop if the paper gets fuzzy. Invite a guess before explaining the crumbs.",
+  "sources": [
+    {
+      "label": "University of Minnesota · Graphite",
+      "url": "https://commonminerals.esci.umn.edu/minerals-g-m/graphite"
+    },
+    {
+      "label": "American Chemical Society · Pencils and erasers",
+      "url": "https://www.acs.org/content/dam/acsorg/education/whatischemistry/adventuresinchemistry/secretscience/pencil/pencils.pdf"
+    },
+    {
+      "label": "Hitachi High-Tech · Eraser dust under the microscope",
+      "url": "https://www.hitachi-hightech.com/global/en/science-edu/micro/content14/erase_study.html"
+    },
+    {
+      "label": "McGill University · How do erasers work?",
+      "url": "https://www.mcgill.ca/oss/article/general-science/how-do-erasers-work"
+    }
+  ],
+  "levels": {
+    "1": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "At breakfast Little Wonderer draws rain. A pencil umbrella sits below. The eraser rubs away some rain. The umbrella loses its handle too! Can the handle stay next time?",
+            "prompt": "What did the umbrella lose?"
+          },
+          {
+            "id": "reach",
+            "passage": "Big Wonderer offers a blue pen. They test two lines on scrap paper. The pencil makes a gray line. The pen makes a blue line. They let the ink dry. Will both rub off?",
+            "prompt": "Which tool made the blue line?"
+          },
+          {
+            "id": "change",
+            "passage": "Look at the pencil line up close. The gray comes from graphite. Tiny flakes slip off the pencil tip. They sit on the paper.",
+            "prompt": "Where did the gray flakes come from?"
+          },
+          {
+            "id": "notice",
+            "passage": "The little one rubs the gray line. The soft eraser grabs the flakes. Bits of eraser roll into crumbs. See the gray in those crumbs? The flakes are in the crumbs!",
+            "prompt": "What made the crumbs gray?"
+          },
+          {
+            "id": "return",
+            "passage": "They rub the blue line too. It stays! Ink soaked into the paper. The ink dried there. The eraser cannot reach that ink. The little one has a plan.",
+            "prompt": "Where did the ink dry?"
+          },
+          {
+            "id": "keep",
+            "passage": "The little one draws a blue umbrella. The ink dries. A pencil adds rain. Rub, rub! The blue handle stays. They clap together. Pencil rain lifts off, but ink stays.",
+            "prompt": "What stayed when the rain went away?"
+          }
+        ],
+        "words": [
+          {
+            "word": "graphite",
+            "meaning": "gray stuff in a pencil tip"
+          },
+          {
+            "word": "flakes",
+            "meaning": "tiny thin bits"
+          },
+          {
+            "word": "ink",
+            "meaning": "the liquid in a pen"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "You draw 3 drops. You draw 4 more drops. How many drops did you draw in all?",
+            "expression": "3 + 4",
+            "equation": "3 + 4 =",
+            "answer": 7,
+            "hint": "Start at 3. Count on 4.",
+            "worked": "3 + 4 = 7. That makes 7 drops in all."
+          },
+          {
+            "plate": "wake",
+            "prompt": "You draw 8 umbrellas. You erase 3 whole umbrellas. How many umbrellas are left?",
+            "expression": "8 − 3",
+            "equation": "8 − 3 =",
+            "answer": 5,
+            "hint": "Start at 8. Count back 3.",
+            "worked": "8 − 3 = 5. That leaves 5 umbrellas."
+          },
+          {
+            "plate": "reach",
+            "prompt": "You have 5 paper scraps. You get 6 more scraps. How many scraps do you have now?",
+            "expression": "5 + 6",
+            "equation": "5 + 6 =",
+            "answer": 11,
+            "hint": "Start at 5. Count on 6.",
+            "worked": "5 + 6 = 11. That makes 11 scraps in all."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A sheet has 12 pencil lines. You erase 4 lines. How many lines are left?",
+            "expression": "12 − 4",
+            "equation": "12 − 4 =",
+            "answer": 8,
+            "hint": "Start at 12. Count back 4.",
+            "worked": "12 − 4 = 8. That leaves 8 lines."
+          },
+          {
+            "plate": "change",
+            "prompt": "A cup holds 7 pencils. You add 2 pencils. How many pencils are in the cup now?",
+            "expression": "7 + 2",
+            "equation": "7 + 2 =",
+            "answer": 9,
+            "hint": "Start at 7. Count on 2.",
+            "worked": "7 + 2 = 9. That makes 9 pencils in all."
+          },
+          {
+            "plate": "change",
+            "prompt": "You draw 10 gray marks. You rub out 6 marks. How many gray marks remain?",
+            "expression": "10 − 6",
+            "equation": "10 − 6 =",
+            "answer": 4,
+            "hint": "Start at 10. Count back 6.",
+            "worked": "10 − 6 = 4. That leaves 4 marks."
+          },
+          {
+            "plate": "notice",
+            "prompt": "You find 8 eraser crumbs. You find 5 more crumbs. How many crumbs did you find in all?",
+            "expression": "8 + 5",
+            "equation": "8 + 5 =",
+            "answer": 13,
+            "hint": "Start at 8. Count on 5.",
+            "worked": "8 + 5 = 13. That makes 13 crumbs in all."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A box holds 16 erasers. You take out 5 erasers. How many erasers are still in the box?",
+            "expression": "16 − 5",
+            "equation": "16 − 5 =",
+            "answer": 11,
+            "hint": "Start at 16. Count back 5.",
+            "worked": "16 − 5 = 11. That leaves 11 erasers."
+          },
+          {
+            "plate": "return",
+            "prompt": "You have 9 blue pens and 7 black pens. How many pens do you have in all?",
+            "expression": "9 + 7",
+            "equation": "9 + 7 =",
+            "answer": 16,
+            "hint": "Start at 9. Count on 7.",
+            "worked": "9 + 7 = 16. That makes 16 pens in all."
+          },
+          {
+            "plate": "return",
+            "prompt": "You have 14 blank sheets. You draw on 6 sheets. How many sheets are still blank?",
+            "expression": "14 − 6",
+            "equation": "14 − 6 =",
+            "answer": 8,
+            "hint": "Start at 14. Count back 6.",
+            "worked": "14 − 6 = 8. That leaves 8 sheets."
+          },
+          {
+            "plate": "keep",
+            "prompt": "You make 8 show tickets. You make 12 more tickets. How many tickets did you make in all?",
+            "expression": "8 + 12",
+            "equation": "8 + 12 =",
+            "answer": 20,
+            "hint": "Split 12 into 10 and 2. Add each part in turn.",
+            "worked": "8 + 10 = 18. Then 18 + 2 = 20 tickets."
+          },
+          {
+            "plate": "keep",
+            "prompt": "You have 19 umbrella cards. You give away 7 cards. How many cards do you have left?",
+            "expression": "19 − 7",
+            "equation": "19 − 7 =",
+            "answer": 12,
+            "hint": "Start at 19. Count back 7.",
+            "worked": "19 − 7 = 12. That leaves 12 cards."
+          }
+        ]
+      }
+    },
+    "2": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "At breakfast Little Wonderer put on a rain show. One rub made some pencil rain vanish. But the umbrella lost its handle too! Could the rain go away all by itself?",
+            "prompt": "What did the umbrella lose?"
+          },
+          {
+            "id": "reach",
+            "passage": "Big Wonderer slid a blue pen across the table. The little one tried two lines on a scrap. One came from a pencil, one from the pen. Once the blue ink dried, the test could begin.",
+            "prompt": "Which tool made the blue line?"
+          },
+          {
+            "id": "change",
+            "passage": "The gray pencil line looked rough up close. Inside the pencil tip, graphite mixes with clay. Graphite has thin layers that slide apart. Tiny gray flakes rub off onto the page.",
+            "prompt": "Where did the gray flakes come from?"
+          },
+          {
+            "id": "notice",
+            "passage": "The soft eraser rubbed over the pencil line. Loose flakes stuck to the rubber. As the line faded, little gray crumbs appeared. Bits of eraser had rolled up with the graphite. That was where the gray went!",
+            "prompt": "What made the crumbs gray?"
+          },
+          {
+            "id": "return",
+            "passage": "But a gentle rub left the blue line behind. Paper is made of tiny strands called fibers. The wet ink sank between them and dried. The eraser could not reach that deep. The little one picked up the pen.",
+            "prompt": "Where did the ink dry?"
+          },
+          {
+            "id": "keep",
+            "passage": "This time the umbrella was blue. Once the ink dried, the little one added pencil rain. One sweep cleared the sky and saved the handle! Two pairs of mittens clapped. An eraser lifts graphite, but dry ink stays put.",
+            "prompt": "What stayed when the rain went away?"
+          }
+        ],
+        "words": [
+          {
+            "word": "graphite",
+            "meaning": "the gray form of carbon that makes a pencil mark"
+          },
+          {
+            "word": "flakes",
+            "meaning": "tiny thin pieces"
+          },
+          {
+            "word": "fibers",
+            "meaning": "little strands that tangle together to make paper"
+          },
+          {
+            "word": "layers",
+            "meaning": "thin sheets in a stack"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "You draw 14 drops. You draw 9 more drops. How many drops did you draw in all?",
+            "expression": "14 + 9",
+            "equation": "14 + 9 =",
+            "answer": 23,
+            "hint": "Start at 14. Count on 9.",
+            "worked": "14 + 9 = 23. That makes 23 drops in all."
+          },
+          {
+            "plate": "wake",
+            "prompt": "You draw 24 umbrellas. You erase 8 whole umbrellas. How many umbrellas are left?",
+            "expression": "24 − 8",
+            "equation": "24 − 8 =",
+            "answer": 16,
+            "hint": "Start at 24. Count back 8.",
+            "worked": "24 − 8 = 16. That leaves 16 umbrellas."
+          },
+          {
+            "plate": "reach",
+            "prompt": "You have 16 paper scraps. You get 17 more scraps. How many scraps do you have now?",
+            "expression": "16 + 17",
+            "equation": "16 + 17 =",
+            "answer": 33,
+            "hint": "Split 17 into 10 and 7. Add each part in turn.",
+            "worked": "16 + 10 = 26. Then 26 + 7 = 33 scraps."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A sheet has 32 pencil lines. You erase 14 lines. How many lines are left?",
+            "expression": "32 − 14",
+            "equation": "32 − 14 =",
+            "answer": 18,
+            "hint": "Split 14 into 10 and 4. Subtract each part in turn.",
+            "worked": "32 − 10 = 22. Then 22 − 4 = 18 lines."
+          },
+          {
+            "plate": "change",
+            "prompt": "A cup holds 27 pencils. You add 13 pencils. How many pencils are in the cup now?",
+            "expression": "27 + 13",
+            "equation": "27 + 13 =",
+            "answer": 40,
+            "hint": "Split 13 into 10 and 3. Add each part in turn.",
+            "worked": "27 + 10 = 37. Then 37 + 3 = 40 pencils."
+          },
+          {
+            "plate": "change",
+            "prompt": "You draw 43 gray marks. You rub out 15 marks. How many gray marks remain?",
+            "expression": "43 − 15",
+            "equation": "43 − 15 =",
+            "answer": 28,
+            "hint": "Split 15 into 10 and 5. Subtract each part in turn.",
+            "worked": "43 − 10 = 33. Then 33 − 5 = 28 marks."
+          },
+          {
+            "plate": "notice",
+            "prompt": "You find 18 eraser crumbs. You find 24 more crumbs. How many crumbs did you find in all?",
+            "expression": "18 + 24",
+            "equation": "18 + 24 =",
+            "answer": 42,
+            "hint": "Split 24 into 20 and 4. Add each part in turn.",
+            "worked": "18 + 20 = 38. Then 38 + 4 = 42 crumbs."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A box holds 38 erasers. You take out 16 erasers. How many erasers are still in the box?",
+            "expression": "38 − 16",
+            "equation": "38 − 16 =",
+            "answer": 22,
+            "hint": "Split 16 into 10 and 6. Subtract each part in turn.",
+            "worked": "38 − 10 = 28. Then 28 − 6 = 22 erasers."
+          },
+          {
+            "plate": "return",
+            "prompt": "You have 25 blue pens and 19 black pens. How many pens do you have in all?",
+            "expression": "25 + 19",
+            "equation": "25 + 19 =",
+            "answer": 44,
+            "hint": "Split 19 into 10 and 9. Add each part in turn.",
+            "worked": "25 + 10 = 35. Then 35 + 9 = 44 pens."
+          },
+          {
+            "plate": "return",
+            "prompt": "You have 50 blank sheets. You draw on 23 sheets. How many sheets are still blank?",
+            "expression": "50 − 23",
+            "equation": "50 − 23 =",
+            "answer": 27,
+            "hint": "Split 23 into 20 and 3. Subtract each part in turn.",
+            "worked": "50 − 20 = 30. Then 30 − 3 = 27 sheets."
+          },
+          {
+            "plate": "keep",
+            "prompt": "You make 31 show tickets. You make 17 more tickets. How many tickets did you make in all?",
+            "expression": "31 + 17",
+            "equation": "31 + 17 =",
+            "answer": 48,
+            "hint": "Split 17 into 10 and 7. Add each part in turn.",
+            "worked": "31 + 10 = 41. Then 41 + 7 = 48 tickets."
+          },
+          {
+            "plate": "keep",
+            "prompt": "You have 46 umbrella cards. You give away 28 cards. How many cards do you have left?",
+            "expression": "46 − 28",
+            "equation": "46 − 28 =",
+            "answer": 18,
+            "hint": "Split 28 into 20 and 8. Subtract each part in turn.",
+            "worked": "46 − 20 = 26. Then 26 − 8 = 18 cards."
+          }
+        ]
+      }
+    },
+    "4": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "At the breakfast table, Little Wonderer offered to stop a rainstorm with a single sweep of pink rubber. The first few drops vanished right on cue, along with the handle of the pencil umbrella. That left a fine roof with nowhere to hold on. Could a magician sweep across the entire drawing and still leave an umbrella worth carrying?"
+          },
+          {
+            "id": "reach",
+            "passage": "Instead of asking for another storm, Big Wonderer slid a blue ballpoint pen across the table. The little one drew two lines of equal length on the same scrap, using pencil for one and pen for the other. Once the ink dried, each line would get three gentle strokes with the same eraser. Now a single scrap could stand in for the whole show."
+          },
+          {
+            "id": "change",
+            "passage": "While they waited, the little one bent close enough to see gaps in the gray pencil trail. The material called pencil “lead” is actually graphite mixed with clay. Within each grain of graphite, carbon atoms form sheets that slide past one another like cards in a deck. Tiny bumps on the paper knocked flakes from the moving point and caught them near the surface."
+          },
+          {
+            "id": "notice",
+            "passage": "Three soft strokes cleared most of the gray trail, but its color turned up in a scatter of crumbs. The rubber gripped the loose graphite more firmly than the paper did, so the flakes lifted away. Bits of rubber rolled up around them, leaving a fresh patch of eraser ready for the next stroke. Each curl cost the magician a tiny piece of the eraser."
+          },
+          {
+            "id": "return",
+            "passage": "Three gentle strokes across the blue line hardly changed its color at all. The ink had gone onto the page as a liquid and soaked into a mesh of fine strands called fibers. Once dry, that color lay beyond the reach of a surface rub. Scrubbing harder might tear the paper, but the little one had a much better use for a line that held fast."
+          },
+          {
+            "id": "keep",
+            "passage": "For the second performance the magician drew a blue umbrella, taking special care with the hook. Once the ink dried, the little one used a light touch for the pencil rain. Pressing harder would leave darker marks that could be harder to lift. This time the rain cleared to a round of applause for one perfectly ordinary handle. Loose graphite rides away in eraser crumbs while ink stays among the paper fibers."
+          }
+        ],
+        "words": [
+          {
+            "word": "graphite",
+            "meaning": "the gray form of carbon that makes a pencil mark"
+          },
+          {
+            "word": "flakes",
+            "meaning": "tiny thin pieces"
+          },
+          {
+            "word": "fibers",
+            "meaning": "little strands that tangle together to make paper"
+          },
+          {
+            "word": "core",
+            "meaning": "the center of a pencil, made of graphite and clay in a writing pencil"
+          },
+          {
+            "word": "carbon",
+            "meaning": "an element whose atoms form the sheets in graphite"
+          },
+          {
+            "word": "surface",
+            "meaning": "the outside of something, like the top of a page"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A drawing has 6 rows of rain with 8 drops in each row. How many drops are there?",
+            "expression": "6 × 8",
+            "equation": "6 × 8 =",
+            "answer": 48,
+            "hint": "Count 6 equal groups of 8.",
+            "worked": "6 × 8 = 48. That makes 48 drops."
+          },
+          {
+            "plate": "wake",
+            "prompt": "The magician prints 864 tickets and gives away 321 tickets. How many tickets are left?",
+            "expression": "864 − 321",
+            "equation": "864 − 321 =",
+            "answer": 543,
+            "hint": "Split 321 into 300 and 21. Subtract each part in turn.",
+            "worked": "864 − 300 = 564. Then 564 − 21 = 543 tickets."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Share 72 paper scraps equally among 9 tables. How many scraps go on each table?",
+            "expression": "72 ÷ 9",
+            "equation": "72 ÷ 9 =",
+            "answer": 8,
+            "hint": "What number times 9 makes 72?",
+            "worked": "72 ÷ 9 = 8. Check with 8 × 9 = 72."
+          },
+          {
+            "plate": "reach",
+            "prompt": "One pad holds 235 test lines. Another holds 148 test lines. How many lines are there in all?",
+            "expression": "235 + 148",
+            "equation": "235 + 148 =",
+            "answer": 383,
+            "hint": "Split 148 into 100 and 48. Add each part in turn.",
+            "worked": "235 + 100 = 335. Then 335 + 48 = 383 lines."
+          },
+          {
+            "plate": "change",
+            "prompt": "A shop packs 9 boxes with 7 pencils in each. How many pencils does the shop pack?",
+            "expression": "9 × 7",
+            "equation": "9 × 7 =",
+            "answer": 63,
+            "hint": "Count 9 equal groups of 7.",
+            "worked": "9 × 7 = 63. That makes 63 pencils."
+          },
+          {
+            "plate": "change",
+            "prompt": "A long roll has 753 gray marks. The magician erases 242 marks. How many marks remain?",
+            "expression": "753 − 242",
+            "equation": "753 − 242 =",
+            "answer": 511,
+            "hint": "Split 242 into 200 and 42. Subtract each part in turn.",
+            "worked": "753 − 200 = 553. Then 553 − 42 = 511 marks."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Divide 56 erasers equally among 8 trays. How many erasers go in each tray?",
+            "expression": "56 ÷ 8",
+            "equation": "56 ÷ 8 =",
+            "answer": 7,
+            "hint": "What number times 8 makes 56?",
+            "worked": "56 ÷ 8 = 7. Check with 7 × 8 = 56."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A class counts 418 eraser crumbs before lunch and 276 more after lunch. How many crumbs does the class count in all?",
+            "expression": "418 + 276",
+            "equation": "418 + 276 =",
+            "answer": 694,
+            "hint": "Split 276 into 200 and 76. Add each part in turn.",
+            "worked": "418 + 200 = 618. Then 618 + 76 = 694 crumbs."
+          },
+          {
+            "plate": "return",
+            "prompt": "A case has 8 rows of 8 pens each. How many pens fill the case?",
+            "expression": "8 × 8",
+            "equation": "8 × 8 =",
+            "answer": 64,
+            "hint": "Count 8 equal groups of 8.",
+            "worked": "8 × 8 = 64. That makes 64 pens."
+          },
+          {
+            "plate": "return",
+            "prompt": "The art room has 965 sheets of paper. The show uses 534 sheets. How many sheets remain?",
+            "expression": "965 − 534",
+            "equation": "965 − 534 =",
+            "answer": 431,
+            "hint": "Split 534 into 500 and 34. Subtract each part in turn.",
+            "worked": "965 − 500 = 465. Then 465 − 34 = 431 sheets."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Pack 54 umbrella cards equally into 6 boxes. How many cards go in each box?",
+            "expression": "54 ÷ 6",
+            "equation": "54 ÷ 6 =",
+            "answer": 9,
+            "hint": "What number times 6 makes 54?",
+            "worked": "54 ÷ 6 = 9. Check with 9 × 6 = 54."
+          },
+          {
+            "plate": "keep",
+            "prompt": "The morning show sells 356 tickets. The encore sells 387 tickets. How many tickets sell in all?",
+            "expression": "356 + 387",
+            "equation": "356 + 387 =",
+            "answer": 743,
+            "hint": "Split 387 into 300 and 87. Add each part in turn.",
+            "worked": "356 + 300 = 656. Then 656 + 87 = 743 tickets."
+          }
+        ]
+      }
+    },
+    "5": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "At the breakfast table, Little Wonderer announced a weather trick that required only a pencil drawing and a pink eraser. The first sweep stopped the downpour in one corner of the page, but the umbrella handle disappeared with it. The magician paused over a problem that had suddenly become more interesting than the trick. Could the eraser travel across every inch of the drawing and still leave a complete umbrella behind?"
+          },
+          {
+            "id": "reach",
+            "passage": "From the other side of the table, Big Wonderer sent a blue ballpoint pen rolling toward the stalled performance. Before risking another umbrella, the little one drew matching strokes in pencil and pen on a scrap of the same paper. Once the ink dried, three gentle passes with a clean eraser edge would give each mark the same treatment. If the marks behaved differently, the tools that made them would be worth investigating."
+          },
+          {
+            "id": "change",
+            "passage": "A close look at the grainy pencil trail suggested that the solid point had left pieces of itself behind. The familiar name “pencil lead” hides a mixture of clay and graphite, a form of carbon. Within a sheet of graphite the carbon atoms hold together tightly, but neighboring sheets cling to each other much more weakly. As the point caught on ridges in the paper, the sheets slid apart and tiny flakes collected near the surface."
+          },
+          {
+            "id": "notice",
+            "passage": "By the third pass the gray line had nearly disappeared, yet the little magician could still account for its color. Graphite clung more strongly to the slightly sticky rubber than to the paper, so rubbing dislodged the loose flakes. As the soft edge wore down, bits of eraser rolled into gray curls that carried the graphite away. Each lost crumb exposed fresh rubber, which explained why a well-used eraser could keep working even as it shrank."
+          },
+          {
+            "id": "return",
+            "passage": "After three gentle passes the second line was still blue, as if the eraser had missed the mark entirely. Unlike the solid flakes from the pencil, liquid ink could seep into the tangled network of fibers that makes up paper. The color dried there, beyond the reach of a gentle rub that skimmed the surface. The little one set aside the scrap, suddenly delighted to have found a line that refused to disappear."
+          },
+          {
+            "id": "keep",
+            "passage": "For the encore, the magician sketched the umbrella in blue ballpoint ink and waited until the handle was dry. A firm pencil stroke can press graphite into a groove that shelters flakes from the rubber, so the little one drew the rain lightly. When the eraser swept across the storm, the audience applauded the smallest detail on the quiet page, a blue hook with room for a mitten. An eraser carries off loose graphite in crumbs, while dry ink stays tangled in the paper fibers."
+          }
+        ],
+        "words": [
+          {
+            "word": "graphite",
+            "meaning": "the gray form of carbon that makes a pencil mark"
+          },
+          {
+            "word": "flakes",
+            "meaning": "tiny thin pieces"
+          },
+          {
+            "word": "fibers",
+            "meaning": "little strands that tangle together to make paper"
+          },
+          {
+            "word": "core",
+            "meaning": "the center of a pencil, made of graphite and clay in a writing pencil"
+          },
+          {
+            "word": "carbon",
+            "meaning": "an element whose atoms form the sheets in graphite"
+          },
+          {
+            "word": "surface",
+            "meaning": "the outside of something, like the top of a page"
+          },
+          {
+            "word": "dislodge",
+            "meaning": "to knock something loose"
+          },
+          {
+            "word": "groove",
+            "meaning": "a narrow dent left by a hard push"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A drawing has 126 rows of rain with 7 drops in each row. How many drops are there?",
+            "expression": "126 × 7",
+            "equation": "126 × 7 =",
+            "answer": 882,
+            "hint": "Split 126 into 100 and 26. Multiply each part by 7.",
+            "worked": "100 × 7 = 700. Add 26 × 7 = 182 to get 882 drops."
+          },
+          {
+            "plate": "wake",
+            "prompt": "The magician prints 8746 tickets and gives away 3524 tickets. How many tickets are left?",
+            "expression": "8746 − 3524",
+            "equation": "8746 − 3524 =",
+            "answer": 5222,
+            "hint": "Split 3524 into 3500 and 24. Subtract each part in turn.",
+            "worked": "8746 − 3500 = 5246. Then 5246 − 24 = 5222 tickets."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Share 936 paper scraps equally among 8 tables. How many scraps go on each table?",
+            "expression": "936 ÷ 8",
+            "equation": "936 ÷ 8 =",
+            "answer": 117,
+            "hint": "What number times 8 makes 936?",
+            "worked": "936 ÷ 8 = 117. Check with 117 × 8 = 936."
+          },
+          {
+            "plate": "reach",
+            "prompt": "One pad holds 3265 test lines. Another holds 2589 test lines. How many lines are there in all?",
+            "expression": "3265 + 2589",
+            "equation": "3265 + 2589 =",
+            "answer": 5854,
+            "hint": "Split 2589 into 2500 and 89. Add each part in turn.",
+            "worked": "3265 + 2500 = 5765. Then 5765 + 89 = 5854 lines."
+          },
+          {
+            "plate": "change",
+            "prompt": "A shop packs 247 boxes with 6 pencils in each. How many pencils does the shop pack?",
+            "expression": "247 × 6",
+            "equation": "247 × 6 =",
+            "answer": 1482,
+            "hint": "Split 247 into 200 and 47. Multiply each part by 6.",
+            "worked": "200 × 6 = 1200. Add 47 × 6 = 282 to get 1482 pencils."
+          },
+          {
+            "plate": "change",
+            "prompt": "A long roll has 9685 gray marks. The magician erases 4362 marks. How many marks remain?",
+            "expression": "9685 − 4362",
+            "equation": "9685 − 4362 =",
+            "answer": 5323,
+            "hint": "Split 4362 into 4300 and 62. Subtract each part in turn.",
+            "worked": "9685 − 4300 = 5385. Then 5385 − 62 = 5323 marks."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Divide 1428 erasers equally among 7 trays. How many erasers go in each tray?",
+            "expression": "1428 ÷ 7",
+            "equation": "1428 ÷ 7 =",
+            "answer": 204,
+            "hint": "What number times 7 makes 1428?",
+            "worked": "1428 ÷ 7 = 204. Check with 204 × 7 = 1428."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A class counts 4856 eraser crumbs before lunch and 3727 more after lunch. How many crumbs does the class count in all?",
+            "expression": "4856 + 3727",
+            "equation": "4856 + 3727 =",
+            "answer": 8583,
+            "hint": "Split 3727 into 3700 and 27. Add each part in turn.",
+            "worked": "4856 + 3700 = 8556. Then 8556 + 27 = 8583 crumbs."
+          },
+          {
+            "plate": "return",
+            "prompt": "A case has 128 rows of 9 pens each. How many pens fill the case?",
+            "expression": "128 × 9",
+            "equation": "128 × 9 =",
+            "answer": 1152,
+            "hint": "Split 128 into 100 and 28. Multiply each part by 9.",
+            "worked": "100 × 9 = 900. Add 28 × 9 = 252 to get 1152 pens."
+          },
+          {
+            "plate": "return",
+            "prompt": "The art room has 7559 sheets of paper. The show uses 2347 sheets. How many sheets remain?",
+            "expression": "7559 − 2347",
+            "equation": "7559 − 2347 =",
+            "answer": 5212,
+            "hint": "Split 2347 into 2300 and 47. Subtract each part in turn.",
+            "worked": "7559 − 2300 = 5259. Then 5259 − 47 = 5212 sheets."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Pack 3216 umbrella cards equally into 6 boxes. How many cards go in each box?",
+            "expression": "3216 ÷ 6",
+            "equation": "3216 ÷ 6 =",
+            "answer": 536,
+            "hint": "What number times 6 makes 3216?",
+            "worked": "3216 ÷ 6 = 536. Check with 536 × 6 = 3216."
+          },
+          {
+            "plate": "keep",
+            "prompt": "The morning show sells 2894 tickets. The encore sells 4857 tickets. How many tickets sell in all?",
+            "expression": "2894 + 4857",
+            "equation": "2894 + 4857 =",
+            "answer": 7751,
+            "hint": "Split 4857 into 4800 and 57. Add each part in turn.",
+            "worked": "2894 + 4800 = 7694. Then 7694 + 57 = 7751 tickets."
+          }
+        ]
+      }
+    }
+  },
+  "screenFree": [
+    "quiz-cards"
+  ],
+  "titleCard": {
+    "eyebrow": "Wonder Daily",
+    "title": "The Rain Eraser",
+    "line": "Save the handle.",
+    "plate": "wake"
+  },
+  "quiz": {
+    "title": "What survived the swipe?",
+    "intro": "Choose one answer for each clue.",
+    "questions": [
+      {
+        "id": "core",
+        "prompt": "What makes the gray trail of a writing pencil?",
+        "choices": [
+          "Drops of gray ink",
+          "Flakes of graphite",
+          "Chips of pencil wood"
+        ],
+        "answerIndex": 1,
+        "answer": "Thin layers in graphite slide apart. Tiny flakes rub off onto the paper."
+      },
+      {
+        "id": "crumbs",
+        "prompt": "Why do pink eraser crumbs turn gray on a pencil mark?",
+        "choices": [
+          "The crumbs soak up blue ink",
+          "The crumbs lose all their rubber",
+          "The crumbs pick up graphite"
+        ],
+        "answerIndex": 2,
+        "answer": "Bits of eraser roll up with gray graphite caught in them."
+      },
+      {
+        "id": "pressure",
+        "prompt": "Which mark from the same pencil is hardest to erase?",
+        "choices": [
+          "A dark pencil line in a dent",
+          "A light pencil line on smooth paper",
+          "A faint pencil dot on the surface"
+        ],
+        "answerIndex": 0,
+        "answer": "A hard push can lodge graphite deep in a dent in the paper."
+      },
+      {
+        "id": "ink",
+        "prompt": "Why does the dry blue ballpoint line survive gentle erasing?",
+        "choices": [
+          "The blue ink sits in loose flakes",
+          "The blue ink dried among paper fibers",
+          "The blue ink turned into rubber"
+        ],
+        "answerIndex": 1,
+        "answer": "Liquid ink soaks into the paper before drying, beyond the eraser’s reach."
+      }
+    ]
+  },
+  "poem": {
+    "title": "Ballpoint Whiskers",
+    "lines": [
+      "Big Wonderer’s pencil drew my chin,",
+      "my ears, my curls, my crooked grin.",
+      "My whiskers came from ballpoint ink.",
+      "The paper took a long blue drink.",
+      "",
+      "At Little Wonderer’s barbershop",
+      "I said, “A little off the top,",
+      "but leave my whiskers, if you please.”",
+      "“Ah . . . AH . . .” My barber fought a sneeze.",
+      "",
+      "“Ah-CHOO!” The pink eraser sped",
+      "from ear to ear across my head.",
+      "",
+      "“There! Every whisker’s still in place!”",
+      "“I liked them better on my FACE.”"
+    ],
+    "drawing": {
+      "src": "assets/a-pencil-eraser/poem.jpg",
+      "alt": "A lone curly mustache floats just above an empty barber chair, drawn in black ink. An eraser and a few crumbs lie below."
+    }
+  }
+}
