@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "a-pencil-eraser",
+      "band": "6-8",
+      "topic": "a pencil eraser",
+      "why": "Comparing pencil and pen marks after erasing helps your child explain how an eraser lifts graphite off paper.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "skip-next",
+        "skip-missing"
+      ],
+      "date": "2026-12-22",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "a-mirror",
       "band": "6-8",
       "topic": "a mirror",
