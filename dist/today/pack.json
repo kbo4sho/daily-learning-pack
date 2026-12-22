@@ -181,7 +181,7 @@
           "heading": "A dusty road",
           "body": "The little magician bent low. Up close, the pencil line looked like a dusty road. “I bet I can sweep that one up.”"
         },
-        "passage": "Up close, the gray line looked grainy. A pencil’s dark core, often called “lead,” is graphite mixed with clay. Graphite is made of thin sheets of carbon stacked together. The sheets can slide apart, so the rough paper rubs tiny flakes off the moving tip. Could those flakes come loose again?"
+        "passage": "Up close, the gray line looked grainy. The dark core of a pencil, often called “lead,” is graphite mixed with clay. Graphite is made of thin sheets of carbon stacked together. The sheets can slide apart, so the rough paper rubs tiny flakes off the moving tip. Could those flakes come loose again?"
       },
       {
         "id": "notice",
@@ -1259,9 +1259,9 @@
         "id": "crumbs",
         "prompt": "Why do pink eraser crumbs turn gray on a pencil mark?",
         "choices": [
-          "The crumbs soak up blue ink",
-          "The crumbs lose all their rubber",
-          "The crumbs pick up graphite"
+          "Soak up blue ink",
+          "Lose all their rubber",
+          "Pick up graphite"
         ],
         "answerIndex": 2,
         "answer": "Bits of eraser roll up with gray graphite caught in them."
@@ -1271,22 +1271,22 @@
         "prompt": "Which mark from the same pencil is hardest to erase?",
         "choices": [
           "A dark pencil line in a dent",
-          "A light pencil line on smooth paper",
-          "A faint pencil dot on the surface"
+          "Light line, smooth paper",
+          "Faint dot on the surface"
         ],
         "answerIndex": 0,
         "answer": "A hard push can lodge graphite deep in a dent in the paper."
       },
       {
         "id": "ink",
-        "prompt": "Why does the dry blue ballpoint line survive gentle erasing?",
+        "prompt": "Why does a dry blue pen line survive erasing?",
         "choices": [
-          "The blue ink sits in loose flakes",
-          "The blue ink dried among paper fibers",
-          "The blue ink turned into rubber"
+          "Blue ink in loose flakes",
+          "Ink dried in paper fibers",
+          "Blue ink turned to rubber"
         ],
         "answerIndex": 1,
-        "answer": "Liquid ink soaks into the paper before drying, beyond the eraser’s reach."
+        "answer": "Liquid ink soaks into the paper before drying, beyond the reach of the eraser."
       }
     ]
   },
