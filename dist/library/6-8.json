@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "honey",
+      "band": "6-8",
+      "topic": "honey",
+      "why": "Comparing how fast honey and water pour, warm and cold, helps your child describe thickness and how temperature changes it.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "equal-groups",
+        "array"
+      ],
+      "date": "2026-12-23",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "a-mirror",
       "band": "6-8",
       "topic": "a mirror",
