@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T04:38:57.104Z",
-  "latest": "a-mirror",
+  "generatedAt": "2026-12-23T05:20:53.402Z",
+  "latest": "honey",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "honey",
+      "date": "2026-12-23",
+      "topic": "honey",
+      "title": "The Honey Smile",
+      "teaser": "Two blueberry eyes, a bare pancake and a smile stuck on a spoon. Can a warm bath get the honey moving?",
+      "href": "./days/honey/",
+      "latest": true
+    },
     {
       "slug": "a-mirror",
       "date": "2026-12-21",
@@ -11,7 +20,7 @@
       "title": "A Moon on the Wall",
       "teaser": "One paper boat needs a moon. Can a mirror put it in the sky?",
       "href": "./days/a-mirror/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "snowflakes",
