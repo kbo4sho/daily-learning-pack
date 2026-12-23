@@ -454,7 +454,7 @@
       "text": "Water ran off quickly. Cold honey moved slowly because its crowded sugars tug on each other. Warming it helped it pour."
     }
   ],
-  "parentGuidance": "Use smooth liquid honey from the same jar for a fair test. Help with the water baths and keep water out of the cups. Invite a spoken prediction or take dictation.",
+  "parentGuidance": "Use smooth liquid honey from the same jar for a fair test. Help with the warm water bath and keep water out of the sealed jar. Invite a spoken prediction or take dictation.",
   "sources": [
     {
       "label": "University of Leeds · Viscosity",
@@ -1150,42 +1150,41 @@
   },
   "labPage": {
     "materials": [
-      "Liquid honey from one jar",
-      "Three small matching cups with lids",
-      "Two shallow bowls",
-      "Ice cubes",
-      "Cool and comfortably warm tap water",
-      "Two matching teaspoons",
+      "Liquid honey in a small sealed jar",
+      "Water",
+      "A teaspoon",
       "A large plate",
+      "A shallow bowl",
+      "Comfortably warm tap water",
       "A clean towel"
     ],
     "activities": [
       {
-        "title": "Set up the baths",
+        "title": "Count the water drops",
         "steps": [
-          "Put the same amount of honey in each cup, enough for two spoonfuls. Close the lids. Leave one cup on the table.",
-          "With a helper, stand one cup in shallow ice water and one in shallow warm tap water. Keep water below the lids. Wait ten minutes."
+          "Tip a teaspoon of water over a plate.",
+          "Count slowly until the first drop lands. Save that count for the honey."
         ]
       },
       {
-        "title": "Water against honey",
+        "title": "Count the honey drip",
         "steps": [
-          "Fill one spoon with room temperature honey and one with water. Hold them level side by side above the plate.",
-          "Tip both straight down together. Which drips first? Rinse and dry the spoons and plate."
+          "Fill a dry teaspoon with liquid honey at room temperature.",
+          "Try the same tilt. How far can you count before it drips?"
         ]
       },
       {
-        "title": "Warm against cold",
+        "title": "Warm the jar",
         "steps": [
-          "Dry the cups and open them. Take equal spoonfuls of warm and cold honey. Keep track of the cold spoon.",
-          "Tip both as before. Count slowly to five. Which spoon has more honey left?"
+          "With a helper, stand a small sealed jar of honey in shallow, comfortably warm tap water for ten minutes.",
+          "Dry the jar. Try the spoon test again."
         ]
       },
       {
-        "title": "Switch sides",
+        "title": "Draw a honey line",
         "steps": [
-          "Wash and dry both spoons. Swap sides for the warm and cold cups. Repeat with fresh spoonfuls at the same tilt.",
-          "Tell what changed sides and which honey stayed on the spoon longer."
+          "Let honey fall from a spoon a handspan above a plate. Watch the landing spot.",
+          "Lower the spoon and move it slowly sideways to draw a line."
         ]
       }
     ]
