@@ -2,7 +2,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
-import { WELCOME_URL, welcomePage } from "../src/welcome-render.mjs";
+import {
+  MEMBERSHIP_URL,
+  PACK_HREF,
+  WELCOME_URL,
+  welcomePage,
+} from "../src/welcome-render.mjs";
 import { esc } from "../src/html.mjs";
 import { privacyIssues } from "../scripts/privacy-check.mjs";
 import {
@@ -173,9 +178,9 @@ test("welcome scenes ship as local, optimized webp with motion guarded", async (
     assert.ok(bytes < 260_000, `${name} is ${bytes} bytes`);
   }
   assert.match(css, /prefers-reduced-motion: reduce/);
-  // The only outside-looking address is this page's own, in share tags.
+  // Share tags use this page's own address. Membership is the one outside link.
   assert.doesNotMatch(
-    (html + css).replaceAll(WELCOME_URL, ""),
+    (html + css).replaceAll(WELCOME_URL, "").replaceAll(MEMBERSHIP_URL, ""),
     /https?:\/\/(?!www\.w3\.org)/,
   );
 });
@@ -261,9 +266,31 @@ test("welcome copy has no filler or slop phrases", async () => {
 
 test("welcome copy keeps the sign-up stub honest", async () => {
   const copy = copyOf(await read("dist/welcome/index.html"));
-  assert.match(copy, /sign-?up is not open/);
+  assert.match(copy, /email registration is not available/);
+  assert.match(copy, /email form stays off/);
   assert.match(copy, /nothing[^.]*sent/);
-  assert.doesNotMatch(copy, /arrives by email|we.ll email|join the waitlist/);
+  assert.match(copy, /membership for grown-ups/);
+  assert.doesNotMatch(copy, /sign-?up is not open/);
+  assert.doesNotMatch(
+    copy,
+    /arrives by email|we.ll email|join the waitlist|email registration is available/,
+  );
+});
+
+test("welcome links the featured pack and a separate grown-up membership route", async () => {
+  const html = await read("dist/welcome/index.html");
+  const pack = html.match(/<article class="w-pack"[\s\S]*?<\/article>/)[0];
+  assert.match(pack, new RegExp(`<a class="w-pack-link" href="${PACK_HREF}"`));
+  assert.match(html, new RegExp(`<a class="w-start" href="${PACK_HREF}"`));
+  const members = [
+    ...html.matchAll(/<a class="w-member[^"]*" href="([^"]+)">([^<]+)/g),
+  ];
+  assert.ok(members.length >= 2, "hero and grown-up card both name membership");
+  for (const [, href, label] of members) {
+    assert.equal(href, MEMBERSHIP_URL);
+    assert.match(label, /Membership for grown-ups/);
+  }
+  assert.doesNotMatch(html, /href="#start"/);
 });
 
 test("welcome page carries no personal names", async () => {
@@ -584,10 +611,21 @@ test("welcome links and resources stay on the page: no outside address in any hr
     ["iframe", "src"],
   ])
     for (const t of tags(html, name))
-      if (t.attrs[attr] !== undefined)
+      if (t.attrs[attr] !== undefined) {
+        if (name === "a" && t.attrs[attr] === MEMBERSHIP_URL) {
+          assert.match(t.attrs.class || "", /\bw-member\b/);
+          continue;
+        }
         assert.doesNotMatch(t.attrs[attr], outside, t.raw.slice(0, 80));
-  // Share URLs appear only as meta content, never as something the page loads.
+      }
+  // Share URLs appear only as meta content. Membership URLs appear only as
+  // the grown-up membership links, never as something the page loads.
   for (const m of html.matchAll(/https?:\/\/[^"'\s)]+/g)) {
+    if (m[0] === MEMBERSHIP_URL) {
+      const around = html.slice(Math.max(0, m.index - 80), m.index);
+      assert.match(around, /<a class="w-member[^"]*" href="$/, m[0]);
+      continue;
+    }
     const around = html.slice(Math.max(0, m.index - 60), m.index);
     assert.match(
       around,
@@ -602,6 +640,7 @@ test("welcome print styles: a print block that hides the button link and prints 
   const print = css.slice(css.indexOf("@media print"));
   assert.ok(print.startsWith("@media print"), "print block exists");
   assert.match(print, /\.w-start[\s\S]*display: none/);
+  assert.match(print, /\.w-member[\s\S]*display: none/);
   assert.match(
     print,
     /\.w-cta \{[^}]*background: none[^}]*color: var\(--ink\)/,

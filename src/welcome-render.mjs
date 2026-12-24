@@ -42,6 +42,13 @@ const pic = ([srcset, src], { alt = "", sizes, w, h, cls = "", lazy = true }) =>
  */
 export const WELCOME_URL =
   "https://kbo4sho.github.io/daily-learning-pack/welcome/";
+/** Latest pack on this site. Relative so local preview and Pages both work. */
+export const PACK_HREF = "../today/";
+/**
+ * Grown-up membership page. The only outside link this welcome page may carry.
+ * Email registration on this page stays switched off.
+ */
+export const MEMBERSHIP_URL = "https://wonder-together.app/";
 const SHARE_TITLE = "Wonder Daily · A printable learning pack";
 const SHARE_DESCRIPTION =
   "Wonder Daily is a printable learning pack made for one day: a story to read, a few problems, and something to do or make.";
@@ -56,9 +63,9 @@ const squiggle = `<svg class="w-squiggle" viewBox="0 0 160 12" aria-hidden="true
  * noindex. Name-free: copy speaks of "your child" and the Big/Little
  * Wonderer characters only. `tonight` is the latest archive day with its
  * resolved story plate (face may be null; the card falls back to type).
+ * The featured pack opens today's learning experience. Grown-ups have a
+ * separate membership route. The email form stays a disabled stub.
  */
-// TODO(next step): the Start email capture below is a placeholder. It is not
-// wired to any service and sends nothing. Wire it to a real signup endpoint.
 export function welcomePage({ tonight }) {
   if (!tonight?.title) throw new Error("welcomePage requires tonight's day.");
   const face = tonight.face?.src
@@ -128,14 +135,18 @@ export function welcomePage({ tonight }) {
       <p class="w-kicker">For parents</p>
       <h1 id="w-hero-title">One learning pack.<br><em>Built around one question.</em></h1>
       <p class="w-lede">Wonder Daily packs are made for one day each. A pack has a story to read, a few problems, and something to do or make. Print the pages, or open the pack on a tablet. You sit with your child while they work.</p>
-      <a class="w-start" href="#start">Sign-up status <span aria-hidden="true">→</span></a>
+      <a class="w-start" href="${PACK_HREF}">Open today's pack <span aria-hidden="true">→</span></a>
+      <p class="w-grown"><a class="w-member" href="${MEMBERSHIP_URL}">Membership for grown-ups</a></p>
     </div>
     <article class="w-pack" aria-label="Latest pack">
+      <a class="w-pack-link" href="${PACK_HREF}">
       <p class="w-pack-label">Latest pack <span>an example of one day</span></p>
       <div class="w-pack-window">${face}</div>
       <h2>${esc(tonight.title)}</h2>
       <p class="w-pack-teaser">${esc(tonight.teaser || "")}</p>
       <ul class="w-pack-parts"><li>Story</li><li>Why</li><li>Activities</li><li>PDFs</li></ul>
+      <p class="w-pack-open">Open this pack <span aria-hidden="true">→</span></p>
+      </a>
     </article>
   </section>
 
@@ -162,11 +173,13 @@ export function welcomePage({ tonight }) {
 
   <section class="w-cta" id="start" aria-labelledby="w-cta-title">
     <div>
-      <p class="w-kicker">Sign-up</p>
-      <h2 id="w-cta-title"><em>Sign-up is not open.</em><br>Nothing is sent.</h2>
+      <p class="w-kicker">For grown-ups</p>
+      <h2 id="w-cta-title">Membership is a separate step.<br><em>This email form stays off.</em></h2>
+      <p class="w-cta-lede">Grown-ups who want membership can open the membership page. Email registration is not available here. Nothing typed in the form is sent.</p>
+      <a class="w-member w-member-cta" href="${MEMBERSHIP_URL}">Membership for grown-ups <span aria-hidden="true">→</span></a>
     </div>
     <form class="w-form" data-stub="email-capture" action="#start" onsubmit="return false" novalidate>
-      <p id="w-form-note" class="w-form-note">This form is switched off. Nothing you type here is sent. The packs themselves need no account.</p>
+      <p id="w-form-note" class="w-form-note">This form is switched off. Nothing you type here is sent. It is not a membership form. The packs themselves need no account.</p>
       <fieldset disabled aria-describedby="w-form-note">
         <legend class="w-sr">Email sign-up, not open</legend>
         <label for="w-email">Email address</label>
