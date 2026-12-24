@@ -2,6 +2,57 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "how-a-straw-works",
+      "band": "6-8",
+      "topic": "how a straw works",
+      "why": "Testing a straw with a finger over the top helps your child explain how air pressure pushes a drink up.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "measure-length",
+        "compare-length"
+      ],
+      "date": "2026-12-24",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
+      "id": "honey",
+      "band": "6-8",
+      "topic": "honey",
+      "why": "Comparing how fast honey and water pour, warm and cold, helps your child describe thickness and how temperature changes it.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "measure-length",
+        "compare-length"
+      ],
+      "date": "2026-12-23",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
+      "id": "a-pencil-eraser",
+      "band": "6-8",
+      "topic": "a pencil eraser",
+      "why": "Comparing pencil and pen marks after erasing helps your child explain how an eraser lifts graphite off paper.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "skip-next",
+        "skip-missing"
+      ],
+      "date": "2026-12-22",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "a-mirror",
       "band": "6-8",
       "topic": "a mirror",
@@ -634,7 +685,7 @@
       "id": "how-speakers-turn-waves-into-sound",
       "band": "6-8",
       "topic": "how speakers turn waves into sound",
-      "why": "Following a speaker’s moving cone helps your child connect an electrical signal to air waves and hearing.",
+      "why": "Following a speaker\u2019s moving cone helps your child connect an electrical signal to air waves and hearing.",
       "skills": [
         "addition-regrouping",
         "subtraction-regrouping",
@@ -702,7 +753,7 @@
       "id": "how-drill-bits-work",
       "band": "6-8",
       "topic": "how drill bits work",
-      "why": "Following a drill bit’s cutting edges and spiral grooves helps your child explain how tool shape supports a job.",
+      "why": "Following a drill bit\u2019s cutting edges and spiral grooves helps your child explain how tool shape supports a job.",
       "skills": [
         "one-step-add",
         "one-step-subtract",
@@ -770,7 +821,7 @@
       "id": "shadows-at-noon",
       "band": "6-8",
       "topic": "shadows at noon",
-      "why": "Comparing two shadow measurements helps your child use evidence to connect the sun’s height with shadow length.",
+      "why": "Comparing two shadow measurements helps your child use evidence to connect the sun\u2019s height with shadow length.",
       "skills": [
         "array",
         "equal-groups",
@@ -932,7 +983,7 @@
       "id": "how-pianos-work",
       "band": "6-8",
       "topic": "how pianos work",
-      "why": "Following a piano key’s motion to vibrating strings helps your child explain how connected parts produce a sound.",
+      "why": "Following a piano key\u2019s motion to vibrating strings helps your child explain how connected parts produce a sound.",
       "skills": [
         "compare-lengths",
         "addition",
@@ -951,7 +1002,7 @@
       "id": "diamond",
       "band": "6-8",
       "topic": "diamond",
-      "why": "Following a diamond’s sparkle helps your child revise a first guess using evidence about light and materials.",
+      "why": "Following a diamond\u2019s sparkle helps your child revise a first guess using evidence about light and materials.",
       "skills": [
         "compare-measurements",
         "addition",
