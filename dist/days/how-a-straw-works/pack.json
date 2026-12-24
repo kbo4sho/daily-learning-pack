@@ -1,0 +1,1326 @@
+{
+  "schemaVersion": 1,
+  "kind": "curiosity",
+  "slug": "how-a-straw-works",
+  "topic": "how a straw works",
+  "why": "Testing a straw with a finger over the top helps your child explain how air pressure pushes a drink up.",
+  "teaser": "You don't pull the drink up. What pushes it?",
+  "aliases": [
+    "drinking straws",
+    "air pressure",
+    "straw experiment"
+  ],
+  "targetAge": 8,
+  "gradeLevel": 3,
+  "mathTemplate": "measurement-length",
+  "tags": {
+    "band": "6-8",
+    "skills": [
+      "reading-comprehension",
+      "vocabulary-in-context",
+      "explain-with-words-and-pictures",
+      "measure-length",
+      "compare-length"
+    ],
+    "format": "curiosity-day"
+  },
+  "ageRange": [
+    7,
+    8
+  ],
+  "editionLabel": "GRADE 3 · CURIOSITY",
+  "wonderLabel": "FOUR LITTLE WONDERS",
+  "title": "What Pushes a Sip Up a Straw?",
+  "question": "How can air pushing down on a drink send water up a straw?",
+  "idea": "Sucking lowers the air pressure inside the straw. Outside air keeps pressing down on the surface of the drink, pushing liquid up the straw.",
+  "curiosity": {
+    "intro": "Watch a sip climb. Can you keep some water in the straw even after you lift it out?",
+    "questions": [
+      {
+        "id": "wake",
+        "plate": "reach",
+        "question": "Where does the push for a sip come from?",
+        "notice": "The water in the clear straw is higher than the water in the glass.",
+        "say": "Air presses in every direction. Air pressure tells us how hard air pushes on each bit of a surface. Sucking draws some air out of the straw, lowering the pressure inside. The higher air pressure outside pushes down on the exposed surface of the drink. That push travels through the water and drives it up the straw.",
+        "try": "Stand a clean, clear straw in drinking water. Look from the side. Take a slow sip, then let go with your lips. Watch the water line settle."
+      },
+      {
+        "id": "reach",
+        "plate": "change",
+        "question": "Can you carry a sip without closing either end?",
+        "notice": "A drop falls straight back into the glass.",
+        "say": "With the top open, air flows in as water slips out. Once the straw clears the water, air presses about equally at both ends. Gravity pulls the water down. A tiny drop may still cling to the rim.",
+        "try": "Dip the straw deep into the glass. Leave the top open and lift the straw straight out over the glass. Which end lets air in?"
+      },
+      {
+        "id": "change",
+        "plate": "notice",
+        "question": "Why cover the top when the leak is at the bottom?",
+        "notice": "There is a pocket of air between the water and the covered end.",
+        "say": "Your finger traps a little air above the water. As you lift the straw and the water starts to slip down, the trapped air spreads out and its pressure drops. Outside air pushes up on the water at the open bottom. That extra push can balance the weight of the water column.",
+        "try": "Set a spoon beside the glass on a tray. Dip the straw again. Seal the top with a fingertip before you lift. Hold it upright over the glass. Can you see air space above the water?"
+      },
+      {
+        "id": "notice",
+        "plate": "return",
+        "question": "How do you make it rain on a spoon?",
+        "notice": "There is clear space between the tip and the falling drop.",
+        "say": "Lift your finger and fresh air rushes in above the water. The air pressures even out. Gravity can now send the water down into the spoon.",
+        "try": "Move the sealed straw over the bowl of the spoon. Predict the sound, lift your finger and listen. Try again with less water in the straw."
+      }
+    ]
+  },
+  "plates": [
+    {
+      "id": "wake",
+      "src": "assets/how-a-straw-works/01-wake.jpg",
+      "original": "assets/how-a-straw-works/01-wake.png",
+      "title": "Rain going up",
+      "alt": "The Wonderers lean toward a glass with a clear, red-striped straw and a dry silver spoon beside a rainy window.",
+      "caption": "Down the window, up the straw.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "d7a22b0a771ff8ae82db31999ba7845d5a60c7651a4a338177eef048f5622770",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-23"
+      }
+    },
+    {
+      "id": "reach",
+      "src": "assets/how-a-straw-works/02-reach.jpg",
+      "original": "assets/how-a-straw-works/02-reach.png",
+      "title": "Above the rim",
+      "alt": "Water inside the striped straw reaches above the rim of the glass during a sip.",
+      "caption": "The water rises inside the straw while the surface outside stays nearly level."
+    },
+    {
+      "id": "change",
+      "src": "assets/how-a-straw-works/03-change.jpg",
+      "original": "assets/how-a-straw-works/03-change.png",
+      "title": "Too soon",
+      "alt": "Water drains from the lifted straw back into the glass beside a dry spoon.",
+      "caption": "An open straw loses its cargo."
+    },
+    {
+      "id": "notice",
+      "src": "assets/how-a-straw-works/04-notice.jpg",
+      "original": "assets/how-a-straw-works/04-notice.png",
+      "title": "A lid at the top",
+      "alt": "The Wonderers watch a column of water hang inside a lifted straw. A small mitten seals the top and the bottom is open.",
+      "caption": "Only air touches the water from below.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "965aafa131edf0cf65b39b181ff85ddc3a7e46a7973cba1eb46f25bb2d5375c8",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-23"
+      }
+    },
+    {
+      "id": "return",
+      "src": "assets/how-a-straw-works/05-return.jpg",
+      "original": "assets/how-a-straw-works/05-return.png",
+      "title": "A drop on the way",
+      "alt": "A bead of water falls from the straw toward the hollow of a silver spoon.",
+      "caption": "Air can get back in at the top."
+    },
+    {
+      "id": "keep",
+      "src": "assets/how-a-straw-works/06-keep.jpg",
+      "original": "assets/how-a-straw-works/06-keep.png",
+      "title": "A tiny sky",
+      "alt": "The Wonderers share a view of blue sky reflected in the little pool in the spoon.",
+      "caption": "The shower fits in a teaspoon.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "40467c9a7ff347367b98440f62addc716390abbca55172633518405cb2647d15",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-23"
+      }
+    }
+  ],
+  "reading": {
+    "title": "The Last Plink",
+    "coverPlate": "wake",
+    "coverText": "The rain at the window is almost over. The rain in the kitchen is about to begin.",
+    "parentNote": "Pause over the dry spoon. Invite a prediction about which end to cover and why.",
+    "foldableShape": "story",
+    "foldableTitle": "A Shower for a Spoon",
+    "beats": [
+      {
+        "id": "wake",
+        "plate": "wake",
+        "title": "Uphill rain",
+        "passage": "At lunch, rain raced down the kitchen window. But inside the striped straw, water ran uphill! Little Wonderer took a cool sip and listened to the last drops tap the sill. Could the straw carry some rain over to the silver spoon?",
+        "foldable": {
+          "heading": "No rain here",
+          "body": "At lunch the window got a shower. The spoon got nothing. “Poor spoon,” said Little Wonderer. “I’ll bring you some rain.”"
+        },
+        "prompt": "Which way did water move in each place?"
+      },
+      {
+        "id": "reach",
+        "plate": "reach",
+        "title": "Over the rim",
+        "passage": "“Watch the water line,” said Big Wonderer. At rest, the water stood about as high inside the straw as outside. Another sip sent a thin column of water racing past the rim. What could push a whole column of water that high?",
+        "foldable": {
+          "heading": "A way up",
+          "body": "“You’ll need a cloud,” said Big Wonderer. The little one took a sip. A silver streak shot skyward. “How about a striped one?”"
+        },
+        "prompt": "What changed when the little one took a sip?"
+      },
+      {
+        "id": "change",
+        "plate": "change",
+        "title": "A leaky cloud",
+        "passage": "The little one stopped sipping and lifted the straw by its sides. A wet rattle, a splash, and the whole load fell back into the glass. Air had slipped in at the top as water fell out below. The spoon was still dry.",
+        "foldable": {
+          "heading": "Wrong address",
+          "body": "Up came the straw. Down came a shower, right where it had started. “You’ve watered the water,” the big one observed."
+        },
+        "prompt": "How did air get into the empty space?"
+      },
+      {
+        "id": "notice",
+        "plate": "notice",
+        "title": "The open bottom",
+        "passage": "What if the top stayed shut? The little one dipped the straw again, covered the top with a mitten and lifted. As the water slipped down a bit, the trapped air above it spread out. Its pressure dropped. Outside air pushed up from below and held the water in place.",
+        "foldable": {
+          "heading": "A traveling cloud",
+          "body": "“Wait. I’ll put a lid on my cloud.” One mitten capped the straw before takeoff. The rain rode all the way to the spoon."
+        },
+        "prompt": "What kept the water up with the bottom wide open?"
+      },
+      {
+        "id": "return",
+        "plate": "return",
+        "title": "A patch of rain",
+        "passage": "Over the spoon, the little one lifted the mitten. Air rushed in. The pressure at both ends evened out. Gravity pulled the water down. The first drop stretched like a tiny pear before it broke free. Plink!",
+        "foldable": {
+          "heading": "Right on cue",
+          "body": "The big one bent close. “Any chance of rain?” The little one uncovered the straw. A fat drop dived for the spoon."
+        },
+        "prompt": "Why could the water fall as soon as the top opened?"
+      },
+      {
+        "id": "keep",
+        "plate": "keep",
+        "title": "A spoonful of sky",
+        "passage": "The last tap on the window faded. They leaned close and found a scrap of blue sky in the spoon. Now the little one understood that first sip. Sucking drew out air and lowered the pressure inside the straw. “Air pressing down on my drink pushes it up my straw!”",
+        "foldable": {
+          "heading": "The forecast",
+          "body": "Plink! They tucked their heads together over a spoonful of sky. “For rain on a sunny day, lift the lid on a striped cloud.”"
+        },
+        "prompt": "Where does outside air press during a sip?"
+      }
+    ],
+    "words": [
+      {
+        "word": "surface",
+        "meaning": "the top of the drink where water meets air"
+      },
+      {
+        "word": "column",
+        "meaning": "a tall, narrow shape like the water inside a straw"
+      },
+      {
+        "word": "pressure",
+        "meaning": "how hard something pushes on each bit of a surface"
+      },
+      {
+        "word": "trapped",
+        "meaning": "shut in with no way to escape"
+      },
+      {
+        "word": "gravity",
+        "meaning": "the pull that brings a falling drop toward Earth"
+      }
+    ],
+    "questions": [
+      "Why did the first load of water fall back into the glass, and how did the next one reach the spoon?",
+      "When you suck on a straw, what changes inside it and what pushes the drink up?"
+    ],
+    "yourTurn": {
+      "title": "Catch the drop",
+      "prompt": "Draw the moment before the plink. Write or say what you did to let the drop fall.",
+      "example": "I let air back in at the top by lifting my finger."
+    }
+  },
+  "math": {
+    "title": "From glass to spoon",
+    "plate": "notice",
+    "intro": "Follow the water across the table. Use the ruler when you see one and check the units in each question.",
+    "eyebrow": "LENGTH",
+    "actionLabel": "Solve",
+    "tasks": [
+      {
+        "label": "TASK 1",
+        "plate": "wake",
+        "skill": "measure-length",
+        "prompt": "How many inches long is the striped straw?",
+        "equation": "Straw length ___ inches",
+        "hint": "Find 0 and follow the bar to the far end.",
+        "answer": 8,
+        "worked": "The straw runs from 0 to 8. It is 8 inches long.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 8,
+          "max": 12,
+          "object": "striped straw",
+          "unitLabel": "inches"
+        }
+      },
+      {
+        "label": "TASK 2",
+        "plate": "wake",
+        "skill": "compare-length",
+        "prompt": "A straw is 8 inches long. How many inches longer is it than the teaspoon on the ruler?",
+        "equation": "Extra length ___ inches",
+        "hint": "Read the spoon length. Count on from there to 8.",
+        "answer": 3,
+        "worked": "The spoon ends at 5. The straw is 8 − 5 = 3 inches longer.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 5,
+          "other": 8,
+          "max": 12,
+          "object": "teaspoon",
+          "unitLabel": "inches"
+        }
+      },
+      {
+        "label": "TASK 3",
+        "plate": "reach",
+        "skill": "measure-length",
+        "prompt": "The bar shows the glass from base to rim. How many inches tall is it?",
+        "equation": "Glass height ___ inches",
+        "hint": "Start at the base on 0. Look below the rim end.",
+        "answer": 6,
+        "worked": "The rim lines up with 6, so the glass is 6 inches tall.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 6,
+          "max": 12,
+          "object": "glass",
+          "unitLabel": "inches"
+        }
+      },
+      {
+        "label": "TASK 4",
+        "plate": "reach",
+        "skill": "compare-length",
+        "prompt": "The bar shows water depth in the glass. The water in the straw reaches 14 centimeters from the same base. How much higher is it?",
+        "equation": "Rise ___ centimeters",
+        "hint": "Read the depth, then find the gap up to 14.",
+        "answer": 5,
+        "worked": "The depth is 9 centimeters. The rise is 14 − 9 = 5 centimeters.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 9,
+          "other": 14,
+          "max": 15,
+          "object": "water level",
+          "unitLabel": "centimeters"
+        }
+      },
+      {
+        "label": "TASK 5",
+        "plate": "change",
+        "skill": "measure-length",
+        "prompt": "The bar shows the wet tip of the straw. How many centimeters got wet?",
+        "equation": "Wet tip ___ centimeters",
+        "hint": "Count the spaces between the two end marks.",
+        "answer": 3,
+        "worked": "From 0 to 3 there are 3 spaces, each a centimeter. The wet tip measures 3 centimeters.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 3,
+          "max": 12,
+          "object": "wet tip",
+          "unitLabel": "centimeters"
+        }
+      },
+      {
+        "label": "TASK 6",
+        "plate": "change",
+        "skill": "compare-length",
+        "prompt": "The wet part of a straw is 7 centimeters long. How much longer is the spoon handle on the ruler?",
+        "equation": "Handle longer by ___ cm",
+        "hint": "Find the end of the handle and count back to 7.",
+        "answer": 3,
+        "worked": "The handle reaches 10. The difference is 10 − 7 = 3 centimeters.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 10,
+          "other": 7,
+          "max": 12,
+          "object": "spoon handle",
+          "unitLabel": "centimeters"
+        }
+      },
+      {
+        "label": "TASK 7",
+        "plate": "notice",
+        "skill": "measure-length",
+        "prompt": "How many centimeters of water hang in the lifted straw?",
+        "equation": "Water column ___ cm",
+        "hint": "Follow the right edge of the water bar down to its tick.",
+        "answer": 7,
+        "worked": "The column begins at 0 and ends at 7, so it measures 7 centimeters.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 7,
+          "max": 12,
+          "object": "water column",
+          "unitLabel": "centimeters"
+        }
+      },
+      {
+        "label": "TASK 8",
+        "plate": "notice",
+        "skill": "compare-length",
+        "prompt": "The water column measures 7 centimeters. How much longer is the air pocket on the ruler?",
+        "equation": "Air pocket extra ___ cm",
+        "hint": "Compare the end mark with 7.",
+        "answer": 4,
+        "worked": "The air pocket ends at 11. It is 11 − 7 = 4 centimeters longer.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 11,
+          "other": 7,
+          "max": 12,
+          "object": "air pocket",
+          "unitLabel": "centimeters"
+        }
+      },
+      {
+        "label": "TASK 9",
+        "plate": "return",
+        "skill": "measure-length",
+        "prompt": "The bar spans the gap from straw tip to spoon. How many centimeters will a drop fall?",
+        "equation": "Drop distance ___ cm",
+        "hint": "Count the centimeter spaces in the gap.",
+        "answer": 4,
+        "worked": "The gap reaches from 0 to 4. The drop falls 4 centimeters.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 4,
+          "max": 12,
+          "object": "gap",
+          "unitLabel": "centimeters"
+        }
+      },
+      {
+        "label": "TASK 10",
+        "plate": "return",
+        "skill": "compare-length",
+        "prompt": "The spoon handle is 10 centimeters long. How much shorter is the bowl of the spoon?",
+        "equation": "Bowl shorter by ___ cm",
+        "hint": "Read the bowl length before subtracting it from 10.",
+        "answer": 4,
+        "worked": "The bowl measures 6 centimeters. It is 10 − 6 = 4 centimeters shorter.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 6,
+          "other": 10,
+          "max": 12,
+          "object": "spoon bowl",
+          "unitLabel": "centimeters"
+        }
+      },
+      {
+        "label": "TASK 11",
+        "plate": "keep",
+        "skill": "measure-length",
+        "prompt": "The bar shows the width of the pool in the spoon. How many centimeters across is it?",
+        "equation": "Pool width ___ cm",
+        "hint": "Trace from the left edge of the pool to its right edge.",
+        "answer": 2,
+        "worked": "The pool stretches from 0 to 2. It is 2 centimeters wide.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 2,
+          "max": 12,
+          "object": "pool",
+          "unitLabel": "centimeters"
+        }
+      },
+      {
+        "label": "TASK 12",
+        "plate": "keep",
+        "skill": "compare-length",
+        "prompt": "A spoon is 5 inches long. How many inches of tray width are left if you lay the spoon across it?",
+        "equation": "Space left ___ inches",
+        "hint": "Measure the tray and take away the spoon length.",
+        "answer": 7,
+        "worked": "The tray spans 12 inches. The extra width is 12 − 5 = 7 inches.",
+        "diagram": {
+          "kind": "ruler",
+          "length": 12,
+          "other": 5,
+          "max": 12,
+          "object": "tray",
+          "unitLabel": "inches"
+        }
+      }
+    ],
+    "extension": "Line up a spoon and a straw at one end. How could you measure the part that sticks out?",
+    "printNote": "Start at 0 on each ruler. Count spaces between marks.",
+    "answerKeyIntro": "Lengths and differences",
+    "parentNote": "These practice measurements use the marked rulers. The painted scenes show the story."
+  },
+  "writing": {
+    "title": "A weather report for a spoon",
+    "intro": "Tell the spoon when to expect rain. Use one clue from each picture.",
+    "plateIds": [
+      "change",
+      "notice",
+      "return"
+    ],
+    "draw": "Draw a straw full of water above a spoon. Show where to put your finger and where air pushes up.",
+    "starter": "Dear spoon, watch the top of the straw.",
+    "frames": [
+      {
+        "plate": "change",
+        "start": "You stayed dry because",
+        "hint": "Where did the first shower land?"
+      },
+      {
+        "plate": "notice",
+        "start": "On the next trip,",
+        "hint": "What held the water in the straw?"
+      },
+      {
+        "plate": "return",
+        "start": "Get ready for rain when",
+        "hint": "What lets air back in?"
+      }
+    ],
+    "words": [
+      "seal",
+      "air",
+      "pressure",
+      "bottom",
+      "drop",
+      "because"
+    ],
+    "check": "Can you show where air pushes up and tell what lets the water fall?",
+    "parentNote": "Welcome a drawing, spoken forecast or dictation. Let the child make the sound of the drop."
+  },
+  "answers": [
+    {
+      "label": "Reading · 1",
+      "text": "Air entered the open top and the water drained. Covering the top trapped air that spread out as the water slipped down. The higher outside pressure held the water up until the top opened."
+    },
+    {
+      "label": "Reading · 2",
+      "text": "Sucking lowers air pressure inside the straw. Outside air presses down on the surface in the glass and pushes the drink up the straw."
+    },
+    {
+      "label": "Writing",
+      "text": "A fingertip seals the top. Air pushes up from the open bottom. Lifting the finger lets air in, the pressures even out and rain falls on the spoon."
+    }
+  ],
+  "parentGuidance": "Use a narrow, clear drinking straw, a sturdy clear cup of water and a metal teaspoon on a tray. Give each person a clean straw. If the water drains early, try a tighter seal or a narrower straw. Listen for the difference between a drip into water and a drip onto metal.",
+  "sources": [
+    {
+      "label": "New Mexico Museum of Natural History and Science · Air pressure",
+      "url": "https://www.nmnaturalhistory.org/sites/default/files/PHYSICAL%20SCIENCE%20AND%20MATH%20-%20AIR%20PRESSURE.pdf#page=5"
+    },
+    {
+      "label": "Harvard Project Zero · Causal Patterns in Air Pressure Phenomena",
+      "url": "https://pz.harvard.edu/sites/default/files/AirPressureModule.pdf#page=129"
+    },
+    {
+      "label": "TeachEngineering · Air pressure and the straw test",
+      "url": "https://www.teachengineering.org/activities/cub_air_lesson01_activity2"
+    }
+  ],
+  "levels": {
+    "1": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "At lunch, rain ran down the window. But a sip went up! Little Wonderer held a striped straw. Could it rain on the spoon?",
+            "prompt": "What went up?"
+          },
+          {
+            "id": "reach",
+            "passage": "“Try again,” said Big Wonderer. The water stood still. One sip sent water up the straw. It rose past the rim.",
+            "prompt": "What did the water pass?"
+          },
+          {
+            "id": "change",
+            "passage": "The little one lifted the straw. The top was open. Air went in. Splash! Water fell back into the glass. The spoon stayed dry.",
+            "prompt": "Where did the water land?"
+          },
+          {
+            "id": "notice",
+            "passage": "In went the straw. A mitten sealed the top. Up came the straw. Water slipped a bit. Trapped air spread out and pushed less. Outside air pushed up from below. The water stayed!",
+            "prompt": "What held the water up?"
+          },
+          {
+            "id": "return",
+            "passage": "The straw reached the spoon. Off came the mitten. Air went in at the top. Down fell a drop. Plink!",
+            "prompt": "What let air in?"
+          },
+          {
+            "id": "keep",
+            "passage": "Rain stopped. Sky shone in the wet spoon. The little one knew why. “Sucking lowers air pressure inside my straw. Air pushes down on my drink. That push sends my sip up!”",
+            "prompt": "What pushes down on your drink?"
+          }
+        ],
+        "words": [
+          {
+            "word": "rim",
+            "meaning": "the top edge of a glass"
+          },
+          {
+            "word": "trapped",
+            "meaning": "kept inside"
+          },
+          {
+            "word": "pressure",
+            "meaning": "how hard air pushes on a spot"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A tray has 4 clear straws and 3 striped ones. How many straws are there?",
+            "expression": "4 + 3",
+            "equation": "4 + 3 =",
+            "answer": 7,
+            "hint": "Start at 4 and count on 3.",
+            "worked": "Count on to 5, 6 and 7. There are 7 straws."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A shower wets 5 of 9 spoons. How many stay dry?",
+            "expression": "9 − 5",
+            "equation": "9 − 5 =",
+            "answer": 4,
+            "hint": "Take the wet spoons away from the group.",
+            "worked": "Of the 9 spoons, 5 are wet and 4 are dry."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Water is 6 inches up a straw. It rises 2 more inches. How high is it now?",
+            "expression": "6 + 2",
+            "equation": "6 + 2 =",
+            "answer": 8,
+            "hint": "Count up from the old water line.",
+            "worked": "Start at 6 and go up 2 to reach 8 inches."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A straw is 8 inches long. It dips 3 inches into water. How many inches stay above water?",
+            "expression": "8 − 3",
+            "equation": "8 − 3 =",
+            "answer": 5,
+            "hint": "Take away the part under water.",
+            "worked": "The dry part is 8 less 3, or 5 inches."
+          },
+          {
+            "plate": "change",
+            "prompt": "You hear 7 drops hit the glass. Then 5 more fall. How many drops fall in all?",
+            "expression": "7 + 5",
+            "equation": "7 + 5 =",
+            "answer": 12,
+            "hint": "Add 3 to make 10 first.",
+            "worked": "Add 3 to 7 to get 10. The last 2 make 12 drops."
+          },
+          {
+            "plate": "change",
+            "prompt": "Of 14 drops on the window, 6 slide away. How many are left?",
+            "expression": "14 − 6",
+            "equation": "14 − 6 =",
+            "answer": 8,
+            "hint": "Take away 4 to reach 10.",
+            "worked": "After 4 slide off, 10 remain. Take away 2 more for 8 drops."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A straw holds 9 centimeters of air and 6 centimeters of water. How long is the straw?",
+            "expression": "9 + 6",
+            "equation": "9 + 6 =",
+            "answer": 15,
+            "hint": "Put the two lengths end to end.",
+            "worked": "Add 1 to 9 for 10, then 5 more for 15 centimeters."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Water fills 12 centimeters of a straw. The water line drops 5 centimeters. How many centimeters does water fill now?",
+            "expression": "12 − 5",
+            "equation": "12 − 5 =",
+            "answer": 7,
+            "hint": "Count back 5 marks.",
+            "worked": "Go back 2 from 12 to 10, then 3 to 7 centimeters."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each of 2 spoons catches 8 drops. How many drops land in all?",
+            "expression": "8 + 8",
+            "equation": "8 + 8 =",
+            "answer": 16,
+            "hint": "Double the drops in a spoon.",
+            "worked": "Two groups of 8 make 16 drops."
+          },
+          {
+            "plate": "return",
+            "prompt": "You aim 15 drops at a spoon. Only 7 hit it. How many miss?",
+            "expression": "15 − 7",
+            "equation": "15 − 7 =",
+            "answer": 8,
+            "hint": "Count up from 7 to 15.",
+            "worked": "It takes 3 to reach 10 and 5 more to reach 15. So 8 drops miss."
+          },
+          {
+            "plate": "keep",
+            "prompt": "You hear 11 taps at the window and 9 plinks in the spoon. How many sounds do you hear?",
+            "expression": "11 + 9",
+            "equation": "11 + 9 =",
+            "answer": 20,
+            "hint": "Add 9 to 11 by making the next ten.",
+            "worked": "Split 11 into 10 and 1. Put 1 with 9 to make another 10. That makes 20 sounds."
+          },
+          {
+            "plate": "keep",
+            "prompt": "There are 20 spoons to dry. You dry 8. How many still need drying?",
+            "expression": "20 − 8",
+            "equation": "20 − 8 =",
+            "answer": 12,
+            "hint": "Take 8 from the last group of 10.",
+            "worked": "Take 8 from 10 to leave 2. Add the other 10 for 12 wet spoons."
+          }
+        ]
+      }
+    },
+    "2": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "At lunch the rain slid down the window. But water climbed up a straw! Little Wonderer heard the last drops hit the sill. Could a sip make rain on a dry spoon?",
+            "prompt": "Which way did the sip go?"
+          },
+          {
+            "id": "reach",
+            "passage": "“Watch the stripe,” said Big Wonderer. Water stood level inside and outside the straw. With a sip, water zipped up beside the red stripe. What pushed it over the rim?",
+            "prompt": "How high did the water climb?"
+          },
+          {
+            "id": "change",
+            "passage": "The little one lifted the straw by its sides. But air slipped right in through the open top. Splash! The water fell back into the glass. No rain for the spoon.",
+            "prompt": "Why did the spoon stay dry?"
+          },
+          {
+            "id": "notice",
+            "passage": "Back went the straw, this time with a plan. The little one covered the top before lifting. Water slipped down a bit. The trapped air spread out and pushed less. Outside air pushed up harder from below. The water hung there!",
+            "prompt": "What changed about the air trapped above the water?"
+          },
+          {
+            "id": "return",
+            "passage": "Over the spoon, the little one uncovered the straw. Air rushed in through the top. Now the air pushed equally at both ends. Gravity pulled a pear-shaped drop down to the spoon. Plink!",
+            "prompt": "What did gravity do?"
+          },
+          {
+            "id": "keep",
+            "passage": "Outside, the rain had stopped. Inside, two faces shared a spoonful of blue sky. The little one had solved the uphill sip. Sucking lowers air pressure in the straw. Air pressing down on the drink pushes the water up.",
+            "prompt": "Where does the push for a sip come from?"
+          }
+        ],
+        "words": [
+          {
+            "word": "rim",
+            "meaning": "the edge around the top of a glass"
+          },
+          {
+            "word": "trapped",
+            "meaning": "caught in a space with no way out"
+          },
+          {
+            "word": "pressure",
+            "meaning": "how hard air pushes against a small patch"
+          },
+          {
+            "word": "gravity",
+            "meaning": "the pull of Earth on things like raindrops"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "You see 18 drops on the window and 7 on the sill. How many drops do you see?",
+            "expression": "18 + 7",
+            "equation": "18 + 7 =",
+            "answer": 25,
+            "hint": "Make 20 with part of the 7.",
+            "worked": "From 18 add 2 to reach 20. Add the other 5 for 25 drops."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A box holds 32 straws. You set 14 on the lunch tables. How many are left?",
+            "expression": "32 − 14",
+            "equation": "32 − 14 =",
+            "answer": 18,
+            "hint": "Remove 10 first, then 4.",
+            "worked": "Take 10 from 32 to get 22. Take 4 more for 18 straws."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Water reaches 13 centimeters up a straw and rises 9 more. How high does it reach in centimeters?",
+            "expression": "13 + 9",
+            "equation": "13 + 9 =",
+            "answer": 22,
+            "hint": "Add 10 and step back once.",
+            "worked": "Adding 10 gives 23. Step back to 22 centimeters."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A straw is 24 centimeters long. You dip 8 centimeters into water. How many centimeters stay above water?",
+            "expression": "24 − 8",
+            "equation": "24 − 8 =",
+            "answer": 16,
+            "hint": "Find the length outside by taking away the wet part.",
+            "worked": "From 24 take 4 to get 20, then 4 more to get 16 centimeters."
+          },
+          {
+            "plate": "change",
+            "prompt": "You count 17 drips back into the glass before lunch and 16 after. How many drips did you count?",
+            "expression": "17 + 16",
+            "equation": "17 + 16 =",
+            "answer": 33,
+            "hint": "Break 16 into 10 and 6.",
+            "worked": "Start at 17 and add 10 for 27. Another 6 makes 33 drips."
+          },
+          {
+            "plate": "change",
+            "prompt": "Of 43 rain streaks on the window, 18 dry up. How many are still wet?",
+            "expression": "43 − 18",
+            "equation": "43 − 18 =",
+            "answer": 25,
+            "hint": "Try taking away 20 and putting 2 back.",
+            "worked": "From 43 take 20 to get 23. Put back 2 for 25 wet streaks."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The air pocket is 16 centimeters long and the water column is 12 centimeters long. How long is the whole straw?",
+            "expression": "16 + 12",
+            "equation": "16 + 12 =",
+            "answer": 28,
+            "hint": "Join the air length to the water length.",
+            "worked": "Adding 10 to 16 makes 26. Another 2 makes 28 centimeters."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A straw is 30 centimeters long. Water fills 17 centimeters. How many centimeters hold air?",
+            "expression": "30 − 17",
+            "equation": "30 − 17 =",
+            "answer": 13,
+            "hint": "Count up from 17 to 30.",
+            "worked": "From 17 to 20 is 3. From 20 to 30 is 10. That leaves 13 centimeters of air."
+          },
+          {
+            "plate": "return",
+            "prompt": "A spoon catches 26 drops. After you empty it, it catches 15 more. How many did it catch in all?",
+            "expression": "26 + 15",
+            "equation": "26 + 15 =",
+            "answer": 41,
+            "hint": "Use 4 of the 15 to make 30.",
+            "worked": "From 26 add 4 for 30. Add the other 11 for 41 drops."
+          },
+          {
+            "plate": "return",
+            "prompt": "You release 40 drops above a tray. A spoon catches 23. How many land elsewhere on the tray?",
+            "expression": "40 − 23",
+            "equation": "40 − 23 =",
+            "answer": 17,
+            "hint": "Subtract the catches from all the drops.",
+            "worked": "Taking 20 from 40 leaves 20. Taking another 3 leaves 17 drops."
+          },
+          {
+            "plate": "keep",
+            "prompt": "You hear 28 plinks on metal and 19 soft taps on wood. How many sounds do you hear?",
+            "expression": "28 + 19",
+            "equation": "28 + 19 =",
+            "answer": 47,
+            "hint": "Use 20 in place of 19 and adjust.",
+            "worked": "Add 20 to 28 for 48, then take back 1 for 47 sounds."
+          },
+          {
+            "plate": "keep",
+            "prompt": "The lunch cart had 50 dry spoons. The rain game used 26. How many dry spoons are left?",
+            "expression": "50 − 26",
+            "equation": "50 − 26 =",
+            "answer": 24,
+            "hint": "Count from 26 up to 30, then to 50.",
+            "worked": "The first jump is 4 and the next is 20. That leaves 24 dry spoons."
+          }
+        ]
+      }
+    },
+    "4": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "At lunch, every drop on the kitchen window was running downhill except the one that seemed to be climbing. Little Wonderer sat back for a better look. The uphill drop was inside the striped straw, right in front of the window! The shower outside was nearly over. Could the little one carry enough water in that straw to hear rain land on a spoon?",
+            "prompt": "What made the uphill drop seem to be on the window?"
+          },
+          {
+            "id": "reach",
+            "passage": "Big Wonderer crouched until the rim of the glass was level with those two dark eyes. The water inside the straw stood almost exactly level with the surface outside it. But as the little one took a sip, a column of water climbed the red stripe and cleared the rim. What could give a whole column that much of a push?",
+            "prompt": "Which two water levels started out almost even?"
+          },
+          {
+            "id": "change",
+            "passage": "The little one stopped sipping, gripped the sides of the straw and lifted it high. A splash came from the glass before the straw had traveled even the width of the spoon. Air was free to enter at the top and take the place of the falling water. Perhaps the place to stop a leak was at the other end.",
+            "prompt": "Why might closing the top help with a leak at the bottom?"
+          },
+          {
+            "id": "notice",
+            "passage": "After dipping the straw again, the little one sealed the top with a mitten and lifted slowly. As the water began to slide down, the trapped air had more room to spread out. Its pressure fell, so it pushed less on the water below it. Outside air pressed up harder at the open bottom, just enough extra to balance the weight of the water.",
+            "prompt": "How did the pressure in the pocket change as it grew?"
+          },
+          {
+            "id": "return",
+            "passage": "The little one carried the narrow column over to the waiting spoon and lifted the mitten. Fresh air immediately filled the space above the water until the pressures at both ends matched. Without that extra upward push, the water fell under the pull of gravity. The first drop stretched into a pear, pinched off at the stem and landed with a plink.",
+            "prompt": "Why did the drop fall only after the seal broke?"
+          },
+          {
+            "id": "keep",
+            "passage": "A patch of blue sky floated in the spoon long after the rain outside had stopped. The little one finally understood the uphill sip. Sucking drew air out of the straw, reducing the pressure above the water inside. The air over the rest of the glass kept pressing just as hard. Air pressing down on your drink can push it up a straw!",
+            "prompt": "How do the two places where air pushes compare during a sip?"
+          }
+        ],
+        "words": [
+          {
+            "word": "surface",
+            "meaning": "the boundary where water and air meet"
+          },
+          {
+            "word": "column",
+            "meaning": "a long shape like the cylinder of water in the straw"
+          },
+          {
+            "word": "sealed",
+            "meaning": "closed tightly enough to stop air passing through"
+          },
+          {
+            "word": "pressure",
+            "meaning": "the amount of force on each unit of surface area"
+          },
+          {
+            "word": "balance",
+            "meaning": "to match a push or pull so neither side wins"
+          },
+          {
+            "word": "gravity",
+            "meaning": "the attraction that pulls the water toward Earth"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "Each of 8 lunch tables gets 6 striped straws. How many straws are on the tables?",
+            "expression": "8 × 6",
+            "equation": "8 × 6 =",
+            "answer": 48,
+            "hint": "Split the tables into groups of 5 and 3.",
+            "worked": "Five tables need 30 straws and 3 need 18. Together they need 48 straws."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A cart has 63 teaspoons in 7 equal rows. How many spoons are in each row?",
+            "expression": "63 ÷ 7",
+            "equation": "63 ÷ 7 =",
+            "answer": 9,
+            "hint": "Find the factor that pairs with 7 to make 63.",
+            "worked": "Since 7 × 9 = 63, each row holds 9 teaspoons."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A water line rises 7 millimeters each second for 9 seconds. How many millimeters does it rise?",
+            "expression": "9 × 7",
+            "equation": "9 × 7 =",
+            "answer": 63,
+            "hint": "Find 10 groups of 7 and take away a group.",
+            "worked": "Ten groups give 70. Remove 7 to get a rise of 63 millimeters."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A straw measures 215 millimeters. Its lower 87 millimeters are underwater. How many millimeters are above the surface?",
+            "expression": "215 − 87",
+            "equation": "215 − 87 =",
+            "answer": 128,
+            "hint": "Count the distance from 87 to 100, then to 215.",
+            "worked": "The gaps are 13 and 115. Add them for 128 millimeters above water."
+          },
+          {
+            "plate": "change",
+            "prompt": "A rain counter records 168 drops before lunch and 257 during lunch. How many drops does it record altogether?",
+            "expression": "168 + 257",
+            "equation": "168 + 257 =",
+            "answer": 425,
+            "hint": "Move 32 from the second count to the first.",
+            "worked": "Add 32 to 168 to make 200. The remaining 225 brings the total to 425 drops."
+          },
+          {
+            "plate": "change",
+            "prompt": "The open straw drips 72 times over 9 equal trials. How many drips occur in each trial?",
+            "expression": "72 ÷ 9",
+            "equation": "72 ÷ 9 =",
+            "answer": 8,
+            "hint": "Count by 9 until you reach 72.",
+            "worked": "It takes 8 groups of 9 to make 72, so each trial has 8 drips."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A sealed straw holds 146 millimeters of air above 78 millimeters of water. How long is the straw?",
+            "expression": "146 + 78",
+            "equation": "146 + 78 =",
+            "answer": 224,
+            "hint": "Add 80 in place of 78 and adjust.",
+            "worked": "Add 80 to 146 for 226. Remove 2 to get 224 millimeters."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A drawing shows a water column 7 times its actual length of 8 centimeters. How long is the drawing of the column?",
+            "expression": "7 × 8",
+            "equation": "7 × 8 =",
+            "answer": 56,
+            "hint": "Use 5 copies of the length and 2 more.",
+            "worked": "The first 5 copies span 40 centimeters and the next 2 span 16. That makes 56 centimeters."
+          },
+          {
+            "plate": "return",
+            "prompt": "You spread 56 drops equally among 8 spoons. How many drops does each spoon get?",
+            "expression": "56 ÷ 8",
+            "equation": "56 ÷ 8 =",
+            "answer": 7,
+            "hint": "Think of the fact with 8 and a product of 56.",
+            "worked": "Since 8 × 7 = 56, each spoon gets 7 drops."
+          },
+          {
+            "plate": "return",
+            "prompt": "Each of 6 spoonfuls takes 6 trips with the straw. How many trips do you make?",
+            "expression": "6 × 6",
+            "equation": "6 × 6 =",
+            "answer": 36,
+            "hint": "Double the trips for 3 spoonfuls.",
+            "worked": "Three spoonfuls take 18 trips. Twice that makes 36 trips."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A recording lasts 500 seconds. The last plink comes at 264 seconds. How many seconds of quiet follow?",
+            "expression": "500 − 264",
+            "equation": "500 − 264 =",
+            "answer": 236,
+            "hint": "Count from 264 to 300 and on to 500.",
+            "worked": "The gaps are 36 and 200. They total 236 seconds of quiet."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A kitchen puts 90 clean teaspoons in bundles of 10. How many bundles are there?",
+            "expression": "90 ÷ 10",
+            "equation": "90 ÷ 10 =",
+            "answer": 9,
+            "hint": "Count the tens in 90.",
+            "worked": "There are 9 tens in 90, so the kitchen makes 9 bundles."
+          }
+        ]
+      }
+    },
+    "5": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "Halfway through lunch, Little Wonderer spotted a raindrop on the kitchen window racing uphill against all the others. Moving a little to one side separated the mystery drop from the rain behind it. The water had climbed the clear striped straw during a sip, high enough to escape the glass. Outside, the patter on the sill was dying away. Could the little one borrow that uphill trick to coax one last plink out of a teaspoon?",
+            "prompt": "How did changing the viewing angle help locate the uphill drop?"
+          },
+          {
+            "id": "reach",
+            "passage": "At the suggestion of Big Wonderer, the little one waited until the ripples died away before taking another sip. With the top of the straw open, air pressed equally on both surfaces and the water levels nearly matched. During the sip a slim column rose along the stripe while the surface in the glass barely moved. Since the straw itself had stayed perfectly still, something else must have supplied the upward push.",
+            "prompt": "What stayed the same while the two water levels drew apart?"
+          },
+          {
+            "id": "change",
+            "passage": "To carry the column across to the spoon, the little one released the straw and quickly lifted it by its sides. Before the straw had cleared the rim, its cargo came splashing back into the glass. As long as the upper end remained open, fresh air could replace every bit of water that drained out. The little one considered the two openings and chose to plug the one farthest from the leak.",
+            "prompt": "How could air entering the top affect the water below?"
+          },
+          {
+            "id": "notice",
+            "passage": "With the lower end underwater again, the little one made an airtight seal across the top before lifting the straw. As the column slipped down a fraction, the pocket of trapped air expanded into the space it left behind. The same number of air molecules now occupied more space, striking each patch of water less often. The pressure above the column dropped until the extra upward force from air below balanced the weight of the water.",
+            "prompt": "How could the trapped air exert less pressure without losing any molecules?"
+          },
+          {
+            "id": "return",
+            "passage": "Even with the bottom in plain sight above the spoon, the column held still until the little one raised the mitten. Air poured through the opening and restored the pressure above the water to match the pressure below it. With the opposing air forces balanced, gravity drew the column down through the narrow tube. A round bead swelled, stretched to a pear and broke loose with a plink that made both listeners jump.",
+            "prompt": "What balanced before the mitten moved, and what balanced afterward?"
+          },
+          {
+            "id": "keep",
+            "passage": "By the time the two leaned over their spoonful of sky, the rain had left a bright blue opening in the clouds. In both straw tricks, the little one realized, the secret was lower pressure above a column of water. A sip created that difference by drawing air out, while the mitten allowed a sealed pocket of air to expand. When you suck, outside air pressing down on the drink pushes water up toward the lower pressure in the straw.",
+            "prompt": "How did the sip and the sealed straw each lower the pressure above the water?"
+          }
+        ],
+        "words": [
+          {
+            "word": "column",
+            "meaning": "a tall cylinder, here formed by water filling part of a tube"
+          },
+          {
+            "word": "surface",
+            "meaning": "a boundary between substances, such as water and air"
+          },
+          {
+            "word": "airtight",
+            "meaning": "sealed so air cannot pass through"
+          },
+          {
+            "word": "expanded",
+            "meaning": "spread out to fill more space"
+          },
+          {
+            "word": "molecules",
+            "meaning": "tiny particles in air that strike surfaces as they move"
+          },
+          {
+            "word": "pressure",
+            "meaning": "force exerted on each unit of area"
+          },
+          {
+            "word": "opposing",
+            "meaning": "acting in opposite directions"
+          },
+          {
+            "word": "gravity",
+            "meaning": "the attraction between masses, such as Earth and a drop of water"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A lunch hall stocks 126 trays with 6 striped straws on each. How many straws does it use?",
+            "expression": "126 × 6",
+            "equation": "126 × 6 =",
+            "answer": 756,
+            "hint": "Split the trays into 100, 20 and 6.",
+            "worked": "Those groups use 600, 120 and 36 straws. Their sum is 756 straws."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A kitchen shares 936 teaspoons equally among 8 lunch carts. How many teaspoons does each cart carry?",
+            "expression": "936 ÷ 8",
+            "equation": "936 ÷ 8 =",
+            "answer": 117,
+            "hint": "Share 800 first and divide the rest.",
+            "worked": "Each cart gets 100 from the first 800 and 17 from the last 136, for 117 spoons."
+          },
+          {
+            "plate": "reach",
+            "prompt": "You line up 7 straws end to end, each 238 millimeters long. What is their total length in millimeters?",
+            "expression": "238 × 7",
+            "equation": "238 × 7 =",
+            "answer": 1666,
+            "hint": "Multiply the 200 and the 38 separately by 7.",
+            "worked": "The lengths are 1400 and 266 millimeters. Together they span 1666 millimeters."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A roll holds 1524 centimeters of red tape. You use 875 centimeters to stripe model straws. How much tape is left in centimeters?",
+            "expression": "1524 − 875",
+            "equation": "1524 − 875 =",
+            "answer": 649,
+            "hint": "Subtract 900 and restore the excess.",
+            "worked": "Taking 900 leaves 624. Add back 25 for 649 centimeters of tape."
+          },
+          {
+            "plate": "change",
+            "prompt": "A video shows 2785 drops hitting the glass and 1648 others hitting the tray. How many drops land in those places?",
+            "expression": "2785 + 1648",
+            "equation": "2785 + 1648 =",
+            "answer": 4433,
+            "hint": "Move 215 drops from the tray count to round the glass count.",
+            "worked": "The new counts are 3000 and 1433. Their sum is 4433 drops."
+          },
+          {
+            "plate": "change",
+            "prompt": "A camera films 1440 frames in 9 seconds as the straw drains. How many frames does it take each second at a steady rate?",
+            "expression": "1440 ÷ 9",
+            "equation": "1440 ÷ 9 =",
+            "answer": 160,
+            "hint": "Split the frames into 900 and 540.",
+            "worked": "Those parts give 100 and 60 frames each second. The camera takes 160 frames per second."
+          },
+          {
+            "plate": "notice",
+            "prompt": "A straw holds 125 millimeters of air and 84 millimeters of water. A drawing shows each length 4 times as long. How long is the drawn straw in millimeters?",
+            "expression": "(125 + 84) × 4",
+            "equation": "(125 + 84) × 4 =",
+            "answer": 836,
+            "hint": "Join both parts before scaling.",
+            "worked": "The straw measures 209 millimeters. Multiplying by 4 gives 836 millimeters in the drawing."
+          },
+          {
+            "plate": "notice",
+            "prompt": "In 6 identical straws totaling 960 millimeters, air fills 336 millimeters. The water columns are equal. How many millimeters long is each column?",
+            "expression": "(960 − 336) ÷ 6",
+            "equation": "(960 − 336) ÷ 6 =",
+            "answer": 104,
+            "hint": "Remove the air length, then share the water length.",
+            "worked": "Water fills 624 millimeters in all. Sharing by 6 gives 104 millimeters per straw."
+          },
+          {
+            "plate": "return",
+            "prompt": "A big spoon catches 48 drops per round. How many drops does it catch in 9 rounds?",
+            "expression": "48 × 9",
+            "equation": "48 × 9 =",
+            "answer": 432,
+            "hint": "Use 10 rounds and remove the last round.",
+            "worked": "Ten rounds give 480 drops. Subtract 48 for 432 drops."
+          },
+          {
+            "plate": "return",
+            "prompt": "A trial sends 375 drops into large spoons and 225 into small ones. If each straw trip delivers 5 drops, how many trips are needed?",
+            "expression": "(375 + 225) ÷ 5",
+            "equation": "(375 + 225) ÷ 5 =",
+            "answer": 120,
+            "hint": "Combine the two counts before grouping by 5.",
+            "worked": "Together there are 600 drops. Dividing by 5 gives 120 trips."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A recording of the rain lasts 3600 milliseconds. The spoon rings at 1875 milliseconds. How many milliseconds remain?",
+            "expression": "3600 − 1875",
+            "equation": "3600 − 1875 =",
+            "answer": 1725,
+            "hint": "Count up to 2000, then to 3600.",
+            "worked": "The gaps of 125 and 1600 add to 1725 milliseconds."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A kitchen splits 864 spoons equally among 8 drawers. It adds 37 more to the top drawer. How many spoons are in that drawer now?",
+            "expression": "(864 ÷ 8) + 37",
+            "equation": "(864 ÷ 8) + 37 =",
+            "answer": 145,
+            "hint": "Find the equal share before including the extras.",
+            "worked": "Each drawer starts with 108 spoons. The top drawer now has 108 + 37 = 145 spoons."
+          }
+        ]
+      }
+    }
+  },
+  "screenFree": [
+    "quiz-cards"
+  ],
+  "titleCard": {
+    "eyebrow": "Wonder Daily",
+    "title": "What Pushes a Sip Up a Straw?",
+    "line": "Rain goes down. A sip goes up.",
+    "plate": "wake"
+  },
+  "quiz": {
+    "title": "Rain on a spoon",
+    "intro": "Follow the water from glass to spoon.",
+    "questions": [
+      {
+        "id": "sip",
+        "prompt": "What happens to air pressure inside the straw when you start to suck?",
+        "choices": [
+          "It rises.",
+          "It drops.",
+          "It stays the same."
+        ],
+        "answerIndex": 1,
+        "answer": "Drawing air out lowers the pressure above the water in the straw."
+      },
+      {
+        "id": "push",
+        "prompt": "What pushes water up the straw during a sip?",
+        "choices": [
+          "Air pushing on the drink",
+          "The sides of the glass",
+          "Gravity pulling on the straw"
+        ],
+        "answerIndex": 0,
+        "answer": "Outside air presses harder on the drink than the air inside the straw does."
+      },
+      {
+        "id": "carry",
+        "prompt": "You seal the top and lift the straw clear of the glass. What holds the water up?",
+        "choices": [
+          "A finger under the water",
+          "Air pushing from above",
+          "Air pushing up from below"
+        ],
+        "answerIndex": 2,
+        "answer": "The air trapped above the water pushes less than the air below it. The difference supports the water."
+      },
+      {
+        "id": "release",
+        "prompt": "Why does water fall when you lift your finger?",
+        "choices": [
+          "The bottom opens wider.",
+          "Air enters at the top.",
+          "The water gets heavier."
+        ],
+        "answerIndex": 1,
+        "answer": "Air enters at the top. With the pressures balanced, gravity pulls the water down."
+      }
+    ]
+  },
+  "poem": {
+    "title": "The Last Note of Rain",
+    "lines": [
+      "Rain played the roof, the porch, the steps,",
+      "the lid of every bin.",
+      "It quit. I lay there, one dry spoon,",
+      "still waiting to come in.",
+      "",
+      "Then Little Wonderer dipped a straw",
+      "to fetch a note for me.",
+      "The note slipped out and landed—PLOP!—",
+      "on one astonished pea.",
+      "",
+      "Next time a thumb pressed DOWN on top.",
+      "Air pushed UP from below.",
+      "Big Wonderer cupped an ear and said,",
+      "“A-one, a-two, let GO!”",
+      "",
+      "PLINK!",
+      "",
+      "The pea and I will play your lunch.",
+      "Bring chips. We need a kid on CRUNCH."
+    ],
+    "drawing": {
+      "src": "assets/how-a-straw-works/poem.jpg",
+      "alt": "Loose black-ink line drawing on white paper of Little Wonderer sealing the top of a drinking straw with a mittened thumb above a metal spoon and one astonished pea, while Big Wonderer leans in with a cupped ear."
+    }
+  }
+}

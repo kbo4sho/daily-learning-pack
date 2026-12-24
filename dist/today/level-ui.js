@@ -58,6 +58,8 @@ function apply() {
     $("[data-level-prompt]", el).textContent = task.prompt;
     $("[data-level-equation]", el).textContent = task.equation;
     $("[data-level-hint]", el).textContent = task.hint;
+    const diagram = $(".math-diagram", el);
+    if (diagram) diagram.hidden = shown !== 3;
   });
   $$("[data-level-current]").forEach((el) => (el.textContent = String(shown)));
   const chip = $("[data-level-open]");
