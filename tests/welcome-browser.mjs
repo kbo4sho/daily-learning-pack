@@ -67,6 +67,32 @@ const tests = {
       "page is wider than the viewport",
     );
   },
+  async "featured pack opens today and membership is a grown-up route"(page) {
+    const hrefs = await page.evaluate(() => ({
+      start: document.querySelector(".w-start")?.getAttribute("href"),
+      pack: document.querySelector(".w-pack-link")?.getAttribute("href"),
+      members: [...document.querySelectorAll("a.w-member")].map((a) => ({
+        href: a.getAttribute("href"),
+        text: a.textContent.replace(/\s+/g, " ").trim(),
+      })),
+      formDisabled: document.querySelector("fieldset")?.disabled === true,
+      submitDisabled:
+        document.querySelector('.w-form button[type="submit"]')?.disabled ===
+        true,
+    }));
+    assert.equal(hrefs.start, "../today/");
+    assert.equal(hrefs.pack, "../today/");
+    assert.ok(hrefs.members.length >= 2);
+    for (const member of hrefs.members) {
+      assert.equal(member.href, "https://wonder-together.app/");
+      assert.match(member.text, /Membership for grown-ups/);
+    }
+    assert.equal(hrefs.formDisabled, true);
+    assert.equal(hrefs.submitDisabled, true);
+    await page.click(".w-pack-link");
+    await page.waitForURL("**/today/", { timeout: STEP });
+    await page.goto(url, { waitUntil: "load", timeout: STEP });
+  },
   async "tap targets are at least 44px"(page) {
     const small = await page.evaluate((min) => {
       const sel = "a[href], button, input, select, textarea, summary";
