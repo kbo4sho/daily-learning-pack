@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T04:38:57.104Z",
-  "latest": "a-mirror",
+  "generatedAt": "2026-12-24T04:31:12.787Z",
+  "latest": "how-a-straw-works",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "how-a-straw-works",
+      "date": "2026-12-24",
+      "topic": "how a straw works",
+      "title": "What Pushes a Sip Up a Straw?",
+      "teaser": "You don't pull the drink up. What pushes it?",
+      "href": "./days/how-a-straw-works/",
+      "latest": true
+    },
     {
       "slug": "a-mirror",
       "date": "2026-12-21",
@@ -11,7 +20,7 @@
       "title": "A Moon on the Wall",
       "teaser": "One paper boat needs a moon. Can a mirror put it in the sky?",
       "href": "./days/a-mirror/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "snowflakes",
