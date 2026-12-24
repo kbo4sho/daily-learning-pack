@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "a mirror",
-        "why": "Bouncing a flashlight off a mirror helps your child predict where light goes and explain reflection.",
-        "date": "2026-12-21",
+        "topic": "how a straw works",
+        "why": "Testing a straw with a finger over the top helps your child explain how air pressure pushes a drink up.",
+        "date": "2026-12-24",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/lab-page.pdf",
-            "label": "Table-top lab"
+            "href": "./today/pdf/quiz-cards.pdf",
+            "label": "Quiz cards"
           },
           {
-            "href": "./today/pdf/lab-page-key.pdf",
-            "label": "Grown-ups: table-top lab guide"
+            "href": "./today/pdf/quiz-cards-key.pdf",
+            "label": "Grown-ups: quiz cards answer key"
           }
         ]
       }
@@ -36,18 +36,7 @@
       "label": "Little Wonderer",
       "archiveHref": "./little/archive/",
       "printHref": "./family/print/#little",
-      "today": {
-        "href": "./little/today/",
-        "topic": "how cats talk",
-        "why": "Listening to how cats talk helps your child notice sounds and body signals while practicing counting, letter sounds and tracing.",
-        "date": "2026-10-21",
-        "pdfs": [
-          {
-            "href": "./little/days/how-cats-talk/little-pack.pdf",
-            "label": "Print the pack"
-          }
-        ]
-      }
+      "today": null
     }
   ]
 }

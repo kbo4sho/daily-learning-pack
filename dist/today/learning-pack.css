@@ -25,6 +25,23 @@ body[data-learning="six"] .reader-header {
 .learning-sheet .curiosity-workspace span {
   font-size: 9pt;
 }
+.learning-sheet .diagram-workspace {
+  height: auto;
+  min-height: 280pt;
+  background: #fff;
+  color: #000;
+}
+.math-diagram {
+  margin: 8pt 0 12pt;
+  background: #fff;
+}
+.math-diagram-svg {
+  display: block;
+  width: 100%;
+  max-width: 420pt;
+  height: auto;
+  background: #fff;
+}
 .learning-sheet .paper-parent {
   border-top: 0.5pt solid #aaa;
 }

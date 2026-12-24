@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "how-a-straw-works",
+      "band": "6-8",
+      "topic": "how a straw works",
+      "why": "Testing a straw with a finger over the top helps your child explain how air pressure pushes a drink up.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "measure-length",
+        "compare-length"
+      ],
+      "date": "2026-12-24",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "a-mirror",
       "band": "6-8",
       "topic": "a mirror",
