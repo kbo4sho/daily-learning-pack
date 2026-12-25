@@ -1,26 +1,25 @@
 {
   "schemaVersion": 1,
   "kind": "curiosity",
-  "slug": "how-a-straw-works",
-  "topic": "how a straw works",
-  "why": "Testing a straw with a finger over the top helps your child explain how air pressure pushes a drink up.",
-  "teaser": "You don't pull the drink up. What pushes it?",
+  "slug": "salt-on-ice",
+  "topic": "salt on ice",
+  "why": "Comparing salted and plain ice cubes helps your child use observations to explain why salt helps ice melt.",
+  "teaser": "Two cubes go clink. Can a pinch of salt hush just one?",
   "aliases": [
-    "drinking straws",
-    "air pressure",
-    "straw experiment"
+    "road salt",
+    "freezing point"
   ],
   "targetAge": 8,
   "gradeLevel": 3,
-  "mathTemplate": "measurement-length",
+  "mathTemplate": "telling-time",
   "tags": {
     "band": "6-8",
     "skills": [
       "reading-comprehension",
       "vocabulary-in-context",
       "explain-with-words-and-pictures",
-      "measure-length",
-      "compare-length"
+      "read-clock",
+      "draw-hands"
     ],
     "format": "curiosity-day"
   },
@@ -30,524 +29,490 @@
   ],
   "editionLabel": "GRADE 3 · CURIOSITY",
   "wonderLabel": "FOUR LITTLE WONDERS",
-  "title": "What Pushes a Sip Up a Straw?",
-  "question": "How can air pushing down on a drink send water up a straw?",
-  "idea": "Sucking lowers the air pressure inside the straw. Outside air keeps pressing down on the surface of the drink, pushing liquid up the straw.",
+  "title": "Can salt silence an ice cube?",
+  "question": "Sprinkle salt on one ice cube. Which melts first?",
+  "idea": "Salt dissolves in the wet skin of ice and lowers the freezing point, so more water can melt than freezes back.",
   "curiosity": {
-    "intro": "Watch a sip climb. Can you keep some water in the straw even after you lift it out?",
+    "intro": "Listen for two clinks. Watch for the first dent. What can a grain of salt do without making anything warmer?",
     "questions": [
       {
         "id": "wake",
-        "plate": "reach",
-        "question": "Where does the push for a sip come from?",
-        "notice": "The water in the clear straw is higher than the water in the glass.",
-        "say": "Air presses in every direction. Air pressure tells us how hard air pushes on each bit of a surface. Sucking draws some air out of the straw, lowering the pressure inside. The higher air pressure outside pushes down on the exposed surface of the drink. That push travels through the water and drives it up the straw.",
-        "try": "Stand a clean, clear straw in drinking water. Look from the side. Take a slow sip, then let go with your lips. Watch the water line settle."
+        "plate": "wake",
+        "question": "How can a hard cube have a wet skin?",
+        "notice": "Follow the glint across the flat top. Even before a drop runs down, there is water for salt to meet.",
+        "say": "Ice is water. Its tiny building blocks, called molecules, lock into a repeating pattern called a crystal lattice. Near its melting point, every cube has a super-thin film of liquid water on the surface. At 0 C (32 F), ice and pure water can be in balance. Just as many molecules slip free as lock back in.",
+        "try": "Put the saucers side by side away from sunlight. Add a cube to each at the same time. Sketch both cubes. Predict which will melt first."
       },
       {
         "id": "reach",
-        "plate": "change",
-        "question": "Can you carry a sip without closing either end?",
-        "notice": "A drop falls straight back into the glass.",
-        "say": "With the top open, air flows in as water slips out. Once the straw clears the water, air presses about equally at both ends. Gravity pulls the water down. A tiny drop may still cling to the rim.",
-        "try": "Dip the straw deep into the glass. Leave the top open and lift the straw straight out over the glass. Which end lets air in?"
+        "plate": "reach",
+        "question": "Where does a grain of salt go?",
+        "notice": "Find the white specks on the left cube. Watch for clear wet spots between them.",
+        "say": "Table salt dissolves in that film. Each grain breaks apart into tiny charged particles called ions. They spread through the water. The grain can vanish from sight while all its salt is still there.",
+        "try": "Use the spoon to sprinkle a pinch of salt on the left cube only. Note the time. Watch a grain shrink. Look across the tops for dents."
       },
       {
         "id": "change",
-        "plate": "notice",
-        "question": "Why cover the top when the leak is at the bottom?",
-        "notice": "There is a pocket of air between the water and the covered end.",
-        "say": "Your finger traps a little air above the water. As you lift the straw and the water starts to slip down, the trapped air spreads out and its pressure drops. Outside air pushes up on the water at the open bottom. That extra push can balance the weight of the water column.",
-        "try": "Set a spoon beside the glass on a tray. Dip the straw again. Seal the top with a fingertip before you lift. Hold it upright over the glass. Can you see air space above the water?"
+        "plate": "change",
+        "question": "Why does a pit open under a grain?",
+        "notice": "Compare a hollow on the left with the smooth top on the right.",
+        "say": "Salt particles get in the way of water molecules trying to lock back into the ice lattice. At 0 C, more molecules now leave than return. The ice melts away fastest where the salty water touches it. It takes a lower temperature to bring freezing and melting back into balance. Salt has lowered the freezing point.",
+        "try": "Every five minutes, draw the solid ice left on each side. Keep checking until a cube is gone. Gently touch the spoon to the ice. Can you find a solid piece on both sides?"
       },
       {
         "id": "notice",
-        "plate": "return",
-        "question": "How do you make it rain on a spoon?",
-        "notice": "There is clear space between the tip and the falling drop.",
-        "say": "Lift your finger and fresh air rushes in above the water. The air pressures even out. Gravity can now send the water down into the spoon.",
-        "try": "Move the sealed straw over the bowl of the spoon. Predict the sound, lift your finger and listen. Try again with less water in the straw."
+        "plate": "notice",
+        "question": "What does a saucer have to do with a snowy road?",
+        "notice": "Look for the piece of solid ice left on each side. A wide puddle alone can fool you if the saucer slopes.",
+        "say": "In our test the salted cube melted faster and disappeared first. The plain cube melted more slowly. Brine, or salty water, can stay liquid below 0 C (32 F). That's why winter crews spread salt on icy sidewalks and roads. Brine helps loosen ice so a shovel or plow can lift it. In deep cold even brine freezes.",
+        "try": "Record which cube vanished first or whether they tied. Compare with your prediction. Dry the saucers with the towel. Repeat with fresh cubes and salt on the right. What changed?"
       }
     ]
   },
   "plates": [
     {
       "id": "wake",
-      "src": "assets/how-a-straw-works/01-wake.jpg",
-      "original": "assets/how-a-straw-works/01-wake.png",
-      "title": "Rain going up",
-      "alt": "The Wonderers lean toward a glass with a clear, red-striped straw and a dry silver spoon beside a rainy window.",
-      "caption": "Down the window, up the straw.",
+      "src": "assets/salt-on-ice/01-wake.jpg",
+      "original": "assets/salt-on-ice/01-wake.png",
+      "title": "Two bells",
+      "alt": "Two Wonderers lean over two ice cubes on clear saucers, with a teaspoon between them.",
+      "caption": "A tap on each cube makes a pair of bright notes.",
       "characterReview": {
         "reference": "07-characters.png",
-        "sha256": "d7a22b0a771ff8ae82db31999ba7845d5a60c7651a4a338177eef048f5622770",
+        "sha256": "21672670ad38d1a27d54d051988cdaf9e863c586194700b037ecdbdb63eaa2b5",
         "warmCream": true,
         "noMouthOrBlush": true,
         "flushEarNubs": true,
         "ratio": true,
         "notBears": true,
         "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
-        "reviewedAt": "2026-12-23"
+        "reviewedAt": "2026-12-24"
       }
     },
     {
       "id": "reach",
-      "src": "assets/how-a-straw-works/02-reach.jpg",
-      "original": "assets/how-a-straw-works/02-reach.png",
-      "title": "Above the rim",
-      "alt": "Water inside the striped straw reaches above the rim of the glass during a sip.",
-      "caption": "The water rises inside the straw while the surface outside stays nearly level."
+      "src": "assets/salt-on-ice/02-reach.jpg",
+      "original": "assets/salt-on-ice/02-reach.png",
+      "title": "A pinch of quiet",
+      "alt": "A small mitten tips a spoonful of fine salt over the left cube while the big one watches.",
+      "caption": "Only the left cube gets salt."
     },
     {
       "id": "change",
-      "src": "assets/how-a-straw-works/03-change.jpg",
-      "original": "assets/how-a-straw-works/03-change.png",
-      "title": "Too soon",
-      "alt": "Water drains from the lifted straw back into the glass beside a dry spoon.",
-      "caption": "An open straw loses its cargo."
+      "src": "assets/salt-on-ice/03-change.jpg",
+      "original": "assets/salt-on-ice/03-change.png",
+      "title": "Both still ring",
+      "alt": "Fine white crystals nestle in wet dimples on the left cube beside a smooth plain cube.",
+      "caption": "Small pits form where grains meet the wet surface."
     },
     {
       "id": "notice",
-      "src": "assets/how-a-straw-works/04-notice.jpg",
-      "original": "assets/how-a-straw-works/04-notice.png",
-      "title": "A lid at the top",
-      "alt": "The Wonderers watch a column of water hang inside a lifted straw. A small mitten seals the top and the bottom is open.",
-      "caption": "Only air touches the water from below.",
-      "characterReview": {
-        "reference": "07-characters.png",
-        "sha256": "965aafa131edf0cf65b39b181ff85ddc3a7e46a7973cba1eb46f25bb2d5375c8",
-        "warmCream": true,
-        "noMouthOrBlush": true,
-        "flushEarNubs": true,
-        "ratio": true,
-        "notBears": true,
-        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
-        "reviewedAt": "2026-12-23"
-      }
+      "src": "assets/salt-on-ice/04-notice.jpg",
+      "original": "assets/salt-on-ice/04-notice.png",
+      "title": "A crooked roof",
+      "alt": "A deeply pitted cube sits in a widening pool beside a taller cube with rounded corners.",
+      "caption": "Gullies run down the salted side."
     },
     {
       "id": "return",
-      "src": "assets/how-a-straw-works/05-return.jpg",
-      "original": "assets/how-a-straw-works/05-return.png",
-      "title": "A drop on the way",
-      "alt": "A bead of water falls from the straw toward the hollow of a silver spoon.",
-      "caption": "Air can get back in at the top."
+      "src": "assets/salt-on-ice/05-return.jpg",
+      "original": "assets/salt-on-ice/05-return.png",
+      "title": "One last test",
+      "alt": "The little one dips a spoon into the left pool while the big one peers at a small piece of ice on the right.",
+      "caption": "The salted cube melted first in this test."
     },
     {
       "id": "keep",
-      "src": "assets/how-a-straw-works/06-keep.jpg",
-      "original": "assets/how-a-straw-works/06-keep.png",
-      "title": "A tiny sky",
-      "alt": "The Wonderers share a view of blue sky reflected in the little pool in the spoon.",
-      "caption": "The shower fits in a teaspoon.",
+      "src": "assets/salt-on-ice/06-keep.jpg",
+      "original": "assets/salt-on-ice/06-keep.png",
+      "title": "The solo",
+      "alt": "Both Wonderers listen as the spoon touches the last plain ice on the right, with a winter sidewalk beyond the window.",
+      "caption": "A single piece of plain ice can still ring.",
       "characterReview": {
         "reference": "07-characters.png",
-        "sha256": "40467c9a7ff347367b98440f62addc716390abbca55172633518405cb2647d15",
+        "sha256": "71399967a2e5db28952be5c60d1a3bd4c2d46464755974b0346e7ce428e51d6c",
         "warmCream": true,
         "noMouthOrBlush": true,
         "flushEarNubs": true,
         "ratio": true,
         "notBears": true,
         "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
-        "reviewedAt": "2026-12-23"
+        "reviewedAt": "2026-12-24"
       }
     }
   ],
   "reading": {
-    "title": "The Last Plink",
+    "title": "The Missing Clink",
     "coverPlate": "wake",
-    "coverText": "The rain at the window is almost over. The rain in the kitchen is about to begin.",
-    "parentNote": "Pause over the dry spoon. Invite a prediction about which end to cover and why.",
+    "coverText": "Two ice bells on the breakfast table. One has to go quiet, and both have to stay put.",
+    "parentNote": "Read for about 15 minutes. Pause after the second pair of clinks to invite a prediction.",
     "foldableShape": "story",
-    "foldableTitle": "A Shower for a Spoon",
+    "foldableTitle": "One Quiet Bell",
     "beats": [
       {
         "id": "wake",
         "plate": "wake",
-        "title": "Uphill rain",
-        "passage": "At lunch, rain raced down the kitchen window. But inside the striped straw, water ran uphill! Little Wonderer took a cool sip and listened to the last drops tap the sill. Could the straw carry some rain over to the silver spoon?",
+        "title": "Two bells",
+        "passage": "At breakfast Little Wonderer played two ice cubes like bells with a teaspoon. Clink, clink! But the song needed just one note at the end. Could the little musician silence a bell without taking either cube off its clear glass saucer?",
         "foldable": {
-          "heading": "No rain here",
-          "body": "At lunch the window got a shower. The spoon got nothing. “Poor spoon,” said Little Wonderer. “I’ll bring you some rain.”"
+          "heading": "Kitchen concert",
+          "body": "At breakfast Little Wonderer played two ice bells for Big Wonderer. Clink, clink! \"Bet I can hush one without moving it.\""
         },
-        "prompt": "Which way did water move in each place?"
+        "prompt": "What has to stay on the table for the trick to count?"
       },
       {
         "id": "reach",
         "plate": "reach",
-        "title": "Over the rim",
-        "passage": "“Watch the water line,” said Big Wonderer. At rest, the water stood about as high inside the straw as outside. Another sip sent a thin column of water racing past the rim. What could push a whole column of water that high?",
+        "title": "A pinch of quiet",
+        "passage": "Big Wonderer moved the steaming tea out of reach. Could anything cold do the trick? The little one remembered white grains scattered on an icy sidewalk. A pinch of salt fell on the left cube, leaving its twin plain.",
         "foldable": {
-          "heading": "A way up",
-          "body": "“You’ll need a cloud,” said Big Wonderer. The little one took a sip. A silver streak shot skyward. “How about a striped one?”"
+          "heading": "No hot tea",
+          "body": "\"No hot tea!\" The big one slid the pot away. The little musician scooped up salt instead. Down it snowed on the left bell."
         },
-        "prompt": "What changed when the little one took a sip?"
+        "prompt": "Why leave the right cube alone?"
       },
       {
         "id": "change",
         "plate": "change",
-        "title": "A leaky cloud",
-        "passage": "The little one stopped sipping and lifted the straw by its sides. A wet rattle, a splash, and the whole load fell back into the glass. Air had slipped in at the top as water fell out below. The spoon was still dry.",
+        "title": "Both still ring",
+        "passage": "The grains dissolved in a thin film of water on the ice. Each broke into particles too small to see. But when the spoon tapped the cubes, two bright clinks rang out again. Only a few wet pits showed where the grains had been.",
         "foldable": {
-          "heading": "Wrong address",
-          "body": "Up came the straw. Down came a shower, right where it had started. “You’ve watered the water,” the big one observed."
+          "heading": "A bad trick",
+          "body": "The white specks shrank away. The spoon tried each bell. Clink, clink! The little one hid the spoon under the table."
         },
-        "prompt": "How did air get into the empty space?"
+        "prompt": "What changed even though the sounds stayed the same?"
       },
       {
         "id": "notice",
         "plate": "notice",
-        "title": "The open bottom",
-        "passage": "What if the top stayed shut? The little one dipped the straw again, covered the top with a mitten and lifted. As the water slipped down a bit, the trapped air above it spread out. Its pressure dropped. Outside air pushed up from below and held the water in place.",
+        "title": "A crooked roof",
+        "passage": "From table height the pits looked like a sinking valley. In ice, tiny water molecules lock into a pattern called a crystal lattice. The salt particles made it harder for loose molecules to lock back in. So the valley grew while the plain cube slowly rounded at the corners.",
         "foldable": {
-          "heading": "A traveling cloud",
-          "body": "“Wait. I’ll put a lid on my cloud.” One mitten capped the straw before takeoff. The rain rode all the way to the spoon."
+          "heading": "Wait a bit",
+          "body": "\"Look across the tops,\" whispered the big one. A tiny valley split the left bell. Slowly the spoon came back up."
         },
-        "prompt": "What kept the water up with the bottom wide open?"
+        "prompt": "How could you tell which cube was losing ice faster?"
       },
       {
         "id": "return",
         "plate": "return",
-        "title": "A patch of rain",
-        "passage": "Over the spoon, the little one lifted the mitten. Air rushed in. The pressure at both ends evened out. Gravity pulled the water down. The first drop stretched like a tiny pear before it broke free. Plink!",
+        "title": "One last test",
+        "passage": "At last the spoon swept through the left pool without touching glass. Swish! The salted cube had melted first. Across the table a sliver of plain ice caught the winter light. The little musician lifted the spoon for the final note.",
         "foldable": {
-          "heading": "Right on cue",
-          "body": "The big one bent close. “Any chance of rain?” The little one uncovered the straw. A fat drop dived for the spoon."
+          "heading": "A soft swish",
+          "body": "At last the little one dipped the spoon into the left puddle. Swish. No bell! They leaned close for the other sound."
         },
-        "prompt": "Why could the water fall as soon as the top opened?"
+        "prompt": "Why keep the spoon clear of the glass?"
       },
       {
         "id": "keep",
         "plate": "keep",
-        "title": "A spoonful of sky",
-        "passage": "The last tap on the window faded. They leaned close and found a scrap of blue sky in the spoon. Now the little one understood that first sip. Sucking drew out air and lowered the pressure inside the straw. “Air pressing down on my drink pushes it up my straw!”",
+        "title": "The solo",
+        "passage": "One clear clink rang out, and both musicians bowed to the last bell. Outside, salt helped loosen ice on the sidewalk by the same trick. Salt lowers the freezing point, so water can stay liquid even below 0 C (32 F).",
         "foldable": {
-          "heading": "The forecast",
-          "body": "Plink! They tucked their heads together over a spoonful of sky. “For rain on a sunny day, lift the lid on a striped cloud.”"
+          "heading": "Just one",
+          "body": "Clink! They bowed to the last little bell on the right. \"Salt helped my left bell melt first!\""
         },
-        "prompt": "Where does outside air press during a sip?"
+        "prompt": "What would you tell someone who missed the trick?"
       }
     ],
     "words": [
       {
-        "word": "surface",
-        "meaning": "the top of the drink where water meets air"
+        "word": "film",
+        "meaning": "a very thin layer"
       },
       {
-        "word": "column",
-        "meaning": "a tall, narrow shape like the water inside a straw"
+        "word": "dissolved",
+        "meaning": "mixed into water as tiny particles"
       },
       {
-        "word": "pressure",
-        "meaning": "how hard something pushes on each bit of a surface"
+        "word": "molecules",
+        "meaning": "tiny building blocks of water"
       },
       {
-        "word": "trapped",
-        "meaning": "shut in with no way to escape"
+        "word": "lattice",
+        "meaning": "a pattern that repeats in a crystal"
       },
       {
-        "word": "gravity",
-        "meaning": "the pull that brings a falling drop toward Earth"
+        "word": "freezing point",
+        "meaning": "the temperature at which a liquid can freeze"
       }
     ],
     "questions": [
-      "Why did the first load of water fall back into the glass, and how did the next one reach the spoon?",
-      "When you suck on a straw, what changes inside it and what pushes the drink up?"
+      "Which clue showed the trick was working before a bell went quiet?",
+      "Why did the spoon still find ice on the right?"
     ],
     "yourTurn": {
-      "title": "Catch the drop",
-      "prompt": "Draw the moment before the plink. Write or say what you did to let the drop fall.",
-      "example": "I let air back in at the top by lifting my finger."
+      "title": "A sound goes missing",
+      "prompt": "Describe what the spoon met on each side. Explain the difference.",
+      "example": "The spoon swished on the left because the salted ice had melted away."
     }
   },
   "math": {
-    "title": "From glass to spoon",
+    "title": "Time the ice bells",
     "plate": "notice",
-    "intro": "Follow the water across the table. Use the ruler when you see one and check the units in each question.",
-    "eyebrow": "LENGTH",
-    "actionLabel": "Solve",
+    "eyebrow": "TELLING TIME",
+    "intro": "Follow the kitchen clock through a make-believe afternoon concert. Each small tick is a minute.",
+    "printNote": "Count by fives around the clock.",
+    "extension": "Sketch a clock for your next ice check.",
+    "answerKeyIntro": "Ice bell times",
+    "parentNote": "Use the long hand for minutes. The short hand moves gradually between hours. Times are for practice.",
     "tasks": [
       {
-        "label": "TASK 1",
+        "skill": "read-clock",
+        "prompt": "The saucers come out. How many minutes after noon does the kitchen clock show?",
+        "equation": "Saucers: ___ min",
+        "hint": "Count 60 for each full hour. Add 5 for each big step of the long hand.",
+        "answer": 70,
+        "worked": "1:10 has the long hand at 2 and the short hand between 1 and 2. 1 × 60 + 10 = 70 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 10,
+          "showHands": true
+        },
         "plate": "wake",
-        "skill": "measure-length",
-        "prompt": "How many inches long is the striped straw?",
-        "equation": "Straw length ___ inches",
-        "hint": "Find 0 and follow the bar to the far end.",
-        "answer": 8,
-        "worked": "The straw runs from 0 to 8. It is 8 inches long.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 8,
-          "max": 12,
-          "object": "striped straw",
-          "unitLabel": "inches"
-        }
+        "label": "TASK 1"
       },
       {
-        "label": "TASK 2",
+        "skill": "draw-hands",
+        "prompt": "The cubes land at 1:15. Can you draw the hour hand and the minute hand on the kitchen clock?",
+        "equation": "Cubes: hour hand, minute hand",
+        "hint": "Count by 5 from the top for minutes. Move the short hand partway to the next hour.",
+        "answer": 75,
+        "worked": "1:15 has the long hand at 3 and the short hand between 1 and 2. 1 × 60 + 15 = 75 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 15,
+          "showHands": false
+        },
         "plate": "wake",
-        "skill": "compare-length",
-        "prompt": "A straw is 8 inches long. How many inches longer is it than the teaspoon on the ruler?",
-        "equation": "Extra length ___ inches",
-        "hint": "Read the spoon length. Count on from there to 8.",
-        "answer": 3,
-        "worked": "The spoon ends at 5. The straw is 8 − 5 = 3 inches longer.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 5,
-          "other": 8,
-          "max": 12,
-          "object": "teaspoon",
-          "unitLabel": "inches"
-        }
+        "label": "TASK 2"
       },
       {
-        "label": "TASK 3",
+        "skill": "read-clock",
+        "prompt": "The spoon taps twice. How many minutes after noon does the kitchen clock show?",
+        "equation": "Taps: ___ min",
+        "hint": "Count 60 for each full hour. Add 5 for each big step of the long hand.",
+        "answer": 80,
+        "worked": "1:20 has the long hand at 4 and the short hand between 1 and 2. 1 × 60 + 20 = 80 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 20,
+          "showHands": true
+        },
         "plate": "reach",
-        "skill": "measure-length",
-        "prompt": "The bar shows the glass from base to rim. How many inches tall is it?",
-        "equation": "Glass height ___ inches",
-        "hint": "Start at the base on 0. Look below the rim end.",
-        "answer": 6,
-        "worked": "The rim lines up with 6, so the glass is 6 inches tall.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 6,
-          "max": 12,
-          "object": "glass",
-          "unitLabel": "inches"
-        }
+        "label": "TASK 3"
       },
       {
-        "label": "TASK 4",
+        "skill": "draw-hands",
+        "prompt": "The tea slides away at 1:25. Can you draw the hour hand and the minute hand on the kitchen clock?",
+        "equation": "Tea: hour hand, minute hand",
+        "hint": "Count by 5 from the top for minutes. Move the short hand partway to the next hour.",
+        "answer": 85,
+        "worked": "1:25 has the long hand at 5 and the short hand between 1 and 2. 1 × 60 + 25 = 85 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 25,
+          "showHands": false
+        },
         "plate": "reach",
-        "skill": "compare-length",
-        "prompt": "The bar shows water depth in the glass. The water in the straw reaches 14 centimeters from the same base. How much higher is it?",
-        "equation": "Rise ___ centimeters",
-        "hint": "Read the depth, then find the gap up to 14.",
-        "answer": 5,
-        "worked": "The depth is 9 centimeters. The rise is 14 − 9 = 5 centimeters.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 9,
-          "other": 14,
-          "max": 15,
-          "object": "water level",
-          "unitLabel": "centimeters"
-        }
+        "label": "TASK 4"
       },
       {
-        "label": "TASK 5",
+        "skill": "read-clock",
+        "prompt": "The salt falls. How many minutes after noon does the kitchen clock show?",
+        "equation": "Salt: ___ min",
+        "hint": "Count 60 for each full hour. Add 5 for each big step of the long hand.",
+        "answer": 90,
+        "worked": "1:30 has the long hand at 6 and the short hand between 1 and 2. 1 × 60 + 30 = 90 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 30,
+          "showHands": true
+        },
         "plate": "change",
-        "skill": "measure-length",
-        "prompt": "The bar shows the wet tip of the straw. How many centimeters got wet?",
-        "equation": "Wet tip ___ centimeters",
-        "hint": "Count the spaces between the two end marks.",
-        "answer": 3,
-        "worked": "From 0 to 3 there are 3 spaces, each a centimeter. The wet tip measures 3 centimeters.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 3,
-          "max": 12,
-          "object": "wet tip",
-          "unitLabel": "centimeters"
-        }
+        "label": "TASK 5"
       },
       {
-        "label": "TASK 6",
+        "skill": "draw-hands",
+        "prompt": "The grains shrink at 1:35. Can you draw the hour hand and the minute hand on the kitchen clock?",
+        "equation": "Grains: hour hand, minute hand",
+        "hint": "Count by 5 from the top for minutes. Move the short hand partway to the next hour.",
+        "answer": 95,
+        "worked": "1:35 has the long hand at 7 and the short hand between 1 and 2. 1 × 60 + 35 = 95 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 35,
+          "showHands": false
+        },
         "plate": "change",
-        "skill": "compare-length",
-        "prompt": "The wet part of a straw is 7 centimeters long. How much longer is the spoon handle on the ruler?",
-        "equation": "Handle longer by ___ cm",
-        "hint": "Find the end of the handle and count back to 7.",
-        "answer": 3,
-        "worked": "The handle reaches 10. The difference is 10 − 7 = 3 centimeters.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 10,
-          "other": 7,
-          "max": 12,
-          "object": "spoon handle",
-          "unitLabel": "centimeters"
-        }
+        "label": "TASK 6"
       },
       {
-        "label": "TASK 7",
+        "skill": "read-clock",
+        "prompt": "The pits appear. How many minutes after noon does the kitchen clock show?",
+        "equation": "Pits: ___ min",
+        "hint": "Count 60 for each full hour. Add 5 for each big step of the long hand.",
+        "answer": 100,
+        "worked": "1:40 has the long hand at 8 and the short hand between 1 and 2. 1 × 60 + 40 = 100 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 40,
+          "showHands": true
+        },
         "plate": "notice",
-        "skill": "measure-length",
-        "prompt": "How many centimeters of water hang in the lifted straw?",
-        "equation": "Water column ___ cm",
-        "hint": "Follow the right edge of the water bar down to its tick.",
-        "answer": 7,
-        "worked": "The column begins at 0 and ends at 7, so it measures 7 centimeters.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 7,
-          "max": 12,
-          "object": "water column",
-          "unitLabel": "centimeters"
-        }
+        "label": "TASK 7"
       },
       {
-        "label": "TASK 8",
+        "skill": "draw-hands",
+        "prompt": "The valley grows at 1:45. Can you draw the hour hand and the minute hand on the kitchen clock?",
+        "equation": "Valley: hour hand, minute hand",
+        "hint": "Count by 5 from the top for minutes. Move the short hand partway to the next hour.",
+        "answer": 105,
+        "worked": "1:45 has the long hand at 9 and the short hand between 1 and 2. 1 × 60 + 45 = 105 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 45,
+          "showHands": false
+        },
         "plate": "notice",
-        "skill": "compare-length",
-        "prompt": "The water column measures 7 centimeters. How much longer is the air pocket on the ruler?",
-        "equation": "Air pocket extra ___ cm",
-        "hint": "Compare the end mark with 7.",
-        "answer": 4,
-        "worked": "The air pocket ends at 11. It is 11 − 7 = 4 centimeters longer.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 11,
-          "other": 7,
-          "max": 12,
-          "object": "air pocket",
-          "unitLabel": "centimeters"
-        }
+        "label": "TASK 8"
       },
       {
-        "label": "TASK 9",
+        "skill": "read-clock",
+        "prompt": "The ice splits. How many minutes after noon does the kitchen clock show?",
+        "equation": "Split: ___ min",
+        "hint": "Count 60 for each full hour. Add 5 for each big step of the long hand.",
+        "answer": 110,
+        "worked": "1:50 has the long hand at 10 and the short hand between 1 and 2. 1 × 60 + 50 = 110 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 50,
+          "showHands": true
+        },
         "plate": "return",
-        "skill": "measure-length",
-        "prompt": "The bar spans the gap from straw tip to spoon. How many centimeters will a drop fall?",
-        "equation": "Drop distance ___ cm",
-        "hint": "Count the centimeter spaces in the gap.",
-        "answer": 4,
-        "worked": "The gap reaches from 0 to 4. The drop falls 4 centimeters.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 4,
-          "max": 12,
-          "object": "gap",
-          "unitLabel": "centimeters"
-        }
+        "label": "TASK 9"
       },
       {
-        "label": "TASK 10",
+        "skill": "draw-hands",
+        "prompt": "The last scrap melts on the left at 1:55. Can you draw the hour hand and the minute hand on the kitchen clock?",
+        "equation": "Pool: hour hand, minute hand",
+        "hint": "Count by 5 from the top for minutes. Move the short hand partway to the next hour.",
+        "answer": 115,
+        "worked": "1:55 has the long hand at 11 and the short hand between 1 and 2. 1 × 60 + 55 = 115 minutes after noon.",
+        "diagram": {
+          "kind": "clock",
+          "hour": 1,
+          "minute": 55,
+          "showHands": false
+        },
         "plate": "return",
-        "skill": "compare-length",
-        "prompt": "The spoon handle is 10 centimeters long. How much shorter is the bowl of the spoon?",
-        "equation": "Bowl shorter by ___ cm",
-        "hint": "Read the bowl length before subtracting it from 10.",
-        "answer": 4,
-        "worked": "The bowl measures 6 centimeters. It is 10 − 6 = 4 centimeters shorter.",
-        "diagram": {
-          "kind": "ruler",
-          "length": 6,
-          "other": 10,
-          "max": 12,
-          "object": "spoon bowl",
-          "unitLabel": "centimeters"
-        }
+        "label": "TASK 10"
       },
       {
-        "label": "TASK 11",
-        "plate": "keep",
-        "skill": "measure-length",
-        "prompt": "The bar shows the width of the pool in the spoon. How many centimeters across is it?",
-        "equation": "Pool width ___ cm",
-        "hint": "Trace from the left edge of the pool to its right edge.",
-        "answer": 2,
-        "worked": "The pool stretches from 0 to 2. It is 2 centimeters wide.",
+        "skill": "read-clock",
+        "prompt": "The plain bell rings. How many minutes after noon does the kitchen clock show?",
+        "equation": "Clink: ___ min",
+        "hint": "Count 60 for each full hour. Add 5 for each big step of the long hand.",
+        "answer": 120,
+        "worked": "2:00 has the long hand at 12 and the short hand on 2. 2 × 60 + 0 = 120 minutes after noon.",
         "diagram": {
-          "kind": "ruler",
-          "length": 2,
-          "max": 12,
-          "object": "pool",
-          "unitLabel": "centimeters"
-        }
+          "kind": "clock",
+          "hour": 2,
+          "minute": 0,
+          "showHands": true
+        },
+        "plate": "keep",
+        "label": "TASK 11"
       },
       {
-        "label": "TASK 12",
-        "plate": "keep",
-        "skill": "compare-length",
-        "prompt": "A spoon is 5 inches long. How many inches of tray width are left if you lay the spoon across it?",
-        "equation": "Space left ___ inches",
-        "hint": "Measure the tray and take away the spoon length.",
-        "answer": 7,
-        "worked": "The tray spans 12 inches. The extra width is 12 − 5 = 7 inches.",
+        "skill": "draw-hands",
+        "prompt": "The musicians bow at 2:05. Can you draw the hour hand and the minute hand on the kitchen clock?",
+        "equation": "Bow: hour hand, minute hand",
+        "hint": "Count by 5 from the top for minutes. Move the short hand partway to the next hour.",
+        "answer": 125,
+        "worked": "2:05 has the long hand at 1 and the short hand between 2 and 3. 2 × 60 + 5 = 125 minutes after noon.",
         "diagram": {
-          "kind": "ruler",
-          "length": 12,
-          "other": 5,
-          "max": 12,
-          "object": "tray",
-          "unitLabel": "inches"
-        }
+          "kind": "clock",
+          "hour": 2,
+          "minute": 5,
+          "showHands": false
+        },
+        "plate": "keep",
+        "label": "TASK 12"
       }
-    ],
-    "extension": "Line up a spoon and a straw at one end. How could you measure the part that sticks out?",
-    "printNote": "Start at 0 on each ruler. Count spaces between marks.",
-    "answerKeyIntro": "Lengths and differences",
-    "parentNote": "These practice measurements use the marked rulers. The painted scenes show the story."
+    ]
   },
   "writing": {
-    "title": "A weather report for a spoon",
-    "intro": "Tell the spoon when to expect rain. Use one clue from each picture.",
+    "title": "Tell the tale of two bells",
+    "intro": "Choose a sound and draw what made it. Say or write how the sound changed.",
     "plateIds": [
-      "change",
+      "reach",
       "notice",
-      "return"
+      "keep"
     ],
-    "draw": "Draw a straw full of water above a spoon. Show where to put your finger and where air pushes up.",
-    "starter": "Dear spoon, watch the top of the straw.",
+    "draw": "Sketch both cubes at the same moment. Circle the deepest pit.",
+    "starter": "The sound of ice",
     "frames": [
       {
-        "plate": "change",
-        "start": "You stayed dry because",
-        "hint": "Where did the first shower land?"
+        "plate": "reach",
+        "start": "On the left,",
+        "hint": "Where did the salt land?"
       },
       {
         "plate": "notice",
-        "start": "On the next trip,",
-        "hint": "What held the water in the straw?"
+        "start": "I knew it was working because",
+        "hint": "How did the tops compare?"
       },
       {
-        "plate": "return",
-        "start": "Get ready for rain when",
-        "hint": "What lets air back in?"
+        "plate": "keep",
+        "start": "Only one bell rang because",
+        "hint": "What was left on each saucer?"
       }
     ],
     "words": [
-      "seal",
-      "air",
-      "pressure",
-      "bottom",
-      "drop",
+      "film",
+      "dissolved",
+      "pit",
+      "plain",
+      "melted",
       "because"
     ],
-    "check": "Can you show where air pushes up and tell what lets the water fall?",
-    "parentNote": "Welcome a drawing, spoken forecast or dictation. Let the child make the sound of the drop."
+    "check": "Can someone tell which cube got salt from your clues?",
+    "parentNote": "About 15 min. Accept invented spelling, speech, or dictation. One careful idea is enough."
   },
   "answers": [
     {
       "label": "Reading · 1",
-      "text": "Air entered the open top and the water drained. Covering the top trapped air that spread out as the water slipped down. The higher outside pressure held the water up until the top opened."
+      "text": "The left cube developed pits that grew into a valley while the other stayed smooth."
     },
     {
       "label": "Reading · 2",
-      "text": "Sucking lowers air pressure inside the straw. Outside air presses down on the surface in the glass and pushes the drink up the straw."
+      "text": "Without salt slowing refreezing, the plain ice melted more slowly in this test."
     },
     {
       "label": "Writing",
-      "text": "A fingertip seals the top. Air pushes up from the open bottom. Lifting the finger lets air in, the pressures even out and rain falls on the spoon."
+      "text": "Accept a sketch, spoken explanation or writing that connects the single clink to the ice left on the right."
     }
   ],
-  "parentGuidance": "Use a narrow, clear drinking straw, a sturdy clear cup of water and a metal teaspoon on a tray. Give each person a clean straw. If the water drains early, try a tighter seal or a narrower straw. Listen for the difference between a drip into water and a drip onto metal.",
+  "parentGuidance": "Invite a prediction before the sprinkle. Compare the dents and the solid ice left on each saucer at the same time. The salted surface usually pits first. The last piece to disappear can vary with cube size, salt dose and heat from the room. Welcome a different result and repeat with the sides swapped. The math times are invented.",
   "sources": [
     {
-      "label": "New Mexico Museum of Natural History and Science · Air pressure",
-      "url": "https://www.nmnaturalhistory.org/sites/default/files/PHYSICAL%20SCIENCE%20AND%20MATH%20-%20AIR%20PRESSURE.pdf#page=5"
+      "label": "American Chemical Society · Melting and freezing",
+      "url": "https://www.acs.org/content/dam/acsorg/msc/downloads/chapter-2/lesson-4/ch2-l4-teacher-background.pdf"
     },
     {
-      "label": "Harvard Project Zero · Causal Patterns in Air Pressure Phenomena",
-      "url": "https://pz.harvard.edu/sites/default/files/AirPressureModule.pdf#page=129"
-    },
-    {
-      "label": "TeachEngineering · Air pressure and the straw test",
-      "url": "https://www.teachengineering.org/activities/cub_air_lesson01_activity2"
+      "label": "Chemical & Engineering News · How road salt works",
+      "url": "https://cen.acs.org/environment/sustainability/road-salt-deicer-impact-environment-corrosion/103/web/2025/12"
     }
   ],
   "levels": {
@@ -556,47 +521,41 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "At lunch, rain ran down the window. But a sip went up! Little Wonderer held a striped straw. Could it rain on the spoon?",
-            "prompt": "What went up?"
+            "passage": "Two ice bells sit at breakfast. Clink, clink! Little Wonderer wants just one clink. Both bells must stay here."
           },
           {
             "id": "reach",
-            "passage": "“Try again,” said Big Wonderer. The water stood still. One sip sent water up the straw. It rose past the rim.",
-            "prompt": "What did the water pass?"
+            "passage": "Big Wonderer puts the tea aside. No hot tea can help. Salt falls on the left cube. The right cube stays plain."
           },
           {
             "id": "change",
-            "passage": "The little one lifted the straw. The top was open. Air went in. Splash! Water fell back into the glass. The spoon stayed dry.",
-            "prompt": "Where did the water land?"
+            "passage": "The white grains go away. The spoon taps both cubes. Both still ring! But tiny pits dot the left cube."
           },
           {
             "id": "notice",
-            "passage": "In went the straw. A mitten sealed the top. Up came the straw. Water slipped a bit. Trapped air spread out and pushed less. Outside air pushed up from below. The water stayed!",
-            "prompt": "What held the water up?"
+            "passage": "Look at the wet pits now. They join in a deep dip. Salt helps ice melt there. The plain cube melts more slowly."
           },
           {
             "id": "return",
-            "passage": "The straw reached the spoon. Off came the mitten. Air went in at the top. Down fell a drop. Plink!",
-            "prompt": "What let air in?"
+            "passage": "The spoon dips into the left pool. Swish! The salted cube melted first. Ice stays on the right."
           },
           {
             "id": "keep",
-            "passage": "Rain stopped. Sky shone in the wet spoon. The little one knew why. “Sucking lowers air pressure inside my straw. Air pushes down on my drink. That push sends my sip up!”",
-            "prompt": "What pushes down on your drink?"
+            "passage": "The spoon taps the plain ice. Clink! They bow to that last bell. Salt helped melt the other bell."
           }
         ],
         "words": [
           {
-            "word": "rim",
-            "meaning": "the top edge of a glass"
+            "word": "bell",
+            "meaning": "something that rings when tapped"
           },
           {
-            "word": "trapped",
-            "meaning": "kept inside"
+            "word": "pits",
+            "meaning": "small holes"
           },
           {
-            "word": "pressure",
-            "meaning": "how hard air pushes on a spot"
+            "word": "melt",
+            "meaning": "turn from ice to water"
           }
         ]
       },
@@ -604,111 +563,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A tray has 4 clear straws and 3 striped ones. How many straws are there?",
-            "expression": "4 + 3",
-            "equation": "4 + 3 =",
-            "answer": 7,
-            "hint": "Start at 4 and count on 3.",
-            "worked": "Count on to 5, 6 and 7. There are 7 straws."
+            "prompt": "The left bell rings 7 times and the right rings 5 times. How many rings in all?",
+            "expression": "7 + 5",
+            "equation": "7 + 5 =",
+            "hint": "Join the sounds.",
+            "answer": 12,
+            "worked": "Add the groups. The total is 7 + 5 = 12 rings."
           },
           {
             "plate": "wake",
-            "prompt": "A shower wets 5 of 9 spoons. How many stay dry?",
-            "expression": "9 − 5",
-            "equation": "9 − 5 =",
-            "answer": 4,
-            "hint": "Take the wet spoons away from the group.",
-            "worked": "Of the 9 spoons, 5 are wet and 4 are dry."
+            "prompt": "15 cubes fill a tray, but 6 come out. How many stay in the tray?",
+            "expression": "15 − 6",
+            "equation": "15 − 6 =",
+            "hint": "Cross out the cubes used.",
+            "answer": 9,
+            "worked": "Subtract the part that changed. The difference is 15 − 6 = 9 cubes left."
           },
           {
             "plate": "reach",
-            "prompt": "Water is 6 inches up a straw. It rises 2 more inches. How high is it now?",
-            "expression": "6 + 2",
-            "equation": "6 + 2 =",
-            "answer": 8,
-            "hint": "Count up from the old water line.",
-            "worked": "Start at 6 and go up 2 to reach 8 inches."
+            "prompt": "9 salt grains land on ice and 8 miss. How many fall in all?",
+            "expression": "9 + 8",
+            "equation": "9 + 8 =",
+            "hint": "Count both sets of grains.",
+            "answer": 17,
+            "worked": "Add the groups. The total is 9 + 8 = 17 grains."
           },
           {
             "plate": "reach",
-            "prompt": "A straw is 8 inches long. It dips 3 inches into water. How many inches stay above water?",
-            "expression": "8 − 3",
-            "equation": "8 − 3 =",
-            "answer": 5,
-            "hint": "Take away the part under water.",
-            "worked": "The dry part is 8 less 3, or 5 inches."
+            "prompt": "18 grains sit on the cube, but 9 dissolve. How many can you still see?",
+            "expression": "18 − 9",
+            "equation": "18 − 9 =",
+            "hint": "Take away the hidden grains.",
+            "answer": 9,
+            "worked": "Subtract the part that changed. The difference is 18 − 9 = 9 visible grains."
           },
           {
             "plate": "change",
-            "prompt": "You hear 7 drops hit the glass. Then 5 more fall. How many drops fall in all?",
-            "expression": "7 + 5",
-            "equation": "7 + 5 =",
+            "prompt": "6 pits form on top and 6 on the side. How many pits form?",
+            "expression": "6 + 6",
+            "equation": "6 + 6 =",
+            "hint": "Add the side pits to the top pits.",
             "answer": 12,
-            "hint": "Add 3 to make 10 first.",
-            "worked": "Add 3 to 7 to get 10. The last 2 make 12 drops."
+            "worked": "Add the groups. The total is 6 + 6 = 12 pits."
           },
           {
             "plate": "change",
-            "prompt": "Of 14 drops on the window, 6 slide away. How many are left?",
-            "expression": "14 − 6",
-            "equation": "14 − 6 =",
-            "answer": 8,
-            "hint": "Take away 4 to reach 10.",
-            "worked": "After 4 slide off, 10 remain. Take away 2 more for 8 drops."
+            "prompt": "20 drops cling to the cube, but 7 slide off. How many stay?",
+            "expression": "20 − 7",
+            "equation": "20 − 7 =",
+            "hint": "Remove the sliding drops.",
+            "answer": 13,
+            "worked": "Subtract the part that changed. The difference is 20 − 7 = 13 drops left."
           },
           {
             "plate": "notice",
-            "prompt": "A straw holds 9 centimeters of air and 6 centimeters of water. How long is the straw?",
-            "expression": "9 + 6",
-            "equation": "9 + 6 =",
+            "prompt": "The ice check takes 8 minutes. The next takes 7 minutes. How many minutes of checking in all?",
+            "expression": "8 + 7",
+            "equation": "8 + 7 =",
+            "hint": "Join both times.",
             "answer": 15,
-            "hint": "Put the two lengths end to end.",
-            "worked": "Add 1 to 9 for 10, then 5 more for 15 centimeters."
+            "worked": "Add the groups. The total is 8 + 7 = 15 minutes."
           },
           {
             "plate": "notice",
-            "prompt": "Water fills 12 centimeters of a straw. The water line drops 5 centimeters. How many centimeters does water fill now?",
-            "expression": "12 − 5",
-            "equation": "12 − 5 =",
-            "answer": 7,
-            "hint": "Count back 5 marks.",
-            "worked": "Go back 2 from 12 to 10, then 3 to 7 centimeters."
+            "prompt": "The wait lasts 14 minutes. So far, 5 minutes have passed. How many minutes remain?",
+            "expression": "14 − 5",
+            "equation": "14 − 5 =",
+            "hint": "Count up from the time gone.",
+            "answer": 9,
+            "worked": "Subtract the part that changed. The difference is 14 − 5 = 9 minutes left."
           },
           {
             "plate": "return",
-            "prompt": "Each of 2 spoons catches 8 drops. How many drops land in all?",
-            "expression": "8 + 8",
-            "equation": "8 + 8 =",
-            "answer": 16,
-            "hint": "Double the drops in a spoon.",
-            "worked": "Two groups of 8 make 16 drops."
+            "prompt": "4 drops splash left and 9 splash right. How many drops splash?",
+            "expression": "4 + 9",
+            "equation": "4 + 9 =",
+            "hint": "Combine the drops.",
+            "answer": 13,
+            "worked": "Add the groups. The total is 4 + 9 = 13 drops."
           },
           {
             "plate": "return",
-            "prompt": "You aim 15 drops at a spoon. Only 7 hit it. How many miss?",
-            "expression": "15 − 7",
-            "equation": "15 − 7 =",
-            "answer": 8,
-            "hint": "Count up from 7 to 15.",
-            "worked": "It takes 3 to reach 10 and 5 more to reach 15. So 8 drops miss."
+            "prompt": "17 ice chips float, but 8 melt. How many chips still float?",
+            "expression": "17 − 8",
+            "equation": "17 − 8 =",
+            "hint": "Take away the melted chips.",
+            "answer": 9,
+            "worked": "Subtract the part that changed. The difference is 17 − 8 = 9 chips left."
           },
           {
             "plate": "keep",
-            "prompt": "You hear 11 taps at the window and 9 plinks in the spoon. How many sounds do you hear?",
-            "expression": "11 + 9",
-            "equation": "11 + 9 =",
-            "answer": 20,
-            "hint": "Add 9 to 11 by making the next ten.",
-            "worked": "Split 11 into 10 and 1. Put 1 with 9 to make another 10. That makes 20 sounds."
+            "prompt": "The spoon plays 3 quick taps and 8 slow taps. How many taps in all?",
+            "expression": "3 + 8",
+            "equation": "3 + 8 =",
+            "hint": "Count both speeds together.",
+            "answer": 11,
+            "worked": "Add the groups. The total is 3 + 8 = 11 taps."
           },
           {
             "plate": "keep",
-            "prompt": "There are 20 spoons to dry. You dry 8. How many still need drying?",
-            "expression": "20 − 8",
-            "equation": "20 − 8 =",
-            "answer": 12,
-            "hint": "Take 8 from the last group of 10.",
-            "worked": "Take 8 from 10 to leave 2. Add the other 10 for 12 wet spoons."
+            "prompt": "19 clean spoons sit in a cup, but 6 go to the concert. How many stay clean in the cup?",
+            "expression": "19 − 6",
+            "equation": "19 − 6 =",
+            "hint": "Subtract the spoons in use.",
+            "answer": 13,
+            "worked": "Subtract the part that changed. The difference is 19 − 6 = 13 clean spoons."
           }
         ]
       }
@@ -718,51 +677,45 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "At lunch the rain slid down the window. But water climbed up a straw! Little Wonderer heard the last drops hit the sill. Could a sip make rain on a dry spoon?",
-            "prompt": "Which way did the sip go?"
+            "passage": "Little Wonderer plays two shiny ice bells at breakfast today. But the song needs just one clink. Can a bell go quiet without leaving its saucer?"
           },
           {
             "id": "reach",
-            "passage": "“Watch the stripe,” said Big Wonderer. Water stood level inside and outside the straw. With a sip, water zipped up beside the red stripe. What pushed it over the rim?",
-            "prompt": "How high did the water climb?"
+            "passage": "Big Wonderer slides the hot tea away. The little one has a cool idea. A pinch of salt lands on the left cube. The right cube gets none."
           },
           {
             "id": "change",
-            "passage": "The little one lifted the straw by its sides. But air slipped right in through the open top. Splash! The water fell back into the glass. No rain for the spoon.",
-            "prompt": "Why did the spoon stay dry?"
+            "passage": "The salt grains fade in a thin wet film. But both bells still ring under the spoon. Tiny pits mark the spots where the grains sat."
           },
           {
             "id": "notice",
-            "passage": "Back went the straw, this time with a plan. The little one covered the top before lifting. Water slipped down a bit. The trapped air spread out and pushed less. Outside air pushed up harder from below. The water hung there!",
-            "prompt": "What changed about the air trapped above the water?"
+            "passage": "The wet pits join to make a valley. Salt makes it harder for water to freeze again. So the left cube shrinks faster than its neighbor."
           },
           {
             "id": "return",
-            "passage": "Over the spoon, the little one uncovered the straw. Air rushed in through the top. Now the air pushed equally at both ends. Gravity pulled a pear-shaped drop down to the spoon. Plink!",
-            "prompt": "What did gravity do?"
+            "passage": "Soon the spoon finds only water on the left. The salted bell has melted first! Plain ice still shines on the right. The spoon lifts again."
           },
           {
             "id": "keep",
-            "passage": "Outside, the rain had stopped. Inside, two faces shared a spoonful of blue sky. The little one had solved the uphill sip. Sucking lowers air pressure in the straw. Air pressing down on the drink pushes the water up.",
-            "prompt": "Where does the push for a sip come from?"
+            "passage": "The little one taps that last bit of ice. One clear clink fills the kitchen. Both musicians bow low. Salt helped turn a bell into a puddle."
           }
         ],
         "words": [
           {
-            "word": "rim",
-            "meaning": "the edge around the top of a glass"
+            "word": "film",
+            "meaning": "a thin layer"
           },
           {
-            "word": "trapped",
-            "meaning": "caught in a space with no way out"
+            "word": "grains",
+            "meaning": "tiny pieces of salt"
           },
           {
-            "word": "pressure",
-            "meaning": "how hard air pushes against a small patch"
+            "word": "valley",
+            "meaning": "a low place between higher sides"
           },
           {
-            "word": "gravity",
-            "meaning": "the pull of Earth on things like raindrops"
+            "word": "plain",
+            "meaning": "with no salt added"
           }
         ]
       },
@@ -770,111 +723,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "You see 18 drops on the window and 7 on the sill. How many drops do you see?",
-            "expression": "18 + 7",
-            "equation": "18 + 7 =",
-            "answer": 25,
-            "hint": "Make 20 with part of the 7.",
-            "worked": "From 18 add 2 to reach 20. Add the other 5 for 25 drops."
+            "prompt": "The left bell rings 23 times and the right rings 14 times. How many rings in all?",
+            "expression": "23 + 14",
+            "equation": "23 + 14 =",
+            "hint": "Join the sounds.",
+            "answer": 37,
+            "worked": "Add the groups. The total is 23 + 14 = 37 rings."
           },
           {
             "plate": "wake",
-            "prompt": "A box holds 32 straws. You set 14 on the lunch tables. How many are left?",
-            "expression": "32 − 14",
-            "equation": "32 − 14 =",
-            "answer": 18,
-            "hint": "Remove 10 first, then 4.",
-            "worked": "Take 10 from 32 to get 22. Take 4 more for 18 straws."
-          },
-          {
-            "plate": "reach",
-            "prompt": "Water reaches 13 centimeters up a straw and rises 9 more. How high does it reach in centimeters?",
-            "expression": "13 + 9",
-            "equation": "13 + 9 =",
-            "answer": 22,
-            "hint": "Add 10 and step back once.",
-            "worked": "Adding 10 gives 23. Step back to 22 centimeters."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A straw is 24 centimeters long. You dip 8 centimeters into water. How many centimeters stay above water?",
-            "expression": "24 − 8",
-            "equation": "24 − 8 =",
-            "answer": 16,
-            "hint": "Find the length outside by taking away the wet part.",
-            "worked": "From 24 take 4 to get 20, then 4 more to get 16 centimeters."
-          },
-          {
-            "plate": "change",
-            "prompt": "You count 17 drips back into the glass before lunch and 16 after. How many drips did you count?",
-            "expression": "17 + 16",
-            "equation": "17 + 16 =",
+            "prompt": "45 cubes fill a tray, but 12 come out. How many stay in the tray?",
+            "expression": "45 − 12",
+            "equation": "45 − 12 =",
+            "hint": "Cross out the cubes used.",
             "answer": 33,
-            "hint": "Break 16 into 10 and 6.",
-            "worked": "Start at 17 and add 10 for 27. Another 6 makes 33 drips."
+            "worked": "Subtract the part that changed. The difference is 45 − 12 = 33 cubes left."
           },
           {
-            "plate": "change",
-            "prompt": "Of 43 rain streaks on the window, 18 dry up. How many are still wet?",
-            "expression": "43 − 18",
-            "equation": "43 − 18 =",
-            "answer": 25,
-            "hint": "Try taking away 20 and putting 2 back.",
-            "worked": "From 43 take 20 to get 23. Put back 2 for 25 wet streaks."
+            "plate": "reach",
+            "prompt": "18 salt grains land on ice and 27 miss. How many fall in all?",
+            "expression": "18 + 27",
+            "equation": "18 + 27 =",
+            "hint": "Count both sets of grains.",
+            "answer": 45,
+            "worked": "Add the groups. The total is 18 + 27 = 45 grains."
           },
           {
-            "plate": "notice",
-            "prompt": "The air pocket is 16 centimeters long and the water column is 12 centimeters long. How long is the whole straw?",
-            "expression": "16 + 12",
-            "equation": "16 + 12 =",
-            "answer": 28,
-            "hint": "Join the air length to the water length.",
-            "worked": "Adding 10 to 16 makes 26. Another 2 makes 28 centimeters."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A straw is 30 centimeters long. Water fills 17 centimeters. How many centimeters hold air?",
-            "expression": "30 − 17",
-            "equation": "30 − 17 =",
-            "answer": 13,
-            "hint": "Count up from 17 to 30.",
-            "worked": "From 17 to 20 is 3. From 20 to 30 is 10. That leaves 13 centimeters of air."
-          },
-          {
-            "plate": "return",
-            "prompt": "A spoon catches 26 drops. After you empty it, it catches 15 more. How many did it catch in all?",
-            "expression": "26 + 15",
-            "equation": "26 + 15 =",
-            "answer": 41,
-            "hint": "Use 4 of the 15 to make 30.",
-            "worked": "From 26 add 4 for 30. Add the other 11 for 41 drops."
-          },
-          {
-            "plate": "return",
-            "prompt": "You release 40 drops above a tray. A spoon catches 23. How many land elsewhere on the tray?",
-            "expression": "40 − 23",
-            "equation": "40 − 23 =",
-            "answer": 17,
-            "hint": "Subtract the catches from all the drops.",
-            "worked": "Taking 20 from 40 leaves 20. Taking another 3 leaves 17 drops."
-          },
-          {
-            "plate": "keep",
-            "prompt": "You hear 28 plinks on metal and 19 soft taps on wood. How many sounds do you hear?",
-            "expression": "28 + 19",
-            "equation": "28 + 19 =",
-            "answer": 47,
-            "hint": "Use 20 in place of 19 and adjust.",
-            "worked": "Add 20 to 28 for 48, then take back 1 for 47 sounds."
-          },
-          {
-            "plate": "keep",
-            "prompt": "The lunch cart had 50 dry spoons. The rain game used 26. How many dry spoons are left?",
+            "plate": "reach",
+            "prompt": "50 grains sit on the cube, but 26 dissolve. How many can you still see?",
             "expression": "50 − 26",
             "equation": "50 − 26 =",
+            "hint": "Take away the hidden grains.",
             "answer": 24,
-            "hint": "Count from 26 up to 30, then to 50.",
-            "worked": "The first jump is 4 and the next is 20. That leaves 24 dry spoons."
+            "worked": "Subtract the part that changed. The difference is 50 − 26 = 24 visible grains."
+          },
+          {
+            "plate": "change",
+            "prompt": "31 pits form on top and 9 on the side. How many pits form?",
+            "expression": "31 + 9",
+            "equation": "31 + 9 =",
+            "hint": "Add the side pits to the top pits.",
+            "answer": 40,
+            "worked": "Add the groups. The total is 31 + 9 = 40 pits."
+          },
+          {
+            "plate": "change",
+            "prompt": "44 drops cling to the cube, but 18 slide off. How many stay?",
+            "expression": "44 − 18",
+            "equation": "44 − 18 =",
+            "hint": "Remove the sliding drops.",
+            "answer": 26,
+            "worked": "Subtract the part that changed. The difference is 44 − 18 = 26 drops left."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The ice check takes 16 minutes. The next takes 25 minutes. How many minutes of checking in all?",
+            "expression": "16 + 25",
+            "equation": "16 + 25 =",
+            "hint": "Join both times.",
+            "answer": 41,
+            "worked": "Add the groups. The total is 16 + 25 = 41 minutes."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The wait lasts 38 minutes. So far, 19 minutes have passed. How many minutes remain?",
+            "expression": "38 − 19",
+            "equation": "38 − 19 =",
+            "hint": "Count up from the time gone.",
+            "answer": 19,
+            "worked": "Subtract the part that changed. The difference is 38 − 19 = 19 minutes left."
+          },
+          {
+            "plate": "return",
+            "prompt": "22 drops splash left and 17 splash right. How many drops splash?",
+            "expression": "22 + 17",
+            "equation": "22 + 17 =",
+            "hint": "Combine the drops.",
+            "answer": 39,
+            "worked": "Add the groups. The total is 22 + 17 = 39 drops."
+          },
+          {
+            "plate": "return",
+            "prompt": "47 ice chips float, but 23 melt. How many chips still float?",
+            "expression": "47 − 23",
+            "equation": "47 − 23 =",
+            "hint": "Take away the melted chips.",
+            "answer": 24,
+            "worked": "Subtract the part that changed. The difference is 47 − 23 = 24 chips left."
+          },
+          {
+            "plate": "keep",
+            "prompt": "The spoon plays 29 quick taps and 13 slow taps. How many taps in all?",
+            "expression": "29 + 13",
+            "equation": "29 + 13 =",
+            "hint": "Count both speeds together.",
+            "answer": 42,
+            "worked": "Add the groups. The total is 29 + 13 = 42 taps."
+          },
+          {
+            "plate": "keep",
+            "prompt": "40 clean spoons sit in a cup, but 16 go to the concert. How many stay clean in the cup?",
+            "expression": "40 − 16",
+            "equation": "40 − 16 =",
+            "hint": "Subtract the spoons in use.",
+            "answer": 24,
+            "worked": "Subtract the part that changed. The difference is 40 − 16 = 24 clean spoons."
           }
         ]
       }
@@ -884,59 +837,49 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "At lunch, every drop on the kitchen window was running downhill except the one that seemed to be climbing. Little Wonderer sat back for a better look. The uphill drop was inside the striped straw, right in front of the window! The shower outside was nearly over. Could the little one carry enough water in that straw to hear rain land on a spoon?",
-            "prompt": "What made the uphill drop seem to be on the window?"
+            "passage": "At the breakfast table Little Wonderer wanted to make a bell disappear in plain sight. Two ice cubes on glass saucers made wonderful bells when tapped with a spoon. But the last line of the breakfast song called for a single clink. Could both bells stay on the table while only one went quiet?"
           },
           {
             "id": "reach",
-            "passage": "Big Wonderer crouched until the rim of the glass was level with those two dark eyes. The water inside the straw stood almost exactly level with the surface outside it. But as the little one took a sip, a column of water climbed the red stripe and cleared the rim. What could give a whole column that much of a push?",
-            "prompt": "Which two water levels started out almost even?"
+            "passage": "Big Wonderer slid the teapot aside because a splash of hot tea would make the trick too easy. That left a cold spoon and a dish of ordinary table salt. Remembering the gritty crunch of a freshly salted sidewalk, the little musician sprinkled the left cube and kept the right cube plain for comparison."
           },
           {
             "id": "change",
-            "passage": "The little one stopped sipping, gripped the sides of the straw and lifted it high. A splash came from the glass before the straw had traveled even the width of the spoon. Air was free to enter at the top and take the place of the falling water. Perhaps the place to stop a leak was at the other end.",
-            "prompt": "Why might closing the top help with a leak at the bottom?"
+            "passage": "A thin film of liquid water already coated each bell, even across the hard top. As the grains dissolved in that film, tiny particles spread beyond the edges of each grain. The spoon came down for a test, but both cubes rang as brightly as before. Had the salt done anything besides leave a few little pits?"
           },
           {
             "id": "notice",
-            "passage": "After dipping the straw again, the little one sealed the top with a mitten and lifted slowly. As the water began to slide down, the trapped air had more room to spread out. Its pressure fell, so it pushed less on the water below it. Outside air pressed up harder at the open bottom, just enough extra to balance the weight of the water.",
-            "prompt": "How did the pressure in the pocket change as it grew?"
+            "passage": "At eye level the musicians could see a valley where the wet pits had joined. Water molecules in solid ice fit into a repeating pattern called a crystal lattice. Dissolved salt made it harder for molecules escaping from the lattice to fit back in. The valley deepened while the plain bell lost only its sharpest edges."
           },
           {
             "id": "return",
-            "passage": "The little one carried the narrow column over to the waiting spoon and lifted the mitten. Fresh air immediately filled the space above the water until the pressures at both ends matched. Without that extra upward push, the water fell under the pull of gravity. The first drop stretched into a pear, pinched off at the stem and landed with a plink.",
-            "prompt": "Why did the drop fall only after the seal broke?"
+            "passage": "When the valley reached the saucer, two little scraps of ice floated apart like tiny islands. The little one waited until even those islands had vanished before sweeping the spoon through the pool. There was only a soft swish on the salted side, but a wedge of plain ice still waited on the right."
           },
           {
             "id": "keep",
-            "passage": "A patch of blue sky floated in the spoon long after the rain outside had stopped. The little one finally understood the uphill sip. Sucking drew air out of the straw, reducing the pressure above the water inside. The air over the rest of the glass kept pressing just as hard. Air pressing down on your drink can push it up a straw!",
-            "prompt": "How do the two places where air pushes compare during a sip?"
+            "passage": "The spoon struck the wedge with a single clear clink that brought both musicians to their feet for a bow. Beyond the kitchen window, the winter crew had used the same trick to loosen ice from the sidewalk. Salt lowers the freezing point of water, so the melted ice can stay liquid in the cold."
           }
         ],
         "words": [
           {
-            "word": "surface",
-            "meaning": "the boundary where water and air meet"
+            "word": "comparison",
+            "meaning": "a look at how things are alike or different"
           },
           {
-            "word": "column",
-            "meaning": "a long shape like the cylinder of water in the straw"
+            "word": "particles",
+            "meaning": "tiny pieces of matter"
           },
           {
-            "word": "sealed",
-            "meaning": "closed tightly enough to stop air passing through"
+            "word": "molecules",
+            "meaning": "tiny units of water that can slip past each other in liquid or lock into a pattern in ice"
           },
           {
-            "word": "pressure",
-            "meaning": "the amount of force on each unit of surface area"
+            "word": "lattice",
+            "meaning": "an orderly repeating arrangement"
           },
           {
-            "word": "balance",
-            "meaning": "to match a push or pull so neither side wins"
-          },
-          {
-            "word": "gravity",
-            "meaning": "the attraction that pulls the water toward Earth"
+            "word": "wedge",
+            "meaning": "a piece that narrows to a thin edge"
           }
         ]
       },
@@ -944,111 +887,111 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "Each of 8 lunch tables gets 6 striped straws. How many straws are on the tables?",
-            "expression": "8 × 6",
-            "equation": "8 × 6 =",
-            "answer": 48,
-            "hint": "Split the tables into groups of 5 and 3.",
-            "worked": "Five tables need 30 straws and 3 need 18. Together they need 48 straws."
+            "prompt": "Each of 7 ice trays holds 6 cubes. How many cubes can freeze at once?",
+            "expression": "6 × 7",
+            "equation": "6 × 7 =",
+            "hint": "Make equal groups of cubes.",
+            "answer": 42,
+            "worked": "Multiply the size of each group by the group count. The total is 6 × 7 = 42 cubes."
           },
           {
             "plate": "wake",
-            "prompt": "A cart has 63 teaspoons in 7 equal rows. How many spoons are in each row?",
-            "expression": "63 ÷ 7",
-            "equation": "63 ÷ 7 =",
-            "answer": 9,
-            "hint": "Find the factor that pairs with 7 to make 63.",
-            "worked": "Since 7 × 9 = 63, each row holds 9 teaspoons."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A water line rises 7 millimeters each second for 9 seconds. How many millimeters does it rise?",
-            "expression": "9 × 7",
-            "equation": "9 × 7 =",
-            "answer": 63,
-            "hint": "Find 10 groups of 7 and take away a group.",
-            "worked": "Ten groups give 70. Remove 7 to get a rise of 63 millimeters."
-          },
-          {
-            "plate": "reach",
-            "prompt": "A straw measures 215 millimeters. Its lower 87 millimeters are underwater. How many millimeters are above the surface?",
-            "expression": "215 − 87",
-            "equation": "215 − 87 =",
-            "answer": 128,
-            "hint": "Count the distance from 87 to 100, then to 215.",
-            "worked": "The gaps are 13 and 115. Add them for 128 millimeters above water."
-          },
-          {
-            "plate": "change",
-            "prompt": "A rain counter records 168 drops before lunch and 257 during lunch. How many drops does it record altogether?",
-            "expression": "168 + 257",
-            "equation": "168 + 257 =",
-            "answer": 425,
-            "hint": "Move 32 from the second count to the first.",
-            "worked": "Add 32 to 168 to make 200. The remaining 225 brings the total to 425 drops."
-          },
-          {
-            "plate": "change",
-            "prompt": "The open straw drips 72 times over 9 equal trials. How many drips occur in each trial?",
-            "expression": "72 ÷ 9",
-            "equation": "72 ÷ 9 =",
-            "answer": 8,
-            "hint": "Count by 9 until you reach 72.",
-            "worked": "It takes 8 groups of 9 to make 72, so each trial has 8 drips."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A sealed straw holds 146 millimeters of air above 78 millimeters of water. How long is the straw?",
-            "expression": "146 + 78",
-            "equation": "146 + 78 =",
-            "answer": 224,
-            "hint": "Add 80 in place of 78 and adjust.",
-            "worked": "Add 80 to 146 for 226. Remove 2 to get 224 millimeters."
-          },
-          {
-            "plate": "notice",
-            "prompt": "A drawing shows a water column 7 times its actual length of 8 centimeters. How long is the drawing of the column?",
-            "expression": "7 × 8",
-            "equation": "7 × 8 =",
-            "answer": 56,
-            "hint": "Use 5 copies of the length and 2 more.",
-            "worked": "The first 5 copies span 40 centimeters and the next 2 span 16. That makes 56 centimeters."
-          },
-          {
-            "plate": "return",
-            "prompt": "You spread 56 drops equally among 8 spoons. How many drops does each spoon get?",
+            "prompt": "Share 56 ice bells equally among 8 tables. How many bells per table?",
             "expression": "56 ÷ 8",
             "equation": "56 ÷ 8 =",
+            "hint": "Split the bells into equal sets.",
             "answer": 7,
-            "hint": "Think of the fact with 8 and a product of 56.",
-            "worked": "Since 8 × 7 = 56, each spoon gets 7 drops."
+            "worked": "Divide the total by the group count. Each share is 56 ÷ 8 = 7 bells per table."
+          },
+          {
+            "plate": "reach",
+            "prompt": "The jar holds 245 grams of salt. The refill adds 368 grams. How many grams now?",
+            "expression": "245 + 368",
+            "equation": "245 + 368 =",
+            "hint": "Combine both masses.",
+            "answer": 613,
+            "worked": "Add the groups. The total is 245 + 368 = 613 grams of salt."
+          },
+          {
+            "plate": "reach",
+            "prompt": "700 grams of road salt are ready. Crews spread 263 grams. How many grams remain?",
+            "expression": "700 − 263",
+            "equation": "700 − 263 =",
+            "hint": "Subtract the mass used.",
+            "answer": 437,
+            "worked": "Subtract the part that changed. The difference is 700 − 263 = 437 grams left."
+          },
+          {
+            "plate": "change",
+            "prompt": "Each of 4 photos shows 9 new pits. How many new pits in all?",
+            "expression": "9 × 4",
+            "equation": "9 × 4 =",
+            "hint": "Count equal groups of new pits.",
+            "answer": 36,
+            "worked": "Multiply the size of each group by the group count. The total is 9 × 4 = 36 pits."
+          },
+          {
+            "plate": "change",
+            "prompt": "72 grains fall equally on 9 cubes. How many grains per cube?",
+            "expression": "72 ÷ 9",
+            "equation": "72 ÷ 9 =",
+            "hint": "Share the grains evenly.",
+            "answer": 8,
+            "worked": "Divide the total by the group count. Each share is 72 ÷ 9 = 8 grains per cube."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Each of 6 ice checks lasts 8 seconds. How many seconds of checking in all?",
+            "expression": "8 × 6",
+            "equation": "8 × 6 =",
+            "hint": "Multiply the time by the checks.",
+            "answer": 48,
+            "worked": "Multiply the size of each group by the group count. The total is 8 × 6 = 48 seconds."
+          },
+          {
+            "plate": "notice",
+            "prompt": "63 ice sketches fill 7 pages equally. How many sketches per page?",
+            "expression": "63 ÷ 7",
+            "equation": "63 ÷ 7 =",
+            "hint": "Make equal rows by page.",
+            "answer": 9,
+            "worked": "Divide the total by the group count. Each share is 63 ÷ 7 = 9 sketches per page."
           },
           {
             "plate": "return",
-            "prompt": "Each of 6 spoonfuls takes 6 trips with the straw. How many trips do you make?",
-            "expression": "6 × 6",
-            "equation": "6 × 6 =",
-            "answer": 36,
-            "hint": "Double the trips for 3 spoonfuls.",
-            "worked": "Three spoonfuls take 18 trips. Twice that makes 36 trips."
+            "prompt": "The left batch of meltwater has 184 drops. The right batch has 529 drops. How many drops in all?",
+            "expression": "184 + 529",
+            "equation": "184 + 529 =",
+            "hint": "Join the pools.",
+            "answer": 713,
+            "worked": "Add the groups. The total is 184 + 529 = 713 drops."
+          },
+          {
+            "plate": "return",
+            "prompt": "900 seconds of music are planned. So far, 347 seconds have passed. How many seconds remain?",
+            "expression": "900 − 347",
+            "equation": "900 − 347 =",
+            "hint": "Subtract the time already played.",
+            "answer": 553,
+            "worked": "Subtract the part that changed. The difference is 900 − 347 = 553 seconds left."
           },
           {
             "plate": "keep",
-            "prompt": "A recording lasts 500 seconds. The last plink comes at 264 seconds. How many seconds of quiet follow?",
-            "expression": "500 − 264",
-            "equation": "500 − 264 =",
-            "answer": 236,
-            "hint": "Count from 264 to 300 and on to 500.",
-            "worked": "The gaps are 36 and 200. They total 236 seconds of quiet."
+            "prompt": "Each of 5 concerts has 7 spoon taps. How many taps in all?",
+            "expression": "7 × 5",
+            "equation": "7 × 5 =",
+            "hint": "Count equal sets of taps.",
+            "answer": 35,
+            "worked": "Multiply the size of each group by the group count. The total is 7 × 5 = 35 taps."
           },
           {
             "plate": "keep",
-            "prompt": "A kitchen puts 90 clean teaspoons in bundles of 10. How many bundles are there?",
-            "expression": "90 ÷ 10",
-            "equation": "90 ÷ 10 =",
+            "prompt": "Players split 81 taps equally across 9 ice bells. How many taps per bell?",
+            "expression": "81 ÷ 9",
+            "equation": "81 ÷ 9 =",
+            "hint": "Split the taps evenly.",
             "answer": 9,
-            "hint": "Count the tens in 90.",
-            "worked": "There are 9 tens in 90, so the kitchen makes 9 bundles."
+            "worked": "Divide the total by the group count. Each share is 81 ÷ 9 = 9 taps per bell."
           }
         ]
       }
@@ -1058,67 +1001,57 @@
         "beats": [
           {
             "id": "wake",
-            "passage": "Halfway through lunch, Little Wonderer spotted a raindrop on the kitchen window racing uphill against all the others. Moving a little to one side separated the mystery drop from the rain behind it. The water had climbed the clear striped straw during a sip, high enough to escape the glass. Outside, the patter on the sill was dying away. Could the little one borrow that uphill trick to coax one last plink out of a teaspoon?",
-            "prompt": "How did changing the viewing angle help locate the uphill drop?"
+            "passage": "At breakfast Little Wonderer announced a disappearing act in which absolutely nothing would leave the kitchen table. A spoon striking two identical cubes of ice on separate glass saucers produced a satisfyingly sharp pair of notes. For the grand finale of the breakfast concert, though, the little musician wanted the audience to hear a single clink. How could a bell fall silent right under a watchful pair of eyes?"
           },
           {
             "id": "reach",
-            "passage": "At the suggestion of Big Wonderer, the little one waited until the ripples died away before taking another sip. With the top of the straw open, air pressed equally on both surfaces and the water levels nearly matched. During the sip a slim column rose along the stripe while the surface in the glass barely moved. Since the straw itself had stayed perfectly still, something else must have supplied the upward push.",
-            "prompt": "What stayed the same while the two water levels drew apart?"
+            "passage": "Big Wonderer pushed the steaming teapot out of the way, ruling out the quickest way to melt a bell. The little performer remembered hearing salt crunch underfoot where a winter crew had cleared the icy sidewalk outside. If salt could loosen ice on a bitter morning, perhaps a pinch could silence a bell without a drop of tea. Only the left cube got a dusting so the right would serve as a comparison."
           },
           {
             "id": "change",
-            "passage": "To carry the column across to the spoon, the little one released the straw and quickly lifted it by its sides. Before the straw had cleared the rim, its cargo came splashing back into the glass. As long as the upper end remained open, fresh air could replace every bit of water that drained out. The little one considered the two openings and chose to plug the one farthest from the leak.",
-            "prompt": "How could air entering the top affect the water below?"
+            "passage": "Even the smooth roof of an ice cube near its melting point carries a remarkably thin film of liquid water. In that film each salt crystal dissolved into charged particles called ions, which spread through the water beyond the original grain. But two cheerful clinks greeted the first test with the spoon, and the disappointed musician nearly abandoned the performance. A scattering of wet pits caught the winter light just in time."
           },
           {
             "id": "notice",
-            "passage": "With the lower end underwater again, the little one made an airtight seal across the top before lifting the straw. As the column slipped down a fraction, the pocket of trapped air expanded into the space it left behind. The same number of air molecules now occupied more space, striking each patch of water less often. The pressure above the column dropped until the extra upward force from air below balanced the weight of the water.",
-            "prompt": "How could the trapped air exert less pressure without losing any molecules?"
+            "passage": "Seen from the edge of the table, the separate pits had become a valley with steep transparent walls. At 0 C (32 F), pure water molecules can leave an orderly ice crystal lattice and rejoin it at equal rates. Salt ions in the film interfered with the return journey, so more molecules slipped away than locked back into place. While the plain bell slowly rounded at its corners, the valley cut the salted bell in two."
           },
           {
             "id": "return",
-            "passage": "Even with the bottom in plain sight above the spoon, the column held still until the little one raised the mitten. Air poured through the opening and restored the pressure above the water to match the pressure below it. With the opposing air forces balanced, gravity drew the column down through the narrow tube. A round bead swelled, stretched to a pear and broke loose with a plink that made both listeners jump.",
-            "prompt": "What balanced before the mitten moved, and what balanced afterward?"
+            "passage": "The little musician watched the last two fragments drift apart on the left saucer until their outlines faded into the pool. A wide puddle alone would have been poor evidence because water can spread farther on a flatter surface. Instead the spoon swept just beneath the surface without striking ice or touching the glass below. A soft swish left room for the wedge of plain ice on the right to play the final note."
           },
           {
             "id": "keep",
-            "passage": "By the time the two leaned over their spoonful of sky, the rain had left a bright blue opening in the clouds. In both straw tricks, the little one realized, the secret was lower pressure above a column of water. A sip created that difference by drawing air out, while the mitten allowed a sealed pocket of air to expand. When you suck, outside air pressing down on the drink pushes water up toward the lower pressure in the straw.",
-            "prompt": "How did the sip and the sealed straw each lower the pressure above the water?"
+            "passage": "A clear clink sounded from the right saucer, and both performers bowed so low their noses nearly touched the table. Outside the window, winter crews used the same effect to loosen ice from sidewalks and roads before scraping it away. Even brine, the salty liquid left in the silent saucer, would freeze if the temperature dropped far enough. Salt lowers water's freezing point, so a frozen bell can become a puddle while its twin still rings."
           }
         ],
         "words": [
           {
-            "word": "column",
-            "meaning": "a tall cylinder, here formed by water filling part of a tube"
+            "word": "ions",
+            "meaning": "particles with an electric charge"
           },
           {
-            "word": "surface",
-            "meaning": "a boundary between substances, such as water and air"
+            "word": "lattice",
+            "meaning": "a repeating arrangement of particles in a crystal"
           },
           {
-            "word": "airtight",
-            "meaning": "sealed so air cannot pass through"
+            "word": "fragments",
+            "meaning": "pieces of a larger object"
           },
           {
-            "word": "expanded",
-            "meaning": "spread out to fill more space"
+            "word": "evidence",
+            "meaning": "observations that support an explanation"
           },
           {
-            "word": "molecules",
-            "meaning": "tiny particles in air that strike surfaces as they move"
+            "word": "brine",
+            "meaning": "water with salt dissolved in it"
           },
           {
-            "word": "pressure",
-            "meaning": "force exerted on each unit of area"
+            "word": "interfered",
+            "meaning": "got in the way"
           },
           {
-            "word": "opposing",
-            "meaning": "acting in opposite directions"
-          },
-          {
-            "word": "gravity",
-            "meaning": "the attraction between masses, such as Earth and a drop of water"
+            "word": "rates",
+            "meaning": "amounts of change over equal times"
           }
         ]
       },
@@ -1126,201 +1059,243 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "A lunch hall stocks 126 trays with 6 striped straws on each. How many straws does it use?",
-            "expression": "126 × 6",
-            "equation": "126 × 6 =",
-            "answer": 756,
-            "hint": "Split the trays into 100, 20 and 6.",
-            "worked": "Those groups use 600, 120 and 36 straws. Their sum is 756 straws."
+            "prompt": "Each of 6 ice trays holds 43 cubes. How many cubes can freeze at once?",
+            "expression": "43 × 6",
+            "equation": "43 × 6 =",
+            "hint": "Make equal groups of cubes.",
+            "answer": 258,
+            "worked": "Multiply the size of each group by the group count. The total is 43 × 6 = 258 cubes."
           },
           {
             "plate": "wake",
-            "prompt": "A kitchen shares 936 teaspoons equally among 8 lunch carts. How many teaspoons does each cart carry?",
-            "expression": "936 ÷ 8",
-            "equation": "936 ÷ 8 =",
-            "answer": 117,
-            "hint": "Share 800 first and divide the rest.",
-            "worked": "Each cart gets 100 from the first 800 and 17 from the last 136, for 117 spoons."
+            "prompt": "Share 96 ice bells equally among 8 tables. How many bells per table?",
+            "expression": "96 ÷ 8",
+            "equation": "96 ÷ 8 =",
+            "hint": "Split the bells into equal sets.",
+            "answer": 12,
+            "worked": "Divide the total by the group count. Each share is 96 ÷ 8 = 12 bells per table."
           },
           {
             "plate": "reach",
-            "prompt": "You line up 7 straws end to end, each 238 millimeters long. What is their total length in millimeters?",
-            "expression": "238 × 7",
-            "equation": "238 × 7 =",
-            "answer": 1666,
-            "hint": "Multiply the 200 and the 38 separately by 7.",
-            "worked": "The lengths are 1400 and 266 millimeters. Together they span 1666 millimeters."
+            "prompt": "The jar holds 1250 grams of salt. The refill adds 2875 grams. How many grams now?",
+            "expression": "1250 + 2875",
+            "equation": "1250 + 2875 =",
+            "hint": "Combine both masses.",
+            "answer": 4125,
+            "worked": "Add the groups. The total is 1250 + 2875 = 4125 grams of salt."
           },
           {
             "plate": "reach",
-            "prompt": "A roll holds 1524 centimeters of red tape. You use 875 centimeters to stripe model straws. How much tape is left in centimeters?",
-            "expression": "1524 − 875",
-            "equation": "1524 − 875 =",
-            "answer": 649,
-            "hint": "Subtract 900 and restore the excess.",
-            "worked": "Taking 900 leaves 624. Add back 25 for 649 centimeters of tape."
+            "prompt": "5000 grams of road salt are ready. Crews spread 1764 grams. How many grams remain?",
+            "expression": "5000 − 1764",
+            "equation": "5000 − 1764 =",
+            "hint": "Subtract the mass used.",
+            "answer": 3236,
+            "worked": "Subtract the part that changed. The difference is 5000 − 1764 = 3236 grams left."
           },
           {
             "plate": "change",
-            "prompt": "A video shows 2785 drops hitting the glass and 1648 others hitting the tray. How many drops land in those places?",
-            "expression": "2785 + 1648",
-            "equation": "2785 + 1648 =",
-            "answer": 4433,
-            "hint": "Move 215 drops from the tray count to round the glass count.",
-            "worked": "The new counts are 3000 and 1433. Their sum is 4433 drops."
+            "prompt": "Each of 4 photos shows 125 new pits. How many new pits in all?",
+            "expression": "125 × 4",
+            "equation": "125 × 4 =",
+            "hint": "Count equal groups of new pits.",
+            "answer": 500,
+            "worked": "Multiply the size of each group by the group count. The total is 125 × 4 = 500 pits."
           },
           {
             "plate": "change",
-            "prompt": "A camera films 1440 frames in 9 seconds as the straw drains. How many frames does it take each second at a steady rate?",
-            "expression": "1440 ÷ 9",
-            "equation": "1440 ÷ 9 =",
-            "answer": 160,
-            "hint": "Split the frames into 900 and 540.",
-            "worked": "Those parts give 100 and 60 frames each second. The camera takes 160 frames per second."
+            "prompt": "84 grains fall equally on 7 cubes. How many grains per cube?",
+            "expression": "84 ÷ 7",
+            "equation": "84 ÷ 7 =",
+            "hint": "Share the grains evenly.",
+            "answer": 12,
+            "worked": "Divide the total by the group count. Each share is 84 ÷ 7 = 12 grains per cube."
           },
           {
             "plate": "notice",
-            "prompt": "A straw holds 125 millimeters of air and 84 millimeters of water. A drawing shows each length 4 times as long. How long is the drawn straw in millimeters?",
-            "expression": "(125 + 84) × 4",
-            "equation": "(125 + 84) × 4 =",
-            "answer": 836,
-            "hint": "Join both parts before scaling.",
-            "worked": "The straw measures 209 millimeters. Multiplying by 4 gives 836 millimeters in the drawing."
+            "prompt": "Each of 8 ice checks lasts 57 seconds. How many seconds of checking in all?",
+            "expression": "57 × 8",
+            "equation": "57 × 8 =",
+            "hint": "Multiply the time by the checks.",
+            "answer": 456,
+            "worked": "Multiply the size of each group by the group count. The total is 57 × 8 = 456 seconds."
           },
           {
             "plate": "notice",
-            "prompt": "In 6 identical straws totaling 960 millimeters, air fills 336 millimeters. The water columns are equal. How many millimeters long is each column?",
-            "expression": "(960 − 336) ÷ 6",
-            "equation": "(960 − 336) ÷ 6 =",
-            "answer": 104,
-            "hint": "Remove the air length, then share the water length.",
-            "worked": "Water fills 624 millimeters in all. Sharing by 6 gives 104 millimeters per straw."
+            "prompt": "144 ice sketches fill 9 pages equally. How many sketches per page?",
+            "expression": "144 ÷ 9",
+            "equation": "144 ÷ 9 =",
+            "hint": "Make equal rows by page.",
+            "answer": 16,
+            "worked": "Divide the total by the group count. Each share is 144 ÷ 9 = 16 sketches per page."
           },
           {
             "plate": "return",
-            "prompt": "A big spoon catches 48 drops per round. How many drops does it catch in 9 rounds?",
-            "expression": "48 × 9",
-            "equation": "48 × 9 =",
-            "answer": 432,
-            "hint": "Use 10 rounds and remove the last round.",
-            "worked": "Ten rounds give 480 drops. Subtract 48 for 432 drops."
+            "prompt": "The left batch of meltwater has 2340 drops. The right batch has 1560 drops. How many drops in all?",
+            "expression": "2340 + 1560",
+            "equation": "2340 + 1560 =",
+            "hint": "Join the pools.",
+            "answer": 3900,
+            "worked": "Add the groups. The total is 2340 + 1560 = 3900 drops."
           },
           {
             "plate": "return",
-            "prompt": "A trial sends 375 drops into large spoons and 225 into small ones. If each straw trip delivers 5 drops, how many trips are needed?",
-            "expression": "(375 + 225) ÷ 5",
-            "equation": "(375 + 225) ÷ 5 =",
-            "answer": 120,
-            "hint": "Combine the two counts before grouping by 5.",
-            "worked": "Together there are 600 drops. Dividing by 5 gives 120 trips."
+            "prompt": "8000 seconds of music are planned. So far, 2475 seconds have passed. How many seconds remain?",
+            "expression": "8000 − 2475",
+            "equation": "8000 − 2475 =",
+            "hint": "Subtract the time already played.",
+            "answer": 5525,
+            "worked": "Subtract the part that changed. The difference is 8000 − 2475 = 5525 seconds left."
           },
           {
             "plate": "keep",
-            "prompt": "A recording of the rain lasts 3600 milliseconds. The spoon rings at 1875 milliseconds. How many milliseconds remain?",
-            "expression": "3600 − 1875",
-            "equation": "3600 − 1875 =",
-            "answer": 1725,
-            "hint": "Count up to 2000, then to 3600.",
-            "worked": "The gaps of 125 and 1600 add to 1725 milliseconds."
+            "prompt": "Each of 3 concerts has 216 spoon taps. How many taps in all?",
+            "expression": "216 × 3",
+            "equation": "216 × 3 =",
+            "hint": "Count equal sets of taps.",
+            "answer": 648,
+            "worked": "Multiply the size of each group by the group count. The total is 216 × 3 = 648 taps."
           },
           {
             "plate": "keep",
-            "prompt": "A kitchen splits 864 spoons equally among 8 drawers. It adds 37 more to the top drawer. How many spoons are in that drawer now?",
-            "expression": "(864 ÷ 8) + 37",
-            "equation": "(864 ÷ 8) + 37 =",
-            "answer": 145,
-            "hint": "Find the equal share before including the extras.",
-            "worked": "Each drawer starts with 108 spoons. The top drawer now has 108 + 37 = 145 spoons."
+            "prompt": "Players split 630 taps equally across 7 ice bells. How many taps per bell?",
+            "expression": "630 ÷ 7",
+            "equation": "630 ÷ 7 =",
+            "hint": "Split the taps evenly.",
+            "answer": 90,
+            "worked": "Divide the total by the group count. Each share is 630 ÷ 7 = 90 taps per bell."
           }
         ]
       }
     }
   },
   "screenFree": [
-    "quiz-cards"
+    "lab-page"
   ],
   "titleCard": {
     "eyebrow": "Wonder Daily",
-    "title": "What Pushes a Sip Up a Straw?",
-    "line": "Rain goes down. A sip goes up.",
+    "title": "The Missing Clink",
+    "line": "Two cubes. One pinch.",
     "plate": "wake"
   },
+  "labPage": {
+    "materials": [
+      "Matching ice cubes from one tray",
+      "Two matching clear saucers",
+      "Table salt",
+      "A teaspoon",
+      "A clock",
+      "Paper",
+      "A pencil",
+      "A dish towel"
+    ],
+    "activities": [
+      {
+        "title": "Set up a fair test",
+        "steps": [
+          "Put the saucers side by side away from sunlight. Add a cube to each at the same time.",
+          "Sketch both cubes. Predict which will melt first."
+        ]
+      },
+      {
+        "title": "Sprinkle the left cube",
+        "steps": [
+          "Use the spoon to sprinkle a pinch of salt on the left cube only. Note the time.",
+          "Watch a grain shrink. Look across the tops for dents."
+        ]
+      },
+      {
+        "title": "Check both bells",
+        "steps": [
+          "Every five minutes, draw the solid ice left on each side. Keep checking until a cube is gone.",
+          "Gently touch the spoon to the ice. Can you find a solid piece on both sides?"
+        ]
+      },
+      {
+        "title": "Switch sides",
+        "steps": [
+          "Record which cube vanished first or whether they tied. Compare with your prediction.",
+          "Dry the saucers with the towel. Repeat with fresh cubes and salt on the right. What changed?"
+        ]
+      }
+    ]
+  },
   "quiz": {
-    "title": "Rain on a spoon",
-    "intro": "Follow the water from glass to spoon.",
+    "title": "Quick check",
+    "intro": "Follow a grain from the spoon to the saucer.",
     "questions": [
       {
-        "id": "sip",
-        "prompt": "What happens to air pressure inside the straw when you start to suck?",
+        "id": "film",
+        "prompt": "Where does salt first dissolve?",
         "choices": [
-          "It rises.",
-          "It drops.",
-          "It stays the same."
+          "In the spoon",
+          "In a thin water film",
+          "In the dry air"
         ],
         "answerIndex": 1,
-        "answer": "Drawing air out lowers the pressure above the water in the straw."
+        "answer": "A thin layer of liquid water coats the ice near its melting point."
       },
       {
-        "id": "push",
-        "prompt": "What pushes water up the straw during a sip?",
+        "id": "pits",
+        "prompt": "Why do pits grow under salt grains?",
         "choices": [
-          "Air pushing on the drink",
-          "The sides of the glass",
-          "Gravity pulling on the straw"
+          "Fewer molecules lock back in",
+          "Grains drill into ice",
+          "Salt heats the spoon"
         ],
         "answerIndex": 0,
-        "answer": "Outside air presses harder on the drink than the air inside the straw does."
+        "answer": "Salt slows the return of water molecules to the crystal lattice."
       },
       {
-        "id": "carry",
-        "prompt": "You seal the top and lift the straw clear of the glass. What holds the water up?",
+        "id": "test",
+        "prompt": "What makes the comparison fair?",
         "choices": [
-          "A finger under the water",
-          "Air pushing from above",
-          "Air pushing up from below"
+          "Use a warmer saucer",
+          "Start the plain cube later",
+          "Use matching cubes together"
         ],
         "answerIndex": 2,
-        "answer": "The air trapped above the water pushes less than the air below it. The difference supports the water."
+        "answer": "Start equal cubes side by side and change only the salt."
       },
       {
-        "id": "release",
-        "prompt": "Why does water fall when you lift your finger?",
+        "id": "roads",
+        "prompt": "Why salt an icy road?",
         "choices": [
-          "The bottom opens wider.",
-          "Air enters at the top.",
-          "The water gets heavier."
+          "To warm the air",
+          "To lower the freezing point",
+          "To make larger crystals"
         ],
         "answerIndex": 1,
-        "answer": "Air enters at the top. With the pressures balanced, gravity pulls the water down."
+        "answer": "Brine can stay liquid below the freezing point of pure water, helping loosen ice."
       }
     ]
   },
   "poem": {
-    "title": "The Last Note of Rain",
+    "title": "Who Stole the Ding?",
     "lines": [
-      "Rain played the roof, the porch, the steps,",
-      "the lid of every bin.",
-      "It quit. I lay there, one dry spoon,",
-      "still waiting to come in.",
+      "At nine we rang a bell of ice.",
+      "At nine-fifteen we found",
+      "a puddle where the bell had stood",
+      "and not a drop of sound.",
       "",
-      "Then Little Wonderer dipped a straw",
-      "to fetch a note for me.",
-      "The note slipped out and landed—PLOP!—",
-      "on one astonished pea.",
+      "Big Wonderer grilled the bacon first.",
+      "The bacon wouldn't squeal.",
+      "The eggs refused to crack. The toast",
+      "said, \"Can we make a deal?",
+      "I saw a speck of white dissolve",
+      "in water on the bell.",
+      "The speck was gone. A valley grew",
+      "exactly where it fell.\"",
       "",
-      "Next time a thumb pressed DOWN on top.",
-      "Air pushed UP from below.",
-      "Big Wonderer cupped an ear and said,",
-      "“A-one, a-two, let GO!”",
+      "Then Little Wonderer licked a drop",
+      "from where the bell had rung.",
       "",
-      "PLINK!",
-      "",
-      "The pea and I will play your lunch.",
-      "Bring chips. We need a kid on CRUNCH."
+      "\"It's SALT! I've caught the thief! Now snap",
+      "those handcuffs on my tongue!\""
     ],
     "drawing": {
-      "src": "assets/how-a-straw-works/poem.jpg",
-      "alt": "Loose black-ink line drawing on white paper of Little Wonderer sealing the top of a drinking straw with a mittened thumb above a metal spoon and one astonished pea, while Big Wonderer leans in with a cupped ear."
+      "src": "assets/salt-on-ice/poem.jpg",
+      "alt": "Loose black-ink line drawing on white paper of Little Wonderer testing a salty meltwater drop beside a shrinking ice lump on a saucer, while Big Wonderer leans in with a deadpan look next to a salt shaker and breakfast toast."
     }
   }
 }
