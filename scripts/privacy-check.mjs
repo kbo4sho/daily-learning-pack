@@ -66,6 +66,26 @@ function privateNames() {
     .filter(Boolean);
 }
 
+function escapePrivateName(name) {
+  return name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+// Original public word-boundary scan. `\w` is ASCII, so format characters,
+// soft hyphens and non-ASCII letters or digits still count as boundaries.
+function legacyPrivateNamePattern(names, flags) {
+  return new RegExp(
+    `(?<![\\w])(?:${names.map(escapePrivateName).join("|")})(?![\\w])`,
+    flags,
+  );
+}
+
+function textHasPrivateName(text, names) {
+  return (
+    legacyPrivateNamePattern(names, "i").test(text) ||
+    hasPrivateName(text, names)
+  );
+}
+
 export function littleIssues(text, label = "content") {
   const issues = [];
   const names = privateNames();
@@ -75,6 +95,10 @@ export function littleIssues(text, label = "content") {
       issues.push(`${label}:${line}: LITTLE_${kind}`);
     }
   if (names.length) {
+    for (const match of text.matchAll(legacyPrivateNamePattern(names, "gi"))) {
+      const line = text.slice(0, match.index).split("\n").length;
+      issues.push(`${label}:${line}: LITTLE_NAME`);
+    }
     const denied = names.map(normalizePrivateName).filter(Boolean);
     const tokens = text.split("\n").flatMap((line, lineIndex) =>
       normalizePrivateName(line)
@@ -109,7 +133,7 @@ export function privacyIssues(text, label = "content") {
   );
   const issues = [];
   const names = privateNames();
-  if (names.length && hasPrivateName(text, names))
+  if (names.length && textHasPrivateName(text, names))
     issues.push(`${label}: PRIVATE_NAME`);
   if (
     /\.(?:json|html)(?:$| \()/i.test(label) &&
