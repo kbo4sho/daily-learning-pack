@@ -20,7 +20,7 @@ Pick an entry in the Print menu; the PDF opens or downloads, then prints.
 
 ## Driving it with poppler
 
-`pdfinfo` (pages, size, title), one `pdftotext -layout` call per PDF (pages split on form feeds),
+`pdfinfo` (pages, size, title), `pdftotext -layout` and `pdftotext -raw` per PDF (pages split on form feeds),
 `pdftoppm -r 50 -png` then ink share per page, `pdfimages -list` for
 picture-only sheets. End state: all assertions in `checkPdf` pass.
 
@@ -28,4 +28,7 @@ picture-only sheets. End state: all assertions in `checkPdf` pass.
 
 The foldable is one picture (no text layer), so it is checked by ink and by
 requiring a real picture (soft masks do not count). Letter-spaced headers print as `A G E 8`; the check strips
-whitespace before matching.
+whitespace before matching. Content matching also reads `-raw` and folds curly
+apostrophes to ASCII: `-layout` can move a curly apostrophe out of its word
+(`water s` with the mark parked later) and can insert the next column into a
+wrapped line. A needle still has to appear in one of those extracts.

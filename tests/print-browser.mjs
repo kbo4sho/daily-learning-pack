@@ -183,6 +183,11 @@ const run = (cmd, args) =>
     timeout: TOOL,
   });
 const squash = (text) => text.replace(/\s+/g, "").toUpperCase();
+// Pack copy and PDF extracts can disagree on ASCII vs curly apostrophes.
+// Fold the marks; do not drop them. Dropping would let "waters" match "water's".
+const foldMarks = (text) =>
+  text.replace(/[\u2018\u2019\u201A\u201B\u2032\u02BC]/g, "'");
+const squashMatch = (text) => squash(foldMarks(text));
 /**
  * pdftotext -layout keeps columns side by side, so a wrapped line in one
  * card or column has the next column's words sitting in the same row.
@@ -206,18 +211,30 @@ const deinterleaveColumns = (text) => {
  * so a long needle is also sought in the column-deinterleaved text.
  */
 const printedIn = (hay, needle) => {
-  const n = needle.trim();
-  if (squash(n).length >= 16) return squash(hay).includes(squash(n));
+  const n = foldMarks(needle.trim());
+  const h = foldMarks(hay);
+  if (squash(n).length >= 16) return squashMatch(h).includes(squashMatch(n));
   const body = [...n.replace(/\s+/g, "")]
     .map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
     .join("\\s*");
   return new RegExp(`(?<![\\p{L}\\p{N}])${body}(?![\\p{L}\\p{N}])`, "iu").test(
-    hay,
+    h,
   );
 };
-const contains = (hay, needle) =>
-  printedIn(hay, needle) || printedIn(deinterleaveColumns(hay), needle);
-for (const [hay, needle, want] of [
+const printedAnywhere = (hay, needle) =>
+  Boolean(hay) &&
+  (printedIn(hay, needle) || printedIn(deinterleaveColumns(hay), needle));
+/**
+ * `hay` is pdftotext -layout (needed for headers, stacked math, privacy).
+ * `raw` is pdftotext -raw of the same pages: -layout turns a curly apostrophe
+ * into a space and parks the mark elsewhere ("water s" … "’"), while -raw
+ * keeps the mark with the word, split only by whitespace that squash ignores.
+ * -raw also reads a wrapped column in order, which covers the same wrap
+ * artifact as deinterleave. A needle still has to appear in one extract.
+ */
+const contains = (hay, needle, raw = "") =>
+  printedAnywhere(hay, needle) || printedAnywhere(raw, needle);
+for (const [hay, needle, want, raw = ""] of [
   ["I think so.", "I", true],
   ["Nothing here", "No", false],
   ["A cat sat.", "A", true],
@@ -239,8 +256,42 @@ for (const [hay, needle, want] of [
     "What happens where a bump meets a dip?",
     false,
   ],
+  // Same wrap, as -raw reads it: the sentence stays together.
+  [
+    "What happens where a bump                      What is on a hologram's film?",
+    "What happens where a bump meets a dip?",
+    true,
+    "What happens where a bump\nmeets a dip?\nWhat is on a hologram's film?",
+  ],
+  ["What is on a hologram's film?", "What is on a hologram’s film?", true],
+  // -layout drops the curly apostrophe out of the word. Layout alone misses
+  // the printed sentence; -raw still holds the mark, so the match succeeds.
+  [
+    "It stayed at the water s surface. The boat stopped.\n                       ’",
+    "It stayed at the water’s surface.",
+    false,
+  ],
+  [
+    "It stayed at the water s surface. The boat stopped.\n                       ’",
+    "It stayed at the water’s surface.",
+    true,
+    "It stayed at the water\n’\ns surface. The boat stopped.",
+  ],
+  [
+    "It stayed at the water s surface. The boat stopped.\n                       ’",
+    "This passage is not printed on the paper boat sheet.",
+    false,
+    "It stayed at the water\n’\ns surface. The boat stopped.",
+  ],
+  // Folding marks must not erase them: a missing apostrophe is still a miss
+  // when the extract never held the mark.
+  [
+    "It stayed at the waters surface.",
+    "It stayed at the water’s surface.",
+    false,
+  ],
 ])
-  assert.equal(contains(hay, needle), want, `contains(${hay}, ${needle})`);
+  assert.equal(contains(hay, needle, raw), want, `contains(${hay}, ${needle})`);
 /**
  * Age words printed in page headers. Headers are letter-spaced ("A G E 8 · M AT H"),
  * so each segment between dots or wide gaps is squashed on its own: "PAGE 8"
@@ -363,9 +414,49 @@ async function pageDiff(a, b) {
 }
 
 /** Text of every page from one bounded call (pages are split by form feeds). */
-function pageTexts(path, pages) {
-  const all = run("pdftotext", ["-layout", path, "-"]).split("\f");
+function extractPages(path, pages, mode) {
+  const all = run("pdftotext", [mode, path, "-"]).split("\f");
   return Array.from({ length: pages }, (_, at) => all[at] ?? "");
+}
+function pageTexts(path, pages) {
+  return extractPages(path, pages, "-layout");
+}
+function pageTextsRaw(path, pages) {
+  return extractPages(path, pages, "-raw");
+}
+// Public a-paper-boat reading sheet: -layout marks passages 3 and 6 missing
+// because it moves curly apostrophes out of the words; -raw still finds them.
+// The matcher must accept those printed passages and still reject a missing one.
+{
+  const boatPdf = join("dist", "days", "a-paper-boat", "pdf", "reading.pdf");
+  const boatPack = join("dist", "days", "a-paper-boat", "pack.json");
+  assert.ok(
+    existsSync(boatPdf) && existsSync(boatPack),
+    "public a-paper-boat reading PDF is missing",
+  );
+  const layout = run("pdftotext", ["-layout", boatPdf, "-"]);
+  const raw = run("pdftotext", ["-raw", boatPdf, "-"]);
+  const beats = JSON.parse(readFileSync(boatPack, "utf8")).reading.beats;
+  for (const i of [2, 5]) {
+    const passage = beats[i].passage;
+    assert.equal(
+      printedAnywhere(raw, passage),
+      true,
+      `a-paper-boat passage ${i + 1}: -raw should find the printed passage`,
+    );
+    assert.equal(
+      contains(layout, passage, raw),
+      true,
+      `a-paper-boat passage ${i + 1} is printed and must pass`,
+    );
+  }
+  const absent =
+    "This passage is not printed anywhere on the a-paper-boat reading sheet.";
+  assert.equal(
+    contains(layout, absent, raw),
+    false,
+    "an absent reading passage must still fail",
+  );
 }
 
 /** Checks shared by every PDF a parent could print. */
@@ -421,7 +512,9 @@ async function checkPdf(
       `${name}: no full-size picture on the sheet`,
     );
   const pages = [];
+  const rawPages = [];
   const texts = pageTexts(path, meta.pages);
+  const raws = pageTextsRaw(path, meta.pages);
   for (let at = 1; at <= meta.pages; at += 1) {
     const t = texts[at - 1];
     // A sheet may be one picture (the foldable inside Print today).
@@ -443,6 +536,7 @@ async function checkPdf(
         `${name}: page ${at} does not name today's pack`,
       );
     pages.push(t);
+    rawPages.push(raws[at - 1]);
   }
   if (title)
     assert.ok(
@@ -522,7 +616,9 @@ async function checkPdf(
     title: meta.title,
     ink,
     text: all,
+    rawText: rawPages.join("\n"),
     pageTexts: pages,
+    rawPageTexts: rawPages,
     files,
     pictures: rows.length,
   };
@@ -1186,7 +1282,7 @@ try {
       // The sheets hold today's lesson, not just its title.
       const has = (name, needle, what) =>
         assert.ok(
-          contains(checked[name].text, needle),
+          contains(checked[name].text, needle, checked[name].rawText),
           `${name}: ${what} is missing from the printed sheet`,
         );
       for (const task of pack.math.tasks) {
@@ -1238,7 +1334,7 @@ try {
         };
         for (const [at, t] of checked[name].pageTexts.entries()) {
           assert.ok(
-            needles.some((n) => contains(t, n)),
+            needles.some((n) => contains(t, n, checked[name].rawPageTexts[at])),
             `${name}: page ${at + 1} holds none of today's content`,
           );
           assert.ok(
