@@ -2,7 +2,11 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { join, relative, resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
-import { splitPrivateNames } from "./private-names.mjs";
+import {
+  hasPrivateName,
+  normalizePrivateName,
+  splitPrivateNames,
+} from "./private-names.mjs";
 
 // Keep the forbidden spelling out of files that this guard scans itself.
 const spelling = String.fromCharCode(76, 101, 111);
@@ -59,24 +63,65 @@ const LITTLE_BANS = [
 function privateNames() {
   return splitPrivateNames(process.env.WD_PRIVATE_NAMES || "")
     .map((n) => n.trim())
-    .filter(Boolean)
-    .map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    .filter(Boolean);
+}
+
+function escapePrivateName(name) {
+  return name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+// Original public word-boundary scan. `\w` is ASCII, so format characters,
+// soft hyphens and non-ASCII letters or digits still count as boundaries.
+function legacyPrivateNamePattern(names, flags) {
+  return new RegExp(
+    `(?<![\\w])(?:${names.map(escapePrivateName).join("|")})(?![\\w])`,
+    flags,
+  );
+}
+
+function textHasPrivateName(text, names) {
+  return (
+    legacyPrivateNamePattern(names, "i").test(text) ||
+    hasPrivateName(text, names)
+  );
 }
 
 export function littleIssues(text, label = "content") {
   const issues = [];
   const names = privateNames();
-  const bans = names.length
-    ? [
-        ...LITTLE_BANS,
-        ["NAME", new RegExp(`(?<![\\w])(?:${names.join("|")})(?![\\w])`, "gi")],
-      ]
-    : LITTLE_BANS;
-  for (const [kind, pattern] of bans)
+  for (const [kind, pattern] of LITTLE_BANS)
     for (const match of text.matchAll(pattern)) {
       const line = text.slice(0, match.index).split("\n").length;
       issues.push(`${label}:${line}: LITTLE_${kind}`);
     }
+  if (names.length) {
+    for (const match of text.matchAll(legacyPrivateNamePattern(names, "gi"))) {
+      const line = text.slice(0, match.index).split("\n").length;
+      issues.push(`${label}:${line}: LITTLE_NAME`);
+    }
+    const denied = names.map(normalizePrivateName).filter(Boolean);
+    const tokens = text.split("\n").flatMap((line, lineIndex) =>
+      normalizePrivateName(line)
+        .split(" ")
+        .filter(Boolean)
+        .map((token) => ({ token, line: lineIndex + 1 })),
+    );
+    for (const name of denied) {
+      const deniedTokens = name.split(" ");
+      for (
+        let index = 0;
+        index <= tokens.length - deniedTokens.length;
+        index++
+      ) {
+        if (
+          deniedTokens.every(
+            (token, tokenIndex) => tokens[index + tokenIndex].token === token,
+          )
+        )
+          issues.push(`${label}:${tokens[index].line}: LITTLE_NAME`);
+      }
+    }
+  }
   return issues;
 }
 
@@ -88,10 +133,7 @@ export function privacyIssues(text, label = "content") {
   );
   const issues = [];
   const names = privateNames();
-  if (
-    names.length &&
-    new RegExp(`(?<![\\w])(?:${names.join("|")})(?![\\w])`, "i").test(text)
-  )
+  if (names.length && textHasPrivateName(text, names))
     issues.push(`${label}: PRIVATE_NAME`);
   if (
     /\.(?:json|html)(?:$| \()/i.test(label) &&

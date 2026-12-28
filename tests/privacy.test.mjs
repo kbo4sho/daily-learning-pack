@@ -14,6 +14,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 import {
+  littleIssues,
   privacyIssues,
   processNoteIssues,
   publicPack,
@@ -744,5 +745,92 @@ test("WD_PRIVATE_NAMES splits on newlines (LF and CRLF) as well as commas and se
   assert.doesNotMatch(
     privacyIssues("<p>Today we fold a paper boat.</p>", "page.html").join("\n"),
     /PRIVATE_NAME/,
+  );
+});
+
+test("privacy and little scanners catch a synthetic denylist name after Unicode folding", (t) => {
+  const previous = process.env.WD_PRIVATE_NAMES;
+  t.after(() => {
+    if (previous === undefined) delete process.env.WD_PRIVATE_NAMES;
+    else process.env.WD_PRIVATE_NAMES = previous;
+  });
+  const synthetic = "Qorvexa";
+  process.env.WD_PRIVATE_NAMES = synthetic;
+  const variants = {
+    plain: synthetic,
+    "zero-width": `Qor\u200bvexa`,
+    accented: "Qorvéxa",
+    fullwidth: "\uFF31orvexa",
+  };
+  for (const [kind, value] of Object.entries(variants)) {
+    assert.match(
+      privacyIssues(`Today ${value} folds a paper boat.`, "pack.json").join(
+        "\n",
+      ),
+      /PRIVATE_NAME/,
+      kind,
+    );
+    assert.match(
+      littleIssues(
+        `Today ${value} folds a paper boat.`,
+        "dist/little/today/index.html",
+      ).join("\n"),
+      /LITTLE_NAME/,
+      kind,
+    );
+  }
+  assert.doesNotMatch(
+    privacyIssues("Today we fold a paper boat.", "pack.json").join("\n"),
+    /PRIVATE_NAME/,
+  );
+  assert.doesNotMatch(
+    littleIssues(
+      "Today we fold a paper boat.",
+      "dist/little/today/index.html",
+    ).join("\n"),
+    /LITTLE_NAME/,
+  );
+});
+
+test("privacy and little scanners keep old word-boundary catches around a synthetic name", (t) => {
+  const previous = process.env.WD_PRIVATE_NAMES;
+  t.after(() => {
+    if (previous === undefined) delete process.env.WD_PRIVATE_NAMES;
+    else process.env.WD_PRIVATE_NAMES = previous;
+  });
+  const synthetic = "Qorvexa";
+  process.env.WD_PRIVATE_NAMES = synthetic;
+  const cases = {
+    "zero-width before name": `Today\u200b${synthetic}`,
+    "soft hyphen before name": `Today\u00ad${synthetic}`,
+    "zero-width after name": `${synthetic}\u200bfolds`,
+    "soft hyphen after name": `${synthetic}\u00adfolds`,
+    "non-ASCII letter before name": `é${synthetic}`,
+    "non-ASCII letter after name": `${synthetic}日`,
+    "non-ASCII digit before name": `٣${synthetic}`,
+    "non-ASCII digit after name": `${synthetic}٣`,
+  };
+  for (const [kind, value] of Object.entries(cases)) {
+    assert.match(
+      privacyIssues(value, "pack.json").join("\n"),
+      /PRIVATE_NAME/,
+      kind,
+    );
+    assert.match(
+      littleIssues(value, "dist/little/today/index.html").join("\n"),
+      /LITTLE_NAME/,
+      kind,
+    );
+  }
+  assert.doesNotMatch(
+    privacyIssues("Today we fold a paper boat.", "pack.json").join("\n"),
+    /PRIVATE_NAME/,
+  );
+  assert.doesNotMatch(
+    littleIssues(
+      "Today we fold a paper boat.",
+      "dist/little/today/index.html",
+    ).join("\n"),
+    /LITTLE_NAME/,
   );
 });
