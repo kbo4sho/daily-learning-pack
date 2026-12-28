@@ -303,8 +303,8 @@
         "prompt": "How many more cents does the jar of kernels cost than the scoop?",
         "equation": "Jar − Scoop = ___ cents",
         "hint": "Count each price. Subtract the lower price from the higher one.",
-        "answer": 40,
-        "worked": "Jar · 100 cents. Scoop · 25 + 25 + 10 = 60 cents. The difference is 100 − 60 = 40 cents.",
+        "answer": 65,
+        "worked": "Jar · 100 cents. Scoop · 25 + 10 = 35 cents. The difference is 100 − 35 = 65 cents.",
         "diagram": {
           "kind": "money",
           "cups": [
@@ -317,7 +317,6 @@
             {
               "name": "Scoop",
               "coins": [
-                "quarter",
                 "quarter",
                 "dime"
               ]
