@@ -6,14 +6,14 @@ const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 
 const MEMBERSHIP_HREF = "https://wonder-together.app/";
 
-test("today keeps the salt-on-ice pack and the quiet grown-up membership note", async () => {
+test("today keeps the popcorn pack and the quiet grown-up membership note", async () => {
   const html = await read("dist/today/index.html");
   const pack = JSON.parse(await read("dist/today/pack.json"));
-  assert.equal(pack.slug, "salt-on-ice");
-  assert.equal(pack.title, "Can salt silence an ice cube?");
+  assert.equal(pack.slug, "popcorn");
+  assert.equal(pack.title, "How does a popcorn kernel turn inside out?");
   assert.match(
     html,
-    /<title>Can salt silence an ice cube\? · Wonder Daily<\/title>/,
+    /<title>How does a popcorn kernel turn inside out\? · Wonder Daily<\/title>/,
   );
   const footer = html.split('<footer class="daily-footer">')[1];
   const kid = html.split('<footer class="daily-footer">')[0];

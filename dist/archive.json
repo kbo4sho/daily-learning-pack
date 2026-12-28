@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:35:35.849Z",
-  "latest": "salt-on-ice",
+  "generatedAt": "2026-12-28T05:41:54.164Z",
+  "latest": "popcorn",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "popcorn",
+      "date": "2026-12-28",
+      "topic": "popcorn",
+      "title": "How does a popcorn kernel turn inside out?",
+      "teaser": "A hard kernel bursts into a fluffy puff. What pops it?",
+      "href": "./days/popcorn/",
+      "latest": true
+    },
     {
       "slug": "salt-on-ice",
       "date": "2026-12-25",
@@ -11,7 +20,7 @@
       "title": "Can salt silence an ice cube?",
       "teaser": "Sprinkle salt on one ice cube. Which melts first?",
       "href": "./days/salt-on-ice/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "how-a-straw-works",
