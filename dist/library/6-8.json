@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "acorns",
+      "band": "6-8",
+      "topic": "acorns",
+      "why": "Looking closely at acorns and sorting them helps your child connect seeds to how oak trees spread.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "picture-graph",
+        "bar-graph",
+        "line-plot"
+      ],
+      "date": "2026-12-29",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "popcorn",
       "band": "6-8",
       "topic": "popcorn",
