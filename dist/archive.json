@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T05:41:54.164Z",
-  "latest": "popcorn",
+  "generatedAt": "2026-12-29T04:29:54.375Z",
+  "latest": "acorns",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "acorns",
+      "date": "2026-12-29",
+      "topic": "acorns",
+      "title": "Which end of an acorn grows first?",
+      "teaser": "A little cap, a hidden seed, and squirrels that bury them.",
+      "href": "./days/acorns/",
+      "latest": true
+    },
     {
       "slug": "popcorn",
       "date": "2026-12-28",
@@ -11,7 +20,7 @@
       "title": "How does a popcorn kernel turn inside out?",
       "teaser": "A hard kernel bursts into a fluffy puff. What pops it?",
       "href": "./days/popcorn/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "salt-on-ice",
