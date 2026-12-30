@@ -1,0 +1,1295 @@
+{
+  "schemaVersion": 1,
+  "kind": "curiosity",
+  "slug": "viruses-and-host-cells",
+  "topic": "viruses and host cells",
+  "why": "Comparing a free virus with a living cell helps your child explain why a virus needs a host cell and how it uses the cell's parts to copy itself.",
+  "teaser": "A blue paper gem goes tick. Its twin makes no sound. What's missing inside?",
+  "aliases": [
+    "capsids",
+    "viral replication",
+    "ribosomes"
+  ],
+  "targetAge": 8,
+  "gradeLevel": 3,
+  "mathTemplate": "shapes-and-shares",
+  "tags": {
+    "band": "6-8",
+    "skills": [
+      "reading-comprehension",
+      "vocabulary-in-context",
+      "explain-with-words-and-pictures",
+      "name-shape",
+      "equal-shares"
+    ],
+    "format": "curiosity-day"
+  },
+  "ageRange": [
+    7,
+    8
+  ],
+  "editionLabel": "GRADE 3 · CURIOSITY",
+  "wonderLabel": "FOUR LITTLE WONDERS",
+  "title": "Why does a virus need a host cell?",
+  "question": "How can a virus carry a plan for a whole new virus and still need a cell?",
+  "idea": "A virus carries genetic instructions, while a living host cell supplies energy, building blocks, and ribosomes to build new virus copies.",
+  "curiosity": {
+    "intro": "Look inside the paper gem. What can it carry, and what would it need to build a copy?",
+    "questions": [
+      {
+        "id": "wake",
+        "plate": "wake",
+        "question": "Why can't the package build a twin on its own?",
+        "notice": "Compare the tiny blue gem with the much larger mint disc behind it.",
+        "say": "A free virus cannot eat, grow, or copy itself alone. It has no ribosomes (protein builders) or energy makers. A living cell is a full workshop with ribosomes, raw supplies, and usable energy. A cell that a virus uses to make copies is called a host cell.",
+        "try": "Make two columns on paper. Sketch what travels in the gem and what the workshop supplies."
+      },
+      {
+        "id": "reach",
+        "plate": "reach",
+        "question": "What could fit inside a virus?",
+        "notice": "Follow the folds of gold under the blue flap. The paper stands for something too small to see here.",
+        "say": "A virus is a tiny package of genetic instructions (DNA or RNA) inside a protein shell called a capsid. Many capsids snap together from repeating pieces into a 20-faced triangular gem; some also wear a soft outer coat. Most viruses are far smaller than host cells.",
+        "try": "Draw a folded strip inside a shell. Add a second outline if you want a soft coat too."
+      },
+      {
+        "id": "change",
+        "plate": "change",
+        "question": "Why does the blue tab fit only one spot?",
+        "notice": "Compare the curved end with each notch along the rim.",
+        "say": "Surface shapes on a virus match molecules called receptors on a host cell, like keys fitting locks. A bacteriophage is a virus whose keys match only certain bacteria: many phages thread their instructions inside while the shell stays out. Other viruses slip in and unpack.",
+        "try": "Draw a key for the unused notch. How would you change its tip?"
+      },
+      {
+        "id": "notice",
+        "plate": "notice",
+        "question": "Does the cell turn into a virus?",
+        "notice": "Look for the loose triangles, the folded strip and the hollow shell. Which job is still unfinished?",
+        "say": "No. The cell stays a cell. Its ribosomes read messages from the viral instructions to build capsid pieces, while enzymes copy the genetic strip. New pieces snap around each copy, and complete viruses drift out to other matching cells.",
+        "try": "Draw a shell with its cargo missing. Add the part that would make the package complete."
+      }
+    ]
+  },
+  "plates": [
+    {
+      "id": "wake",
+      "src": "assets/viruses-and-host-cells/01-wake.jpg",
+      "original": "assets/viruses-and-host-cells/01-wake.png",
+      "foldSrc": "assets/viruses-and-host-cells/01-wake-fold.jpg",
+      "title": "A tick on the table",
+      "alt": "The pair listen beside a single closed blue paper gem on an oak table. A mint paper disc rests behind it.",
+      "caption": "A loose fold of paper can make a sound when the gem tips.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "7e33b2b71cfa6251ace1397e2181c3a11ddc4ed70e29ebf8d5205bc6aad13b25",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "reach",
+      "src": "assets/viruses-and-host-cells/02-reach.jpg",
+      "original": "assets/viruses-and-host-cells/02-reach.png",
+      "foldSrc": "assets/viruses-and-host-cells/02-reach-fold.jpg",
+      "title": "Under the flap",
+      "alt": "Big Wonderer points to a gold accordion of paper peeking from the blue gem as Little Wonderer leans closer.",
+      "caption": "The strip stands for genetic instructions. The blue folds stand for a protective capsid.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "a0d9ddedf96436ca459a7e876260545ae9a4c1440fecea8fc993fce38a2d282a",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "change",
+      "src": "assets/viruses-and-host-cells/03-change.jpg",
+      "original": "assets/viruses-and-host-cells/03-change.png",
+      "foldSrc": "assets/viruses-and-host-cells/03-change-fold.jpg",
+      "title": "A snug fit",
+      "alt": "The rounded tab sits in the curved notch of the mint disc. A gold fold reaches inside, beside an empty pointed notch.",
+      "caption": "This enlarged paper model shows one way a virus can deliver instructions."
+    },
+    {
+      "id": "notice",
+      "src": "assets/viruses-and-host-cells/04-notice.jpg",
+      "original": "assets/viruses-and-host-cells/04-notice.png",
+      "foldSrc": "assets/viruses-and-host-cells/04-notice-fold.jpg",
+      "title": "The silent twin",
+      "alt": "Blue triangles lead from lavender ovals to a hollow gem. One gold strip lies near a peach curl on the mint disc.",
+      "caption": "The lavender pieces represent protein builders. The peach curl stands for a different tool that copies instructions."
+    },
+    {
+      "id": "return",
+      "src": "assets/viruses-and-host-cells/05-return.jpg",
+      "original": "assets/viruses-and-host-cells/05-return.png",
+      "foldSrc": "assets/viruses-and-host-cells/05-return-fold.jpg",
+      "title": "Peak for peak",
+      "alt": "The pair compare matching gold strips beside two open blue shells on the mint workshop.",
+      "caption": "Each paper package needs its own copy of the strip.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "224892d87212d81d1bdc74ef338164e88e587ac403fcd6cb7673f2b1cb212e73",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "keep",
+      "src": "assets/viruses-and-host-cells/06-keep.jpg",
+      "original": "assets/viruses-and-host-cells/06-keep.png",
+      "foldSrc": "assets/viruses-and-host-cells/06-keep-fold.jpg",
+      "title": "A duet",
+      "alt": "The two sit side by side with a closed gem apiece just beyond the edge of the mint disc.",
+      "caption": "The workshop is still there. The two paper gems can rock in time.",
+      "characterReview": {
+        "reference": "07-characters.png",
+        "sha256": "c96262a8ba65683442eaf8861bb1618aa954ce146d731725dfcd21880c1a4723",
+        "warmCream": true,
+        "noMouthOrBlush": true,
+        "flushEarNubs": true,
+        "ratio": true,
+        "notBears": true,
+        "reviewedBy": "Wonder Daily visual review beside 07-characters.png",
+        "reviewedAt": "2026-12-29"
+      }
+    }
+  ],
+  "reading": {
+    "title": "The Silent Twin",
+    "coverPlate": "wake",
+    "coverText": "One little tick on a wooden table. Can two paper gems play a tune?",
+    "parentNote": "Pause at the hollow shell. Ask what sound would support the little one's guess.",
+    "foldableShape": "story",
+    "foldableTitle": "The Silent Twin",
+    "beats": [
+      {
+        "id": "wake",
+        "plate": "wake",
+        "title": "A tick on the table",
+        "passage": "Tick! Something knocked inside the blue paper gem as it rocked across the sunny craft table. Little Wonderer tipped it back toward Big Wonderer for another tick. \"If we had a twin for our virus model, we could play a duet!\"",
+        "foldable": {
+          "heading": "Morning music",
+          "body": "That morning a blue gem tipped between the pair at the craft table. Tick! \"Can we play a duet?\" asked the little one."
+        },
+        "prompt": "What sound gave the little one an idea?"
+      },
+      {
+        "id": "reach",
+        "plate": "reach",
+        "title": "Under the flap",
+        "passage": "Under a flap, a strip of gold paper sprang up like a tiny staircase. It stood for the instructions inside a virus. The blue triangles made a shell called a capsid. But where were the tools to build another one?",
+        "foldable": {
+          "heading": "A gold spring",
+          "body": "\"Found our drummer!\" Little Wonderer eased up a flap. A gold zigzag bounced against the roof. \"Let's make a twin!\""
+        },
+        "prompt": "What do the two colors stand for?"
+      },
+      {
+        "id": "change",
+        "plate": "change",
+        "title": "A snug fit",
+        "passage": "The rounded tab slipped past a pointed notch and settled into a curved one on the mint paper cell. A virus can dock when its surface fits a spot called a receptor. Now the little one slid the gold strip into the workshop.",
+        "foldable": {
+          "heading": "The wrong notch",
+          "body": "The little one tried the pointy notch on the paper workshop. No luck. A short slide along the rim and it fit!"
+        },
+        "prompt": "What clue tells you which notch will work?"
+      },
+      {
+        "id": "notice",
+        "plate": "notice",
+        "title": "The silent twin",
+        "passage": "On the mint disc, lavender ovals stood for ribosomes, the tiny builders that make proteins from instructions. A virus has no ribosomes of its own. The pair folded blue pieces into a new shell and gave it a rocking test. No tick came back.",
+        "foldable": {
+          "heading": "Hush",
+          "body": "Fold, fold, tuck. The little one rocked the new gem. Silence. \"Oh, I made the quietest drum in the world.\""
+        },
+        "prompt": "Which job did the lavender ovals stand for?"
+      },
+      {
+        "id": "return",
+        "plate": "return",
+        "title": "Peak for peak",
+        "passage": "The shells matched, but only the first had rattled. \"I copied the outside and forgot the inside!\" The little one creased a second strip beside the first. In a host cell, tools called enzymes make fresh copies of the viral instructions.",
+        "foldable": {
+          "heading": "Room for a beat",
+          "body": "\"Where did the drummer go?\" asked Big Wonderer. \"Oh! We need another!\" They folded a second strip, peak for peak."
+        },
+        "prompt": "How could they test the little one's idea?"
+      },
+      {
+        "id": "keep",
+        "plate": "keep",
+        "title": "A duet",
+        "passage": "With a gold strip tucked inside each gem, the pair tipped them in turn just beyond the mint rim. Tick, tick! The duet could begin. Real virus copies can leave a host cell too. A cell helps build new viruses without turning into one.",
+        "foldable": {
+          "heading": "Your turn, my turn",
+          "body": "Tick, tock, tickety tock! The little one nudged a gem across to the big one. \"Even the drummer needed a twin!\""
+        },
+        "prompt": "What stayed behind when the gems moved out?"
+      }
+    ],
+    "words": [
+      {
+        "word": "duet",
+        "meaning": "music for two performers"
+      },
+      {
+        "word": "capsid",
+        "meaning": "the protein shell of a virus"
+      },
+      {
+        "word": "receptor",
+        "meaning": "a molecule a virus can attach to"
+      },
+      {
+        "word": "ribosomes",
+        "meaning": "tiny machines in cells that build proteins"
+      },
+      {
+        "word": "enzymes",
+        "meaning": "tools in living things that speed up chemical changes"
+      }
+    ],
+    "questions": [
+      "Why did the little one suspect something was missing inside the twin?",
+      "Why does a virus need a cell even when it carries instructions?"
+    ],
+    "yourTurn": {
+      "title": "Fix the silent twin",
+      "prompt": "Tell what to add to the hollow shell and what it stands for.",
+      "example": "Tuck in a folded strip for the new copy of the instructions."
+    }
+  },
+  "math": {
+    "title": "Shapes in the workshop",
+    "plate": "notice",
+    "eyebrow": "SHAPES AND SHARES",
+    "intro": "Each drawing shows a different piece of the paper workshop. Trace an outline or count the equal regions inside.",
+    "printNote": "Use the small drawings for each question.",
+    "extension": "Draw a square. Show halves in different ways. How can a fold check your work?",
+    "answerKeyIntro": "Paper shapes and folds",
+    "parentNote": "The printed thirds are approximate. Treat each wedge as an equal share for this exercise. Count regions rather than dividing lines.",
+    "tasks": [
+      {
+        "skill": "name-shape",
+        "prompt": "How many straight sides frame the blue face of the gem?",
+        "equation": "Gem face = ___ straight sides",
+        "hint": "Start at the top point and trace the rim.",
+        "answer": 3,
+        "worked": "A triangle has 3 straight sides.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "triangle",
+          "parts": 0,
+          "label": "Gem face"
+        },
+        "plate": "wake",
+        "label": "TASK 1"
+      },
+      {
+        "skill": "equal-shares",
+        "prompt": "How many equal spaces are marked for drums on the music mat?",
+        "equation": "Music mat = ___ equal shares",
+        "hint": "Count the spaces beside the fold.",
+        "answer": 2,
+        "worked": "The crease makes 2 halves.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "square",
+          "parts": 2,
+          "label": "Music mat"
+        },
+        "plate": "wake",
+        "label": "TASK 2"
+      },
+      {
+        "skill": "name-shape",
+        "prompt": "How many straight sides outline the flat gold strip?",
+        "equation": "Gold strip = ___ straight sides",
+        "hint": "Include the short ends.",
+        "answer": 4,
+        "worked": "A rectangle has 4 straight sides.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "rectangle",
+          "parts": 0,
+          "label": "Gold strip"
+        },
+        "plate": "reach",
+        "label": "TASK 3"
+      },
+      {
+        "skill": "equal-shares",
+        "prompt": "How many equal sections hold paper folds on the sorting wheel?",
+        "equation": "Fold wheel = ___ equal shares",
+        "hint": "Move around the center and count each space.",
+        "answer": 3,
+        "worked": "The wheel has 3 equal shares called thirds.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "circle",
+          "parts": 3,
+          "label": "Fold wheel"
+        },
+        "plate": "reach",
+        "label": "TASK 4"
+      },
+      {
+        "skill": "name-shape",
+        "prompt": "How many straight edges go around the lock tile?",
+        "equation": "Lock tile = ___ straight sides",
+        "hint": "Mark each edge as you trace it.",
+        "answer": 6,
+        "worked": "The hexagon has 6 straight edges.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "hexagon",
+          "parts": 0,
+          "label": "Lock tile"
+        },
+        "plate": "change",
+        "label": "TASK 5"
+      },
+      {
+        "skill": "equal-shares",
+        "prompt": "How many equal patches can hold key designs on this sheet?",
+        "equation": "Key sheet = ___ equal shares",
+        "hint": "Count across each row of patches.",
+        "answer": 4,
+        "worked": "The sheet has 4 equal patches called fourths.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "square",
+          "parts": 4,
+          "label": "Key sheet"
+        },
+        "plate": "change",
+        "label": "TASK 6"
+      },
+      {
+        "skill": "name-shape",
+        "prompt": "How many straight sides does the round builder badge have?",
+        "equation": "Builder badge = ___ straight sides",
+        "hint": "Check whether any edge runs straight.",
+        "answer": 0,
+        "worked": "The rim curves all the way around, so it has 0 straight sides.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "circle",
+          "parts": 0,
+          "label": "Builder badge"
+        },
+        "plate": "notice",
+        "label": "TASK 7"
+      },
+      {
+        "skill": "equal-shares",
+        "prompt": "How many equal work areas does the fold make on this cell disc?",
+        "equation": "Cell disc = ___ equal shares",
+        "hint": "Count regions inside the rim.",
+        "answer": 2,
+        "worked": "The fold makes 2 halves.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "circle",
+          "parts": 2,
+          "label": "Cell disc"
+        },
+        "plate": "notice",
+        "label": "TASK 8"
+      },
+      {
+        "skill": "name-shape",
+        "prompt": "How many straight edges border the crease guide for the new strip?",
+        "equation": "Crease guide = ___ straight sides",
+        "hint": "Follow the outside from corner to corner.",
+        "answer": 4,
+        "worked": "A square has 4 straight edges.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "square",
+          "parts": 0,
+          "label": "Crease guide"
+        },
+        "plate": "return",
+        "label": "TASK 9"
+      },
+      {
+        "skill": "equal-shares",
+        "prompt": "How many equal zones are marked on the strip copier's dial?",
+        "equation": "Copy dial = ___ equal shares",
+        "hint": "Trace each wedge back to the center.",
+        "answer": 3,
+        "worked": "The dial shows 3 thirds.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "circle",
+          "parts": 3,
+          "label": "Copy dial"
+        },
+        "plate": "return",
+        "label": "TASK 10"
+      },
+      {
+        "skill": "name-shape",
+        "prompt": "How many straight sides meet around the drum's closing flap?",
+        "equation": "Drum flap = ___ straight sides",
+        "hint": "Include the edge that folds down.",
+        "answer": 3,
+        "worked": "The flap is a triangle with 3 sides.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "triangle",
+          "parts": 0,
+          "label": "Drum flap"
+        },
+        "plate": "keep",
+        "label": "TASK 11"
+      },
+      {
+        "skill": "equal-shares",
+        "prompt": "How many equal spaces can hold beats on the round duet card?",
+        "equation": "Beat card = ___ equal shares",
+        "hint": "Count spaces between the spokes.",
+        "answer": 4,
+        "worked": "The card has 4 fourths.",
+        "diagram": {
+          "kind": "shape",
+          "shape": "circle",
+          "parts": 4,
+          "label": "Beat card"
+        },
+        "plate": "keep",
+        "label": "TASK 12"
+      }
+    ]
+  },
+  "writing": {
+    "title": "Inside the paper workshop",
+    "intro": "Tell the journey of the gold strip from the first gem to the new one.",
+    "plateIds": [
+      "change",
+      "notice",
+      "return"
+    ],
+    "draw": "Draw the workshop with a place to make shells and a place to copy strips.",
+    "starter": "At the edge of the workshop",
+    "frames": [
+      {
+        "plate": "change",
+        "start": "The blue tab fit",
+        "hint": "Which notch matched?"
+      },
+      {
+        "plate": "notice",
+        "start": "The new shell was quiet because",
+        "hint": "What was missing?"
+      },
+      {
+        "plate": "return",
+        "start": "To finish the twin we",
+        "hint": "What needed copying?"
+      }
+    ],
+    "words": [
+      "tab",
+      "receptor",
+      "capsid",
+      "ribosomes",
+      "strip",
+      "copy"
+    ],
+    "check": "Can someone tell which part got copied last?",
+    "parentNote": "Welcome a sketch, oral explanation or dictation. Ask what the gold paper represents."
+  },
+  "answers": [
+    {
+      "label": "Reading · 1",
+      "text": "The two shells looked alike but only the original ticked. The new shell lacked a loose gold strip."
+    },
+    {
+      "label": "Reading · 2",
+      "text": "A virus lacks ribosomes and its own energy supply. It uses a living cell to build proteins and needs enzymes to copy its instructions."
+    },
+    {
+      "label": "Writing",
+      "text": "Look for a matching notch, a hollow shell and a second strip representing copied instructions."
+    }
+  ],
+  "parentGuidance": "Use only paper models and drawings. The sound is a story clue. Real viruses have no paper parts. The model keeps the first shell for the duet. A virus can come apart as it delivers its instructions, and the host cell may change. Math supplies are invented for practice.",
+  "sources": [
+    {
+      "label": "National Human Genome Research Institute · Virus",
+      "url": "https://www.genome.gov/genetics-glossary/Virus"
+    },
+    {
+      "label": "Medical Microbiology · Structure and Classification of Viruses",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK8174/"
+    },
+    {
+      "label": "Molecular Biology of the Cell · Cell Biology of Infection",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26833/"
+    }
+  ],
+  "levels": {
+    "1": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "Tick! A blue gem rocked. Both heard it at the table. Little Wonderer wanted a twin. \"We could play together!\""
+          },
+          {
+            "id": "reach",
+            "passage": "A gold strip sprang up. It made the tick! Their gem showed a virus. The shell held a plan."
+          },
+          {
+            "id": "change",
+            "passage": "The blue tab was round. A sharp notch did not fit. A curved notch did! The strip slid into the paper cell."
+          },
+          {
+            "id": "notice",
+            "passage": "A virus needs a living cell. The cell has tiny protein builders. The pair folded a new shell. It rocked in silence."
+          },
+          {
+            "id": "return",
+            "passage": "Only the first gem had ticked. The new shell felt empty. \"We need another strip!\" They folded a gold copy. Inside cells, enzymes copy virus plans."
+          },
+          {
+            "id": "keep",
+            "passage": "Each gem got a strip. Tick! Tick! They played together. A cell helps make new viruses. It stays a cell."
+          }
+        ],
+        "words": [
+          {
+            "word": "gem",
+            "meaning": "a shape like a jewel"
+          },
+          {
+            "word": "shell",
+            "meaning": "a cover around something"
+          },
+          {
+            "word": "copy",
+            "meaning": "another one like the first"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "On the music mat sit 7 blue gems and 5 white gems. How many gems in all?",
+            "expression": "7 + 5",
+            "equation": "7 + 5 =",
+            "hint": "Count on from the blue gems.",
+            "answer": 12,
+            "worked": "7 + 5 = 12 paper gems."
+          },
+          {
+            "plate": "wake",
+            "prompt": "Of 15 paper faces, 6 go into a box. How many stay out?",
+            "expression": "15 − 6",
+            "equation": "15 − 6 =",
+            "hint": "Count back for the packed faces.",
+            "answer": 9,
+            "worked": "15 − 6 = 9 loose faces."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A long strip has 9 folds and a short strip has 8. How many folds in all?",
+            "expression": "9 + 8",
+            "equation": "9 + 8 =",
+            "hint": "Make 10 with the next fold.",
+            "answer": 17,
+            "worked": "9 + 8 = 17 gold folds."
+          },
+          {
+            "plate": "reach",
+            "prompt": "Of 18 paper flaps, 9 close. How many stay open?",
+            "expression": "18 − 9",
+            "equation": "18 − 9 =",
+            "hint": "Think of a doubles fact.",
+            "answer": 9,
+            "worked": "18 − 9 = 9 open flaps."
+          },
+          {
+            "plate": "change",
+            "prompt": "A card has 6 curved locks and 6 pointed locks. How many locks in all?",
+            "expression": "6 + 6",
+            "equation": "6 + 6 =",
+            "hint": "Double the curved lock count.",
+            "answer": 12,
+            "worked": "6 + 6 = 12 paper locks."
+          },
+          {
+            "plate": "change",
+            "prompt": "The pair fit 7 of 20 tabs into slots. How many tabs are free?",
+            "expression": "20 − 7",
+            "equation": "20 − 7 =",
+            "hint": "Count back from the full set.",
+            "answer": 13,
+            "worked": "20 − 7 = 13 free tabs."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The little disc has 8 purple dots and 7 pink dots. How many builder dots in all?",
+            "expression": "8 + 7",
+            "equation": "8 + 7 =",
+            "hint": "Move dots to make 10.",
+            "answer": 15,
+            "worked": "8 + 7 = 15 builder dots."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Of 14 shell tiles, 5 bend. How many stay flat?",
+            "expression": "14 − 5",
+            "equation": "14 − 5 =",
+            "hint": "Count down to 10 and keep going.",
+            "answer": 9,
+            "worked": "14 − 5 = 9 flat tiles."
+          },
+          {
+            "plate": "return",
+            "prompt": "The pair mark 4 strip ends in red and 9 in gold. How many ends get marks?",
+            "expression": "4 + 9",
+            "equation": "4 + 9 =",
+            "hint": "Start with the gold ends.",
+            "answer": 13,
+            "worked": "4 + 9 = 13 strip ends."
+          },
+          {
+            "plate": "return",
+            "prompt": "Of 17 copy cards, 8 get a sketch. How many stay blank?",
+            "expression": "17 − 8",
+            "equation": "17 − 8 =",
+            "hint": "Count up from the sketched cards.",
+            "answer": 9,
+            "worked": "17 − 8 = 9 blank cards."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A gem taps 3 times and its twin taps 8 times. How many beats sound?",
+            "expression": "3 + 8",
+            "equation": "3 + 8 =",
+            "hint": "Start with the longer tune.",
+            "answer": 11,
+            "worked": "3 + 8 = 11 music beats."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Of 19 paper drums, 6 tick. How many stay quiet?",
+            "expression": "19 − 6",
+            "equation": "19 − 6 =",
+            "hint": "Take away the drums that tick.",
+            "answer": 13,
+            "worked": "19 − 6 = 13 quiet drums."
+          }
+        ]
+      }
+    },
+    "2": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "Tick! A paper gem rocked on the warm wooden table. The pair listened for the sound again. \"One more gem and we could play a duet!\""
+          },
+          {
+            "id": "reach",
+            "passage": "Up popped a gold strip under a blue flap. It tapped the shell as the gem tipped. Their gem showed a virus. Its shell, called a capsid, protects the instructions inside."
+          },
+          {
+            "id": "change",
+            "passage": "The pointed notch left a gap around the tab. But the next notch hugged the curve perfectly. A virus can dock at a matching spot too. The strip slid onto the mint paper cell."
+          },
+          {
+            "id": "notice",
+            "passage": "The paper cell had little purple shapes for ribosomes. These tiny machines build proteins inside living cells. A virus has no ribosomes of its own. The pair made a new paper shell. It rocked without a tick."
+          },
+          {
+            "id": "return",
+            "passage": "Both shells looked alike, but the twin was empty. The little one folded a matching gold strip. Inside a real host cell, special tools copy viral instructions. Now each shell could carry a plan."
+          },
+          {
+            "id": "keep",
+            "passage": "They put the gems just outside the mint circle. Tick, tick went the duet across the table. New viruses can leave a cell too. The cell helps make copies and stays a cell."
+          }
+        ],
+        "words": [
+          {
+            "word": "duet",
+            "meaning": "a tune played by two"
+          },
+          {
+            "word": "capsid",
+            "meaning": "a shell made of protein"
+          },
+          {
+            "word": "dock",
+            "meaning": "to fit against a spot and attach"
+          },
+          {
+            "word": "ribosomes",
+            "meaning": "small parts of a cell that make proteins"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "The pair draw 23 large gems and 14 small gems. How many gem sketches is that?",
+            "expression": "23 + 14",
+            "equation": "23 + 14 =",
+            "hint": "Join tens, then ones.",
+            "answer": 37,
+            "worked": "23 + 14 = 37 gem sketches."
+          },
+          {
+            "plate": "wake",
+            "prompt": "Of 45 silver face stickers, 12 decorate a gem. How many stickers remain?",
+            "expression": "45 − 12",
+            "equation": "45 − 12 =",
+            "hint": "Remove a ten before the extra stickers.",
+            "answer": 33,
+            "worked": "45 − 12 = 33 unused stickers."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A gold roll has 18 fold marks and a yellow roll has 27. How many marks altogether?",
+            "expression": "18 + 27",
+            "equation": "18 + 27 =",
+            "hint": "Move marks from yellow to make 20 on gold.",
+            "answer": 45,
+            "worked": "18 + 27 = 45 fold marks."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A box holds 50 folded springs. The pair tuck 26 inside shells. How many stay loose?",
+            "expression": "50 − 26",
+            "equation": "50 − 26 =",
+            "hint": "Take away 20 before the rest.",
+            "answer": 24,
+            "worked": "50 − 26 = 24 loose springs."
+          },
+          {
+            "plate": "change",
+            "prompt": "A page shows 31 round locks and 9 square locks. How many locks are drawn?",
+            "expression": "31 + 9",
+            "equation": "31 + 9 =",
+            "hint": "Fill the next ten.",
+            "answer": 40,
+            "worked": "31 + 9 = 40 lock sketches."
+          },
+          {
+            "plate": "change",
+            "prompt": "The pair match 18 of 44 blue paper keys. How many keys still need locks?",
+            "expression": "44 − 18",
+            "equation": "44 − 18 =",
+            "hint": "Subtract 20 and give back the extra.",
+            "answer": 26,
+            "worked": "44 − 18 = 26 unmatched keys."
+          },
+          {
+            "plate": "notice",
+            "prompt": "The workshop has 16 lilac builder tiles and 25 green ones. How many builder tiles in all?",
+            "expression": "16 + 25",
+            "equation": "16 + 25 =",
+            "hint": "Add 10 to the green count before the remaining tiles.",
+            "answer": 41,
+            "worked": "16 + 25 = 41 builder tiles."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Of 38 corner patches, 19 go on shells. How many patches are spare?",
+            "expression": "38 − 19",
+            "equation": "38 − 19 =",
+            "hint": "Think about doubling the used patches.",
+            "answer": 19,
+            "worked": "38 − 19 = 19 spare corners."
+          },
+          {
+            "plate": "return",
+            "prompt": "The pair copy 22 striped plans and 17 dotted plans. How many patterns do they copy?",
+            "expression": "22 + 17",
+            "equation": "22 + 17 =",
+            "hint": "Combine tens and units separately.",
+            "answer": 39,
+            "worked": "22 + 17 = 39 copied patterns."
+          },
+          {
+            "plate": "return",
+            "prompt": "A pile holds 47 silver strips. The pair copy 23. How many still need copies?",
+            "expression": "47 − 23",
+            "equation": "47 − 23 =",
+            "hint": "Remove 20 strips, then the remaining units.",
+            "answer": 24,
+            "worked": "47 − 23 = 24 uncopied strips."
+          },
+          {
+            "plate": "keep",
+            "prompt": "The opening tune has 29 soft taps and 13 loud taps. How many taps in all?",
+            "expression": "29 + 13",
+            "equation": "29 + 13 =",
+            "hint": "Bring the soft count up to 30.",
+            "answer": 42,
+            "worked": "29 + 13 = 42 drum taps."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Of 40 duet cards, the pair play 16. How many tunes remain?",
+            "expression": "40 − 16",
+            "equation": "40 − 16 =",
+            "hint": "Count from 16 up to 40.",
+            "answer": 24,
+            "worked": "40 − 16 = 24 unplayed tunes."
+          }
+        ]
+      }
+    },
+    "4": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "A tick came from the middle of the craft table, where there was no clock at all. Each time the blue paper gem rolled onto a fresh triangular face, something tapped inside. Little Wonderer rocked it toward the big one and listened for the answering beat. \"I wish our virus model had a twin so we could play a duet.\""
+          },
+          {
+            "id": "reach",
+            "passage": "When the big one pointed out a loose flap, a gold paper accordion sprang into view. Its folds had been knocking against the blue roof every time the gem tipped over. The strip represented the genetic instructions that a virus carries inside a protein shell called a capsid. But even with a plan tucked inside, a virus cannot build a copy alone."
+          },
+          {
+            "id": "change",
+            "passage": "The first notch in the mint paper cell had a sharp point that left the rounded tab wobbling. A curved notch held it steady, so the little one slid the strip across the rim. A matching molecule called a receptor can help a real virus dock on a cell. Some viruses deliver their instructions through the surface while others slip inside."
+          },
+          {
+            "id": "notice",
+            "passage": "The mint circle was a busy workshop, with lavender ovals standing in for machines called ribosomes. A living cell supplies energy and raw materials while its ribosomes read messages to make proteins. A virus needs those builders because it has none of its own. The pair tucked the last blue triangle into place and rocked the new shell in silence."
+          },
+          {
+            "id": "return",
+            "passage": "If the shape alone made the music, both gems should have ticked against the wood. The little one spotted the single gold strip and began folding another to match its peaks. In a living host cell, enzymes copy the genetic instructions while ribosomes make proteins for new shells. Their quiet twin was missing half the story."
+          },
+          {
+            "id": "keep",
+            "passage": "They tucked a gold accordion into each shell and set both gems outside the mint circle. As the big one tipped a gem, the little one answered with a tick. Their duet skipped across the table where the paper workshop still lay between them. New viruses can travel on without the host cell turning into a virus."
+          }
+        ],
+        "words": [
+          {
+            "word": "duet",
+            "meaning": "a piece of music played by two"
+          },
+          {
+            "word": "capsid",
+            "meaning": "the protective protein shell of a virus"
+          },
+          {
+            "word": "dock",
+            "meaning": "attach at a matching site"
+          },
+          {
+            "word": "receptor",
+            "meaning": "a molecule on a cell that can bind a particular shape"
+          },
+          {
+            "word": "ribosomes",
+            "meaning": "machines that join small building blocks into proteins"
+          },
+          {
+            "word": "enzymes",
+            "meaning": "tools that speed up chemical reactions"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "A page has 6 rows of 7 gem drawings. How many gems appear?",
+            "expression": "6 × 7",
+            "equation": "6 × 7 =",
+            "hint": "Double the count for 3 rows.",
+            "answer": 42,
+            "worked": "6 × 7 = 42 gem drawings."
+          },
+          {
+            "plate": "wake",
+            "prompt": "The pair divide 56 spare facets equally among 8 piles. How many facets per pile?",
+            "expression": "56 ÷ 8",
+            "equation": "56 ÷ 8 =",
+            "hint": "Find the factor that pairs with 8.",
+            "answer": 7,
+            "worked": "56 ÷ 8 = 7 facets per pile."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A strip pattern book shows 245 mountain folds and 368 valley folds. How many creases in all?",
+            "expression": "245 + 368",
+            "equation": "245 + 368 =",
+            "hint": "Add 300, then 60, then the units.",
+            "answer": 613,
+            "worked": "245 + 368 = 613 gold creases."
+          },
+          {
+            "plate": "reach",
+            "prompt": "From 700 closing flaps the pair use 263. How many are unused?",
+            "expression": "700 − 263",
+            "equation": "700 − 263 =",
+            "hint": "Subtract 300 and restore the excess.",
+            "answer": 437,
+            "worked": "700 − 263 = 437 unused flaps."
+          },
+          {
+            "plate": "change",
+            "prompt": "Each of 9 paper kits has 4 curved tabs. How many curved tabs altogether?",
+            "expression": "9 × 4",
+            "equation": "9 × 4 =",
+            "hint": "Double the kit count twice.",
+            "answer": 36,
+            "worked": "9 × 4 = 36 curved tabs."
+          },
+          {
+            "plate": "change",
+            "prompt": "Share 72 lock drawings equally across 9 pages. How many locks per page?",
+            "expression": "72 ÷ 9",
+            "equation": "72 ÷ 9 =",
+            "hint": "Count by 9 to reach the total.",
+            "answer": 8,
+            "worked": "72 ÷ 9 = 8 locks per page."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Each of 8 mint cards shows 6 ribosome symbols. How many symbols in all?",
+            "expression": "8 × 6",
+            "equation": "8 × 6 =",
+            "hint": "Double the total for 4 cards.",
+            "answer": 48,
+            "worked": "8 × 6 = 48 ribosome symbols."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Divide 63 shell pieces evenly among 7 boxes. How many pieces per box?",
+            "expression": "63 ÷ 7",
+            "equation": "63 ÷ 7 =",
+            "hint": "Use a multiplication fact with 7.",
+            "answer": 9,
+            "worked": "63 ÷ 7 = 9 pieces per box."
+          },
+          {
+            "plate": "return",
+            "prompt": "The pair copy 184 blue dots and 529 gold dots onto strips. How many dots in total?",
+            "expression": "184 + 529",
+            "equation": "184 + 529 =",
+            "hint": "Shift 16 dots to round the blue count.",
+            "answer": 713,
+            "worked": "184 + 529 = 713 pattern dots."
+          },
+          {
+            "plate": "return",
+            "prompt": "Of 900 labels for copied plans, 347 are marked. How many are blank?",
+            "expression": "900 − 347",
+            "equation": "900 − 347 =",
+            "hint": "Count up from 347 to 400 and beyond.",
+            "answer": 553,
+            "worked": "900 − 347 = 553 blank labels."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Each of 7 verses has 5 answering beats. How many answering beats in all?",
+            "expression": "7 × 5",
+            "equation": "7 × 5 =",
+            "hint": "Count by 5 for each verse.",
+            "answer": 35,
+            "worked": "7 × 5 = 35 answering beats."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Arrange 81 musical gems equally on 9 concert mats. How many gems per mat?",
+            "expression": "81 ÷ 9",
+            "equation": "81 ÷ 9 =",
+            "hint": "Look for a square number fact.",
+            "answer": 9,
+            "worked": "81 ÷ 9 = 9 gems per mat."
+          }
+        ]
+      }
+    },
+    "5": {
+      "reading": {
+        "beats": [
+          {
+            "id": "wake",
+            "passage": "Something inside the folded paper gem kept better time than either of the two at the craft table. As the blue model rocked from one of its triangular facets to the next, a crisp tick followed each turn. Little Wonderer pictured a duet with a second gem answering the first across the smooth oak. How could they copy a sound they could hear but could hardly see?"
+          },
+          {
+            "id": "reach",
+            "passage": "At a nudge from the big one, a loose flap lifted just enough to reveal a spring of golden paper. The folded strip had room to bounce against the roof, a musical surprise in their model of a virus. It represented genetic instructions written in DNA or RNA, protected by a protein shell called a capsid. Even a complete set of instructions leaves a free virus without the machinery to build its twin."
+          },
+          {
+            "id": "change",
+            "passage": "When the rounded tab wobbled in the pointed notch, the little one tried sliding it along the mint rim. The next hollow held the tab snugly enough for the gold strip to slip into the paper workshop. A receptor on a living cell can catch a matching shape on the surface of a virus. A good fit helps with docking, but successful copying also depends on conditions inside the host cell."
+          },
+          {
+            "id": "notice",
+            "passage": "The lavender ovals scattered across the mint disc represented ribosomes, tiny machines that a virus lacks entirely. Inside a living cell, ribosomes read genetic messages and link building blocks called amino acids into proteins. With energy and supplies from the cell, those machines can make the protein pieces of a new capsid. Yet when the pair folded a matching blue shell and rocked it on the table, the expected tick never came."
+          },
+          {
+            "id": "return",
+            "passage": "The silence cast doubt on a favorite guess that the sound came from blue corners striking the oak. Comparing the hollow twin with the original, Little Wonderer spotted the missing cargo and folded a fresh gold strip. The peach curl on the disc represented an enzyme that copies genetic material, a different job from building proteins. Some viruses supply the instructions for making just such an enzyme on the cell's ribosomes."
+          },
+          {
+            "id": "keep",
+            "passage": "Once a loose paper spring nestled inside each blue shell, the two musicians could trade beats across the oak. The little one slid a gem to Big Wonderer and waited just long enough to leave room for the reply. Tick! In their model, assembly meant fitting shell pieces around a copy of the instructions before moving the packages beyond the rim. A host cell supplies a workshop for new viruses without ever becoming a virus itself."
+          }
+        ],
+        "words": [
+          {
+            "word": "facets",
+            "meaning": "flat faces of a solid shape"
+          },
+          {
+            "word": "genetic",
+            "meaning": "having to do with information carried in DNA or RNA"
+          },
+          {
+            "word": "capsid",
+            "meaning": "a shell of protein that protects viral genetic material"
+          },
+          {
+            "word": "receptor",
+            "meaning": "a molecule that a matching shape can bind to"
+          },
+          {
+            "word": "ribosomes",
+            "meaning": "cell machines that read messages and link amino acids into proteins"
+          },
+          {
+            "word": "enzyme",
+            "meaning": "a tool that speeds up a chemical reaction"
+          },
+          {
+            "word": "assembly",
+            "meaning": "the joining of separate parts into a whole"
+          }
+        ]
+      },
+      "math": {
+        "tasks": [
+          {
+            "plate": "wake",
+            "prompt": "Each of 6 stencil sheets has 43 blue facets. How many facets altogether?",
+            "expression": "43 × 6",
+            "equation": "43 × 6 =",
+            "hint": "Multiply the tens and units separately.",
+            "answer": 258,
+            "worked": "43 × 6 = 258 blue facets."
+          },
+          {
+            "plate": "wake",
+            "prompt": "A design fits 96 paper drums into 8 equal rows. How many drums per row?",
+            "expression": "96 ÷ 8",
+            "equation": "96 ÷ 8 =",
+            "hint": "Split 96 into 80 and 16.",
+            "answer": 12,
+            "worked": "96 ÷ 8 = 12 drums per row."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A press adds 1250 gold dots to a strip design with 2875 gold dots. How many gold dots are there now?",
+            "expression": "1250 + 2875",
+            "equation": "1250 + 2875 =",
+            "hint": "Add 1000 before the remaining 250.",
+            "answer": 4125,
+            "worked": "1250 + 2875 = 4125 gold marks."
+          },
+          {
+            "plate": "reach",
+            "prompt": "A paper shop supplies 5000 plans. Of these, 1764 are folded. How many remain unfolded?",
+            "expression": "5000 − 1764",
+            "equation": "5000 − 1764 =",
+            "hint": "Subtract 1800 and restore the excess.",
+            "answer": 3236,
+            "worked": "5000 − 1764 = 3236 unfolded plans."
+          },
+          {
+            "plate": "change",
+            "prompt": "Each of 4 rolls shows 125 docking slots. How many slots in all?",
+            "expression": "125 × 4",
+            "equation": "125 × 4 =",
+            "hint": "Double the slots on a roll, then double again.",
+            "answer": 500,
+            "worked": "125 × 4 = 500 docking slots."
+          },
+          {
+            "plate": "change",
+            "prompt": "Divide 84 rounded paper tabs equally among 7 sets. How many tabs per set?",
+            "expression": "84 ÷ 7",
+            "equation": "84 ÷ 7 =",
+            "hint": "Separate 70 tabs from the rest.",
+            "answer": 12,
+            "worked": "84 ÷ 7 = 12 tabs per set."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Each of 8 posters shows 57 protein symbols. How many symbols in all?",
+            "expression": "57 × 8",
+            "equation": "57 × 8 =",
+            "hint": "Multiply 60 by 8 and adjust for the extra symbols.",
+            "answer": 456,
+            "worked": "57 × 8 = 456 protein symbols."
+          },
+          {
+            "plate": "notice",
+            "prompt": "Share 144 lavender ovals equally across 9 sheets. How many ovals per sheet?",
+            "expression": "144 ÷ 9",
+            "equation": "144 ÷ 9 =",
+            "hint": "Divide 90 and the remaining ovals separately.",
+            "answer": 16,
+            "worked": "144 ÷ 9 = 16 ovals per sheet."
+          },
+          {
+            "plate": "return",
+            "prompt": "A press makes 2340 narrow strips and 1560 wide strips for model kits. How many strips in all?",
+            "expression": "2340 + 1560",
+            "equation": "2340 + 1560 =",
+            "hint": "Move 60 strips to round the narrow count.",
+            "answer": 3900,
+            "worked": "2340 + 1560 = 3900 copied strips."
+          },
+          {
+            "plate": "return",
+            "prompt": "A workshop packs 2475 of 8000 folded inserts. How many inserts are spare?",
+            "expression": "8000 − 2475",
+            "equation": "8000 − 2475 =",
+            "hint": "Subtract 2500 before adjusting.",
+            "answer": 5525,
+            "worked": "8000 − 2475 = 5525 spare inserts."
+          },
+          {
+            "plate": "keep",
+            "prompt": "Each of 3 cartons holds 216 duet cards. How many cards altogether?",
+            "expression": "216 × 3",
+            "equation": "216 × 3 =",
+            "hint": "Triple 200 and triple 16.",
+            "answer": 648,
+            "worked": "216 × 3 = 648 duet cards."
+          },
+          {
+            "plate": "keep",
+            "prompt": "A collection has 630 beats split equally across 7 tunes. How many beats per tune?",
+            "expression": "630 ÷ 7",
+            "equation": "630 ÷ 7 =",
+            "hint": "Divide the number of tens by 7.",
+            "answer": 90,
+            "worked": "630 ÷ 7 = 90 beats per tune."
+          }
+        ]
+      }
+    }
+  },
+  "titleCard": {
+    "eyebrow": "Wonder Daily",
+    "title": "The Silent Twin",
+    "line": "Two blue gems. Only one goes tick.",
+    "plate": "wake"
+  },
+  "screenFree": [
+    "quiz-cards"
+  ],
+  "quiz": {
+    "title": "Quick check",
+    "intro": "Follow the gold strip into the workshop.",
+    "questions": [
+      {
+        "id": "cargo",
+        "prompt": "What does the gold strip stand for?",
+        "choices": [
+          "A supply of energy",
+          "Genetic instructions",
+          "The protein shell"
+        ],
+        "answerIndex": 1,
+        "answer": "The genetic instructions are stored in DNA or RNA."
+      },
+      {
+        "id": "dock",
+        "prompt": "What helps a virus dock?",
+        "choices": [
+          "A matching receptor",
+          "A larger shell",
+          "A spare ribosome"
+        ],
+        "answerIndex": 0,
+        "answer": "A shape on the virus fits a receptor on the cell."
+      },
+      {
+        "id": "builders",
+        "prompt": "What do the cell's ribosomes build?",
+        "choices": [
+          "Copies of DNA",
+          "Whole host cells",
+          "Proteins"
+        ],
+        "answerIndex": 2,
+        "answer": "Ribosomes link building blocks into proteins. Enzymes copy the genetic material."
+      },
+      {
+        "id": "finish",
+        "prompt": "What happens as new virus particles form?",
+        "choices": [
+          "The cell folds into a giant virus",
+          "New shells and instructions come together",
+          "The first shell grows bigger"
+        ],
+        "answerIndex": 1,
+        "answer": "New particles assemble from parts. The host cell itself stays a cell."
+      }
+    ]
+  },
+  "poem": {
+    "title": "The Alphabet Soup Navy",
+    "lines": [
+      "Who's sailing past a soggy Q",
+      "in Little Wonderer's bowl?",
+      "Big Wonderer scoops the skipper out—",
+      "a bossy little scroll.",
+      "",
+      "\"Please fold a paper ship like mine",
+      "and copy out this note.",
+      "Then put the copy in command",
+      "and set them both afloat.\"",
+      "",
+      "\"You fold your own!\"",
+      "\"Unroll me. See?",
+      "There's not a thumb on all of me!\"",
+      "",
+      "One folds. One copies every word.",
+      "And here the new ship comes.",
+      "The skipper's twin looks up at you.",
+      "\"Ahoy! What lovely thumbs!\""
+    ],
+    "drawing": {
+      "src": "assets/viruses-and-host-cells/poem.jpg",
+      "alt": "Loose black-ink line drawing on white paper of two tiny folded paper boats with rolled scroll skippers floating on a wide soup bowl, while Little Wonderer holds a spoon and Big Wonderer holds a freshly folded paper boat."
+    }
+  }
+}
