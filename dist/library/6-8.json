@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "viruses-and-host-cells",
+      "band": "6-8",
+      "topic": "viruses and host cells",
+      "why": "Comparing a free virus with a living cell helps your child explain why a virus needs a host cell and how it uses the cell's parts to copy itself.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "name-shape",
+        "equal-shares"
+      ],
+      "date": "2026-12-30",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "acorns",
       "band": "6-8",
       "topic": "acorns",
