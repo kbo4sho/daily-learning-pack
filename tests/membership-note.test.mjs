@@ -1,19 +1,27 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { esc } from "../src/html.mjs";
 
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 
 const MEMBERSHIP_HREF = "https://wonder-together.app/";
 
-test("today keeps the acorns pack and the quiet grown-up membership note", async () => {
+test("today keeps the archive latest pack and the quiet grown-up membership note", async () => {
   const html = await read("dist/today/index.html");
   const pack = JSON.parse(await read("dist/today/pack.json"));
-  assert.equal(pack.slug, "acorns");
-  assert.equal(pack.title, "Which end of an acorn grows first?");
-  assert.match(
-    html,
-    /<title>Which end of an acorn grows first\? · Wonder Daily<\/title>/,
+  const archive = JSON.parse(await read("dist/archive.json"));
+  const latest = archive.days.find((day) => day.slug === archive.latest);
+  assert.ok(latest, "archive.json.latest must name a listed day");
+  assert.equal(typeof latest.slug, "string");
+  assert.ok(latest.slug.length);
+  assert.equal(typeof latest.title, "string");
+  assert.ok(latest.title.length);
+  assert.equal(pack.slug, latest.slug);
+  assert.equal(pack.title, latest.title);
+  assert.ok(
+    html.includes(`<title>${esc(latest.title)} · Wonder Daily</title>`),
+    "today title matches the HTML-escaped archive latest title",
   );
   const footer = html.split('<footer class="daily-footer">')[1];
   const kid = html.split('<footer class="daily-footer">')[0];
