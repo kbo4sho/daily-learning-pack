@@ -6,14 +6,24 @@ const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 
 const MEMBERSHIP_HREF = "https://wonder-together.app/";
 
-test("today keeps the acorns pack and the quiet grown-up membership note", async () => {
+const escapeRegExp = (value) =>
+  String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+test("today keeps the archive latest pack and the quiet grown-up membership note", async () => {
   const html = await read("dist/today/index.html");
   const pack = JSON.parse(await read("dist/today/pack.json"));
-  assert.equal(pack.slug, "acorns");
-  assert.equal(pack.title, "Which end of an acorn grows first?");
+  const archive = JSON.parse(await read("dist/archive.json"));
+  const latest = archive.days.find((day) => day.slug === archive.latest);
+  assert.ok(latest, "archive.json.latest must name a listed day");
+  assert.equal(typeof latest.slug, "string");
+  assert.ok(latest.slug.length);
+  assert.equal(typeof latest.title, "string");
+  assert.ok(latest.title.length);
+  assert.equal(pack.slug, latest.slug);
+  assert.equal(pack.title, latest.title);
   assert.match(
     html,
-    /<title>Which end of an acorn grows first\? · Wonder Daily<\/title>/,
+    new RegExp(`<title>${escapeRegExp(latest.title)} · Wonder Daily</title>`),
   );
   const footer = html.split('<footer class="daily-footer">')[1];
   const kid = html.split('<footer class="daily-footer">')[0];
