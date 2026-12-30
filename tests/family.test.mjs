@@ -66,7 +66,15 @@ async function assertFamilySnapshot(manifest) {
     ),
   );
 
-  // The Little door can still describe the snapshot shipped with Main.
+  // A published Little tree keeps its family door. The snapshot may still
+  // name an earlier Little pack after a Little-only promotion.
+  if (little.today === null) {
+    await assert.rejects(
+      stat(resolve(root, "little/today/index.html")),
+      /ENOENT/,
+      "A published Little tree cannot drop the Little Wonderer door.",
+    );
+  }
   for (const door of [main, little]) {
     await assertReleaseLink(door.archiveHref);
     await assertReleaseLink(door.printHref);
@@ -144,7 +152,10 @@ test("family schema and links accept the last Main-published snapshot", async ()
 test("a Little-only promotion can leave the family snapshot pointing to an earlier pack", async () => {
   const manifest = await json("family/family.json");
   manifest.doors[1].today = null;
-  await assertFamilySnapshot(manifest);
+  await assert.rejects(
+    assertFamilySnapshot(manifest),
+    /cannot drop the Little Wonderer door/,
+  );
 
   const little = await json("little/archive.json");
   const earlier = little.days.find((day) => day.slug !== little.latest);

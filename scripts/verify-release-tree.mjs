@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { isDeepStrictEqual } from "node:util";
 import { html, parse } from "parse5";
 import { liveElements } from "../src/html.mjs";
+import { assertPublishedSurface } from "./published-surface.mjs";
 
 const requiredPdfs = ["kid-worksheets.pdf", "parent-answer-key.pdf"];
 
@@ -173,4 +174,6 @@ export async function verifyReleaseTree(root) {
     if (!(await read(todayPdf)).equals(await read(permanentPdf)))
       throw new Error(`${todayPdf} does not match ${permanentPdf}.`);
   }
+
+  await assertPublishedSurface(root);
 }
