@@ -1,13 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { esc } from "../src/html.mjs";
 
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 
 const MEMBERSHIP_HREF = "https://wonder-together.app/";
-
-const escapeRegExp = (value) =>
-  String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 test("today keeps the archive latest pack and the quiet grown-up membership note", async () => {
   const html = await read("dist/today/index.html");
@@ -21,9 +19,9 @@ test("today keeps the archive latest pack and the quiet grown-up membership note
   assert.ok(latest.title.length);
   assert.equal(pack.slug, latest.slug);
   assert.equal(pack.title, latest.title);
-  assert.match(
-    html,
-    new RegExp(`<title>${escapeRegExp(latest.title)} · Wonder Daily</title>`),
+  assert.ok(
+    html.includes(`<title>${esc(latest.title)} · Wonder Daily</title>`),
+    "today title matches the HTML-escaped archive latest title",
   );
   const footer = html.split('<footer class="daily-footer">')[1];
   const kid = html.split('<footer class="daily-footer">')[0];
