@@ -8,9 +8,9 @@
       "printHref": "./family/print/#big",
       "today": {
         "href": "./today/",
-        "topic": "viruses and host cells",
-        "why": "Comparing a free virus with a living cell helps your child explain why a virus needs a host cell and how it uses the cell's parts to copy itself.",
-        "date": "2026-12-30",
+        "topic": "animal tracks in snow",
+        "why": "Comparing tracks in snow helps your child use clues to tell which animal passed and how it moved.",
+        "date": "2026-12-31",
         "pdfs": [
           {
             "href": "./today/pdf/kid-worksheets.pdf",
@@ -21,12 +21,12 @@
             "label": "Print explainer"
           },
           {
-            "href": "./today/pdf/quiz-cards.pdf",
-            "label": "Quiz cards"
+            "href": "./today/pdf/lab-page.pdf",
+            "label": "Table-top lab"
           },
           {
-            "href": "./today/pdf/quiz-cards-key.pdf",
-            "label": "Grown-ups: quiz cards answer key"
+            "href": "./today/pdf/lab-page-key.pdf",
+            "label": "Grown-ups: table-top lab guide"
           }
         ]
       }

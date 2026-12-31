@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T05:12:06.412Z",
-  "latest": "viruses-and-host-cells",
+  "generatedAt": "2026-12-31T09:12:21.289Z",
+  "latest": "animal-tracks-in-snow",
   "todayEntry": "./today/",
   "days": [
+    {
+      "slug": "animal-tracks-in-snow",
+      "date": "2026-12-31",
+      "topic": "animal tracks in snow",
+      "title": "Who Walked by the Sled?",
+      "teaser": "Four prints beside the sled. Which feet landed first, and which way did their owner go?",
+      "href": "./days/animal-tracks-in-snow/",
+      "latest": true
+    },
     {
       "slug": "viruses-and-host-cells",
       "date": "2026-12-30",
@@ -11,7 +20,7 @@
       "title": "Why does a virus need a host cell?",
       "teaser": "A blue paper gem goes tick. Its twin makes no sound. What's missing inside?",
       "href": "./days/viruses-and-host-cells/",
-      "latest": true
+      "latest": false
     },
     {
       "slug": "acorns",

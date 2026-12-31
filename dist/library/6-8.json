@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "animal-tracks-in-snow",
+      "band": "6-8",
+      "topic": "animal tracks in snow",
+      "why": "Comparing tracks in snow helps your child use clues to tell which animal passed and how it moved.",
+      "skills": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "explain-with-words-and-pictures",
+        "multiply",
+        "divide"
+      ],
+      "date": "2026-12-31",
+      "format": "curiosity-day",
+      "status": "published",
+      "hidden": false
+    },
+    {
       "id": "viruses-and-host-cells",
       "band": "6-8",
       "topic": "viruses and host cells",
