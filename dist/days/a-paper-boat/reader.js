@@ -8,6 +8,7 @@ if (reader) {
   const next = reader.querySelector("[data-reader-next]");
   const nextLabel = next.querySelector("[data-reader-next-label]");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const continuous = reader.classList.contains("daily-panel");
   let index = 0;
   let pageTurn;
   let frame;
@@ -16,11 +17,30 @@ if (reader) {
     pageTurn?.cancel();
     cancelAnimationFrame(frame);
     const beat = beats[index];
-    if (beat.dataset.readerPose !== undefined)
+    if (beat?.dataset.readerPose !== undefined)
       drawWormPose(beat.querySelector("svg"), Number(beat.dataset.readerPose));
   }
 
+  function showContinuous(destination, focus = true) {
+    if (destination < 0 || destination >= beats.length) return;
+    index = destination;
+    beats.forEach((beat) => {
+      beat.hidden = false;
+    });
+    const beat = beats[index];
+    back.disabled = index === 0;
+    next.hidden = index === beats.length - 1;
+    if (nextLabel) nextLabel.textContent = "Next";
+    reader.querySelector("#reader-position").textContent =
+      `${index + 1} / ${beats.length}${index === beats.length - 1 ? " · The end" : ""}`;
+    settle();
+    if (!focus) return;
+    beat.querySelector("h3")?.focus({ preventScroll: true });
+    beat.scrollIntoView({ block: "start", behavior: "instant" });
+  }
+
   function showBeat(destination, focus = true) {
+    if (continuous) return showContinuous(destination, focus);
     if (destination < 0 || destination >= beats.length) return;
     settle();
     const previous = index;

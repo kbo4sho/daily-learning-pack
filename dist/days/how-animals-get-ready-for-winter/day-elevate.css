@@ -1,0 +1,431 @@
+/* Screen-only day-page elevation. Print documents do not load this file.
+   Rules stay inside @media screen so a stray link cannot restyle print. */
+@media screen {
+  @font-face {
+    font-family: Newsreader;
+    src: url("./fonts/newsreader-latin-400-italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  body[data-kind="curiosity"]:not(.print-document),
+  body[data-kind="curiosity-bean"]:not(.print-document) {
+    --paper: #f7f3eb;
+    --surface: #fffdf8;
+    --ink: #30271f;
+    --muted: #5c5146;
+    --line: #ddd2c2;
+    --sage: #efe6d6;
+    --gold: #a58a52;
+    --gold-deep: #705b31;
+    --font-story: Newsreader, Georgia, serif;
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .19 0 0 0 0 .15 0 0 0 0 .12 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+      var(--paper);
+    color: var(--ink);
+  }
+
+  body[data-kind="curiosity"]:not(.print-document) .daily-header,
+  body[data-kind="curiosity-bean"]:not(.print-document) .daily-header {
+    min-height: 72px;
+    gap: 18px;
+    border-bottom-color: var(--line);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .brand,
+  body[data-kind="curiosity-bean"]:not(.print-document) .brand {
+    font-family: var(--font-story);
+    color: var(--ink);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .daily-nav,
+  body[data-kind="curiosity-bean"]:not(.print-document) .daily-nav {
+    gap: 22px;
+    font-size: 1.05rem;
+    padding: 10px 0;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .daily-nav a,
+  body[data-kind="curiosity-bean"]:not(.print-document) .daily-nav a {
+    color: var(--ink);
+    min-height: 44px;
+    font-size: 1.05rem;
+  }
+  body[data-kind="curiosity"]:not(.print-document)
+    .daily-nav
+    a[aria-current="page"],
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .daily-nav
+    a[aria-current="page"] {
+    border-bottom-color: var(--gold);
+    color: var(--ink);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .archive-door,
+  body[data-kind="curiosity-bean"]:not(.print-document) .archive-door {
+    font: italic 400 1.05rem/1.2 var(--font-story);
+    color: var(--muted);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .print-menu summary,
+  body[data-kind="curiosity-bean"]:not(.print-document) .print-menu summary,
+  body[data-kind="curiosity"]:not(.print-document) .level-chip,
+  body[data-kind="curiosity-bean"]:not(.print-document) .level-chip {
+    font-size: 0.95rem;
+    min-height: 44px;
+  }
+
+  /* Opening art stays a framed print, not a full first screen. */
+  body[data-kind="curiosity"]:not(.print-document) .bl-title-plate,
+  body[data-kind="curiosity-bean"]:not(.print-document) .bl-title-plate {
+    max-width: min(720px, 100%);
+    margin: 0 auto 28px;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .bl-title-plate img,
+  body[data-kind="curiosity-bean"]:not(.print-document) .bl-title-plate img {
+    max-height: 38vh;
+    width: 100%;
+    object-fit: contain;
+    background: #efe6d6;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  body[data-kind="curiosity"]:not(.print-document) .theme-heading h1,
+  body[data-kind="curiosity-bean"]:not(.print-document) .theme-heading h1,
+  body[data-kind="curiosity"]:not(.print-document) .activity-heading h2,
+  body[data-kind="curiosity-bean"]:not(.print-document) .activity-heading h2,
+  body[data-kind="curiosity"]:not(.print-document) .reader-header h2,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reader-header h2 {
+    font-family: var(--font-story);
+    color: var(--ink);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .wonder-questions h2,
+  body[data-kind="curiosity-bean"]:not(.print-document) .wonder-questions h2 {
+    font-size: 1.7rem;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .question-link,
+  body[data-kind="curiosity-bean"]:not(.print-document) .question-link {
+    font-size: 1.28rem;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .question-number,
+  body[data-kind="curiosity-bean"]:not(.print-document) .question-number {
+    color: var(--gold-deep);
+    font: italic 400 1rem/1.4 var(--font-story);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .curiosity-plate figcaption,
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .curiosity-plate
+    figcaption {
+    font: italic 400 1.05rem/1.35 var(--font-story);
+    color: var(--muted);
+    margin-top: 12px;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .curiosity-plate img,
+  body[data-kind="curiosity-bean"]:not(.print-document) .curiosity-plate img {
+    mask-image: none;
+    -webkit-mask-image: none;
+    object-fit: contain;
+    background: #efe6d6;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .scene-note h3,
+  body[data-kind="curiosity-bean"]:not(.print-document) .scene-note h3 {
+    font-size: clamp(1.7rem, 2.4vw, 2.3rem);
+    max-width: none;
+  }
+  body[data-kind="curiosity"]:not(.print-document)
+    .scene-note
+    > p:not(.eyebrow),
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .scene-note
+    > p:not(.eyebrow) {
+    font-size: 1.12rem;
+    max-width: 62ch;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .question-scene,
+  body[data-kind="curiosity-bean"]:not(.print-document) .question-scene {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: clamp(24px, 4vw, 56px);
+    align-items: start;
+    padding: 28px 0;
+    border-top: 1px solid var(--line);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .question-scene:first-child,
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .question-scene:first-child {
+    border-top: 0;
+  }
+  body[data-kind="curiosity"]:not(.print-document)
+    .question-scene:nth-child(even),
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .question-scene:nth-child(even) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+  body[data-kind="curiosity"]:not(.print-document)
+    .question-scene:nth-child(even)
+    .curiosity-plate,
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .question-scene:nth-child(even)
+    .curiosity-plate {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .question-scene details,
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .question-scene
+    details {
+    margin-top: 12px;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .question-scene summary,
+  body[data-kind="curiosity-bean"]:not(.print-document) .question-scene summary,
+  body[data-kind="curiosity"]:not(.print-document) .math-task summary,
+  body[data-kind="curiosity-bean"]:not(.print-document) .math-task summary {
+    font-size: 1.05rem;
+    min-height: 44px;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .question-scene details p,
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .question-scene
+    details
+    p {
+    font: 400 1.28rem/1.45 var(--font-story);
+  }
+
+  /* Math: one framed problem at a time once the pager is ready. */
+  body[data-kind="curiosity"]:not(.print-document) .math-pages,
+  body[data-kind="curiosity-bean"]:not(.print-document) .math-pages {
+    padding: clamp(18px, 3vw, 36px);
+    border: 1px solid #c9bfa8;
+    outline: 1px solid #d9cdb1;
+    outline-offset: -8px;
+    background: var(--surface);
+  }
+  body.math-pager-ready .math-task:not(.is-current) {
+    display: none;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .math-task-prompt,
+  body[data-kind="curiosity-bean"]:not(.print-document) .math-task-prompt {
+    font: 400 clamp(1.35rem, 2vw, 1.8rem) / 1.25 var(--font-story);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .math-equation,
+  body[data-kind="curiosity-bean"]:not(.print-document) .math-equation {
+    font: 400 clamp(1.25rem, 1.8vw, 1.7rem) / 1.3 var(--font-story);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .math-turns,
+  body[data-kind="curiosity-bean"]:not(.print-document) .math-turns {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .math-turns button,
+  body[data-kind="curiosity-bean"]:not(.print-document) .math-turns button {
+    min-width: 48px;
+    min-height: 48px;
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+    font-size: 1.3rem;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .math-progress,
+  body[data-kind="curiosity-bean"]:not(.print-document) .math-progress {
+    font:
+      600 1rem/1.3 Inter,
+      sans-serif;
+    color: var(--muted);
+  }
+
+  /* Reading: continuous picture-and-passage rows. */
+  body[data-kind="curiosity"]:not(.print-document) .reader-beat,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reader-beat {
+    padding: 28px 0;
+    border-top: 1px solid var(--line);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .reader-copy,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reader-copy {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 28px;
+    align-items: center;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .reader-passage,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reader-passage {
+    font: 400 clamp(1.25rem, 1.8vw, 1.6rem) / 1.48 var(--font-story);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .reader-aside,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reader-aside {
+    font-size: 1.05rem;
+    border-left: 2px solid var(--gold);
+    padding-left: 14px;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .reading-vocabulary,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reading-vocabulary {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 18px;
+    margin: 28px 0;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .reading-vocabulary dt,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reading-vocabulary dt {
+    font: italic 400 1.2rem/1.3 var(--font-story);
+    color: var(--gold-deep);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .reading-check,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reading-check,
+  body[data-kind="curiosity"]:not(.print-document) .your-turn,
+  body[data-kind="curiosity-bean"]:not(.print-document) .your-turn {
+    margin: 22px 0;
+    font-size: 1.12rem;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .your-turn h3,
+  body[data-kind="curiosity-bean"]:not(.print-document) .your-turn h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .reader-controls,
+  body[data-kind="curiosity-bean"]:not(.print-document) .reader-controls {
+    font-size: 1rem;
+  }
+  body[data-kind="curiosity"]:not(.print-document) #reader-position,
+  body[data-kind="curiosity-bean"]:not(.print-document) #reader-position {
+    font-size: 1rem;
+  }
+
+  /* Writing: three scenes side by side on desktop, draft sheet below. */
+  body[data-kind="curiosity"]:not(.print-document) .writing-layout,
+  body[data-kind="curiosity-bean"]:not(.print-document) .writing-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .writing-scenes,
+  body[data-kind="curiosity-bean"]:not(.print-document) .writing-scenes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 24px;
+    align-items: start;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .writing-scenes > .scene-choices,
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .writing-scenes
+    > .scene-choices,
+  body[data-kind="curiosity"]:not(.print-document) .writing-scenes > p,
+  body[data-kind="curiosity-bean"]:not(.print-document) .writing-scenes > p {
+    grid-column: 1 / -1;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .writing-scene,
+  body[data-kind="curiosity-bean"]:not(.print-document) .writing-scene {
+    display: block;
+    margin-top: 0;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .writing-scene + .writing-scene,
+  body[data-kind="curiosity-bean"]:not(.print-document)
+    .writing-scene
+    + .writing-scene {
+    margin-top: 0;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .scene-choices,
+  body[data-kind="curiosity-bean"]:not(.print-document) .scene-choices {
+    font-size: 0.95rem;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .writing-desk,
+  body[data-kind="curiosity-bean"]:not(.print-document) .writing-desk {
+    max-width: 46rem;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .small-note,
+  body[data-kind="curiosity-bean"]:not(.print-document) .small-note {
+    font-size: 0.95rem;
+  }
+
+  /* Poem page */
+  body[data-kind="curiosity"]:not(.print-document) .daily-poem {
+    max-width: 68rem;
+    text-align: center;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .daily-poem .verso {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 36px;
+    align-items: center;
+    text-align: center;
+  }
+  body[data-kind="curiosity"]:not(.print-document) .daily-poem h1 {
+    font:
+      600 0.85rem/1.4 Inter,
+      sans-serif;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .daily-poem h2 {
+    font: 400 clamp(2rem, 3.4vw, 3.1rem) / 1.1 var(--font-story);
+  }
+  body[data-kind="curiosity"]:not(.print-document) .daily-poem .poem-lines {
+    font: 400 clamp(1.15rem, 1.7vw, 1.45rem) / 1.45 var(--font-story);
+  }
+
+  @media (max-width: 760px) {
+    body[data-kind="curiosity"]:not(.print-document) .daily-nav,
+    body[data-kind="curiosity-bean"]:not(.print-document) .daily-nav {
+      font-size: 0.95rem;
+      gap: 10px;
+    }
+    body[data-kind="curiosity"]:not(.print-document) .daily-nav a,
+    body[data-kind="curiosity-bean"]:not(.print-document) .daily-nav a {
+      font-size: 0.95rem;
+    }
+    body[data-kind="curiosity"]:not(.print-document) .question-scene,
+    body[data-kind="curiosity-bean"]:not(.print-document) .question-scene,
+    body[data-kind="curiosity"]:not(.print-document)
+      .question-scene:nth-child(even),
+    body[data-kind="curiosity-bean"]:not(.print-document)
+      .question-scene:nth-child(even) {
+      display: flex;
+      flex-direction: column;
+    }
+    body[data-kind="curiosity"]:not(.print-document)
+      .question-scene:nth-child(even)
+      .curiosity-plate,
+    body[data-kind="curiosity-bean"]:not(.print-document)
+      .question-scene:nth-child(even)
+      .curiosity-plate {
+      grid-column: auto;
+    }
+    body[data-kind="curiosity"]:not(.print-document) .reader-copy,
+    body[data-kind="curiosity-bean"]:not(.print-document) .reader-copy,
+    body[data-kind="curiosity"]:not(.print-document) .daily-poem .verso,
+    body[data-kind="curiosity-bean"]:not(.print-document) .daily-poem .verso {
+      display: block;
+    }
+    body[data-kind="curiosity"]:not(.print-document)
+      .family-reader
+      .curiosity-plate,
+    body[data-kind="curiosity-bean"]:not(.print-document)
+      .family-reader
+      .curiosity-plate {
+      width: 100%;
+      max-width: none;
+      margin-left: 0;
+      margin-right: 0;
+    }
+    body[data-kind="curiosity"]:not(.print-document) .bl-title-plate img,
+    body[data-kind="curiosity-bean"]:not(.print-document) .bl-title-plate img {
+      max-height: 32vh;
+    }
+    body[data-kind="curiosity"]:not(.print-document) .writing-scenes,
+    body[data-kind="curiosity-bean"]:not(.print-document) .writing-scenes {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    body[data-kind="curiosity"]:not(.print-document) .writing-desk,
+    body[data-kind="curiosity-bean"]:not(.print-document) .writing-desk {
+      max-width: none;
+    }
+  }
+
+  @media (min-width: 761px) {
+    body[data-kind="curiosity"]:not(.print-document) .scene-choices,
+    body[data-kind="curiosity-bean"]:not(.print-document) .scene-choices {
+      opacity: 0.72;
+    }
+  }
+}
