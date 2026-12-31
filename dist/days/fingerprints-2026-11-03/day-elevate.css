@@ -365,11 +365,15 @@
   @media (max-width: 760px) {
     body[data-kind="curiosity"]:not(.print-document) .daily-nav,
     body[data-kind="curiosity-bean"]:not(.print-document) .daily-nav {
+      display: flex;
+      flex-wrap: wrap;
       font-size: 0.95rem;
       gap: 10px;
     }
     body[data-kind="curiosity"]:not(.print-document) .daily-nav a,
     body[data-kind="curiosity-bean"]:not(.print-document) .daily-nav a {
+      flex-shrink: 0;
+      min-width: max-content;
       font-size: 0.95rem;
     }
     body[data-kind="curiosity"]:not(.print-document) .question-scene,
