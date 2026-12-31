@@ -73,7 +73,7 @@
       "original": "assets/animal-tracks-in-snow/01-wake.png",
       "foldSrc": "assets/animal-tracks-in-snow/01-wake-fold.jpg",
       "title": "Someone Got There First",
-      "alt": "Little Wonderer pauses with one boot lifted beside a red sled while Big Wonderer stands on the porch step. Repeated groups of two small and two long prints cross the snowy yard from the wooden gate toward the porch.",
+      "alt": "Little Wonderer stands and leans sideways near a red sled while Big Wonderer sits on the porch step. Two groups of four prints lie in the snow between the wooden gate and the porch.",
       "caption": "The sled hasn't moved, but someone has crossed its path. In each group, the two long prints lie closer to the porch than the two small ones."
     },
     {
@@ -100,7 +100,7 @@
       "original": "assets/animal-tracks-in-snow/04-notice.png",
       "foldSrc": "assets/animal-tracks-in-snow/04-notice-fold.jpg",
       "title": "Back Feet in Front",
-      "alt": "Close overhead study of rabbit tracks progressing upward across snow. Two staggered small front prints sit below two longer parallel hind prints. Fine arrows show the hind feet passing the front feet. Nearby details show crisp shallow prints, broken snow crust and softened melting rims.",
+      "alt": "Close overhead view of one group of four rabbit prints in snow. Two staggered small front prints sit below two longer parallel hind prints. A small crack runs through the snow beside the upper-left print.",
       "caption": "The small front feet touch down first. The big hind feet swing past and land ahead. A thin crust may crack around a foot, and melting can round a once-sharp edge."
     },
     {
@@ -109,7 +109,7 @@
       "original": "assets/animal-tracks-in-snow/05-return.png",
       "foldSrc": "assets/animal-tracks-in-snow/05-return-fold.jpg",
       "title": "Turn the Twig Around",
-      "alt": "Little Wonderer kneels beside the red sled and turns a pine-twig arrow toward the porch. Big Wonderer holds two mittens near a separate patch of snow where two bootprints lie ahead of two smaller mitten prints. The original animal tracks remain untouched.",
+      "alt": "Near the red sled, Big Wonderer crouches and Little Wonderer sits, both looking toward the snow. Two groups of rabbit prints lie in front of them. Closer to the porch, two bootprints sit ahead of two smaller mitten prints.",
       "caption": "Two mittens and two boots help test the landing order. In every clear group beside the sled, the longer prints are on the porch side."
     },
     {
@@ -118,7 +118,7 @@
       "original": "assets/animal-tracks-in-snow/06-keep.png",
       "foldSrc": "assets/animal-tracks-in-snow/06-keep-fold.jpg",
       "title": "The Long Way Around",
-      "alt": "Big Wonderer and Little Wonderer share the red sled beside the porch, shoulders touching. Curved sled runners have gone around a preserved chain of rabbit tracks leading from the gate toward a low bush by the steps. A twig arrow points toward the bush.",
+      "alt": "Big Wonderer and Little Wonderer sit together on the red sled near the porch. Curved sled tracks go around three groups of rabbit prints leading toward a low bush by the steps.",
       "caption": "The sled makes a wide turn around the little visitor's trail. The prints lead from the gate toward the bush beside the porch, one bound at a time."
     }
   ],
@@ -243,6 +243,7 @@
   },
   "math": {
     "title": "Count the Snowy Trails",
+    "answerKeyIntro": "Math answers. Use equal rows to count a whole collection, or share it into equal groups; welcome a drawing or a spoken explanation.",
     "plate": "notice",
     "intro": "Each dot stands for one thing from the snowy yard. Use equal rows to count a whole collection or find how many belong in each row.",
     "measurements": [
