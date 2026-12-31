@@ -145,7 +145,7 @@
         "passage": "Before breakfast, Little Wonderer raced outside to make the first sled trail. One boot stopped in midair. Somebody had beaten the sled! Four tracks dented the smooth snow beside its red runners. Beyond them sat four more. Big Wonderer leaned over the step. “Who came by?” The little one had another question. “Were they coming here or going away?”",
         "foldable": {
           "heading": "Too late!",
-          "body": "At dawn Little Wonderer rushed out to make the first tracks. Too late! Who passed the sled in fours, and which way?"
+          "body": "At dawn Little Wonderer rushed out to make the first tracks. Too late! Who left groups of four beside the sled, and which way did they go?"
         },
         "prompt": "What repeats beside the sled, and what would you like to know about it?"
       },
@@ -516,9 +516,18 @@
   ],
   "parentGuidance": "Let your child commit to a direction before revealing the rabbit's landing order. Use two fingers or mittens to model the front feet and a second pair to model the hind feet. Compare several groups before deciding. A trail can suggest an animal without proving its identity. Snow depth, wind, crust and melting can alter prints. If you explore outdoors, observe from a safe path and leave animals and their shelters undisturbed. All practice counts are invented.",
   "sources": [
-    "Mammal Tracks & Sign — A Guide to North American Species, Stackpole Books.",
-    "Animal Tracks of the Midwest, Adventure Publications.",
-    "Tracking & the Art of Seeing — How to Read Animal Tracks & Sign, Collins."
+    {
+      "label": "Wilderness College · Hare and Rabbit Tracks & Sign",
+      "url": "https://www.wildernesscollege.com/rabbit-tracks.html"
+    },
+    {
+      "label": "Biology Insights · Identifying Rabbit Tracks: Prints, Patterns, and Lookalikes",
+      "url": "https://biologyinsights.com/identifying-rabbit-tracks-prints-patterns-and-lookalikes/"
+    },
+    {
+      "label": "Pajarito Environmental Education Center · Track Guide",
+      "url": "https://peecnature.org/learn/nature-guides/track-guide/?search=rabbit"
+    }
   ],
   "quiz": {
     "title": "Quick check",
@@ -661,7 +670,7 @@
             "equation": "15 − 6 =",
             "hint": "Take 6 twigs from 15.",
             "answer": 9,
-            "worked": "15 − 6 = 9 twigs — that gives the total snow prints."
+            "worked": "15 − 6 = 9 twigs left."
           },
           {
             "plate": "change",
@@ -697,7 +706,7 @@
             "equation": "20 − 7 =",
             "hint": "Count back 7 from 20.",
             "answer": 13,
-            "worked": "20 − 7 = 13 pinecones — that gives the total snow prints."
+            "worked": "20 − 7 = 13 pinecones left."
           },
           {
             "plate": "wake",
@@ -715,7 +724,7 @@
             "equation": "14 − 5 =",
             "hint": "Hide 5 of 14 dots.",
             "answer": 9,
-            "worked": "14 − 5 = 9 hoofprints — that gives the total snow prints."
+            "worked": "14 − 5 = 9 hoofprints left."
           },
           {
             "plate": "change",
@@ -876,7 +885,7 @@
           },
           {
             "plate": "reach",
-            "prompt": "Big Wonderer draws 38 animal prints. Of these, 19 are deer hoofprints. How many are paw prints?",
+            "prompt": "Big Wonderer draws 38 animal prints. Of these, 19 are deer hoofprints. The rest are paw prints. How many are paw prints?",
             "expression": "38 − 19",
             "equation": "38 − 19 =",
             "hint": "Subtract 20 and add 1 back.",
@@ -1297,7 +1306,7 @@
       {
         "title": "Find the next group of four",
         "steps": [
-          "Draw four prints close together on white paper. Leave a wide gap in the snow, then copy the group.",
+          "Draw four prints close together on white paper. Leave a wide gap on the paper, then copy the group.",
           "Tap each print in the first group. Lift your finger over the gap and tap the matching prints in the same order."
         ]
       },
@@ -1318,7 +1327,7 @@
       {
         "title": "Which way did the rabbit hop?",
         "steps": [
-          "Flatten the dough into fresh snow. Press two fingertips down, one behind the other, to make small front prints.",
+          "Flatten the dough into a smooth patch. Press two fingertips down, one behind the other, to make small front prints.",
           "Swing two fingers of your other hand past the small prints. Press them flat side by side to leave long hind prints. Point from the small prints toward the long pair to show which way the rabbit hopped."
         ]
       }
