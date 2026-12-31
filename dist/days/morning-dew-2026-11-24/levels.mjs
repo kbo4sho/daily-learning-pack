@@ -113,6 +113,75 @@ export function resolveLevel(pack, wanted) {
     Math.abs(l - wanted) < Math.abs(best - wanted) ? l : best,
   );
 }
+// Kid-facing math copy stays plain: hedge sentences are dropped (the grown-ups
+// note covers them) and the word "pretend" goes. Pack data is unchanged.
+const MATH_HEDGE =
+  /\b(?:invented|made-up|not a (?:ruler|timer|scale)|not measurements|nature does not|real [a-z ]+ do not|do(?:es)? not predict|real growth varies)\b|^would every real\b|^no\.$/i;
+export function kidMathCopy(text = "") {
+  const sentences = String(text).match(/[^.?!]+[.?!]+["”’]?|[^.?!]+$/g) || [];
+  return plainMathWords(
+    sentences
+      .map((sentence) => sentence.trim())
+      .filter((sentence) => sentence && !MATH_HEDGE.test(sentence))
+      .join(" "),
+  );
+}
+export function plainMathWords(text = "") {
+  return String(text)
+    .replace(/\b([Aa]) pretend (?=[aeiouAEIOU])/g, "$1n ")
+    .replace(/\bpretend\s+/gi, "")
+    .replace(/(^|·\s*)([a-z])/g, (m, lead, c) => lead + c.toUpperCase());
+}
+
+// Base templates whose Level 3 math is already add/subtract. Other templates
+// keep story headings that would not match the arithmetic at Levels 1, 2, 4, 5.
+const ADD_SUBTRACT_TEMPLATES = new Set(["number-crunch", "story-problems"]);
+export function isAddSubtractMathFamily(pack) {
+  return ADD_SUBTRACT_TEMPLATES.has(pack?.mathTemplate);
+}
+
+export const ADD_SUBTRACT_MATH_COPY = Object.freeze({
+  title: "Adding and subtracting",
+  intro:
+    "Read each question, then add or subtract. Write the answer under the problem.",
+  extension:
+    "Make one more problem of your own and tell how you found the answer.",
+});
+export const FOUR_OPS_MATH_COPY = Object.freeze({
+  title: "Adding, subtracting, multiplying and dividing",
+  intro:
+    "Read each question, then add, subtract, multiply or divide. Write the answer under the problem.",
+  extension:
+    "Make one more problem of your own and tell which operation you used.",
+});
+
+/**
+ * Math heading, intro and extension for one level. Level 3 and add/subtract
+ * bases keep the pack copy. Other bases use fixed family copy for the
+ * operations that level actually asks.
+ */
+export function levelMathCopy(pack, level) {
+  const math = pack?.math || {};
+  const base = {
+    title: math.title,
+    intro: math.intro,
+    extension: math.extension,
+  };
+  const shown = clampLevel(level);
+  if (shown === DEFAULT_LEVEL || isAddSubtractMathFamily(pack)) return base;
+  return shown <= 2 ? ADD_SUBTRACT_MATH_COPY : FOUR_OPS_MATH_COPY;
+}
+
+/** Kid-facing math heading copy as the day page shows it. */
+export function shownLevelMathCopy(pack, level) {
+  const copy = levelMathCopy(pack, level);
+  return {
+    title: plainMathWords(copy.title),
+    intro: kidMathCopy(copy.intro),
+    extension: kidMathCopy(copy.extension),
+  };
+}
+
 /** Reading + math for one level, keeping the base story spine (ids, plates, titles, questions). */
 export function levelContent(pack, level) {
   const variant =

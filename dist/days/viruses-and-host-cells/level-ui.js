@@ -11,6 +11,7 @@ import {
   gateQuestion,
   levelContent,
   localDay,
+  shownLevelMathCopy,
   nudgeLevel,
   parseLevelState,
   resolveLevel,
@@ -61,6 +62,13 @@ function apply() {
     const diagram = $(".math-diagram", el);
     if (diagram) diagram.hidden = shown !== 3;
   });
+  const mathCopy = shownLevelMathCopy(pack, shown);
+  const mathTitle = $("[data-level-math-title]");
+  if (mathTitle) mathTitle.textContent = mathCopy.title;
+  const mathIntro = $("[data-level-math-intro]");
+  if (mathIntro) mathIntro.textContent = mathCopy.intro;
+  const mathExtension = $("[data-level-math-extension]");
+  if (mathExtension) mathExtension.textContent = mathCopy.extension;
   $$("[data-level-current]").forEach((el) => (el.textContent = String(shown)));
   const chip = $("[data-level-open]");
   if (chip)
