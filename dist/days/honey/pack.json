@@ -148,7 +148,7 @@
     "coverText": "The pancake has eyes. Its mouth is still up on a spoon.",
     "parentNote": "Read aloud or take turns. Pause at the saucer to plan the last move.",
     "foldableShape": "story",
-    "foldableTitle": "One Tough Pancake",
+    "foldableTitle": "A Spoonful of Smile",
     "beats": [
       {
         "id": "wake",
@@ -156,8 +156,8 @@
         "title": "Two eyes",
         "prompt": "What is missing from the pancake face?",
         "foldable": {
-          "heading": "A tough crowd",
-          "body": "At breakfast Little Wonderer told a joke about a flying flapjack. The pancake stared back. It needed a grin. But the honey would not budge."
+          "heading": "Two Eyes, No Grin",
+          "body": "At breakfast, Little Wonderer tipped a spoon to draw a honey smile on a pancake. Two blueberry eyes stared up. Not a drip!"
         },
         "passage": "At breakfast Little Wonderer made a pancake that could stare but could not smile. Two blueberry eyes were easy. The trouble was the mouth. The little cook tipped a spoon of cold honey to draw a grin, but the whole smile stayed on the spoon."
       },
@@ -167,8 +167,8 @@
         "title": "Off in a flash",
         "prompt": "What did the water test tell them about the spoon?",
         "foldable": {
-          "heading": "A sick spoon?",
-          "body": "“Maybe my spoon forgot how to pour.” Big Wonderer washed it and tried water. Plip! “Your spoon seems quite well.”"
+          "heading": "The Spoon Test",
+          "body": "Was it the spoon? Big Wonderer rinsed it and scooped up water. Little Wonderer tipped it. Plink! The water hit the saucer."
         },
         "passage": "Maybe something on the spoon was holding the honey back. So Big Wonderer washed it clean and filled it with water. They tipped it over a saucer. Plink! Water hit the dish before either of them could say the word pancake."
       },
@@ -178,8 +178,8 @@
         "title": "Still hanging",
         "prompt": "How does cold honey move compared with water?",
         "foldable": {
-          "heading": "Cold feet",
-          "body": "The little one tried honey again. A golden toe poked over the edge. “Cold feet! That jar just came out of the fridge.”"
+          "heading": "The Slow Stretch",
+          "body": "On the dry spoon, cold honey crept. Sugar molecules tug on each other, so layers resist sliding past one another. That’s high viscosity."
         },
         "passage": "But on the dry spoon, cold honey still crept along like a sleepy snail. Honey is packed with tiny bits of sugar called molecules. They bump and tug as they move. Layers of honey can barely slide past each other. That resistance to flow is called viscosity."
       },
@@ -189,8 +189,8 @@
         "title": "A bath for the jar",
         "prompt": "Why leave the lid on the jar?",
         "foldable": {
-          "heading": "Toes in",
-          "body": "Together they drew a little warm bath. In went the jar with its lid screwed tight. “How are those toes now?”"
+          "heading": "A Cozy Dip",
+          "body": "Brr! Little Wonderer felt the icy jar. What if they warmed it? Together they screwed the lid tight and stood the jar in warm water."
         },
         "passage": "The little cook touched the jar and felt a shiver all the way to the elbow. Could the cold be part of the trouble? They fastened the lid and stood the jar in warm water. That way they could warm the honey without mixing in a drop."
       },
@@ -200,8 +200,8 @@
         "title": "A pile of loops",
         "prompt": "Why does the honey pile up in one spot?",
         "foldable": {
-          "heading": "Round and round",
-          "body": "A golden curl landed in the saucer. Another sat on its lap. “Oh! I had better move or we will get a nose!”"
+          "heading": "Golden Curls",
+          "body": "Warmer molecules jiggled faster and slipped free of tiny tugs. Honey hit the saucer faster than it could spread, piling up in golden loops."
         },
         "passage": "Warmth made the molecules jiggle faster and slip free of those little tugs more easily. Now honey ran off the spoon in a golden rope. It landed on the saucer faster than it could spread, so it curled into loops. A fine nose, perhaps. But a smile?"
       },
@@ -211,8 +211,8 @@
         "title": "From cheek to cheek",
         "prompt": "How did they turn the curl into a smile?",
         "foldable": {
-          "heading": "The last laugh",
-          "body": "The little one swept the spoon in a swoop. The big one chuckled. A warm thread of honey had the pancake laughing too."
+          "heading": "A Smile at Last",
+          "body": "Little Wonderer swept the spoon low under the eyes. A grin! Big Wonderer grinned back. Warming honey lowers its viscosity, so it flows faster."
         },
         "passage": "This time the little one kept the spoon low and swept it from cheek to cheek. The honey followed in a long sweet curve under the blueberry eyes. Across the table, the big one grinned right back. Warm honey flows faster because its molecules slip past each other more easily."
       }

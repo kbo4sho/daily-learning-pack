@@ -163,7 +163,7 @@
     "coverText": "Follow the heat until you find a straight push. Then follow the push around a bend.",
     "parentNote": "Use a finger for the straight stroke and another for the circle. Welcome pointing, speech and dictation.",
     "foldableShape": "story",
-    "foldableTitle": "No Words, Just Wheels",
+    "foldableTitle": "Why Won’t It Spin?",
     "beats": [
       {
         "id": "wake",
@@ -172,8 +172,8 @@
         "passage": "At the roundhouse, Little Wonderer points a mitten toward a lump of coal. Big Wonderer crouches beside the bench. Somewhere between this black lump and the wheels of the locomotive, a straight push becomes a turn. Where could that happen?",
         "prompt": "Where would you look for a straight push?",
         "foldable": {
-          "heading": "No words allowed",
-          "body": "That morning at the roundhouse, Little Wonderer had a game for Big Wonderer. Guess the machine! Only the guesser could talk."
+          "heading": "Watch it go!",
+          "body": "“Watch my wheel spin, Big Wonderer!” At the roundhouse that morning, Little Wonderer pushed the paper slider. The wheel didn’t move."
         }
       },
       {
@@ -183,8 +183,8 @@
         "passage": "The fireman shovels coal onto a grate inside the firebox. Air slips up through the grate to feed the fire. Hot gases rush down tubes through a tank called the boiler. Water around the tubes takes in heat through the metal walls and starts to boil.",
         "prompt": "What flows inside the boiler tubes?",
         "foldable": {
-          "heading": "A scoop of trouble",
-          "body": "The little one dug an invisible shovel into a heap and tossed a load over one shoulder. A gardener? Oh dear."
+          "heading": "Where pushes start",
+          "body": "Big Wonderer knelt close. “Let’s trace the engine’s push.” Hot gases from the coal fire raced through boiler tubes, boiling the water around them."
         }
       },
       {
@@ -194,8 +194,8 @@
         "passage": "Water takes up far more room as steam than as liquid. Trapped in the boiler, steam presses hard in every direction. The driver opens the throttle to let steam reach the cylinder. A sliding valve sends it to one face of the piston, then the other. Even the trip back gets a push.",
         "prompt": "What sends steam to the other face?",
         "foldable": {
-          "heading": "A second guess",
-          "body": "Arms tucked in, one elbow went out and came back in. The big one gave it some thought. A very small saw?"
+          "heading": "Back and forth",
+          "body": "A valve let steam into one end of the cylinder, then the other. Steam pressure drove the piston back and forth. “Still straight!”"
         }
       },
       {
@@ -205,8 +205,8 @@
         "passage": "The piston rod slides a block called a crosshead along guides. A longer bar, the connecting rod, can swing at both ends. It joins the crosshead to a crank pin set away from the axle. As one end slides straight, the pin at the other end circles the axle. A coupling rod links the driving wheels so they turn in step.",
         "prompt": "Which end of the bar goes in a circle?",
         "foldable": {
-          "heading": "Around the bend",
-          "body": "One fist slid out again. This time the other hand followed a wide circle, as if the two hands had a secret between them."
+          "heading": "There’s the turn!",
+          "body": "One end of a rod slid with the crosshead. The other pushed the crank pin around the axle. A coupling rod turned the next wheel."
         }
       },
       {
@@ -216,8 +216,8 @@
         "passage": "The paper wheel from the lab can get stuck in a surprising spot. Turn until the rim pin is between the slider and the center pin. Push the slider. The push aims straight through the axle, with no twist to start the turn. This spot is called dead center. Give the rim a nudge and try the slider again.",
         "prompt": "When does a push give the wheel no twist?",
         "foldable": {
-          "heading": "One more clue",
-          "body": "At the worktable the little one gave the card slider a shove. The paper wheel spun. The big one sat up very straight."
+          "heading": "Dead center",
+          "body": "“My push points right at the axle. No twist!” Little Wonderer nudged the paper rim and pushed the slider again. The wheel spun!"
         }
       },
       {
@@ -227,8 +227,8 @@
         "passage": "A locomotive with two cylinders has a helper on its far side. Its two crank pins sit a quarter turn apart. If one side stops at dead center, the other can still give a turning push. Each time used steam blasts up the chimney, it makes a chuff and draws fresh air through the fire.",
         "prompt": "Why can the far side help at a stop?",
         "foldable": {
-          "heading": "Ticket, please",
-          "body": "Chuff! The guesser had become a whole locomotive. One small ticket, one long bench, and two friends on the loudest quiet ride in town."
+          "heading": "Chuff, chuff!",
+          "body": "Little Wonderer squeezed Big Wonderer’s hand. “With crank pins a quarter turn apart, one side can turn the wheels when the other can’t!”"
         }
       }
     ],

@@ -147,7 +147,7 @@
     "coverText": "Two ice bells on the breakfast table. One has to go quiet, and both have to stay put.",
     "parentNote": "Read for about 15 minutes. Pause after the second pair of clinks to invite a prediction.",
     "foldableShape": "story",
-    "foldableTitle": "One Quiet Bell",
+    "foldableTitle": "One Last Clink",
     "beats": [
       {
         "id": "wake",
@@ -155,8 +155,8 @@
         "title": "Two bells",
         "passage": "At breakfast Little Wonderer played two ice cubes like bells with a teaspoon. Clink, clink! But the song needed just one note at the end. Could the little musician silence a bell without taking either cube off its clear glass saucer?",
         "foldable": {
-          "heading": "Kitchen concert",
-          "body": "At breakfast Little Wonderer played two ice bells for Big Wonderer. Clink, clink! \"Bet I can hush one without moving it.\""
+          "heading": "Two Ice Bells",
+          "body": "At breakfast Little Wonderer tapped two ice cubes with a spoon. Clink, clink! Could the song end on one note with both cubes on the saucer?"
         },
         "prompt": "What has to stay on the table for the trick to count?"
       },
@@ -166,8 +166,8 @@
         "title": "A pinch of quiet",
         "passage": "Big Wonderer moved the steaming tea out of reach. Could anything cold do the trick? The little one remembered white grains scattered on an icy sidewalk. A pinch of salt fell on the left cube, leaving its twin plain.",
         "foldable": {
-          "heading": "No hot tea",
-          "body": "\"No hot tea!\" The big one slid the pot away. The little musician scooped up salt instead. Down it snowed on the left bell."
+          "heading": "A Sidewalk Clue",
+          "body": "Big Wonderer slid the hot tea away. Little Wonderer remembered salt on the icy sidewalk and sprinkled a pinch on the left cube."
         },
         "prompt": "Why leave the right cube alone?"
       },
@@ -177,8 +177,8 @@
         "title": "Both still ring",
         "passage": "The grains dissolved in a thin film of water on the ice. Each broke into particles too small to see. But when the spoon tapped the cubes, two bright clinks rang out again. Only a few wet pits showed where the grains had been.",
         "foldable": {
-          "heading": "A bad trick",
-          "body": "The white specks shrank away. The spoon tried each bell. Clink, clink! The little one hid the spoon under the table."
+          "heading": "Still Two!",
+          "body": "In a thin film of water on the ice, the salt dissolved into tiny particles. Little Wonderer spotted little pits and tapped again. Clink, clink!"
         },
         "prompt": "What changed even though the sounds stayed the same?"
       },
@@ -188,8 +188,8 @@
         "title": "A crooked roof",
         "passage": "From table height the pits looked like a sinking valley. In ice, tiny water molecules lock into a pattern called a crystal lattice. The salt particles made it harder for loose molecules to lock back in. So the valley grew while the plain cube slowly rounded at the corners.",
         "foldable": {
-          "heading": "Wait a bit",
-          "body": "\"Look across the tops,\" whispered the big one. A tiny valley split the left bell. Slowly the spoon came back up."
+          "heading": "A Valley Grows",
+          "body": "They crouched low. The pits grew! Salt particles made it harder for water molecules to lock back into the ice’s pattern, called a lattice."
         },
         "prompt": "How could you tell which cube was losing ice faster?"
       },
@@ -199,8 +199,8 @@
         "title": "One last test",
         "passage": "At last the spoon swept through the left pool without touching glass. Swish! The salted cube had melted first. Across the table a sliver of plain ice caught the winter light. The little musician lifted the spoon for the final note.",
         "foldable": {
-          "heading": "A soft swish",
-          "body": "At last the little one dipped the spoon into the left puddle. Swish. No bell! They leaned close for the other sound."
+          "heading": "Swish!",
+          "body": "The spoon skimmed a puddle. The salted cube had melted first! Little Wonderer raised the spoon over one sparkling sliver of plain ice."
         },
         "prompt": "Why keep the spoon clear of the glass?"
       },
@@ -210,8 +210,8 @@
         "title": "The solo",
         "passage": "One clear clink rang out, and both musicians bowed to the last bell. Outside, salt helped loosen ice on the sidewalk by the same trick. Salt lowers the freezing point, so water can stay liquid even below 0 C (32 F).",
         "foldable": {
-          "heading": "Just one",
-          "body": "Clink! They bowed to the last little bell on the right. \"Salt helped my left bell melt first!\""
+          "heading": "The Last Note",
+          "body": "Clink! Little Wonderer and Big Wonderer grinned and bowed. Salt lowers water’s freezing point, so salty water can stay liquid below 0°C (32°F)."
         },
         "prompt": "What would you tell someone who missed the trick?"
       }

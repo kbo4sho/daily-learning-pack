@@ -159,7 +159,7 @@
     "coverText": "The rain at the window is almost over. The rain in the kitchen is about to begin.",
     "parentNote": "Pause over the dry spoon. Invite a prediction about which end to cover and why.",
     "foldableShape": "story",
-    "foldableTitle": "A Shower for a Spoon",
+    "foldableTitle": "Rain for My Spoon",
     "beats": [
       {
         "id": "wake",
@@ -167,8 +167,8 @@
         "title": "Uphill rain",
         "passage": "At lunch, rain raced down the kitchen window. But inside the striped straw, water ran uphill! Little Wonderer took a cool sip and listened to the last drops tap the sill. Could the straw carry some rain over to the silver spoon?",
         "foldable": {
-          "heading": "No rain here",
-          "body": "At lunch the window got a shower. The spoon got nothing. “Poor spoon,” said Little Wonderer. “I’ll bring you some rain.”"
+          "heading": "Rain Goes Up?",
+          "body": "At lunch, rain slid down the kitchen window. Little Wonderer sipped. Water went UP the straw! “Can I make it rain on my spoon?”"
         },
         "prompt": "Which way did water move in each place?"
       },
@@ -178,8 +178,8 @@
         "title": "Over the rim",
         "passage": "“Watch the water line,” said Big Wonderer. At rest, the water stood about as high inside the straw as outside. Another sip sent a thin column of water racing past the rim. What could push a whole column of water that high?",
         "foldable": {
-          "heading": "A way up",
-          "body": "“You’ll need a cloud,” said Big Wonderer. The little one took a sip. A silver streak shot skyward. “How about a striped one?”"
+          "heading": "Up Past the Rim",
+          "body": "Big Wonderer leaned close. Inside and outside the straw, the water was level. At the next sip, a thin column rose past the rim."
         },
         "prompt": "What changed when the little one took a sip?"
       },
@@ -189,8 +189,8 @@
         "title": "A leaky cloud",
         "passage": "The little one stopped sipping and lifted the straw by its sides. A wet rattle, a splash, and the whole load fell back into the glass. Air had slipped in at the top as water fell out below. The spoon was still dry.",
         "foldable": {
-          "heading": "Wrong address",
-          "body": "Up came the straw. Down came a shower, right where it had started. “You’ve watered the water,” the big one observed."
+          "heading": "One Dry Spoon",
+          "body": "Little Wonderer lifted the straw by its sides. Air slipped in at the top and water spilled out below. Splash! The spoon stayed dry."
         },
         "prompt": "How did air get into the empty space?"
       },
@@ -200,8 +200,8 @@
         "title": "The open bottom",
         "passage": "What if the top stayed shut? The little one dipped the straw again, covered the top with a mitten and lifted. As the water slipped down a bit, the trapped air above it spread out. Its pressure dropped. Outside air pushed up from below and held the water in place.",
         "foldable": {
-          "heading": "A traveling cloud",
-          "body": "“Wait. I’ll put a lid on my cloud.” One mitten capped the straw before takeoff. The rain rode all the way to the spoon."
+          "heading": "Back in the Glass",
+          "body": "Little Wonderer sealed the top with a mitten and lifted. The trapped air spread out. Its pressure fell. Air below pushed up and held the water!"
         },
         "prompt": "What kept the water up with the bottom wide open?"
       },
@@ -211,8 +211,8 @@
         "title": "A patch of rain",
         "passage": "Over the spoon, the little one lifted the mitten. Air rushed in. The pressure at both ends evened out. Gravity pulled the water down. The first drop stretched like a tiny pear before it broke free. Plink!",
         "foldable": {
-          "heading": "Right on cue",
-          "body": "The big one bent close. “Any chance of rain?” The little one uncovered the straw. A fat drop dived for the spoon."
+          "heading": "Here Comes the Rain",
+          "body": "Over the spoon, off came the mitten! Air rushed in, pressure evened out, and gravity pulled a fat drop down. Plink!"
         },
         "prompt": "Why could the water fall as soon as the top opened?"
       },
@@ -222,8 +222,8 @@
         "title": "A spoonful of sky",
         "passage": "The last tap on the window faded. They leaned close and found a scrap of blue sky in the spoon. Now the little one understood that first sip. Sucking drew out air and lowered the pressure inside the straw. “Air pressing down on my drink pushes it up my straw!”",
         "foldable": {
-          "heading": "The forecast",
-          "body": "Plink! They tucked their heads together over a spoonful of sky. “For rain on a sunny day, lift the lid on a striped cloud.”"
+          "heading": "A Spoonful of Sky",
+          "body": "They grinned at the sky in the spoon. “When I suck air out of my straw, pressure drops inside and air pressing on the water’s surface pushes it up!”"
         },
         "prompt": "Where does outside air press during a sip?"
       }

@@ -167,7 +167,7 @@
     "coverText": "A short hoot. A long hoot. Follow the quietest owl in the yard.",
     "parentNote": "Invite a soft owl call, then follow its pattern from one radio to the other. Pointing, speech and dictation all count.",
     "foldableShape": "story",
-    "foldableTitle": "Knock, Knock. Over!",
+    "foldableTitle": "Hoot Back!",
     "beats": [
       {
         "id": "wake",
@@ -176,8 +176,8 @@
         "passage": "Beside the tent, Little Wonderer tries an owl call. One short hoot, a pause, then a long one. Can Big Wonderer hear that pattern from the porch even if the call is very soft? Each friend takes a walkie talkie.",
         "prompt": "What would count as a perfect copy of the call?",
         "foldable": {
-          "heading": "A long knock",
-          "body": "At dusk, Little Wonderer wanted to make Big Wonderer laugh all the way across the yard. A knock-knock joke by radio might do it."
+          "heading": "Too Soft!",
+          "body": "At dusk, Little Wonderer hooted by the tent, hoping Big Wonderer would hoot back from the porch. Too soft! Could a walkie talkie help?"
         }
       },
       {
@@ -187,8 +187,8 @@
         "passage": "The little one holds down the talk button and hoots softly. Sound waves in the air wiggle a thin part inside the microphone. The microphone turns those wiggles into a changing electric signal. It has a short burst, a pause and a longer burst.",
         "prompt": "How does the signal show the gap between hoots?",
         "foldable": {
-          "heading": "Two stations",
-          "body": "Off went the big one to the porch. The little one nestled into the blanket, pressed the radio button and called, \"Knock, knock. Over!\""
+          "heading": "A Tiny Shake",
+          "body": "Little Wonderer held the talk button down. Hoo! A pause. Hoooo! The hoots shook a thin part inside the microphone, making an electric signal."
         }
       },
       {
@@ -198,8 +198,8 @@
         "passage": "Inside this walkie talkie, the transmitter makes a steady wave called a carrier. The voice signal nudges its rhythm a little faster and slower. The antenna sends out an invisible radio wave with those changes. It crosses the yard at the speed of light.",
         "prompt": "What carries the pattern across the yard?",
         "foldable": {
-          "heading": "Anybody home?",
-          "body": "No answer. Still squeezing the button, the little one tried two louder knocks. Then a whole woodpeckerful."
+          "heading": "Across the Yard",
+          "body": "The signal made a steady wave called the carrier wiggle faster and slower. Even in the pause, the antenna kept sending radio waves."
         }
       },
       {
@@ -209,8 +209,8 @@
         "passage": "The porch antenna picks up a tiny part of the wave. Lots of radio waves can reach it at once. The receiver inside selects a narrow range of frequencies, or rates of vibration. Both friends chose the same channel, so the receiver knows where to listen.",
         "prompt": "Why did the friends choose the same channel?",
         "foldable": {
-          "heading": "A small mutter",
-          "body": "On the porch, the big one heard every last peck. Then the radio carried a tiny mutter. \"Oh! My thumb!\""
+          "heading": "Which Wave?",
+          "body": "Many waves reached the porch antenna. Both walkie talkies were on the same channel, so the receiver could pick out the right wave."
         }
       },
       {
@@ -220,8 +220,8 @@
         "passage": "The receiver follows the changes in the wave to get the voice signal back. With power from the battery, the radio makes that signal strong enough to move a little speaker. The speaker pushes and pulls the air. A short hoot and a long one sound on the porch!",
         "prompt": "Where does the air start moving to make the new hoots?",
         "foldable": {
-          "heading": "At last",
-          "body": "The little one let go of the button. Back came a voice. \"Who's there? Over.\" They took turns. \"Owl. Over.\" \"Owl who? Over.\""
+          "heading": "Hoots on the Porch",
+          "body": "The receiver got the signal back from the wave’s changing beat. The speaker shook the air. Hoo! A pause. Hoooo! Big Wonderer grinned."
         }
       },
       {
@@ -231,8 +231,8 @@
         "passage": "To get an answer, the little one says \"over\" and lets go of the button. Saying the word tells a friend to take a turn. Letting go switches the radio from sending to listening. Before the two meet back at the tent, the reply arrives. A long hoot, then a short one!",
         "prompt": "What did the big one change about the order of the hoots?",
         "foldable": {
-          "heading": "Room for two",
-          "body": "\"Owl scoot over!\" A laugh came through the radio. Then it came through the tent flap. Half the blanket was warm and waiting."
+          "heading": "A Thumb Lifts",
+          "body": "“Over!” Still quiet. Little Wonderer let go of the button. Hoooo! Hoo! Little Wonderer giggled. “When I let go, my walkie talkie can listen!”"
         }
       }
     ],

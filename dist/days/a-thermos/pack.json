@@ -137,7 +137,7 @@
     "coverText": "Two cups of the same cocoa, an empty gap and a test you can feel with your hands. Find out how a thermos keeps heat in.",
     "parentNote": "Age 8 with a stretch. Welcome spoken answers, pointing, drawing and dictation.",
     "foldableShape": "story",
-    "foldableTitle": "Cocoa at the Fort",
+    "foldableTitle": "Hot Cocoa for the Fort",
     "beats": [
       {
         "id": "wake",
@@ -146,8 +146,8 @@
         "passage": "On a snowy morning, Big Wonderer pours hot cocoa into an open mug and a tall thermos. Little Wonderer takes a sip from the mug, then goes out to build a snow fort. Half an hour later, the mug of cocoa is cold. But when the thermos cap comes off, a curl of steam rises. How did the thermos keep it hot?",
         "prompt": "Which cocoa was still hot after half an hour?",
         "foldable": {
-          "heading": "Up the hill",
-          "body": "Snow fell all morning. Little Wonderer built a fort at the top of the hill and wanted cocoa up there, warm and sweet."
+          "heading": "A curl of steam",
+          "body": "One snowy morning, Little Wonderer wanted hot cocoa for the snow fort. The mug was already cold! Big Wonderer opened the thermos. Steam!"
         }
       },
       {
@@ -157,8 +157,8 @@
         "passage": "Heat always moves from warm things to cooler things. It can leave a mug in three ways. It soaks through the sides into your hands, and that is called conduction. It rides away on warm air and steam from the top, called convection. It also glows away as invisible light, called radiation.",
         "prompt": "What are the three ways heat leaves a mug?",
         "foldable": {
-          "heading": "Brrr",
-          "body": "Step by careful step, the little one carried a full mug up the hill. At the top, the cocoa was as cold as a puddle."
+          "heading": "Where did heat go?",
+          "body": "“The mug warmed my hands!” said Little Wonderer. “That’s conduction,” said Big Wonderer. “Warm air carried heat up, too. That’s convection.”"
         }
       },
       {
@@ -168,8 +168,8 @@
         "passage": "A thermos is really two bottles, one inside the other. Their walls touch only at the neck. Between them is a thin gap with almost all the air pumped out, called a vacuum. Heat cannot soak across empty space, because nothing is there to touch. Warm air cannot carry it across, because there is no air. So the heat stays in.",
         "prompt": "Why can heat not cross the empty gap?",
         "foldable": {
-          "heading": "A tall bottle",
-          "body": "Back in the kitchen, Big Wonderer held up a tall, shiny bottle. “Two walls,” the big one said, “and nothing in between.”"
+          "heading": "A gap between walls",
+          "body": "Big Wonderer drew the thermos. “Its two walls meet only at the neck. The gap is a vacuum, with almost no air to carry heat.”"
         }
       },
       {
@@ -179,8 +179,8 @@
         "passage": "Big Wonderer pours warm water, not boiling, into an open mug and into the thermos. Then the big one caps the thermos, so the little one never handles a hot kettle. After twenty minutes, the little one feels the outside of each one. The mug feels warm, because heat is leaking out. The thermos feels cool, because its heat is trapped inside.",
         "prompt": "Which one felt warm on the outside, and why?",
         "foldable": {
-          "heading": "Twist it tight",
-          "body": "They poured fresh cocoa inside and twisted the cap tight. The little one hugged the bottle. Its outside felt cool!"
+          "heading": "The touch test",
+          "body": "Big Wonderer filled both with warm water and capped the thermos. Twenty minutes later, Little Wonderer felt both sides. Only the mug felt warm!"
         }
       },
       {
@@ -190,8 +190,8 @@
         "passage": "A thermos has one more trick. Its inner walls are shiny like a mirror, so the invisible glow of heat bounces back. The stopper on top keeps warm steam from escaping. The weakest spot is the neck, where the two walls join. A little heat sneaks out there, so even a thermos cools down after many hours.",
         "prompt": "Where does a little heat still sneak out?",
         "foldable": {
-          "heading": "A curl of steam",
-          "body": "Up the hill they went again, slow and steady. Inside the fort, off came the cap. A curl of steam rose into the snow."
+          "heading": "Stay in, steam!",
+          "body": "“Shiny walls bounce back radiation, the invisible glow of heat.” Little Wonderer sealed fresh cocoa in with the stopper. “Stay in, steam!”"
         }
       },
       {
@@ -201,8 +201,8 @@
         "passage": "A scientist named James Dewar built the first vacuum bottle in 1892. He wanted to keep very cold liquids cold, not keep soup hot! A vacuum works both ways, because it slows heat moving in as well as out. Later, glassblowers in Germany sold the bottles with the name Thermos, from a Greek word for heat.",
         "prompt": "Why did James Dewar make the first vacuum bottle?",
         "foldable": {
-          "heading": "Two warm cups",
-          "body": "Two cups, two sips, two warm tummies. Snow piled on the fort roof, and the cocoa stayed hot all afternoon."
+          "heading": "Cocoa for two",
+          "body": "At the fort, Big Wonderer poured hot cocoa for two. “A thermos slows heat going in or out, so hot drinks stay hot and cold drinks stay cold!”"
         }
       }
     ],

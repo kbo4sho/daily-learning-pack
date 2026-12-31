@@ -148,7 +148,7 @@
     "coverText": "The rain trick worked a little too well. What can the magician save on the second try?",
     "parentNote": "Read together or listen. Pause at the scrap of paper for a prediction.",
     "foldableShape": "story",
-    "foldableTitle": "A Handle to Hold",
+    "foldableTitle": "The Rain Trick",
     "beats": [
       {
         "id": "wake",
@@ -156,8 +156,8 @@
         "title": "Where’s the handle?",
         "prompt": "What did the first swipe take by mistake?",
         "foldable": {
-          "heading": "A wet trick",
-          "body": "At the table after breakfast, Little Wonderer put on a magic show. “Rain, be gone!” Rub, rub. Oops. The umbrella lost its handle."
+          "heading": "Oops! The handle!",
+          "body": "At breakfast, Little Wonderer tried a magic trick. “Only the pencil rain will vanish!” But the pink eraser took the umbrella’s handle too."
         },
         "passage": "At the breakfast table, Little Wonderer promised to stop the rain. A pink eraser swept across a pencil drawing. Sure enough, a patch of rain disappeared. So did the handle of the umbrella! How could a magician rub the whole page and keep every bit of the umbrella?"
       },
@@ -167,8 +167,8 @@
         "title": "Two test lines",
         "prompt": "How could you give both lines a fair test?",
         "foldable": {
-          "heading": "One more show",
-          "body": "“I need a handle,” said Big Wonderer, sliding over a pen. The magician drew two lines on a scrap, one in pencil and one in ink."
+          "heading": "Could a pen help?",
+          "body": "Big Wonderer slid a blue pen across the table. Little Wonderer drew two lines on a scrap, one in pencil and one in ink."
         },
         "passage": "From across the table, Big Wonderer offered a blue ballpoint pen. Why risk a whole drawing to find out if a pen would help? On a scrap of paper the little one drew two short lines, one in pencil and one in pen. They waited for the blue ink to dry."
       },
@@ -178,8 +178,8 @@
         "title": "A trail of flakes",
         "prompt": "How does graphite get from the tip to the page?",
         "foldable": {
-          "heading": "A dusty road",
-          "body": "The little magician bent low. Up close, the pencil line looked like a dusty road. “I bet I can sweep that one up.”"
+          "heading": "While the ink dried",
+          "body": "Gray specks dotted the pencil line. The core held graphite and clay. Graphite’s thin carbon sheets slid apart as rough paper rubbed off flakes."
         },
         "passage": "Up close, the gray line looked grainy. The dark core of a pencil, often called “lead,” is graphite mixed with clay. Graphite is made of thin sheets of carbon stacked together. The sheets can slide apart, so the rough paper rubs tiny flakes off the moving tip. Could those flakes come loose again?"
       },
@@ -189,8 +189,8 @@
         "title": "The gray curls",
         "prompt": "What do the crumbs tell you about the missing line?",
         "foldable": {
-          "heading": "Tiny passengers",
-          "body": "Scritch! The road was gone. A few gray curls tumbled out. “There goes the whole road,” said the little one, “in bits!”"
+          "heading": "Where did the gray go?",
+          "body": "Scritch! Little Wonderer rubbed gently. The pencil line faded as soft rubber gripped the flakes and carried them off in curly gray crumbs."
         },
         "passage": "Scritch, scritch. The gray line faded under the eraser, but little gray curls rolled out. The soft rubber was just sticky enough to grip loose graphite and lift it off the page. Bits of rubber rolled up with the flakes inside. Each lost crumb made the eraser a little smaller."
       },
@@ -200,8 +200,8 @@
         "title": "The line that stayed",
         "prompt": "What keeps the ink out of reach?",
         "foldable": {
-          "heading": "A good grip",
-          "body": "But the blue road held fast. “That’s the one!” The little one reached for the pen. “Your umbrella is coming right up.”"
+          "heading": "Still blue!",
+          "body": "The same gentle rub left the blue line bright. Ink had soaked in and dried among the paper’s tiny fibers. “I can save the handle!”"
         },
         "passage": "The little one gave the blue line the same gentle rub. It stayed blue. Paper is a tangle of tiny strands called fibers. Liquid ink had soaked in and dried among those fibers, too deep for the eraser to lift. The magician knew how to save the handle."
       },
@@ -211,8 +211,8 @@
         "title": "An encore",
         "prompt": "Which tool would you choose for the part you want to keep?",
         "foldable": {
-          "heading": "For you",
-          "body": "A blue ink umbrella dried. Down came pencil rain. Rub! The big one clapped. “You swept away the shower and saved my handle!”"
+          "heading": "Only the rain vanished",
+          "body": "Little Wonderer drew the umbrella in ink, let it dry, then penciled in rain. Swish! Big Wonderer clapped. “Erasers lift graphite, but dry ink stays!”"
         },
         "passage": "This time the little one drew the whole umbrella in blue ink. Once it dried, a light pencil shower fell across the page. A sweep of pink brought clear skies and a burst of applause. Even the hook was safe! An eraser lifts loose graphite, but dry ink holds fast inside the paper."
       }
