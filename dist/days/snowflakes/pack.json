@@ -150,7 +150,7 @@
     "coverText": "Follow a snow star from a cold cloud to a warm sill.",
     "parentNote": "Read together or look at one plate at a time. Invite a spoken answer or a drawing.",
     "foldableShape": "story",
-    "foldableTitle": "Pocket Change",
+    "foldableTitle": "A Star for My Pocket",
     "beats": [
       {
         "id": "wake",
@@ -158,8 +158,8 @@
         "title": "A speck on the card",
         "passage": "Little Wonderer holds a dark card outside with Big Wonderer. A white speck stands out against it. A whole snowflake can be a clump of ice crystals stuck together. This morning they want to follow just one crystal back to its beginning in a cloud.",
         "foldable": {
-          "heading": "A pocketful",
-          "body": "One snowy morning Little Wonderer took a black card to the step. “I want some snow for my pocket.”"
+          "heading": "A Snowy Catch",
+          "body": "Outside that morning, Little Wonderer caught a snow star on a dark card. “Can I keep it?” “It’ll melt in your pocket,” said Big Wonderer."
         },
         "prompt": "Why use a dark card to catch snow?"
       },
@@ -169,8 +169,8 @@
         "title": "The six-sided seed",
         "passage": "Long before the card, there was a tiny seed of ice. Each water molecule fit against its neighbors at certain angles. Together they made a repeating pattern called a lattice. Rings of six in that lattice gave the little ice prism its six-sided top.",
         "foldable": {
-          "heading": "Small change",
-          "body": "In the middle of one speck sat a shape like a tiny coin. Would it buy anything in a shop for mice?"
+          "heading": "Why Six Arms?",
+          "body": "Big Wonderer told how water molecules in a cloud linked in rings of six. This repeating lattice shaped a tiny six-sided ice prism."
         },
         "prompt": "What repeats inside the ice?"
       },
@@ -180,8 +180,8 @@
         "title": "Corners get ahead",
         "passage": "Water vapor is water moving through air as a gas. Some of it sticks to cold ice and becomes solid. A corner pokes into air that still has plenty of vapor. As it gains ice, it pokes out farther and catches still more. Six corners can grow six arms.",
         "foldable": {
-          "heading": "Prickly money",
-          "body": "The little one counted six points sticking out. “Ouch. I hope the mouse who gets this coin has a thick pocket.”"
+          "heading": "Corners Reach Out",
+          "body": "Water vapor, a gas, turned to ice on the crystal. The farther each corner poked out, the more vapor it caught. Six arms grew."
         },
         "prompt": "Why can a tip pull ahead of a flat edge?"
       },
@@ -191,8 +191,8 @@
         "title": "Six arms in step",
         "passage": "One arm has little branches like twigs on a tree. The next arm has much the same pattern. As the crystal tumbles, all six cross into wetter or colder air together. Each tip grows on its own, yet the same change can set all six branching at once.",
         "foldable": {
-          "heading": "One good look",
-          "body": "“Which bit would you miss most?” asked Big Wonderer. The little one picked an arm like a tiny fir tree."
+          "heading": "Twig by Twig",
+          "body": "“The twigs almost match!” Little Wonderer drew one arm. “That’s symmetry,” said Big Wonderer. “All six tips met wetter air and branched together.”"
         },
         "prompt": "Why do the arms branch in similar places?"
       },
@@ -202,8 +202,8 @@
         "title": "After the melt",
         "passage": "On the warm sill the star becomes a bead of water. Nobody could tell by looking at that bead whether the ice was flat or long. Back in the cloud, temperature helped decide whether a crystal spread into a plate or stretched into a column or a thin needle.",
         "foldable": {
-          "heading": "A soggy fortune",
-          "body": "On the warm sill the little coin went round and wet. But that fir tree was still fresh in the little one’s mind."
+          "heading": "Only One Arm on Paper",
+          "body": "On the warm sill, the star melted to a bead. Cloud temperature had helped it grow into a flat plate instead of a column or needle."
         },
         "prompt": "Which ice shapes could leave a round bead?"
       },
@@ -213,8 +213,8 @@
         "title": "Snow that stays",
         "passage": "The paper star can stay in a pocket without melting. Its repeating arms show symmetry. In a cloud the arms on a single star travel together, but two separate stars take different routes. One might get a burst of extra vapor while the other is still growing plain tips.",
         "foldable": {
-          "heading": "Pocket snow",
-          "body": "One pencil tree, then five more. The little one held up a pocketful of snow that would stay dry. “Keep the change!”"
+          "heading": "A Pocketful of Snow",
+          "body": "Little Wonderer drew five more arms and pocketed the paper star. “Six arms share one ride through a cloud, but two stars take different paths!”"
         },
         "prompt": "Why might two stars have different branches?"
       }

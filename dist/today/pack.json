@@ -176,7 +176,7 @@
     "coverText": "One little tick on a wooden table. Can two paper gems play a tune?",
     "parentNote": "Pause at the hollow shell. Ask what sound would support the little one's guess.",
     "foldableShape": "story",
-    "foldableTitle": "The Silent Twin",
+    "foldableTitle": "The Missing Tick",
     "beats": [
       {
         "id": "wake",
@@ -184,8 +184,8 @@
         "title": "A tick on the table",
         "passage": "Tick! Something knocked inside the blue paper gem as it rocked across the sunny craft table. Little Wonderer tipped it back toward Big Wonderer for another tick. \"If we had a twin for our virus model, we could play a duet!\"",
         "foldable": {
-          "heading": "Morning music",
-          "body": "That morning a blue gem tipped between the pair at the craft table. Tick! \"Can we play a duet?\" asked the little one."
+          "heading": "One Little Tick",
+          "body": "That morning at the craft table, Little Wonderer tipped a blue paper virus. Tick! “Big Wonderer, let’s make a twin for a duet!”"
         },
         "prompt": "What sound gave the little one an idea?"
       },
@@ -195,8 +195,8 @@
         "title": "Under the flap",
         "passage": "Under a flap, a strip of gold paper sprang up like a tiny staircase. It stood for the instructions inside a virus. The blue triangles made a shell called a capsid. But where were the tools to build another one?",
         "foldable": {
-          "heading": "A gold spring",
-          "body": "\"Found our drummer!\" Little Wonderer eased up a flap. A gold zigzag bounced against the roof. \"Let's make a twin!\""
+          "heading": "A Golden Surprise",
+          "body": "A gold strip sprang from the blue flap! It stood for the instructions inside a virus’s protein shell, the capsid. Where were the builders?"
         },
         "prompt": "What do the two colors stand for?"
       },
@@ -206,8 +206,8 @@
         "title": "A snug fit",
         "passage": "The rounded tab slipped past a pointed notch and settled into a curved one on the mint paper cell. A virus can dock when its surface fits a spot called a receptor. Now the little one slid the gold strip into the workshop.",
         "foldable": {
-          "heading": "The wrong notch",
-          "body": "The little one tried the pointy notch on the paper workshop. No luck. A short slide along the rim and it fit!"
+          "heading": "Just the Right Spot",
+          "body": "Big Wonderer turned the mint paper host cell. Only one spot, a curved receptor, fit the tab. Little Wonderer slid the gold strip inside."
         },
         "prompt": "What clue tells you which notch will work?"
       },
@@ -217,8 +217,8 @@
         "title": "The silent twin",
         "passage": "On the mint disc, lavender ovals stood for ribosomes, the tiny builders that make proteins from instructions. A virus has no ribosomes of its own. The pair folded blue pieces into a new shell and gave it a rocking test. No tick came back.",
         "foldable": {
-          "heading": "Hush",
-          "body": "Fold, fold, tuck. The little one rocked the new gem. Silence. \"Oh, I made the quietest drum in the world.\""
+          "heading": "Not a Peep",
+          "body": "Little Wonderer spotted purple ovals. “The cell has ribosomes to make proteins. Our virus has none!” They folded a new shell and tipped it. No tick!"
         },
         "prompt": "Which job did the lavender ovals stand for?"
       },
@@ -228,8 +228,8 @@
         "title": "Peak for peak",
         "passage": "The shells matched, but only the first had rattled. \"I copied the outside and forgot the inside!\" The little one creased a second strip beside the first. In a host cell, tools called enzymes make fresh copies of the viral instructions.",
         "foldable": {
-          "heading": "Room for a beat",
-          "body": "\"Where did the drummer go?\" asked Big Wonderer. \"Oh! We need another!\" They folded a second strip, peak for peak."
+          "heading": "The Missing Piece",
+          "body": "“I only copied the outside!” Little Wonderer folded a matching gold strip. Inside a host cell, enzymes copy the virus’s instructions."
         },
         "prompt": "How could they test the little one's idea?"
       },
@@ -239,8 +239,8 @@
         "title": "A duet",
         "passage": "With a gold strip tucked inside each gem, the pair tipped them in turn just beyond the mint rim. Tick, tick! The duet could begin. Real virus copies can leave a host cell too. A cell helps build new viruses without turning into one.",
         "foldable": {
-          "heading": "Your turn, my turn",
-          "body": "Tick, tock, tickety tock! The little one nudged a gem across to the big one. \"Even the drummer needed a twin!\""
+          "heading": "Music for Two",
+          "body": "They tucked a gold strip in each gem and rocked them past the rim. Tick, tick! “Our duet!” A host cell helps make new viruses without becoming one."
         },
         "prompt": "What stayed behind when the gems moved out?"
       }
@@ -305,8 +305,8 @@
       },
       {
         "skill": "equal-shares",
-        "prompt": "How many equal spaces are marked for drums on the music mat?",
-        "equation": "Music mat = ___ equal shares",
+        "prompt": "How many equal spaces does the fold make on this sheet of paper?",
+        "equation": "Paper sheet = ___ equal shares",
         "hint": "Count the spaces beside the fold.",
         "answer": 2,
         "worked": "The crease makes 2 halves.",
@@ -314,7 +314,7 @@
           "kind": "shape",
           "shape": "square",
           "parts": 2,
-          "label": "Music mat"
+          "label": "Paper sheet"
         },
         "plate": "wake",
         "label": "TASK 2"
@@ -337,24 +337,24 @@
       },
       {
         "skill": "equal-shares",
-        "prompt": "How many equal sections hold paper folds on the sorting wheel?",
-        "equation": "Fold wheel = ___ equal shares",
+        "prompt": "How many equal sections are marked on the mint disc?",
+        "equation": "Mint disc = ___ equal shares",
         "hint": "Move around the center and count each space.",
         "answer": 3,
-        "worked": "The wheel has 3 equal shares called thirds.",
+        "worked": "The disc has 3 equal shares called thirds.",
         "diagram": {
           "kind": "shape",
           "shape": "circle",
           "parts": 3,
-          "label": "Fold wheel"
+          "label": "Mint disc"
         },
         "plate": "reach",
         "label": "TASK 4"
       },
       {
         "skill": "name-shape",
-        "prompt": "How many straight edges go around the lock tile?",
-        "equation": "Lock tile = ___ straight sides",
+        "prompt": "How many straight edges go around this piece of blue paper?",
+        "equation": "Blue paper = ___ straight sides",
         "hint": "Mark each edge as you trace it.",
         "answer": 6,
         "worked": "The hexagon has 6 straight edges.",
@@ -362,7 +362,7 @@
           "kind": "shape",
           "shape": "hexagon",
           "parts": 0,
-          "label": "Lock tile"
+          "label": "Blue paper"
         },
         "plate": "change",
         "label": "TASK 5"
@@ -385,16 +385,16 @@
       },
       {
         "skill": "name-shape",
-        "prompt": "How many straight sides does the round builder badge have?",
-        "equation": "Builder badge = ___ straight sides",
-        "hint": "Check whether any edge runs straight.",
+        "prompt": "How many straight sides does the outline in the drawing have?",
+        "equation": "Outline = ___ straight sides",
+        "hint": "Trace the outline slowly. Count only the straight parts.",
         "answer": 0,
-        "worked": "The rim curves all the way around, so it has 0 straight sides.",
+        "worked": "The outline curves all the way around, so it has 0 straight sides.",
         "diagram": {
           "kind": "shape",
           "shape": "circle",
           "parts": 0,
-          "label": "Builder badge"
+          "label": "Outline"
         },
         "plate": "notice",
         "label": "TASK 7"
@@ -417,8 +417,8 @@
       },
       {
         "skill": "name-shape",
-        "prompt": "How many straight edges border the crease guide for the new strip?",
-        "equation": "Crease guide = ___ straight sides",
+        "prompt": "How many straight edges border this sheet of gold paper?",
+        "equation": "Gold paper = ___ straight sides",
         "hint": "Follow the outside from corner to corner.",
         "answer": 4,
         "worked": "A square has 4 straight edges.",
@@ -426,31 +426,31 @@
           "kind": "shape",
           "shape": "square",
           "parts": 0,
-          "label": "Crease guide"
+          "label": "Gold paper"
         },
         "plate": "return",
         "label": "TASK 9"
       },
       {
         "skill": "equal-shares",
-        "prompt": "How many equal zones are marked on the strip copier's dial?",
-        "equation": "Copy dial = ___ equal shares",
+        "prompt": "How many equal zones are marked on the mint paper disc?",
+        "equation": "Paper disc = ___ equal shares",
         "hint": "Trace each wedge back to the center.",
         "answer": 3,
-        "worked": "The dial shows 3 thirds.",
+        "worked": "The disc shows 3 thirds.",
         "diagram": {
           "kind": "shape",
           "shape": "circle",
           "parts": 3,
-          "label": "Copy dial"
+          "label": "Paper disc"
         },
         "plate": "return",
         "label": "TASK 10"
       },
       {
         "skill": "name-shape",
-        "prompt": "How many straight sides meet around the drum's closing flap?",
-        "equation": "Drum flap = ___ straight sides",
+        "prompt": "How many straight sides meet around the gem's blue flap?",
+        "equation": "Blue flap = ___ straight sides",
         "hint": "Include the edge that folds down.",
         "answer": 3,
         "worked": "The flap is a triangle with 3 sides.",
@@ -458,23 +458,23 @@
           "kind": "shape",
           "shape": "triangle",
           "parts": 0,
-          "label": "Drum flap"
+          "label": "Blue flap"
         },
         "plate": "keep",
         "label": "TASK 11"
       },
       {
         "skill": "equal-shares",
-        "prompt": "How many equal spaces can hold beats on the round duet card?",
-        "equation": "Beat card = ___ equal shares",
-        "hint": "Count spaces between the spokes.",
+        "prompt": "How many equal spaces do the folds make on the paper cell?",
+        "equation": "Paper cell = ___ equal shares",
+        "hint": "Count the spaces between the folds.",
         "answer": 4,
-        "worked": "The card has 4 fourths.",
+        "worked": "The paper cell has 4 fourths.",
         "diagram": {
           "kind": "shape",
           "shape": "circle",
           "parts": 4,
-          "label": "Beat card"
+          "label": "Paper cell"
         },
         "plate": "keep",
         "label": "TASK 12"
@@ -596,7 +596,7 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "On the music mat sit 7 blue gems and 5 white gems. How many gems in all?",
+            "prompt": "On the craft table sit 7 open gems and 5 closed gems. How many gems in all?",
             "expression": "7 + 5",
             "equation": "7 + 5 =",
             "hint": "Count on from the blue gems.",
@@ -632,7 +632,7 @@
           },
           {
             "plate": "change",
-            "prompt": "A card has 6 curved locks and 6 pointed locks. How many locks in all?",
+            "prompt": "The mint disc has 6 curved notches and 6 pointed notches. How many notches in all?",
             "expression": "6 + 6",
             "equation": "6 + 6 =",
             "hint": "Double the curved lock count.",
@@ -641,7 +641,7 @@
           },
           {
             "plate": "change",
-            "prompt": "The pair fit 7 of 20 tabs into slots. How many tabs are free?",
+            "prompt": "The pair fit 7 of 20 tabs into notches. How many tabs are free?",
             "expression": "20 − 7",
             "equation": "20 − 7 =",
             "hint": "Count back from the full set.",
@@ -650,7 +650,7 @@
           },
           {
             "plate": "notice",
-            "prompt": "The little disc has 8 purple dots and 7 pink dots. How many builder dots in all?",
+            "prompt": "The mint disc has 8 lavender ovals and 7 peach curls. How many ovals and curls in all?",
             "expression": "8 + 7",
             "equation": "8 + 7 =",
             "hint": "Move dots to make 10.",
@@ -659,7 +659,7 @@
           },
           {
             "plate": "notice",
-            "prompt": "Of 14 shell tiles, 5 bend. How many stay flat?",
+            "prompt": "Of 14 shell pieces, 5 bend. How many stay flat?",
             "expression": "14 − 5",
             "equation": "14 − 5 =",
             "hint": "Count down to 10 and keep going.",
@@ -668,7 +668,7 @@
           },
           {
             "plate": "return",
-            "prompt": "The pair mark 4 strip ends in red and 9 in gold. How many ends get marks?",
+            "prompt": "The pair fold 4 strip ends up and 9 down. How many ends do they fold?",
             "expression": "4 + 9",
             "equation": "4 + 9 =",
             "hint": "Start with the gold ends.",
@@ -677,7 +677,7 @@
           },
           {
             "plate": "return",
-            "prompt": "Of 17 copy cards, 8 get a sketch. How many stay blank?",
+            "prompt": "Of 17 sheets of paper, 8 get a sketch. How many stay blank?",
             "expression": "17 − 8",
             "equation": "17 − 8 =",
             "hint": "Count up from the sketched cards.",
@@ -695,7 +695,7 @@
           },
           {
             "plate": "keep",
-            "prompt": "Of 19 paper drums, 6 tick. How many stay quiet?",
+            "prompt": "Of 19 paper gems, 6 tick. How many stay quiet?",
             "expression": "19 − 6",
             "equation": "19 − 6 =",
             "hint": "Take away the drums that tick.",
@@ -765,7 +765,7 @@
           },
           {
             "plate": "wake",
-            "prompt": "Of 45 silver face stickers, 12 decorate a gem. How many stickers remain?",
+            "prompt": "Of 45 blue triangles, 12 go into a shell. How many triangles remain?",
             "expression": "45 − 12",
             "equation": "45 − 12 =",
             "hint": "Remove a ten before the extra stickers.",
@@ -774,7 +774,7 @@
           },
           {
             "plate": "reach",
-            "prompt": "A gold roll has 18 fold marks and a yellow roll has 27. How many marks altogether?",
+            "prompt": "One gold strip has 18 folds and another has 27. How many folds altogether?",
             "expression": "18 + 27",
             "equation": "18 + 27 =",
             "hint": "Move marks from yellow to make 20 on gold.",
@@ -810,7 +810,7 @@
           },
           {
             "plate": "notice",
-            "prompt": "The workshop has 16 lilac builder tiles and 25 green ones. How many builder tiles in all?",
+            "prompt": "The workshop has 16 large lavender ovals and 25 small ones. How many ovals in all?",
             "expression": "16 + 25",
             "equation": "16 + 25 =",
             "hint": "Add 10 to the green count before the remaining tiles.",
@@ -819,7 +819,7 @@
           },
           {
             "plate": "notice",
-            "prompt": "Of 38 corner patches, 19 go on shells. How many patches are spare?",
+            "prompt": "Of 38 paper pieces, 19 go on shells. How many pieces are spare?",
             "expression": "38 − 19",
             "equation": "38 − 19 =",
             "hint": "Think about doubling the used patches.",
@@ -828,7 +828,7 @@
           },
           {
             "plate": "return",
-            "prompt": "The pair copy 22 striped plans and 17 dotted plans. How many patterns do they copy?",
+            "prompt": "The pair copy 22 short plans and 17 long plans. How many plans do they copy?",
             "expression": "22 + 17",
             "equation": "22 + 17 =",
             "hint": "Combine tens and units separately.",
@@ -837,7 +837,7 @@
           },
           {
             "plate": "return",
-            "prompt": "A pile holds 47 silver strips. The pair copy 23. How many still need copies?",
+            "prompt": "A pile holds 47 gold strips. The pair copy 23. How many still need copies?",
             "expression": "47 − 23",
             "equation": "47 − 23 =",
             "hint": "Remove 20 strips, then the remaining units.",
@@ -855,7 +855,7 @@
           },
           {
             "plate": "keep",
-            "prompt": "Of 40 duet cards, the pair play 16. How many tunes remain?",
+            "prompt": "Of 40 tunes, the pair play 16. How many tunes remain?",
             "expression": "40 − 16",
             "equation": "40 − 16 =",
             "hint": "Count from 16 up to 40.",
@@ -942,7 +942,7 @@
           },
           {
             "plate": "reach",
-            "prompt": "A strip pattern book shows 245 mountain folds and 368 valley folds. How many creases in all?",
+            "prompt": "The pair count 245 folds on long strips and 368 on short strips. How many folds in all?",
             "expression": "245 + 368",
             "equation": "245 + 368 =",
             "hint": "Add 300, then 60, then the units.",
@@ -960,7 +960,7 @@
           },
           {
             "plate": "change",
-            "prompt": "Each of 9 paper kits has 4 curved tabs. How many curved tabs altogether?",
+            "prompt": "Each of 9 sets has 4 curved tabs. How many curved tabs altogether?",
             "expression": "9 × 4",
             "equation": "9 × 4 =",
             "hint": "Double the kit count twice.",
@@ -978,7 +978,7 @@
           },
           {
             "plate": "notice",
-            "prompt": "Each of 8 mint cards shows 6 ribosome symbols. How many symbols in all?",
+            "prompt": "Each of 8 mint discs shows 6 lavender ovals. How many ovals in all?",
             "expression": "8 × 6",
             "equation": "8 × 6 =",
             "hint": "Double the total for 4 cards.",
@@ -996,7 +996,7 @@
           },
           {
             "plate": "return",
-            "prompt": "The pair copy 184 blue dots and 529 gold dots onto strips. How many dots in total?",
+            "prompt": "The pair copy 184 short strips and 529 long strips. How many strips in total?",
             "expression": "184 + 529",
             "equation": "184 + 529 =",
             "hint": "Shift 16 dots to round the blue count.",
@@ -1005,7 +1005,7 @@
           },
           {
             "plate": "return",
-            "prompt": "Of 900 labels for copied plans, 347 are marked. How many are blank?",
+            "prompt": "Of 900 sheets of paper, 347 have plans drawn on them. How many are blank?",
             "expression": "900 − 347",
             "equation": "900 − 347 =",
             "hint": "Count up from 347 to 400 and beyond.",
@@ -1014,7 +1014,7 @@
           },
           {
             "plate": "keep",
-            "prompt": "Each of 7 verses has 5 answering beats. How many answering beats in all?",
+            "prompt": "Each of 7 tunes has 5 answering beats. How many answering beats in all?",
             "expression": "7 × 5",
             "equation": "7 × 5 =",
             "hint": "Count by 5 for each verse.",
@@ -1023,7 +1023,7 @@
           },
           {
             "plate": "keep",
-            "prompt": "Arrange 81 musical gems equally on 9 concert mats. How many gems per mat?",
+            "prompt": "Arrange 81 paper gems equally in 9 rows. How many gems per row?",
             "expression": "81 ÷ 9",
             "equation": "81 ÷ 9 =",
             "hint": "Look for a square number fact.",
@@ -1096,7 +1096,7 @@
         "tasks": [
           {
             "plate": "wake",
-            "prompt": "Each of 6 stencil sheets has 43 blue facets. How many facets altogether?",
+            "prompt": "Each of 6 sheets has 43 blue facets. How many facets altogether?",
             "expression": "43 × 6",
             "equation": "43 × 6 =",
             "hint": "Multiply the tens and units separately.",
@@ -1105,7 +1105,7 @@
           },
           {
             "plate": "wake",
-            "prompt": "A design fits 96 paper drums into 8 equal rows. How many drums per row?",
+            "prompt": "The pair put 96 paper gems into 8 equal rows. How many gems per row?",
             "expression": "96 ÷ 8",
             "equation": "96 ÷ 8 =",
             "hint": "Split 96 into 80 and 16.",
@@ -1114,7 +1114,7 @@
           },
           {
             "plate": "reach",
-            "prompt": "A press adds 1250 gold dots to a strip design with 2875 gold dots. How many gold dots are there now?",
+            "prompt": "The pair add 1250 gold strips to a pile of 2875 gold strips. How many gold strips are there now?",
             "expression": "1250 + 2875",
             "equation": "1250 + 2875 =",
             "hint": "Add 1000 before the remaining 250.",
@@ -1123,7 +1123,7 @@
           },
           {
             "plate": "reach",
-            "prompt": "A paper shop supplies 5000 plans. Of these, 1764 are folded. How many remain unfolded?",
+            "prompt": "The workshop has 5000 plans. Of these, 1764 are folded. How many remain unfolded?",
             "expression": "5000 − 1764",
             "equation": "5000 − 1764 =",
             "hint": "Subtract 1800 and restore the excess.",
@@ -1132,7 +1132,7 @@
           },
           {
             "plate": "change",
-            "prompt": "Each of 4 rolls shows 125 docking slots. How many slots in all?",
+            "prompt": "Each of 4 sheets shows 125 notches. How many notches in all?",
             "expression": "125 × 4",
             "equation": "125 × 4 =",
             "hint": "Double the slots on a roll, then double again.",
@@ -1150,7 +1150,7 @@
           },
           {
             "plate": "notice",
-            "prompt": "Each of 8 posters shows 57 protein symbols. How many symbols in all?",
+            "prompt": "Each of 8 pages shows 57 proteins. How many proteins in all?",
             "expression": "57 × 8",
             "equation": "57 × 8 =",
             "hint": "Multiply 60 by 8 and adjust for the extra symbols.",
@@ -1168,7 +1168,7 @@
           },
           {
             "plate": "return",
-            "prompt": "A press makes 2340 narrow strips and 1560 wide strips for model kits. How many strips in all?",
+            "prompt": "The pair make 2340 narrow strips and 1560 wide strips for paper gems. How many strips in all?",
             "expression": "2340 + 1560",
             "equation": "2340 + 1560 =",
             "hint": "Move 60 strips to round the narrow count.",
@@ -1177,7 +1177,7 @@
           },
           {
             "plate": "return",
-            "prompt": "A workshop packs 2475 of 8000 folded inserts. How many inserts are spare?",
+            "prompt": "The pair tuck 2475 of 8000 folded strips into shells. How many strips are spare?",
             "expression": "8000 − 2475",
             "equation": "8000 − 2475 =",
             "hint": "Subtract 2500 before adjusting.",
@@ -1186,7 +1186,7 @@
           },
           {
             "plate": "keep",
-            "prompt": "Each of 3 cartons holds 216 duet cards. How many cards altogether?",
+            "prompt": "Each of 3 boxes holds 216 paper gems. How many gems altogether?",
             "expression": "216 × 3",
             "equation": "216 × 3 =",
             "hint": "Triple 200 and triple 16.",
@@ -1266,30 +1266,30 @@
     ]
   },
   "poem": {
-    "title": "The Alphabet Soup Navy",
+    "title": "One Ker-Clack, Please",
     "lines": [
-      "Who's sailing past a soggy Q",
-      "in Little Wonderer's bowl?",
-      "Big Wonderer scoops the skipper out—",
-      "a bossy little scroll.",
+      "Ker-CLICK! went Little Wonderer's gem.",
+      "Its twin said nothing back.",
+      "\"My two-piece paper band is short",
+      "exactly one ker-CLACK!\"",
       "",
-      "\"Please fold a paper ship like mine",
-      "and copy out this note.",
-      "Then put the copy in command",
-      "and set them both afloat.\"",
+      "Big Wonderer found a strip of gold",
+      "inside the singing shell.",
+      "\"Our virus brought the plans. Who's got",
+      "the tools?\" \"A living cell!\"",
       "",
-      "\"You fold your own!\"",
-      "\"Unroll me. See?",
-      "There's not a thumb on all of me!\"",
+      "Just one notch fit the blue gem's tip.",
+      "The mint-green cell's machines made shells",
+      "and copies of the strip.",
       "",
-      "One folds. One copies every word.",
-      "And here the new ship comes.",
-      "The skipper's twin looks up at you.",
-      "\"Ahoy! What lovely thumbs!\""
+      "They rocked both gems, a strip in each.",
+      "\"Ker-CLACK-a-DOO!\" \"Ker-CLACK-a-DOO!\"",
+      "\"Don't copy ME!\" sang Number One.",
+      "\"Don't copy ME!\" sang Two."
     ],
     "drawing": {
       "src": "assets/viruses-and-host-cells/poem.jpg",
-      "alt": "Loose black-ink line drawing on white paper of two tiny folded paper boats with rolled scroll skippers floating on a wide soup bowl, while Little Wonderer holds a spoon and Big Wonderer holds a freshly folded paper boat."
+      "alt": "Soft pencil and watercolour drawing of Big Wonderer and Little Wonderer at the round oak craft table, each tipping a blue folded-paper gem with a folded gold strip showing inside, beside a small mint-green paper disc."
     }
   }
 }

@@ -144,7 +144,7 @@
     "coverText": "Follow the light from a flashlight to a mirror to a moonlit wall.",
     "parentNote": "Share one scene at a time. Trace the light with a finger or describe its trip.",
     "foldableShape": "story",
-    "foldableTitle": "The Moon Handle",
+    "foldableTitle": "A Moon for the Boat",
     "beats": [
       {
         "id": "wake",
@@ -152,8 +152,8 @@
         "title": "The paper boat",
         "passage": "A folded paper boat rests on the rug with a whole blank wall for sky. Little Wonderer wants a round moon to shine above the pointed bow. Beside the boat, Big Wonderer has a flashlight and a way to steer its light.",
         "foldable": {
-          "heading": "An empty sky",
-          "body": "At dusk Little Wonderer launched a paper boat across the rug. “Wait! My boat needs a moon to sail by.”"
+          "heading": "Too Low!",
+          "body": "At bedtime on the rug, Little Wonderer wanted a moon above the paper boat. Big Wonderer aimed a flashlight at a mirror. The moon landed too low!"
         },
         "prompt": "Where should the moon land?"
       },
@@ -163,8 +163,8 @@
         "title": "A spot off course",
         "passage": "The bright spot lands beside the boat after light bounces off the mirror. Picture a line sticking straight out from the glass where the light hits. The incoming path makes an angle with that line. The outgoing path makes an equal angle on the other side.",
         "foldable": {
-          "heading": "Run aground",
-          "body": "Big Wonderer bounced a flashlight beam off a mirror. The moon came up beside the boat. “That moon will get wet.”"
+          "heading": "Beside the Boat",
+          "body": "Big Wonderer traced a line straight out from where the beam hit the mirror. The beam came in and bounced out at the same angle to that line."
         },
         "prompt": "Where would you draw the line that splits the two angles?"
       },
@@ -174,8 +174,8 @@
         "title": "A paper patch",
         "passage": "A sheet of white paper covers the mirror and the moon disappears. Light still bounces off the paper, but its tiny bumps face different ways. They scatter the light in many directions instead of sending a bright spot across the room.",
         "foldable": {
-          "heading": "A spare sail",
-          "body": "The little one draped a spare paper sail over the glass. The moon went out altogether. So much for that sail."
+          "heading": "Where’s the Moon?",
+          "body": "Could white paper reflect the beam higher? Little Wonderer covered the mirror. Tiny bumps made the light scatter. The moon vanished!"
         },
         "prompt": "Where did the light go when the paper covered the mirror?"
       },
@@ -185,8 +185,8 @@
         "title": "A pencil in the glass",
         "passage": "The pencil points toward the mirror and its twin seems to point back. The twin looks just as far behind the glass as the pencil lies in front. This is a virtual image. Light reaches your eyes from the mirror, though it looks as if it came from behind.",
         "foldable": {
-          "heading": "Overboard",
-          "body": "Off came the sail. A pencil lay nose to nose with its twin in the glass. “Two pencils and still no moon up high!”"
+          "heading": "Two Pencil Tips",
+          "body": "Off came the paper. Little Wonderer pointed a pencil at the mirror. Its virtual image seemed to point back from just as far behind the glass."
         },
         "prompt": "Which way does the pencil in the mirror point?"
       },
@@ -196,8 +196,8 @@
         "title": "A small tilt",
         "passage": "The little one tips the mirror while the flashlight stays in one place. The beam arrives from the same direction as before, but the glass leans a new way. The bounce now aims higher and carries the bright spot up the wall.",
         "foldable": {
-          "heading": "Moon handle",
-          "body": "The little one tipped the mirror a whisker. Something bright climbed the wall. “Hold the light still. I found the moon handle!”"
+          "heading": "Up the Wall",
+          "body": "Big Wonderer held the flashlight still. Little Wonderer tipped the mirror a tiny bit. The beam bounced higher. Up the wall slid the moon!"
         },
         "prompt": "What moved while the light stayed still?"
       },
@@ -207,8 +207,8 @@
         "title": "Moonrise",
         "passage": "The paper boat has a moon at last, and both travelers can see it. Light takes one bounce at the smooth mirror and another at the wall. The wall spreads the light around so it reaches eyes in two different places.",
         "foldable": {
-          "heading": "Night crossing",
-          "body": "Now the moon rode high above the bow. The big one made a small sloshing noise. The boat sailed on past bedtime."
+          "heading": "Moonrise",
+          "body": "The wall scattered light so both saw the moon above the boat. Little Wonderer snuggled close. “I can steer a beam by tipping a mirror!”"
         },
         "prompt": "How can both travelers see the same spot?"
       }

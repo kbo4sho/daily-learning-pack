@@ -179,7 +179,7 @@
     "coverText": "A shower of little hats. A parade to plan. Who will go first?",
     "parentNote": "Pause at the white thread. Ask what you would need to see before moving the acorn.",
     "foldableShape": "story",
-    "foldableTitle": "A Parade for One Little Oak",
+    "foldableTitle": "A Parade for Every Acorn",
     "beats": [
       {
         "id": "wake",
@@ -187,8 +187,8 @@
         "title": "A hat in the leaves",
         "passage": "Plink! A tiny brown hat landed upside down at Little Wonderer's feet. Under the white oak, the autumn leaves were full of acorns. Some still wore their hats. \"Let's have a parade,\" the little one said. \"Every acorn gets a place!\"",
         "foldable": {
-          "heading": "Hats in the air",
-          "body": "One autumn morning under the oak, a hat fell out of the sky. \"Parade day!\" Little Wonderer announced."
+          "heading": "An Empty Hat",
+          "body": "Plop! An empty acorn hat landed at Little Wonderer’s feet under the white oak one fall morning. “Every acorn gets to join my parade!”"
         },
         "prompt": "What gave the little one an idea for a parade?"
       },
@@ -198,8 +198,8 @@
         "title": "Choosing a leader",
         "passage": "They sorted the loose acorns into two groups, caps on and caps off. Big Wonderer spotted a plump one by a curled red leaf. It had no cap, but it was the widest of all. \"There's our leader!\"",
         "foldable": {
-          "heading": "First in line",
-          "body": "\"Hats over here, bare heads over there.\" The little one spotted a round belly by a red leaf. \"Our grand marshal!\""
+          "heading": "Who Goes First?",
+          "body": "They sorted acorns into two rows, hats on and hats off. “That plump one by the red leaf can lead!” said Big Wonderer."
         },
         "prompt": "How did they sort the acorns?"
       },
@@ -209,8 +209,8 @@
         "title": "A white thread",
         "passage": "The little one reached to roll the leader to the front but stopped short. A white thread poked out from under the red leaf. Was the acorn tangled up in it? One tug might snap that thin little thread.",
         "foldable": {
-          "heading": "Hold the music",
-          "body": "\"Rum pum pum, here we... wait!\" A thin white thread lay under the leaf. \"I might break it!\""
+          "heading": "A Little Snag",
+          "body": "Little Wonderer reached to roll the leader forward, but a white thread peeked out from under the leaf. “What if I snap it?”"
         },
         "prompt": "Why did the little one stop?"
       },
@@ -220,8 +220,8 @@
         "title": "The pointed end",
         "passage": "A breeze flipped the leaf back. The thread came straight out of the pointed tip and curved down into damp soil. \"A taproot,\" whispered the big one. \"This acorn has already started growing.\" The little one's shoulders sank. \"We'll have to leave it out.\"",
         "foldable": {
-          "heading": "Stuck for good",
-          "body": "The wind flipped the leaf. \"That thread is a root! We can't leave our grand marshal behind.\""
+          "heading": "Down in the Dirt",
+          "body": "The leaf flipped up. “A taproot!” said Big Wonderer. It curved from the acorn’s tip into damp soil. Little Wonderer sighed. “It can’t march.”"
         },
         "prompt": "What showed that the thread belonged to the acorn?"
       },
@@ -231,8 +231,8 @@
         "title": "A bend in the line",
         "passage": "Big Wonderer drew a curve in the air. The little one laid a few loose acorns along that curve, well clear of the root. The seed inside the hard shell could keep feeding the young oak while the parade went by.",
         "foldable": {
-          "heading": "Around the bend",
-          "body": "Big Wonderer traced a swoop. \"Aha! Follow me!\" The little one sent the front row round a wide bend."
+          "heading": "Around We Go!",
+          "body": "“Then we’ll march around it!” Little Wonderer laid a wide circle of acorns clear of the root. The seed kept feeding the tiny oak."
         },
         "prompt": "Why bend the line instead of moving the leader?"
       },
@@ -242,8 +242,8 @@
         "title": "The best seat",
         "passage": "The last acorn met the first. Right in the middle sat the guest of honor, with a view of the whole parade. They leaned together and drummed on the dry leaves. \"Our oak is growing down before it grows up!\"",
         "foldable": {
-          "heading": "Rum pum pum",
-          "body": "The last row caught the first. They drummed on dry leaves. \"Our little oak grew down, so we marched around!\""
+          "heading": "A Leafy Drumroll",
+          "body": "Side by side, they drummed on dry leaves for their guest of honor in the middle. “Our oak grows a root before it grows a shoot!”"
         },
         "prompt": "What makes the middle the best seat?"
       }

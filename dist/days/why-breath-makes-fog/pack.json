@@ -175,7 +175,7 @@
     "coverText": "A wooden engine blows a cloud from its stack. Or does it? Follow one little puff from a cold porch to a windowpane.",
     "parentNote": "Invite pointing, spoken answers, sketching or dictation. Give the reader time to compare the branches outside through clear and misted glass.",
     "foldableShape": "story",
-    "foldableTitle": "A Proper Puff",
+    "foldableTitle": "A Puff That Stays",
     "beats": [
       {
         "id": "wake",
@@ -184,8 +184,8 @@
         "title": "A puff for the engine",
         "plate": "wake",
         "foldable": {
-          "heading": "First run",
-          "body": "At dawn Little Wonderer took a wooden train out to the porch. “Its first run,” the little one said. “It needs a proper puff.”"
+          "heading": "Wait, Puff!",
+          "body": "One cold morning on the porch, Little Wonderer wants a puff to stay over the wooden train’s stack. Whoosh! It sails past Big Wonderer."
         }
       },
       {
@@ -195,8 +195,8 @@
         "title": "Water on board",
         "plate": "reach",
         "foldable": {
-          "heading": "Right on cue",
-          "body": "Big Wonderer bent low beside the bench. One soft chuff sent a splendid white puff sailing over the little wooden stack."
+          "heading": "One More Puff",
+          "body": "By the dark rail, Little Wonderer blows again. Even on warm days, breath carries water from the damp airway as vapour, an invisible gas."
         }
       },
       {
@@ -206,8 +206,8 @@
         "title": "A ragged edge",
         "plate": "change",
         "foldable": {
-          "heading": "Left behind",
-          "body": "The wheels rolled one short turn. The puff stayed behind. By the time the engine backed up, even the tail of it was gone."
+          "heading": "Away It Goes",
+          "body": "Cold air mixes with warm breath, cooling it enough for some vapour to condense into tiny drops. They scatter light. A white puff floats away!"
         }
       },
       {
@@ -217,8 +217,8 @@
         "title": "A patch that stays put",
         "plate": "notice",
         "foldable": {
-          "heading": "A place to park",
-          "body": "Back inside, the little one sighed at the cold window. A pale oval bloomed on the pane and stayed put. “Park here!”"
+          "heading": "A Chilly Idea",
+          "body": "Inside, Big Wonderer sets the train by the window. Little Wonderer feels the cold glass. “What if I blow here, just above the stack?”"
         }
       },
       {
@@ -228,8 +228,8 @@
         "title": "Light on the beads",
         "plate": "return",
         "foldable": {
-          "heading": "Lined up",
-          "body": "The big one slid the engine along the sill. From down at wheel height, that silver patch sat right on top of the stack."
+          "heading": "It Stays!",
+          "body": "One huff! The cold glass cools the breath. From the side, they see tiny drops sparkling on the pane. “My puff stays over the stack!”"
         }
       },
       {
@@ -239,8 +239,8 @@
         "title": "The view comes back",
         "plate": "keep",
         "foldable": {
-          "heading": "All aboard",
-          "body": "“Tickets, please!” Two mitten hands reached across the train. By the time the window cleared, they were miles away."
+          "heading": "Clear Again",
+          "body": "The drops evaporate back into vapour. The view clears. Little Wonderer hugs Big Wonderer. “When my breath cools enough, it makes fog!”"
         }
       }
     ],

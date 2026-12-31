@@ -169,7 +169,7 @@
     "coverText": "Two snack cups wait on the table. The corn jar has just one spoonful left.",
     "parentNote": "Pause before the first pop. Ask what the saved kernel might help measure.",
     "foldableShape": "story",
-    "foldableTitle": "The Tiny Ruler",
+    "foldableTitle": "Two Cups, One Spoonful",
     "beats": [
       {
         "id": "wake",
@@ -177,8 +177,8 @@
         "title": "A very short scoop",
         "passage": "In the warm kitchen, Little Wonderer set out two cups for a popcorn feast. The last spoonful of hard yellow kernels rattled onto a blue saucer. It would barely cover the bottom of one cup. \"Should I put one back?\"",
         "foldable": {
-          "heading": "Short on snacks",
-          "body": "At snack time in the kitchen, the little one counted cups. \"One for you, one for me. Oh. We're short on corn.\""
+          "heading": "One Cup Too Many?",
+          "body": "At snack time in the kitchen, Little Wonderer set out two popcorn cups. The last spoonful of kernels rattled onto a blue saucer. “Put one cup back?”"
         },
         "prompt": "What makes two full cups seem unlikely?"
       },
@@ -188,8 +188,8 @@
         "title": "The waiting game",
         "passage": "\"Keep both,\" said Big Wonderer. \"And keep one kernel so we can measure what happens.\" The rest went into a pot under a glass lid. From the table they watched the shiny kernels heat up. The kitchen stayed terribly quiet.",
         "foldable": {
-          "heading": "A tiny ruler",
-          "body": "\"Save the roundest one,\" said the big one. \"We'll need a ruler.\" The little one peered at the yellow speck. \"That short?\""
+          "heading": "A Quiet Pot",
+          "body": "“Let’s keep both,” said Big Wonderer. Little Wonderer saved one kernel to compare. The rest heated under a glass lid. Not a peep."
         },
         "prompt": "Why keep one kernel out of the pot?"
       },
@@ -199,8 +199,8 @@
         "title": "The first pop",
         "passage": "POP! A white puff jumped high enough to bump the glass. Inside the kernel, water had turned to steam. Its tough coat, or hull, held in the steam until the pressure split it open. Suddenly the lid sounded like a roof in heavy rain.",
         "foldable": {
-          "heading": "Up to the glass",
-          "body": "Pock! A white tuft bounced off the lid. \"Was that our corn?\" A whole drumroll came back."
+          "heading": "Up to the Lid",
+          "body": "POP! A white puff bumped the glass. Heat had turned water inside the kernel to steam. The tough hull trapped the steam until pressure split it open."
         },
         "prompt": "What was pushing while the kitchen was quiet?"
       },
@@ -210,8 +210,8 @@
         "title": "A yellow curl",
         "passage": "Once the popcorn cooled, they set a puff beside the saved kernel and a cracked dud. A yellow curl clung to the puff. That was the hull! The white folds were cooked starch that had foamed up as steam rushed out.",
         "foldable": {
-          "heading": "Side by side",
-          "body": "Once the corn was cool, Little Wonderer lined up the tiny ruler, a puff and a kernel with a crooked seam."
+          "heading": "A Yellow Curl",
+          "body": "Little Wonderer laid a cooled puff beside the saved kernel. It was huge! A curl of yellow hull clung to fluffy folds of cooked starch."
         },
         "prompt": "Which clue links the puff to the hard kernel?"
       },
@@ -221,8 +221,8 @@
         "title": "A way out",
         "passage": "The little one traced the crack in the air. \"Maybe the steam slipped out of this one before it could push hard enough.\" How many more had missed their chance? With a sinking feeling, the little one offered to take the smaller share.",
         "foldable": {
-          "heading": "One missed out",
-          "body": "\"A leak!\" The little one traced the split in the air. \"You take the full cup. I'll have whatever's left.\""
+          "heading": "One Missed Pop",
+          "body": "One cracked kernel hadn’t popped. “Maybe the steam leaked out too soon,” said Little Wonderer. “If there’s not enough, I’ll take less.”"
         },
         "prompt": "How could a small crack spoil a big pop?"
       },
@@ -232,8 +232,8 @@
         "title": "Two snowy peaks",
         "passage": "They filled one cup, filled the other and still had a puff to spare. The little one balanced it on top of the big one's heap. \"We got two mountains from one spoonful because steam puffed up the starch!\"",
         "foldable": {
-          "heading": "Room for one more",
-          "body": "Both cups wore white hats. The little one crowned Big Wonderer's share with the last puff. \"Steam made enough for two!\""
+          "heading": "A Puff to Spare",
+          "body": "Both cups were heaped high! Little Wonderer gave Big Wonderer the extra puff. “Steam puffed up the starch, so one spoonful filled two cups!”"
         },
         "prompt": "What would you tell someone who saw only the spoonful?"
       }
