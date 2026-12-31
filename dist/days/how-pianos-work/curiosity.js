@@ -40,14 +40,13 @@ if (printMenu) {
   });
 }
 
-function sceneChooser(linkSelector, articleSelector, key) {
+function sceneJumper(linkSelector, articleSelector, key) {
   const options = [...document.querySelectorAll(linkSelector)];
   const articles = [...document.querySelectorAll(articleSelector)];
-  function choose(option) {
-    articles.forEach(
-      (article) =>
-        (article.hidden = article.id !== option.getAttribute("href").slice(1)),
-    );
+  articles.forEach((article) => {
+    article.hidden = false;
+  });
+  function mark(option) {
     options.forEach((link) => {
       if (link.dataset[key] === option.dataset[key])
         link.setAttribute("aria-current", "true");
@@ -57,19 +56,47 @@ function sceneChooser(linkSelector, articleSelector, key) {
   options.forEach((option) =>
     option.addEventListener("click", (event) => {
       event.preventDefault();
-      choose(option);
+      mark(option);
       const scene = document.getElementById(
         option.getAttribute("href").slice(1),
       );
-      scene.focus({ preventScroll: true });
-      if (matchMedia("(max-width: 650px)").matches)
-        scene.scrollIntoView({ block: "start", behavior: "instant" });
+      scene?.focus({ preventScroll: true });
+      scene?.scrollIntoView({ block: "start", behavior: "instant" });
     }),
   );
-  choose(options[0]);
+  if (options[0]) mark(options[0]);
 }
-sceneChooser("[data-question]", ".question-scene", "question");
-sceneChooser("[data-writing-choice]", ".writing-scene", "writingChoice");
+sceneJumper("[data-question]", ".question-scene", "question");
+sceneJumper("[data-writing-choice]", ".writing-scene", "writingChoice");
+
+const mathTasks = [...document.querySelectorAll(".math-task")];
+const mathPrev = document.querySelector("[data-math-prev]");
+const mathNext = document.querySelector("[data-math-next]");
+const mathProgress = document.querySelector("[data-math-progress]");
+const mathTurns = document.querySelector(".math-turns");
+if (mathTasks.length && mathPrev && mathNext && mathTurns) {
+  let problem = 0;
+  function showProblem(n, focus = true) {
+    if (n < 0 || n >= mathTasks.length) return;
+    problem = n;
+    mathTasks.forEach((task, i) =>
+      task.classList.toggle("is-current", i === n),
+    );
+    mathPrev.disabled = n === 0;
+    mathNext.disabled = n === mathTasks.length - 1;
+    if (mathProgress)
+      mathProgress.textContent = `${n + 1} / ${mathTasks.length}`;
+    if (!focus) return;
+    mathTasks[n]
+      .querySelector(".math-task-prompt")
+      ?.focus({ preventScroll: true });
+  }
+  mathPrev.addEventListener("click", () => showProblem(problem - 1));
+  mathNext.addEventListener("click", () => showProblem(problem + 1));
+  mathTurns.hidden = false;
+  document.body.classList.add("math-pager-ready");
+  showProblem(0, false);
+}
 
 const draft = document.querySelector("#draft");
 draft.addEventListener("input", () => {

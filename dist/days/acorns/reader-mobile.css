@@ -1,12 +1,11 @@
-/* Phone story pictures: the Reading tab's pictures run edge to edge, with no
-   side or bottom fade. Desktop, tablet and print keep curiosity.css. The
-   selectors outrank the per-diorama phone sizes. */
+/* Phone story pictures on the elevated reading rows stay inset with the
+   passage, full width of the reading column, and with no edge fade. */
 @media screen and (max-width: 650px) {
   body[data-kind="curiosity"] .family-reader .curiosity-plate.curiosity-plate {
     max-width: none;
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
-    margin-right: calc(50% - 50vw);
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
   }
   body[data-kind="curiosity"]
     .family-reader
